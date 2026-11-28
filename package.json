@@ -37,7 +37,7 @@
     "@solidjs/vite-plugin": "3.0.1",
     "@types/d3-delaunay": "6.0.4",
     "@types/geojson": "7946.0.16",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.10",
     "d3-delaunay": "6.0.6",
     "eslint": "10.15.0",
     "eslint-plugin-solid": "0.20.1",
