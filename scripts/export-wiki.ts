@@ -221,10 +221,28 @@ const details = (d = "") =>
 /** The generated block for one article, markers included. */
 export function buildSection(a: (typeof ARTICLES)[number], locations: Location[], districts: Outline[]) {
   const rows = locations.filter((l) => l.kind === a.kind && (!a.type || a.type.test(l.type ?? "")));
-  const out = [SECTION_START, "==Interactive Map==", `{{Map|data=Map:GTA VI: ${WIKI_NAMES[a.kind][0]}}}`, ""];
+  // The wiki draws GTA VI maps on its own Leonida tiles through {{LeonidaDayMap}}, one pin per unnamed
+  // parameter. Its parser splits a pin on "x:", "y:", "title:" and the like, and the template call on "|" and
+  // "=", so those characters are dropped from the pin text.
+  const pinText = (s: string) => plain(s).replace(/[:=]/g, "");
+  const pins = rows.map((l) => {
+    const { gx, gy } = toGame(l.x, l.y);
+    const where = districtAt(l.x, l.y, districts) ?? "Leonida";
+    return `|x:${gx}, y:${gy}, title:${pinText(l.name)}, description:${pinText(where)}`;
+  });
+  const out = [
+    SECTION_START,
+    "==Interactive Map==",
+    "{{LeonidaDayMap",
+    "|width=100%",
+    "|height=600",
+    ...pins,
+    "}}",
+    "",
+  ];
   out.push(
     "==Locations==",
-    `${rows.length} locations recorded on [https://fbritoferreira.github.io/gta6/ Open GTA 6 Map].`,
+    `${rows.length} locations recorded on Open GTA 6 Map.<ref>[https://fbritoferreira.github.io/gta6/ Open GTA 6 Map], data under CC BY 4.0.</ref>`,
     '{| class="wikitable sortable"',
     "! Name",
     "! Area",

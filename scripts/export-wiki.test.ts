@@ -111,7 +111,10 @@ describe("article blocks", () => {
     const section = buildSection({ title: "Bank Jobs", kind: "bank", type: /^bank$/i }, bank, [square]);
     expect(section.startsWith(SECTION_START)).toBe(true);
     expect(section.endsWith(SECTION_END)).toBe(true);
-    expect(section).toContain("{{Map|data=Map:GTA VI: Banks and Vaults}}");
+    expect(section).toContain(
+      "{{LeonidaDayMap\n|width=100%\n|height=600\n|x:-64, y:64, title:Fleeca, description:Vice City\n}}",
+    );
+    expect(section).toContain("<ref>[https://fbritoferreira.github.io/gta6/ Open GTA 6 Map]");
     expect(section).toContain("|[[Vice City]]");
     expect(section).toContain("|Small bank.<br/>'''Security:''' High");
     expect(section).toContain("{{LeonidaDayMap|x:-64, y:64|width=300|height=200|zoom=3}}");
