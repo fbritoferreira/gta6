@@ -75331,16 +75331,6 @@
         "screenshot": "screenshots/gta6-weapon-spawn-148.webp"
     },
     {
-        "id": "meteorite-134",
-        "kind": "meteorite",
-        "x": 422.9375,
-        "y": 731.4375,
-        "name": "Meteorite Fragment (under a dead tree)",
-        "type": "Meteorite",
-        "description": "Under dead tree",
-        "screenshot": "screenshots/gta6-meteorite-134.webp"
-    },
-    {
         "id": "vehicle-spawn-170",
         "kind": "vehicle",
         "x": 305.59375,
