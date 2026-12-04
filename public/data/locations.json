@@ -83699,5 +83699,125 @@
         "type": "Yellow Loot Box",
         "description": "Found inside the generator room",
         "screenshot": "screenshots/gta6-yellow-loot-box-673.webp"
+    },
+    {
+        "id": "easter-egg-142",
+        "kind": "other",
+        "x": 438.625,
+        "y": 687.21875,
+        "name": "Streetbeefs easter egg",
+        "type": "Easter Egg",
+        "description": "Classic Streetbeefs Fighter of the year cage panel",
+        "screenshot": "screenshots/gta6-easter-egg-142.webp"
+    },
+    {
+        "id": "random-event-634",
+        "kind": "event",
+        "x": 293.65625,
+        "y": 396.03125,
+        "name": "Stash bag robber",
+        "type": "Random event",
+        "description": "A man wants to steal your stash bag. If you refuse, he leaves.",
+        "screenshot": "screenshots/gta6-random-event-634.webp"
+    },
+    {
+        "id": "card-backyard-wrestling-025",
+        "kind": "card",
+        "x": 499.796875,
+        "y": 440.825,
+        "name": "BACKYARD WRESTLING CARD: DANNY MCLEAN (STANDARD)",
+        "type": "Backyard Wrestling card",
+        "description": "In a Scoop cargo container",
+        "screenshot": "screenshots/gta6-card-backyard-wrestling-025.webp"
+    },
+    {
+        "id": "random-event-635",
+        "kind": "event",
+        "x": 573.25,
+        "y": 500.65625,
+        "name": "Good And Bad Advice",
+        "type": "Random event",
+        "description": "A druggie comes up to you to offer good and bad advice.",
+        "screenshot": "screenshots/gta6-random-event-635.webp"
+    },
+    {
+        "id": "scoop-container-207",
+        "kind": "other",
+        "x": 340.9375,
+        "y": 546.1875,
+        "name": "SCOOP Container",
+        "type": "Scoop Container",
+        "description": "Located east of the Industrial Weed Grow, on top of some other industrial containers. Destroy the debris by shooting the propane tank in-front.",
+        "screenshot": "screenshots/gta6-scoop-container-207.webp"
+    },
+    {
+        "id": "yellow-loot-box-675",
+        "kind": "other",
+        "x": 483.09375,
+        "y": 598.5,
+        "name": "Yellow Loot Box - (mansion beach chairs)",
+        "type": "Yellow Loot Box",
+        "description": "Random contents. Next to the beach chairs, facing the water",
+        "screenshot": "screenshots/gta6-yellow-loot-box-675.webp"
+    },
+    {
+        "id": "yellow-loot-box-674",
+        "kind": "other",
+        "x": 446.890625,
+        "y": 688.26875,
+        "name": "Yellow Loot Box",
+        "type": "Yellow Loot Box",
+        "description": "Random contents (a card, cash, jewelry..).",
+        "screenshot": "screenshots/gta6-yellow-loot-box-674.webp"
+    },
+    {
+        "id": "scoop-container-208",
+        "kind": "other",
+        "x": 403.09375,
+        "y": 275.96875,
+        "name": "SCOOP Container (ARMS)",
+        "type": "Scoop Container",
+        "description": "Full of weapons. Near the drone racing tent.",
+        "screenshot": "screenshots/gta6-scoop-container-208.webp"
+    },
+    {
+        "id": "vehicle-request-020",
+        "kind": "shop",
+        "x": 491.9375,
+        "y": 497.3125,
+        "name": "Grotti Itali RSX (Randy's request)",
+        "type": "Vehicle request",
+        "description": "Parked in front of the Nine1Nine nightclub across the main road.",
+        "screenshot": "screenshots/gta6-vehicle-request-020.webp"
+    },
+    {
+        "id": "vehicle-request-021",
+        "kind": "shop",
+        "x": 460.371875,
+        "y": 566.740625,
+        "name": "Pfister Growler (Randy's request)",
+        "type": "Vehicle request",
+        "description": "Parked in front of the dealership.",
+        "screenshot": "screenshots/gta6-vehicle-request-021.webp"
+    },
+    {
+        "id": "unique-weapon-093",
+        "kind": "weapon",
+        "x": 473.5,
+        "y": 459.90625,
+        "name": "Francisco's LMG 6",
+        "type": "Unique Weapon",
+        "description": "Unique machine gun, missable: pick it up from the ground next to the crashed truck during the Chapter 4 mission VCIA Takedown, after the truck crashes and Francisco is taken care of. Grab it before you finish Jason's part of the mission.",
+        "screenshot": "screenshots/gta6-unique-weapon-093.webp"
+    },
+    {
+        "id": "unique-weapon-094",
+        "kind": "weapon",
+        "x": 486.4375,
+        "y": 467.28125,
+        "name": "Tyrone's W-10",
+        "type": "Unique Weapon",
+        "description": "Unique weapon, a gift from Tyrone for clearing out the Kitty Litter operation. After Spin On This, Jason collects it at Tyrone's apartment in La Perle (side mission Collect Tyrone's Gift).",
+        "screenshot": "screenshots/gta6-unique-weapon-094.webp"
     }
 ]
