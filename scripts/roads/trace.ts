@@ -7,16 +7,18 @@
  * and each road gets a kind from its colour, width and surroundings. fit.json (scripts/roads/fit.ts)
  * turns poster pixels into map units.
  *
- *   node scripts/roads/trace.ts <poster.jpg> <fit.json> <out dir>
+ *   node scripts/roads/trace.ts <poster.jpg> <fit.json> <out dir> [older roads.json]
  *
  * Writes <out>/roads.geojson and <out>/rails.geojson (with the width and caps scripts/tiles/hdr6.py reads)
- * and <out>/roads.json and <out>/rails.json, the published copies in public/data.
+ * and <out>/roads.json and <out>/rails.json, the published copies in public/data. With an older road
+ * set, that network is the base and the poster corrects it (see "Correcting an older road set").
  */
 import { readFileSync, writeFileSync } from "node:fs";
 import sharp from "sharp";
-import { close, components, dilate, distance, maxFilter, skeletonize, type Mask } from "./raster.ts";
+import { simplify, smooth, trace, type Line } from "./lines.ts";
+import { close, components, dilate, distance, maxFilter, type Mask } from "./raster.ts";
 
-const [posterPath, fitPath, outDir] = process.argv.slice(2);
+const [posterPath, fitPath, outDir, fillPath] = process.argv.slice(2);
 const fit = JSON.parse(readFileSync(fitPath, "utf8")) as { sx: number; sy: number; tx: number; ty: number };
 const t0 = Date.now();
 const log = (...a: unknown[]) => console.log(`${((Date.now() - t0) / 1000).toFixed(0)}s`, ...a);
@@ -107,9 +109,12 @@ for (let i = 0; i < N; i++) cls[i] = lut[((P[i * 3] >> 3) << 10) | ((P[i * 3 + 1
 log("classified");
 
 // Outside the frame, the legend, compass, seal and title: nothing.
+const outside = new Uint8Array(N); // the frame, legend, compass, seal: no roads here, in any pass
 const blank = (x0: number, y0: number, x1: number, y1: number) => {
-  for (let y = Math.max(0, y0); y < Math.min(H, y1); y++)
+  for (let y = Math.max(0, y0); y < Math.min(H, y1); y++) {
     cls.fill(DEEP, y * W + Math.max(0, x0), y * W + Math.min(W, x1));
+    outside.fill(1, y * W + Math.max(0, x0), y * W + Math.min(W, x1));
+  }
 };
 blank(0, 0, W, K(110));
 blank(0, H - K(140), W, H);
@@ -131,24 +136,41 @@ const labelPx = mask((c) => c === LABEL);
 const darkPx = mask((c) => c === LABEL || c === SHADE);
 const removed = new Uint8Array(N);
 
-// Lettering: small white blobs right against a label outline.
+// Lettering: small, compact white blobs right against a label outline. (A piece of highway lane cut
+// off by a shield is as small, but long.)
 {
   const near = dilate(labelPx, W, H, K(3));
   const { lab, n } = components(white, W, H);
   const size = new Int32Array(n + 1),
-    touch = new Uint8Array(n + 1);
+    touch = new Uint8Array(n + 1),
+    x0 = new Int32Array(n + 1).fill(W),
+    x1 = new Int32Array(n + 1),
+    y0 = new Int32Array(n + 1).fill(H),
+    y1 = new Int32Array(n + 1);
   for (let i = 0; i < N; i++)
     if (lab[i]) {
-      size[lab[i]]++;
-      if (near[i]) touch[lab[i]] = 1;
+      const c = lab[i],
+        x = i % W,
+        y = (i - x) / W;
+      size[c]++;
+      if (near[i]) touch[c] = 1;
+      if (x < x0[c]) x0[c] = x;
+      if (x > x1[c]) x1[c] = x;
+      if (y < y0[c]) y0[c] = y;
+      if (y > y1[c]) y1[c] = y;
     }
   const max = K(40) ** 2 / 4;
-  for (let i = 0; i < N; i++) if (lab[i] && touch[lab[i]] && size[lab[i]] < max) removed[i] = 1;
+  const letter = (c: number) => touch[c] && size[c] < max && Math.max(x1[c] - x0[c], y1[c] - y0[c]) < K(30);
+  for (let i = 0; i < N; i++) if (lab[i] && letter(lab[i])) removed[i] = 1;
   log("lettering");
 }
 // Thick white: big names, shields and runways. No road on the poster is this wide. Names and shields
 // are pure white with a dark outline (judged on pure white, so a soft glow doesn't hide the outline);
 // runways and aprons are huge solid light areas.
+/** County-name letter boxes: too big to guess what runs underneath, so nothing is extended across them. */
+const bigLetters = new Uint8Array(N);
+/** Runways, taxiways and aprons: light like roads, but not roads. */
+const runways = new Uint8Array(N);
 function dropThick(white: Mask, letters: boolean) {
   const d = distance(white, W, H);
   const thick = new Uint8Array(N);
@@ -190,8 +212,9 @@ function dropThick(white: Mask, letters: boolean) {
   const drop = new Uint8Array(n + 1);
   for (let c = 1; c <= n; c++)
     drop[c] = letters
-      ? dark[c] > 0.15 * Math.max(ring[c], 1) || // lettering and shields, outlined
-        (Math.max(bw[c], bh[c]) < K(90) && dark[c] > 0.06 * Math.max(ring[c], 1)) // a letter with a drop shadow
+      ? Math.max(bw[c], bh[c]) < K(120) && // letters and shields are compact; a wide highway is long
+        (dark[c] > 0.15 * Math.max(ring[c], 1) || // lettering and shields, outlined
+          (Math.max(bw[c], bh[c]) < K(90) && dark[c] > 0.06 * Math.max(ring[c], 1))) // a letter with a drop shadow
         ? 1
         : 0
       : size[c] > K(40) ** 2 && depth[c] / size[c] > K(3.6) // runways and aprons
@@ -203,14 +226,20 @@ function dropThick(white: Mask, letters: boolean) {
     if (lab[i] && drop[lab[i]]) (Math.max(bw[lab[i]], bh[lab[i]]) > K(45) ? big : small)[i] = 1;
   const halo = dilate(small, W, H, K(10)),
     wide = dilate(big, W, H, K(20));
-  for (let i = 0; i < N; i++) if ((halo[i] || wide[i]) && (white[i] || darkPx[i])) removed[i] = 1;
+  for (let i = 0; i < N; i++)
+    if ((halo[i] || wide[i]) && (white[i] || darkPx[i])) {
+      removed[i] = 1;
+      if (!letters) runways[i] = 1;
+    }
   // A county name's letters are drawn with a 3-D edge whose highlights read as road: clear each big
   // letter's whole box. The poster shows no road there anyway.
   for (let c = 1; c <= n; c++) {
     if (!drop[c] || Math.max(bw[c], bh[c]) <= K(45)) continue;
     const m = K(8);
-    for (let y = Math.max(0, y0[c] - m); y <= Math.min(H - 1, y1[c] + m); y++)
+    for (let y = Math.max(0, y0[c] - m); y <= Math.min(H - 1, y1[c] + m); y++) {
       removed.fill(1, y * W + Math.max(0, x0[c] - m), y * W + Math.min(W, x1[c] + m + 1));
+      bigLetters.fill(1, y * W + Math.max(0, x0[c] - m), y * W + Math.min(W, x1[c] + m + 1));
+    }
   }
   log(
     "thick",
@@ -222,7 +251,8 @@ function dropThick(white: Mask, letters: boolean) {
 }
 // Paper white: letter fill and highway lanes. The glow around names is a shade darker, so it stays out.
 const paper = new Uint8Array(N);
-for (let i = 0; i < N; i++) paper[i] = P[i * 3] >= 248 && P[i * 3 + 1] >= 248 && P[i * 3 + 2] >= 246 ? 1 : 0;
+for (let i = 0; i < N; i++)
+  paper[i] = !outside[i] && P[i * 3] >= 248 && P[i * 3 + 1] >= 248 && P[i * 3 + 2] >= 246 ? 1 : 0;
 dropThick(close(paper, W, H, 1), true); // closing mends JPEG specks inside the letters
 dropThick(white, false);
 // What highways must not be traced through: lettering, shields and runways (not the cream labels,
@@ -251,10 +281,12 @@ function density(m: Mask, r: number, share: number): Mask {
     }
   return out;
 }
-// Where label outline pixels cluster there is lettering: the whole patch goes.
+// Where label outline pixels cluster there is lettering. Only the light pixels hugging the letters go
+// (their glow); the streets showing between and around the letters stay.
 {
-  const grown = dilate(density(labelPx, K(5), 0.15), W, H, K(4));
-  for (let i = 0; i < N; i++) if (grown[i]) removed[i] = 1;
+  const lettered = dilate(density(labelPx, K(5), 0.15), W, H, K(4));
+  const hug = dilate(labelPx, W, H, K(2));
+  for (let i = 0; i < N; i++) if (lettered[i] && hug[i]) removed[i] = 1;
   log("labels");
 }
 // The grid: light lines at a fixed spacing, found where they cross open water.
@@ -315,173 +347,6 @@ function density(m: Mask, r: number, share: number): Mask {
 }
 
 // --- Centre lines ----------------------------------------------------------------------------
-/** A traced line: pixels, the junctions at its ends (0 = a loose end), and counts for picking its kind. */
-type Line = {
-  px: [number, number][];
-  kind: string;
-  free: [boolean, boolean];
-  nodes: [number, number];
-  votes: number[];
-};
-
-function trace(m: Mask, vote: (pts: number[]) => number[], spur: number): Line[] {
-  skeletonize(m, W);
-  const nb = (i: number) =>
-    m[i - W - 1] + m[i - W] + m[i - W + 1] + m[i - 1] + m[i + 1] + m[i + W - 1] + m[i + W] + m[i + W + 1];
-  const junction = new Uint8Array(N);
-  const pix: number[] = [];
-  for (let i = W; i < N - W; i++)
-    if (m[i]) {
-      pix.push(i);
-      if (nb(i) >= 3) junction[i] = 1;
-    }
-  const { lab: jl, n: jn } = components(junction, W, H);
-  const cx = new Float64Array(jn + 1),
-    cy = new Float64Array(jn + 1),
-    cn = new Int32Array(jn + 1);
-  for (const i of pix)
-    if (jl[i]) {
-      cx[jl[i]] += i % W;
-      cy[jl[i]] += Math.floor(i / W);
-      cn[jl[i]]++;
-    }
-  const node = (j: number): [number, number] => [cx[j] / cn[j], cy[j] / cn[j]];
-  const seen = new Uint8Array(N);
-  const OFF = [-W, 1, W, -1, -W - 1, -W + 1, W + 1, W - 1]; // 4-neighbours first
-  const lines: Line[] = [];
-  const walk = (start: number, from: number /* junction label or 0 */) => {
-    const order = [start];
-    seen[start] = 1;
-    let cur = start,
-      endNode = 0;
-    for (;;) {
-      let next = -1;
-      for (const o of OFF) {
-        const j = cur + o;
-        if (!m[j]) continue;
-        if (jl[j]) {
-          if (jl[j] !== from || order.length > 2) {
-            endNode = jl[j];
-          }
-          continue;
-        }
-        if (!seen[j]) {
-          next = j;
-          break;
-        }
-      }
-      if (next < 0) break;
-      seen[next] = 1;
-      order.push(next);
-      cur = next;
-      endNode = 0;
-    }
-    const px: [number, number][] = order.map((i) => [i % W, Math.floor(i / W)]);
-    if (from) px.unshift(node(from));
-    if (endNode) px.push(node(endNode));
-    lines.push({ px, kind: "", free: [!from, !endNode], nodes: [from, endNode], votes: vote(order) });
-  };
-  // From every junction, then from loose ends, then whatever is left (loops).
-  for (const i of pix) {
-    if (!jl[i]) continue;
-    for (const o of OFF) {
-      const j = i + o;
-      if (m[j] && !jl[j] && !seen[j]) walk(j, jl[i]);
-    }
-  }
-  for (const i of pix) if (!jl[i] && !seen[i] && nb(i) <= 1) walk(i, 0);
-  for (const i of pix) if (!jl[i] && !seen[i]) walk(i, 0);
-  // Junction pairs touching directly (no pixels between) still need a link.
-  // Spurs: short lines with a loose end are skeleton noise from wide or ragged strokes.
-  const len = (l: Line) =>
-    l.px.reduce((s, p, i) => (i ? s + Math.hypot(p[0] - l.px[i - 1][0], p[1] - l.px[i - 1][1]) : 0), 0);
-  return strokes(lines.filter((l) => !((l.free[0] || l.free[1]) && len(l) < spur) && len(l) > 1.5));
-}
-
-/**
- * Joins the junction-to-junction pieces into whole roads: at each junction, the two pieces that carry
- * on straightest are one road. A road's kind is then voted over its whole length, so a main road stays
- * a main road through every junction instead of flickering piece by piece.
- */
-function strokes(lines: Line[]): Line[] {
-  type End = { i: number; end: 0 | 1 };
-  const atNode = new Map<number, End[]>();
-  lines.forEach((l, i) => {
-    for (const end of [0, 1] as const) {
-      const nd = l.nodes[end];
-      if (!nd) continue;
-      if (!atNode.has(nd)) atNode.set(nd, []);
-      atNode.get(nd)!.push({ i, end });
-    }
-  });
-  const away = ({ i, end }: End) => {
-    const p = lines[i].px,
-      a = end === 0 ? p[0] : p[p.length - 1],
-      b = end === 0 ? p[Math.min(p.length - 1, 12)] : p[Math.max(0, p.length - 13)];
-    const d = Math.hypot(b[0] - a[0], b[1] - a[1]) || 1;
-    return [(b[0] - a[0]) / d, (b[1] - a[1]) / d];
-  };
-  // A highway never runs on into a street: only pieces of the same class join (votes[0] / votes[3]
-  // is the share of highway pixels; rails have one vote and always match).
-  const isHwy = (i: number) => lines[i].votes.length > 1 && lines[i].votes[0] > 0.6 * lines[i].votes[3];
-  const sameClass = (a: End, b: End) => isHwy(a.i) === isHwy(b.i);
-  const partner = new Map<string, End>();
-  const key = (e: End) => `${e.i}:${e.end}`;
-  for (const ends of atNode.values()) {
-    const pairs: [number, End, End][] = [];
-    for (let a = 0; a < ends.length; a++)
-      for (let b = a + 1; b < ends.length; b++) {
-        if (ends[a].i === ends[b].i) continue;
-        const da = away(ends[a]),
-          db = away(ends[b]);
-        pairs.push([da[0] * db[0] + da[1] * db[1], ends[a], ends[b]]);
-      }
-    pairs.sort((p, q) => p[0] - q[0]);
-    for (const [dot, a, b] of pairs)
-      // Two pieces meeting alone are one road whatever the bend (thinning leaves such corner nodes).
-      if ((dot < -0.6 || ends.length === 2) && sameClass(a, b) && !partner.has(key(a)) && !partner.has(key(b))) {
-        partner.set(key(a), b);
-        partner.set(key(b), a);
-      }
-  }
-  const used = new Uint8Array(lines.length),
-    out: Line[] = [];
-  const follow = (start: End) => {
-    // Walk from `start` (the end we enter by) to the far end of the chain.
-    const px: [number, number][] = [],
-      votes = lines[start.i].votes.map(() => 0);
-    let cur: End | undefined = start;
-    const first = start;
-    let last = start;
-    while (cur && !used[cur.i]) {
-      used[cur.i] = 1;
-      const l = lines[cur.i],
-        p = cur.end === 0 ? l.px : [...l.px].reverse();
-      px.push(...(px.length ? p.slice(1) : p));
-      l.votes.forEach((v, k) => (votes[k] += v));
-      last = { i: cur.i, end: (1 - cur.end) as 0 | 1 };
-      cur = partner.get(key(last));
-    }
-    const f = lines[first.i],
-      e = lines[last.i];
-    out.push({
-      px,
-      kind: "",
-      votes,
-      free: [f.free[first.end], e.free[last.end]],
-      nodes: [f.nodes[first.end], e.nodes[last.end]],
-    });
-  };
-  // Chains start at an end with no partner; whatever is left is a loop.
-  lines.forEach((_, i) => {
-    for (const end of [0, 1] as const) if (!used[i] && !partner.has(key({ i, end }))) follow({ i, end });
-  });
-  lines.forEach((_, i) => {
-    if (!used[i]) follow({ i, end: 0 });
-  });
-  return out;
-}
-
 // Roads: road and highway colours that weren't masked, with one pixel of closing to mend antialiasing.
 const urban = density(
   mask((c) => c === CITY || c === BUILDING),
@@ -506,7 +371,7 @@ for (let i = 0; i < N; i++) hwyMask[i] = paper[i] && !notHighway[i] ? 1 : 0;
 hwyMask = close(hwyMask, W, H, K(1.5));
 const hwyArea = hwyMask.slice();
 {
-  const keepOut = dilate(hwyMask, W, H, K(2));
+  const keepOut = dilate(hwyMask, W, H, K(1));
   for (let i = 0; i < N; i++) if (keepOut[i]) roadMask[i] = 0;
 }
 log("road mask");
@@ -518,7 +383,7 @@ if (process.env.DEBUG_CROP) {
     for (let x = 0; x < w; x++) {
       const i = (tp + y) * W + l + x,
         o = (y * w + x) * 3;
-      img[o] = roadMask[i] ? 255 : 0;
+      img[o] = roadMask[i] ? 255 : hwyMask[i] ? 200 : 0;
       img[o + 1] = removed[i] ? 160 : 0;
       img[o + 2] = white[i] ? 120 : 0;
     }
@@ -542,10 +407,10 @@ const roadVotes = (pts: number[]) => {
 const roadKind = ([hw, wide, town, n]: number[]) =>
   hw > 0.6 * n ? "highway" : n > K(110) || (wide > 0.6 * n && n > K(40)) ? "main" : town > 0.5 * n ? "street" : "minor";
 const roadArea = roadMask.slice(); // trace() thins the mask in place
-const roads = trace(roadMask, roadVotes, K(7));
+const roads = trace(roadMask, W, H, roadVotes, K(7));
 for (const l of roads) l.kind = roadKind(l.votes);
 for (const l of roads) if (l.kind === "highway") l.kind = "main"; // highways come from their own pass
-const highways = trace(hwyMask, (pts) => [pts.length], K(12)).filter((l) => l.votes[0] > K(25)); // paper-white specks aren't highways
+const highways = trace(hwyMask, W, H, (pts) => [pts.length], K(6)).filter((l) => l.votes[0] > K(12)); // ramps stay; paper-white specks go
 for (const l of highways) l.kind = "highway";
 log("highways", highways.length);
 log("roads", roads.length);
@@ -553,7 +418,7 @@ log("roads", roads.length);
 let railMask: Mask = mask((c) => c === RAIL);
 for (let i = 0; i < N; i++) if (removed[i]) railMask[i] = 0;
 railMask = close(railMask, W, H, 1);
-const rails = trace(railMask, (pts) => [pts.length], K(10));
+const rails = trace(railMask, W, H, (pts) => [pts.length], K(10));
 for (const l of rails) l.kind = "rail";
 log("rails", rails.length);
 
@@ -640,6 +505,7 @@ function extend(lines: Line[], area: Mask, reach: number): Line[] {
           y = Math.round(p[1] + dy * s);
         if (x < 0 || y < 0 || x >= W || y >= H) break;
         const i = y * W + x;
+        if (bigLetters[i]) break;
         if (removed[i]) {
           inside++;
           continue;
@@ -656,62 +522,154 @@ function extend(lines: Line[], area: Mask, reach: number): Line[] {
     }
   return added;
 }
-highways.push(...bridge(highways, K(70))); // under a shield
+highways.push(...bridge(highways, K(100))); // under a shield
 highways.push(...extend(highways, hwyArea, K(190)));
 roads.push(...bridge(roads, K(30)));
 roads.push(...extend(roads, roadArea, K(110)));
 roads.push(...highways);
+
+// --- Correcting an older road set ---------------------------------------------------------------
+// The tracing above breaks roads wherever the poster's drawing does (labels, shields, faint streets),
+// so with an older road set (the community network the map used before) that network is the base and
+// the poster corrects it:
+//   - every road, highways too, is walked point by point: where the poster shows road colour under it, it is
+//     confirmed; under a label, shield or county name the poster can't say, so it stays; where the
+//     poster shows open ground for more than a map unit, that stretch goes;
+//   - the poster's own highways, and traced roads longer than a few map units, are then added wherever
+//     the older network has nothing near (short traced pieces are mostly lettering and drawing noise).
+if (fillPath) {
+  type FC = { features: { properties: { kind: string }; geometry: { coordinates: [number, number][] } }[] };
+  const old = JSON.parse(readFileSync(fillPath, "utf8")) as FC;
+  const toPx = ([u, v]: [number, number]): [number, number] => [fit.sx * u + fit.tx, fit.sy * v + fit.ty];
+  const unit = fit.sx; // px per map unit
+  const apron = density(white, K(8), 0.6); // wide light areas: road colour there says nothing
+  const at = (x: number, y: number) => Math.min(N - 1, Math.max(0, Math.round(y) * W + Math.round(x)));
+  /** 1: road colour near, 0: the poster can't tell (label, shield), -1: open ground or off the map. */
+  const status = (x: number, y: number, reach: number) => {
+    let hidden = false;
+    for (let dy = -reach; dy <= reach; dy++)
+      for (let dx = -reach; dx <= reach; dx++) {
+        const xx = Math.round(x) + dx,
+          yy = Math.round(y) + dy;
+        if (xx < 0 || yy < 0 || xx >= W || yy >= H) return -1;
+        const i = yy * W + xx;
+        if (outside[i] || runways[i] || apron[i]) return -1;
+        if (white[i]) return 1;
+        if (removed[i] || bigLetters[i] || labelPx[i]) hidden = true;
+      }
+    return hidden ? 0 : -1;
+  };
+  const along = (c: [number, number][], step: number) => {
+    const pts: [number, number][] = [];
+    for (let i = 1; i < c.length; i++) {
+      const p = c[i - 1],
+        q = c[i],
+        n = Math.max(1, Math.ceil(Math.hypot(q[0] - p[0], q[1] - p[1]) / step));
+      for (let k = i === 1 ? 0 : 1; k <= n; k++)
+        pts.push([p[0] + ((q[0] - p[0]) * k) / n, p[1] + ((q[1] - p[1]) * k) / n]);
+    }
+    return pts;
+  };
+  const length = (p: [number, number][]) =>
+    p.reduce((s, q, i) => (i ? s + Math.hypot(q[0] - p[i - 1][0], q[1] - p[i - 1][1]) : 0), 0);
+  const traced = roads.splice(0);
+  // Highways come from the poster first: it draws them as solid white lanes, bridges and causeways
+  // over water included. Older highways only fill what the poster can't show (under a shield or label).
+  // Short white loops away from any older highway are racetracks, quarry and yard tracks, not highways.
+  const oldHighway = new Uint8Array(N);
+  for (const f of old.features)
+    if (f.properties.kind === "highway")
+      for (const [x, y] of along(f.geometry.coordinates.map(toPx), 4)) {
+        const r = Math.round(unit * 1.5);
+        for (let dy = -r; dy <= r; dy += 3)
+          for (let dx = -r; dx <= r; dx += 3) {
+            const xx = Math.round(x) + dx,
+              yy = Math.round(y) + dy;
+            if (xx >= 0 && yy >= 0 && xx < W && yy < H) oldHighway[yy * W + xx] = 1;
+          }
+      }
+  const base: Line[] = traced.filter(
+    (l) => l.kind === "highway" && (length(l.px) > unit * 6 || l.px.some(([x, y]) => oldHighway[at(x, y)])),
+  );
+  const paint = (lines: Line[], radius: number) => {
+    const m = new Uint8Array(N);
+    for (const l of lines)
+      for (const [x, y] of along(l.px, 3))
+        for (let dy = -radius; dy <= radius; dy += 2)
+          for (let dx = -radius; dx <= radius; dx += 2) {
+            const xx = Math.round(x) + dx,
+              yy = Math.round(y) + dy;
+            if (xx >= 0 && yy >= 0 && xx < W && yy < H) m[yy * W + xx] = 1;
+          }
+    return m;
+  };
+  const posterHighway = paint(base, Math.round(unit * 1.2));
+  let dropped = 0;
+  for (const f of old.features) {
+    const isHighway = f.properties.kind === "highway";
+    // Older highways can sit a few px off the poster's; a wider look keeps them whole.
+    const reach = isHighway ? K(6) : K(2.5);
+    const pts = along(f.geometry.coordinates.map(toPx), 4);
+    let run: [number, number][] = [],
+      confirmed = 0,
+      bad: [number, number][] = [];
+    const flush = () => {
+      if (run.length > 1 && length(run) > unit && confirmed > 0.4 * run.length)
+        base.push({ px: run, kind: f.properties.kind, free: [false, false], nodes: [0, 0], votes: [] });
+      else if (run.length > 1) dropped++;
+      run = [];
+      confirmed = 0;
+    };
+    for (const p of pts) {
+      if (isHighway && posterHighway[at(p[0], p[1])]) {
+        flush(); // the poster's own highway is here
+        bad = [];
+        continue;
+      }
+      const s = status(p[0], p[1], reach);
+      if (s < 0) {
+        bad.push(p);
+        if (length(bad) > unit) {
+          flush(); // a long stretch over open ground: not a road
+          continue;
+        }
+      } else {
+        if (bad.length && length(bad) <= unit) run.push(...bad); // a short gap is drawing noise
+        bad = [];
+        if (s > 0) confirmed++;
+      }
+      if (s >= 0) run.push(p);
+    }
+    flush();
+  }
+  // Other traced roads where the network so far has nothing within about a map unit.
+  const taken = paint(base, Math.round(unit * 0.8));
+  let added = 0;
+  for (const l of traced) {
+    if (l.kind === "highway") continue; // already in
+    let run: [number, number][] = [];
+    const flush = () => {
+      if (run.length > 1 && length(run) > unit * (l.kind === "highway" ? 1.2 : 3)) {
+        base.push({ ...l, px: run, free: [false, false] });
+        added++;
+      }
+      run = [];
+    };
+    for (const p of along(l.px, 3)) {
+      const i = at(p[0], p[1]);
+      if (i >= 0 && i < N && !taken[i] && !apron[i] && !runways[i]) run.push(p);
+      else flush();
+    }
+    flush();
+  }
+  roads.push(...base);
+  log("older network corrected:", dropped, "stretches dropped; traced roads added:", added, "; total", base.length);
+}
 rails.push(...bridge(rails, K(40)));
 log("bridged");
 
 // --- Map units -------------------------------------------------------------------------------
 /** Douglas-Peucker, in pixels. */
-function simplify(pts: [number, number][], eps: number): [number, number][] {
-  if (pts.length < 3) return pts;
-  const keep = new Uint8Array(pts.length);
-  keep[0] = keep[pts.length - 1] = 1;
-  const stack: [number, number][] = [[0, pts.length - 1]];
-  while (stack.length) {
-    const [a, b] = stack.pop()!;
-    const [ax, ay] = pts[a],
-      [bx, by] = pts[b];
-    const dx = bx - ax,
-      dy = by - ay,
-      L = Math.hypot(dx, dy) || 1;
-    let worst = -1,
-      wd = eps;
-    for (let i = a + 1; i < b; i++) {
-      const d = Math.abs((pts[i][0] - ax) * dy - (pts[i][1] - ay) * dx) / L;
-      if (d > wd) {
-        wd = d;
-        worst = i;
-      }
-    }
-    if (worst > 0) {
-      keep[worst] = 1;
-      stack.push([a, worst], [worst, b]);
-    }
-  }
-  return pts.filter((_, i) => keep[i]);
-}
-/** One round of Chaikin corner cutting, ends kept: smooths the pixel staircase. */
-const smooth = (p: [number, number][]): [number, number][] =>
-  p.length < 3
-    ? p
-    : [
-        p[0],
-        ...p
-          .slice(0, -1)
-          .flatMap((a, i): [number, number][] => {
-            const b = p[i + 1];
-            return [
-              [a[0] * 0.75 + b[0] * 0.25, a[1] * 0.75 + b[1] * 0.25],
-              [a[0] * 0.25 + b[0] * 0.75, a[1] * 0.25 + b[1] * 0.75],
-            ];
-          })
-          .slice(1, -1),
-        p[p.length - 1],
-      ];
 const toUnits = ([x, y]: [number, number]) => [
   +((x - fit.tx) / fit.sx).toFixed(3),
   +((y - fit.ty) / fit.sy).toFixed(3),
@@ -742,6 +700,41 @@ const published = (lines: Line[], rail: boolean) =>
   });
 writeFileSync(`${outDir}/roads.json`, published(roads, false));
 writeFileSync(`${outDir}/rails.json`, published(rails, true));
+// DEBUG_MISSED=1 writes <out>/missed.png: poster road pixels (outside lettering, shields, runways and
+// the grid) with no traced line within a few px, in red, over a faded poster.
+if (process.env.DEBUG_MISSED) {
+  const all = [...roads, ...rails];
+  const d = all
+    .map(
+      (l) =>
+        "M" +
+        smooth(smooth(simplify(l.px, 0.8)))
+          .map(([x, y]) => `${x.toFixed(1)},${y.toFixed(1)}`)
+          .join("L"),
+    )
+    .join("");
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}"><path d="${d}" stroke="#fff" stroke-width="${2 * K(3) + 1}" fill="none" stroke-linecap="round"/></svg>`;
+  const drawn = await sharp(Buffer.from(svg), { limitInputPixels: false }).greyscale().raw().toBuffer();
+  const img = Buffer.alloc(N * 3);
+  let road = 0,
+    missed = 0;
+  for (let i = 0; i < N; i++) {
+    const g = (P[i * 3] + P[i * 3 + 1] + P[i * 3 + 2]) / 9 + 150;
+    img[i * 3] = img[i * 3 + 1] = img[i * 3 + 2] = g;
+    if (white[i] && !notHighway[i]) {
+      road++;
+      if (drawn[i] < 128) {
+        missed++;
+        img[i * 3] = 230;
+        img[i * 3 + 1] = img[i * 3 + 2] = 20;
+      }
+    }
+  }
+  log("road pixels", road, "missed", missed, `(${((missed / road) * 100).toFixed(1)}%)`);
+  await sharp(img, { raw: { width: W, height: H, channels: 3 }, limitInputPixels: false })
+    .png()
+    .toFile(`${outDir}/missed.png`);
+}
 const count: Record<string, number> = {};
 for (const l of roads) count[l.kind] = (count[l.kind] ?? 0) + 1;
 log("wrote", count, "rails", rails.length);
