@@ -1,0 +1,124 @@
+<!-- Open GTA 6 Map: from here to the end marker is updated from https://github.com/fbritoferreira/gta6 (CC BY 4.0). Edit the text outside it. -->
+==Interactive Map==
+{{LeonidaDayMap
+|width=100%
+|height=600
+|x:-5984, y:3392, title:Tattoo Magazine Home Street Home, description:Port Gellhorn
+|x:-6342, y:4368, title:Tattoo Magazine Circles of Hell Skull, description:Port Gellhorn
+|x:-9082, y:1818, title:Tattoo Magazine Hovercraft, description:Leonida
+|x:-5928, y:-6150, title:Tattoo Magazine The Freedom Raft, description:Leonida
+|x:-2820, y:-3350, title:Tattoo Magazine Backyard Wrestling Belt & Luchadora, description:Hamlet
+|x:-5114, y:3876, title:Tattoo Magazine (under the bridge), description:Port Gellhorn
+|x:-4251, y:6545, title:Waink Tattoo Style (tower), description:Leonida
+|x:187, y:-1650, title:Mermaid Tattoo Book, description:Gloriana Key
+|x:-2666, y:6555, title:Tattoo Magazine (lovers' camp), description:Leonida
+|x:-5294, y:8086, title:Tattoo Magazine Beached Cargo, description:Leonida
+|x:-5088, y:3889, title:Tattoo Magazine The Bridge to Enlightenment, description:Leonida
+|x:-4424, y:5357, title:Tattoos - Tarot card, description:Leonida
+|x:-3980, y:8451, title:Tattoo Magazine Wandering Cowboy & Cowgirl, description:Leonida
+|x:-5708, y:6791, title:Tattoo Magazine Zombie Deer, description:Leonida
+|x:-3199, y:4092, title:Tattoo Magazine Men From Mars / Women From Venus, description:Ambrosia
+|x:-5433, y:6512, title:Tattoo Magazine Fairyland Forest Gnome, description:Leonida
+|x:-384, y:1836, title:Tattoo Magazine (Electric Fang Tattoo), description:Vice City
+|x:-5268, y:8141, title:Tattoo Magazine Stranded Merchandise, description:Leonida
+}}
+
+==Locations==
+18 locations recorded on Open GTA 6 Map.<ref>[https://fbritoferreira.github.io/gta6/ Open GTA 6 Map], data under CC BY 4.0.</ref>
+{| class="wikitable sortable"
+! Name
+! Area
+! Details
+! style="width:300px;" | Location
+|-
+|Tattoo Magazine: Home Street Home
+|[[Port Gellhorn]]
+|Scan it to unlock tattoo styles.
+|{{LeonidaDayMap|x:-5984, y:3392|width=300|height=200|zoom=3}}
+|-
+|Tattoo Magazine: Circles of Hell Skull
+|[[Port Gellhorn]]
+|
+|{{LeonidaDayMap|x:-6342, y:4368|width=300|height=200|zoom=3}}
+|-
+|Tattoo Magazine: Hovercraft
+|[[State of Leonida|Leonida]]
+|In the camp next to the hovercraft crash.
+|{{LeonidaDayMap|x:-9082, y:1818|width=300|height=200|zoom=3}}
+|-
+|Tattoo Magazine: The Freedom Raft
+|[[State of Leonida|Leonida]]
+|
+|{{LeonidaDayMap|x:-5928, y:-6150|width=300|height=200|zoom=3}}
+|-
+|Tattoo Magazine: Backyard Wrestling Belt & Luchadora
+|[[Hamlet]]
+|On the sofa by the B.A.M. flag.
+|{{LeonidaDayMap|x:-2820, y:-3350|width=300|height=200|zoom=3}}
+|-
+|Tattoo Magazine (under the bridge)
+|[[Port Gellhorn]]
+|Under the bridge.
+|{{LeonidaDayMap|x:-5114, y:3876|width=300|height=200|zoom=3}}
+|-
+|Waink Tattoo Style (tower)
+|[[State of Leonida|Leonida]]
+|At the top of the tower: scan it with the Waink app to unlock a tattoo style.
+|{{LeonidaDayMap|x:-4251, y:6545|width=300|height=200|zoom=3}}
+|-
+|Mermaid Tattoo Book
+|[[Gloriana Key]]
+|In the same building as the mermaid statues: follow the door around the building.
+|{{LeonidaDayMap|x:187, y:-1650|width=300|height=200|zoom=3}}
+|-
+|Tattoo Magazine (lovers' camp)
+|[[State of Leonida|Leonida]]
+|Beside the bed in the lovers' camp.
+|{{LeonidaDayMap|x:-2666, y:6555|width=300|height=200|zoom=3}}
+|-
+|Tattoo Magazine: Beached Cargo
+|[[State of Leonida|Leonida]]
+|On the ground inside the container.
+|{{LeonidaDayMap|x:-5294, y:8086|width=300|height=200|zoom=3}}
+|-
+|Tattoo Magazine: The Bridge to Enlightenment
+|[[State of Leonida|Leonida]]
+|In front of the yellow tent.
+|{{LeonidaDayMap|x:-5088, y:3889|width=300|height=200|zoom=3}}
+|-
+|Tattoos - Tarot card
+|[[State of Leonida|Leonida]]
+|WAiNK scan on the mattress to unlock
+|{{LeonidaDayMap|x:-4424, y:5357|width=300|height=200|zoom=3}}
+|-
+|Tattoo Magazine: Wandering Cowboy & Cowgirl
+|[[State of Leonida|Leonida]]
+|Lying on a pew inside the abandoned church: kick down the wooden barriers at the front door to get in. Scan it with WAiNK for the tattoos.
+|{{LeonidaDayMap|x:-3980, y:8451|width=300|height=200|zoom=3}}
+|-
+|Tattoo Magazine: Zombie Deer
+|[[State of Leonida|Leonida]]
+|A tattoo design from a style magazine, in Lummox County. Part of the pet cemetery easter egg: spot the black cat in Grayson several times (7-10 PM, at the Pay 'n' Spray, the bike shop or the bait store), sleeping a few days between sightings<br/>then the abandoned shop opens.
+|{{LeonidaDayMap|x:-5708, y:6791|width=300|height=200|zoom=3}}
+|-
+|Tattoo Magazine: Men From Mars / Women From Venus
+|[[Ambrosia]]
+|A tattoo design from a style magazine, in Ambrosia.
+|{{LeonidaDayMap|x:-3199, y:4092|width=300|height=200|zoom=3}}
+|-
+|Tattoo Magazine: Fairyland Forest Gnome
+|[[State of Leonida|Leonida]]
+|A tattoo design from a style magazine, in Lummox County.
+|{{LeonidaDayMap|x:-5433, y:6512|width=300|height=200|zoom=3}}
+|-
+|Tattoo Magazine (Electric Fang Tattoo)
+|[[Vice City]]
+|Tattoo book inside Electric Fang Tattoo.
+|{{LeonidaDayMap|x:-384, y:1836|width=300|height=200|zoom=3}}
+|-
+|Tattoo Magazine: Stranded Merchandise
+|[[State of Leonida|Leonida]]
+|Inside the container.
+|{{LeonidaDayMap|x:-5268, y:8141|width=300|height=200|zoom=3}}
+|}
+<!-- Open GTA 6 Map: end -->

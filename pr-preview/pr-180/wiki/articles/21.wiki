@@ -1,0 +1,240 @@
+<!-- Open GTA 6 Map: from here to the end marker is updated from https://github.com/fbritoferreira/gta6 (CC BY 4.0). Edit the text outside it. -->
+==Interactive Map==
+{{LeonidaDayMap
+|width=100%
+|height=600
+|x:-4454, y:-6931, title:Sniper Rifle, description:Leonida
+|x:-5552, y:-6730, title:Assassin Pistol, description:Leonida
+|x:-6115, y:-5920, title:Legendary Shotgun, description:Leonida
+|x:-2784, y:-6502, title:Gun Nut House, description:Key Lento
+|x:-2640, y:-6038, title:Sniper SM69 - Early game, description:Key Lento
+|x:-2512, y:-3616, title:Hobo Shotgun (Marabunta Grande warehouse), description:Hamlet
+|x:-4976, y:-3309, title:Hobo Shotgun, description:Watson Bay
+|x:-5018, y:-3075, title:Molotov Cocktails, description:Watson Bay
+|x:-2227, y:-5392, title:Gun Nut House SMS-01, description:Key Lento
+|x:-1798, y:-2842, title:Sticky Bombs, description:Leonida
+|x:-5958, y:1402, title:Laird 350 Sniper Rifle, description:Leonida
+|x:-2854, y:-6250, title:Comshot 12, description:Key Lento
+|x:-3011, y:-4131, title:Kingfishers Laird 350 (Legendary Sniper Rifle), description:Leonida
+|x:-4493, y:-4442, title:Kingfishers W-22 (Legendary), description:Leonida
+|x:-2758, y:-6093, title:Pump Shotgun, description:Key Lento
+|x:-5565, y:-1626, title:Laird 350 Longarm Rifle (Hunters event reward), description:Leonida
+|x:-3859, y:-4966, title:Kozlov KZ-59 Assault Rifle, description:Leonida
+|x:-2195, y:-5245, title:Golf Clubs, description:Key Lento
+|x:-2086, y:-5686, title:Los Santos Corkers Baseball Bat, description:Key Lento
+|x:-2611, y:1382, title:M306 TMR Rifle (Black Eagle Import), description:Leonida
+|x:-6749, y:4038, title:Darknite Drifter (Legendary), description:Port Gellhorn
+|x:-7990, y:-6682, title:Deever Tech DSG, Girardi Super400, Fortune & Son Laird 350, description:Leonida
+|x:-6742, y:3926, title:Molotov Cocktails, description:Port Gellhorn
+|x:-3974, y:-4083, title:Crabshack VF5 SMG (Unique Variant), description:Leonida
+|x:-3571, y:-4080, title:Gold Revolver, description:Leonida
+|x:-3574, y:-4090, title:Sniper Rifle, description:Leonida
+|x:-5101, y:-7376, title:Baseball Bat, description:Leonida
+|x:-2403, y:1184, title:Conspiracist Type 9 SMG, description:Vice City
+|x:-6342, y:2723, title:Grenade Launcher, description:Port Gellhorn
+|x:-2986, y:4240, title:Shrewsbury SM69 Sniper Rifle, description:Ambrosia
+|x:-2013, y:-5328, title:Scorpio Nipper .38, description:Key Lento
+|x:-4493, y:-4426, title:Duke 556 Assault Rifle, description:Leonida
+|x:-4457, y:3900, title:Bat Batesaurio, description:Ambrosia
+|x:-6524, y:4329, title:556 Shortcut, description:Port Gellhorn
+|x:-3826, y:7460, title:Redneck W-22, description:Leonida
+|x:-5581, y:4494, title:Machete, description:Port Gellhorn
+|x:-948, y:-933, title:Cockroach Xtreme 556 Assault Rifle, description:Vice City
+|x:-1825, y:-2881, title:.50 Pistol, description:Leonida
+|x:-7471, y:-5339, title:Drug Mule KZ-59, description:Leonida
+|x:-5207, y:8125, title:Rocket Launcher, description:Leonida
+|x:-6657, y:4268, title:Frag Grenades, description:Leonida
+|x:-6517, y:3901, title:Sticky Bombs, description:Port Gellhorn
+|x:-6357, y:4466, title:Sticky Bombs, description:Port Gellhorn
+|x:-6432, y:3684, title:AT-T, description:Port Gellhorn
+|x:-6091, y:4801, title:Frag Grenades, description:Port Gellhorn
+|x:-6651, y:3643, title:Sticky Bombs, description:Port Gellhorn
+|x:-3256, y:4037, title:Gun Nut House SM-01, description:Ambrosia
+|x:-6849, y:3991, title:Scraper VF5C, description:Leonida
+|x:-5231, y:-2860, title:Molotov Cocktails, description:Watson Bay
+|x:-1836, y:-2855, title:Molotov Cocktails, description:Leonida
+|x:-2593, y:1378, title:Black Eagle Import Kalinga .50, description:Leonida
+|x:-2657, y:1363, title:Hillinger Boomer, description:Leonida
+|x:-4974, y:2000, title:Convict Kalinga .50, description:Leonida
+|x:-2523, y:-3917, title:Rocket Launcher, description:Hamlet
+|x:-1136, y:-426, title:Sticky Bombs, description:Vice City
+|x:-2408, y:416, title:Laird 350 Sniper Rifle, description:Vice City
+|x:-6543, y:4334, title:Rocket Launcher, description:Port Gellhorn
+|x:-4311, y:4046, title:Flare Gun, description:Ambrosia
+|x:-6371, y:3202, title:ADB M350 Longarm, description:Port Gellhorn
+|x:-1108, y:1325, title:Hobo Shotgun (for sale), description:Vice City
+|x:-2832, y:-6221, title:Wortham WCR-1, description:Key Lento
+|x:-89, y:2339, title:Molotov Cocktails & Hammer, description:Vice City
+|x:-6382, y:3226, title:Shotgun (Kingpin Bowling), description:Port Gellhorn
+|x:-6020, y:-2443, title:Flare Gun, description:Watson Bay
+|x:-4439, y:-4431, title:Fortune & Son Laird 350, description:Leonida
+|x:-241, y:2275, title:Sticky Bombs (crate), description:Vice City
+|x:-6868, y:3965, title:LMG 6, description:Leonida
+|x:-2321, y:-5720, title:Baseball Bat, description:Key Lento
+|x:-6765, y:3779, title:Duke Mustang .357 (trailer), description:Port Gellhorn
+|x:-2210, y:-5218, title:Hammer, description:Key Lento
+|x:-2694, y:-3186, title:Weapons in Two Parked Cars, description:Hamlet
+|x:-1930, y:-5217, title:Wrench, description:Key Lento
+|x:-6228, y:3682, title:Molotov Cocktails (box), description:Port Gellhorn
+|x:-6383, y:-6246, title:Molotov Cocktails (crate), description:Leonida
+|x:-594, y:667, title:Sniper Rifle & Cleaver (butcher's workshop), description:Vice City
+|x:-6856, y:3975, title:Grenade Launcher & Body Armor, description:Leonida
+|x:-2801, y:-1418, title:Hauners H-AT, description:Leonida
+|x:-2623, y:6812, title:Twin Laird 350 Sniper Rifle, description:Leonida
+|x:-6391, y:4564, title:H&L .38 Revolver, description:Port Gellhorn
+|x:-2241, y:-5391, title:Gun Stash House, description:Key Lento
+|x:-4030, y:4058, title:Shovels (hangar wall), description:Ambrosia
+|x:-2309, y:-5465, title:W-22 Small Hunting Rifle, description:Key Lento
+|x:-5110, y:-2432, title:Laird 350 Sniper Rifle (tower), description:Leonida
+|x:-5707, y:3412, title:Sniper Rifle (hunter stand), description:Port Gellhorn
+|x:-3445, y:-4374, title:Molotov Cocktails (crate), description:Leonida
+|x:-3475, y:-4452, title:Sticky Bombs (Wastelander crate), description:Leonida
+|x:-5254, y:3080, title:Shrewsbury SM-69 Longarm, description:Leonida
+|x:610, y:3751, title:Wrench, description:Waning Sands
+|x:-3041, y:-1999, title:Hillinger M306 TMR, description:Leonida
+|x:-4447, y:3857, title:Golf Clubs (mini golf), description:Ambrosia
+|x:-2476, y:-6049, title:Ratchet Wrench, description:Key Lento
+|x:-3236, y:-2052, title:Rocket Launcher H-AT, description:Leonida
+|x:-2293, y:-5847, title:Wrench, description:Key Lento
+|x:-2231, y:-5393, title:Golf Club, description:Key Lento
+|x:-8415, y:4850, title:Hauners H-AT Rocket Launchers, description:Port Gellhorn
+|x:-2096, y:-5780, title:W-22 Small Game Rifle, description:Leonida
+|x:-2158, y:-5326, title:Baseball Bat (trailer), description:Key Lento
+|x:-6271, y:3891, title:W-10 SMG (roadhouse), description:Port Gellhorn
+|x:-3161, y:2774, title:Sticky Bombs (highway construction site), description:Leonida
+|x:-8412, y:4854, title:2 Crates (Focus), description:Port Gellhorn
+|x:-6406, y:3524, title:Sticky Bombs (ammo box), description:Port Gellhorn
+|x:-2955, y:-4082, title:Machete, description:Leonida
+|x:-1640, y:-564, title:Nipper .38 Pistol, description:Vice City
+|x:-6851, y:3880, title:Fortune & Son Laird 350, description:Port Gellhorn
+|x:-6516, y:4033, title:Small Hunting Rifle (rooftop), description:Port Gellhorn
+|x:-4201, y:1918, title:ADB M350, description:Leonida
+|x:-2420, y:1185, title:Rocket Launcher (bunker), description:Vice City
+|x:-1260, y:1213, title:San4San KZ-59 Assault Rifle, description:Vice City
+|x:-6770, y:3895, title:SM-69 Sniper Rifle, description:Port Gellhorn
+|x:-829, y:1089, title:ES9 (Quarter Mile), description:Vice City
+|x:-5449, y:-3082, title:FF-SR Sniper Rifle, description:Watson Bay
+|x:-1259, y:1189, title:Hawk & Little Mediator, description:Vice City
+|x:-4450, y:3916, title:Baseball Bat (souvenir), description:Ambrosia
+|x:-6136, y:4352, title:Aluminum Bat (motel, 2nd floor), description:Port Gellhorn
+|x:-6394, y:3890, title:Nipper .38 Pistol, description:Port Gellhorn
+|x:-6407, y:4001, title:Smasher Baseball Bat, description:Port Gellhorn
+|x:-6442, y:3228, title:Pool Cue, description:Port Gellhorn
+|x:-6407, y:3236, title:Baseball Bat (by a container), description:Port Gellhorn
+|x:-6460, y:3360, title:Wrench, description:Port Gellhorn
+|x:-1073, y:-2656, title:Golf Clubs & Shovel (garage), description:Vice City
+|x:1531, y:-283, title:Duke Mustang .357 Revolver, description:Leonida
+|x:-2345, y:-5550, title:Hammer, description:Key Lento
+|x:-2488, y:-6043, title:Girardi ES9 Pistol (Pay 'n' Spray office), description:Key Lento
+|x:-2270, y:-5478, title:Golf Club (under the house), description:Key Lento
+|x:-6522, y:3544, title:Wrench, description:Port Gellhorn
+|x:-6508, y:3559, title:Gorse Shotgun (June Warehouse), description:Port Gellhorn
+|x:-6480, y:3579, title:Vatra SMG, description:Port Gellhorn
+|x:-6380, y:3256, title:Wrench (trailer tool box), description:Port Gellhorn
+|x:-6492, y:2921, title:Spade, description:Port Gellhorn
+|x:-2186, y:-5237, title:Fuel, description:Key Lento
+|x:-2324, y:-5825, title:Molotov's, description:Key Lento
+|x:-6537, y:3732, title:Molotov Cocktail (garden box), description:Port Gellhorn
+|x:-6480, y:3104, title:Spade, description:Port Gellhorn
+|x:-6479, y:3166, title:Spade, description:Port Gellhorn
+|x:-1689, y:5921, title:W-22 Small Game Rifle, description:Leonida
+|x:-5533, y:3737, title:Shovel and Spade, description:Port Gellhorn
+|x:-5959, y:4508, title:WCR-1 Compact Revolver, description:Port Gellhorn
+|x:-6392, y:4223, title:Cut Shovel, description:Port Gellhorn
+|x:-5936, y:4551, title:556 Assault Rifle (Rodgers Ranch, stand 8), description:Port Gellhorn
+|x:-6387, y:4433, title:Gas Can, description:Port Gellhorn
+|x:-6321, y:4580, title:Wrench, description:Port Gellhorn
+|x:-6325, y:4501, title:WCR-1 Compact Revolver, description:Port Gellhorn
+|x:-6483, y:3473, title:Hammer, description:Port Gellhorn
+|x:-6486, y:3510, title:Gas Can, description:Port Gellhorn
+|x:-6482, y:3619, title:Shovel, description:Port Gellhorn
+|x:-6429, y:3667, title:Baseball Bat, description:Port Gellhorn
+|x:-5104, y:4252, title:Baseball Bat and Melee Weapons, description:Leonida
+|x:-401, y:2283, title:Fairview FF-SR Sniper Rifle (billboard), description:Vice City
+|x:-2595, y:-5938, title:Baseball Bat (apartment 1), description:Key Lento
+|x:-2238, y:-5554, title:Baseball Bat (trailer steps), description:Key Lento
+|x:-2955, y:7470, title:Sticky Bombs (monster truck shed), description:Leonida
+|x:-3268, y:-3843, title:Laird 350 Sniper Rifle (shack), description:Leonida
+|x:-1122, y:6438, title:Cleaver, description:Leonida
+|x:-6374, y:3269, title:Smasher Aluminum Bat, description:Port Gellhorn
+|x:-664, y:1169, title:Sledgehammer, description:Vice City
+|x:-2741, y:-4260, title:Wrench, Shovel and Gasoline (barn), description:Leonida
+|x:-1947, y:7044, title:Laird 350 Sniper Rifle (hallway table), description:Leonida
+|x:-1129, y:377, title:Hauners H-AT Rocket Launcher (Casa Guardia roof), description:Vice City
+|x:-6228, y:3353, title:Scorpio Revolver (billboard), description:Port Gellhorn
+|x:-4478, y:-4447, title:Molotov Cocktails (barrels), description:Leonida
+|x:-1613, y:-996, title:Rocket Launcher (crate), description:Vice City
+|x:-3324, y:5349, title:Fortune & Son Laird 350, description:Leonida
+|x:-3905, y:8464, title:Fortune & Son Moreland 850, description:Leonida
+|x:-6342, y:3217, title:BZI Vatra, description:Port Gellhorn
+|x:-6373, y:3221, title:Kozlov KZ-59, description:Port Gellhorn
+|x:-6389, y:3237, title:Hammer, description:Port Gellhorn
+|x:-6399, y:3239, title:Schlamm DW-9, description:Port Gellhorn
+|x:-6404, y:3242, title:Pipe Wrench, description:Port Gellhorn
+|x:-6410, y:3209, title:Fortune & Son Gorse 425, description:Port Gellhorn
+|x:-6375, y:3227, title:Molotov, description:Port Gellhorn
+|x:-6379, y:3220, title:Jerry Can, description:Port Gellhorn
+|x:-6375, y:3233, title:Sticky Bomb, description:Port Gellhorn
+|x:-6369, y:3233, title:Pool Cue, description:Port Gellhorn
+|x:-6408, y:3227, title:Crowbar, description:Port Gellhorn
+|x:-6357, y:4309, title:Baseball Bat, description:Port Gellhorn
+|x:-1995, y:-5328, title:Jerry Can, description:Key Lento
+|x:-2698, y:-5986, title:Wortham W-22, description:Key Lento
+|x:-3888, y:1610, title:Heavy-Duty Blade, description:Leonida
+|x:-6572, y:4324, title:Pipe Wrench, description:Port Gellhorn
+|x:-6566, y:4325, title:Jerry Can, description:Port Gellhorn
+|x:-6516, y:4307, title:Hammer, description:Port Gellhorn
+|x:-5065, y:3674, title:Shovel, description:Leonida
+|x:-6318, y:4407, title:Baseball Bat, description:Port Gellhorn
+|x:-1492, y:7306, title:Shrewsbury Hobo, description:Leonida
+|x:-6184, y:4540, title:Girardi ES9, description:Port Gellhorn
+|x:-6286, y:4474, title:Scorpio Nipper .38, description:Port Gellhorn
+|x:-6377, y:4279, title:Pipe Wrench, description:Port Gellhorn
+|x:-6462, y:4279, title:Golf Club, description:Port Gellhorn
+|x:-6426, y:4348, title:Baseball Bat, description:Port Gellhorn
+|x:-6429, y:4359, title:Hammer, description:Port Gellhorn
+|x:-6820, y:3813, title:Spade, description:Port Gellhorn
+|x:-6822, y:3833, title:Baseball Bat, description:Port Gellhorn
+|x:-6854, y:3885, title:Fairview Kalinga .50, description:Port Gellhorn
+|x:-6859, y:3889, title:Duke Arms Mustang .357, description:Port Gellhorn
+|x:-2209, y:-5233, title:Wortham W-10, description:Key Lento
+|x:86, y:-3044, title:Molotov Cocktails, description:Leonida
+|x:-2311, y:5985, title:Hobo Shotgun, description:Leonida
+|x:-3631, y:3633, title:Shotgun and Sniper Rifle (Mer-Can Blast), description:Leonida
+|x:-6517, y:3803, title:Nipper .38 Pistol, description:Port Gellhorn
+|x:-1117, y:1346, title:Baseball Bat, description:Vice City
+|x:-4448, y:-3752, title:Vegetable Knife, description:Watson Bay
+|x:-4587, y:-2910, title:Pipe, description:Watson Bay
+|x:-4964, y:-2900, title:Whee Disc, description:Watson Bay
+|x:-5406, y:-3144, title:Cleaver, description:Watson Bay
+|x:-4122, y:-4834, title:Cleaver, description:Leonida
+|x:1760, y:209, title:Fortune & Son Laird 350, description:Vice Beach
+|x:-710, y:1310, title:Kozlov KZ-59, description:Vice City
+|x:-3034, y:4338, title:Hauners H-AT, description:Ambrosia
+|x:-3087, y:4029, title:Brass Knuckles, description:Ambrosia
+|x:-5968, y:4567, title:Wortham W-14, description:Port Gellhorn
+|x:-5085, y:7066, title:Gorse 425, description:Leonida
+|x:-5083, y:7073, title:W-22 Small Game Rifle, description:Leonida
+|x:-6547, y:4245, title:Kozlov KZ-59, description:Port Gellhorn
+|x:-3043, y:-6592, title:Hammer, description:Key Lento
+|x:-1179, y:3751, title:Molotov Cocktails, description:Leonida
+|x:-1050, y:1600, title:Sticky Bombs, description:Vice City
+|x:-3262, y:4057, title:Mason & Keen Longshot, description:Ambrosia
+|x:-5270, y:3595, title:Jerry Can, description:Port Gellhorn
+|x:-5626, y:6302, title:SM-69 Sniper Rifle, description:Leonida
+|x:-1170, y:7132, title:Baseball Bat, description:Leonida
+|x:-9704, y:3328, title:Knife, description:Leonida
+|x:-2351, y:-5631, title:Wortham WCR-1, description:Key Lento
+|x:-2632, y:676, title:SM-69 Sniper Rifle, description:Vice City
+|x:-2235, y:-5382, title:Hauners H-AT, description:Key Lento
+|x:-4965, y:-2912, title:Golf Club, description:Watson Bay
+|x:-7400, y:535, title:Pipe Wrench, description:Capri
+|x:-3115, y:-2044, title:Weapon Stash (armoury room), description:Leonida
+|x:-3363, y:1479, title:Hammer & Club Hammer, description:Leonida
+|x:-2954, y:-1699, title:Molotov Cocktails, description:Leonida
+|x:-689, y:1515, title:Wrench, description:Vice City
+|x:152, y:3555, title:Tennis Racket, description:Waning Sands
+}}
+
+231 locations recorded on Open GTA 6 Map.<ref>[https://fbritoferreira.github.io/gta6/ Open GTA 6 Map], data under CC BY 4.0.</ref>
+<!-- Open GTA 6 Map: end -->
