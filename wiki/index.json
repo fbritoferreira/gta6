@@ -92,6 +92,31 @@
       "markers": 33
     },
     {
+      "title": "Map:GTA VI: Yellow Loot Boxes",
+      "path": "maps/loot.json",
+      "markers": 905
+    },
+    {
+      "title": "Map:GTA VI: Doubloons",
+      "path": "maps/doubloon.json",
+      "markers": 80
+    },
+    {
+      "title": "Map:GTA VI: Luxury Watches",
+      "path": "maps/watch.json",
+      "markers": 43
+    },
+    {
+      "title": "Map:GTA VI: Clothing Pickups",
+      "path": "maps/clothing.json",
+      "markers": 63
+    },
+    {
+      "title": "Map:GTA VI: Secrets and Easter Eggs",
+      "path": "maps/easteregg.json",
+      "markers": 225
+    },
+    {
       "title": "Map:GTA VI: Hidden Packages",
       "path": "maps/package.json",
       "markers": 312
