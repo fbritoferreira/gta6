@@ -197,6 +197,9 @@ export const ARTICLES: { title: string; kind: string; type?: RegExp }[] = [
   { title: "Unique Races", kind: "race" },
   { title: "Meditation Spots", kind: "meditation" },
   { title: "SCOOP Containers", kind: "scoop" },
+  { title: "Luxury Watches", kind: "other", type: /^luxury watch$/i }, // filed under Other
+  { title: "1010 Murals", kind: "mural" },
+  { title: "Ahol Street Art", kind: "streetart" },
 ];
 
 export const SECTION_START =
