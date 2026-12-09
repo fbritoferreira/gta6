@@ -12,6 +12,11 @@
       "markers": 603
     },
     {
+      "title": "Map:GTA VI: SCOOP Containers",
+      "path": "maps/scoop.json",
+      "markers": 368
+    },
+    {
       "title": "Map:GTA VI: WAiNK Scans",
       "path": "maps/waink.json",
       "markers": 128
@@ -205,6 +210,10 @@
     {
       "title": "Meditation Spots",
       "path": "articles/7.wiki"
+    },
+    {
+      "title": "SCOOP Containers",
+      "path": "articles/8.wiki"
     }
   ]
 }
