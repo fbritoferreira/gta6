@@ -8,6 +8,7 @@
 |x:-7996, y:-6650, title:SCOOP Container (armory), description:Leonida
 |x:-7752, y:3174, title:SCOOP Container (Wyman kit car), description:Leonida
 |x:-3949, y:-4111, title:SCOOP Container, description:Leonida
+|x:-3890, y:3004, title:Scoop Shipping container, description:Leonida
 |x:-7735, y:-6554, title:SCOOP Container (dock), description:Leonida
 |x:-7499, y:-6513, title:SCOOP Container (boat), description:Leonida
 |x:-2333, y:-3565, title:SCOOP Container, description:Hamlet
@@ -374,7 +375,7 @@
 }}
 
 ==Locations==
-368 locations recorded on Open GTA 6 Map.<ref>[https://fbritoferreira.github.io/gta6/ Open GTA 6 Map], data under CC BY 4.0.</ref>
+369 locations recorded on Open GTA 6 Map.<ref>[https://fbritoferreira.github.io/gta6/ Open GTA 6 Map], data under CC BY 4.0.</ref>
 {| class="wikitable sortable"
 ! Name
 ! Area
@@ -405,6 +406,11 @@
 |[[State of Leonida|Leonida]]
 |Open it with the Cut-Off Tool.
 |{{LeonidaDayMap|x:-3949, y:-4111|width=300|height=200|zoom=3}}
+|-
+|Scoop Shipping container
+|[[State of Leonida|Leonida]]
+|Scoop Shipping container Require cutting tool from chapter 3
+|{{LeonidaDayMap|x:-3890, y:3004|width=300|height=200|zoom=3}}
 |-
 |SCOOP Container (dock)
 |[[State of Leonida|Leonida]]

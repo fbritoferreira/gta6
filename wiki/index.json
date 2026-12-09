@@ -14,7 +14,7 @@
     {
       "title": "Map:GTA VI: SCOOP Containers",
       "path": "maps/scoop.json",
-      "markers": 368
+      "markers": 369
     },
     {
       "title": "Map:GTA VI: WAiNK Scans",
@@ -94,7 +94,7 @@
     {
       "title": "Map:GTA VI: Yellow Loot Boxes",
       "path": "maps/loot.json",
-      "markers": 905
+      "markers": 903
     },
     {
       "title": "Map:GTA VI: Doubloons",
@@ -109,17 +109,17 @@
     {
       "title": "Map:GTA VI: Clothing Pickups",
       "path": "maps/clothing.json",
-      "markers": 63
+      "markers": 68
     },
     {
       "title": "Map:GTA VI: Secrets and Easter Eggs",
       "path": "maps/easteregg.json",
-      "markers": 225
+      "markers": 238
     },
     {
       "title": "Map:GTA VI: Hidden Packages",
       "path": "maps/package.json",
-      "markers": 312
+      "markers": 293
     },
     {
       "title": "Map:GTA VI: Meteorites",
@@ -179,7 +179,7 @@
     {
       "title": "Map:GTA VI: Random Events",
       "path": "maps/event.json",
-      "markers": 884
+      "markers": 883
     },
     {
       "title": "Map:GTA VI: Safes",
