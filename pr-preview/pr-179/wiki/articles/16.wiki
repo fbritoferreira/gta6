@@ -1,0 +1,178 @@
+<!-- Open GTA 6 Map: from here to the end marker is updated from https://github.com/fbritoferreira/gta6 (CC BY 4.0). Edit the text outside it. -->
+==Interactive Map==
+{{LeonidaDayMap
+|width=100%
+|height=600
+|x:-2355, y:-5533, title:Jason's House, description:Key Lento
+|x:-474, y:1219, title:Bayside Apartments, 201, description:Vice City
+|x:-5354, y:3462, title:Starlet Motel, description:Port Gellhorn
+|x:-4042, y:-2730, title:Paradise Garage, description:Watson Bay
+|x:2000, y:1584, title:Y Hotel, Room 701, description:Vice Beach
+|x:-5446, y:3597, title:Mitchel Auto Center, description:Port Gellhorn
+|x:-1402, y:-698, title:7th Avenue Garage, description:Vice City
+|x:-6838, y:19, title:Vela Rota Drive Garage, description:Capri
+|x:-1706, y:2637, title:Persistence Road Garage, description:Leonida
+|x:-2678, y:4035, title:Wyatt Motors, description:Ambrosia
+|x:1523, y:2054, title:Bonita Court Garage, description:Vice Beach
+|x:1837, y:1021, title:Atlantic Court Garage, description:Vice Beach
+|x:-2915, y:4218, title:Store n’ Bolt, description:Ambrosia
+|x:-6627, y:3654, title:Port Gellhorn Station Garage, description:Port Gellhorn
+|x:1667, y:442, title:Thompson Court Garage, description:Vice Beach
+|x:-336, y:1709, title:NE 15th Street Garage, description:Vice City
+|x:3, y:-1002, title:Pegassi Residences Garage, description:Vice City
+|x:1965, y:861, title:Shore Court Garage, description:Vice Beach
+|x:-19, y:-932, title:Pegassi Residences, description:Vice City
+|x:-979, y:1377, title:Del Rio Boulevard Garage, description:Vice City
+|x:-2418, y:-5812, title:Scuttlebutt Drive Garage, description:Key Lento
+|x:-978, y:1380, title:Del Rio Boulevard Garage (Vanessa's), description:Vice City
+|x:-1405, y:-1283, title:Southside Storage, description:Vice City
+|x:-1815, y:442, title:Domestic Timbers, description:Vice City
+|x:-676, y:1384, title:Caledonia Boulevard Garage (GTA+), description:Vice City
+|x:-1359, y:-379, title:Diablo Roofing Garage, description:Vice City
+|x:-2345, y:-3429, title:McClane Garage, description:Hamlet
+}}
+
+==Locations==
+27 locations recorded on Open GTA 6 Map.<ref>[https://fbritoferreira.github.io/gta6/ Open GTA 6 Map], data under CC BY 4.0.</ref>
+{| class="wikitable sortable"
+! Name
+! Area
+! Details
+! style="width:300px;" | Location
+|-
+|Jason's House
+|[[Key Lento]]
+|Jason's stilt house in Key Lento, lent to him by Brian. Jason and Lucia's first safehouse, in Chapter 1, until it goes up in flames in Home Sweet Home.
+|{{LeonidaDayMap|x:-2355, y:-5533|width=300|height=200|zoom=3}}
+|-
+|Bayside Apartments, 201
+|[[Vice City]]
+|Boobie's apartment in Bayside, near the Jack of Hearts. He lets Jason and Lucia stay in it from Welcome to Vice City (Chapter 3) until Valentina moves them out in Chapter 4.
+|{{LeonidaDayMap|x:-474, y:1219|width=300|height=200|zoom=3}}
+|-
+|Starlet Motel
+|[[Port Gellhorn]]
+|Jason and Lucia's motel room in Port Gellhorn, Kelly County: their safehouse in Chapter 2, until Checking Out moves them to Vice City for good.
+|{{LeonidaDayMap|x:-5354, y:3462|width=300|height=200|zoom=3}}
+|-
+|Paradise Garage
+|[[Watson Bay]]
+|A personal garage in Watson Bay, with a weapon locker and a secure place to deposit stolen goods to be fenced. Part of the Ultimate Edition.
+|{{LeonidaDayMap|x:-4042, y:-2730|width=300|height=200|zoom=3}}
+|-
+|Y Hotel, Room 701
+|[[Vice Beach]]
+|A suite at the Y hotel on Vice Beach that Valentina arranges for Jason and Lucia in Ocean Beach (Chapter 4). Room 701 is on the 7th floor, at the far end of the hallway.
+|{{LeonidaDayMap|x:2000, y:1584|width=300|height=200|zoom=3}}
+|-
+|Mitchel Auto Center
+|[[Port Gellhorn]]
+|'''Price:''' $4,000<br/>'''Parking spots:''' 1
+|{{LeonidaDayMap|x:-5446, y:3597|width=300|height=200|zoom=3}}
+|-
+|7th Avenue Garage
+|[[Vice City]]
+|'''Price:''' $12,000<br/>'''Parking spots:''' 1
+|{{LeonidaDayMap|x:-1402, y:-698|width=300|height=200|zoom=3}}
+|-
+|Vela Rota Drive Garage
+|[[Capri]]
+|'''Price:''' $24,000<br/>'''Parking spots:''' 1
+|{{LeonidaDayMap|x:-6838, y:19|width=300|height=200|zoom=3}}
+|-
+|Persistence Road Garage
+|[[State of Leonida|Leonida]]
+|'''Price:''' $7,600<br/>'''Parking spots:''' 1
+|{{LeonidaDayMap|x:-1706, y:2637|width=300|height=200|zoom=3}}
+|-
+|Wyatt Motors
+|[[Ambrosia]]
+|'''Price:''' $21,600<br/>'''Parking spots:''' 1
+|{{LeonidaDayMap|x:-2678, y:4035|width=300|height=200|zoom=3}}
+|-
+|Bonita Court Garage
+|[[Vice Beach]]
+|'''Price:''' $34,000<br/>'''Parking spots:''' 1
+|{{LeonidaDayMap|x:1523, y:2054|width=300|height=200|zoom=3}}
+|-
+|Atlantic Court Garage
+|[[Vice Beach]]
+|'''Price:''' $40,000<br/>'''Parking spots:''' 1
+|{{LeonidaDayMap|x:1837, y:1021|width=300|height=200|zoom=3}}
+|-
+|Store n’ Bolt
+|[[Ambrosia]]
+|'''Price:''' $16,800<br/>'''Parking spots:''' 1
+|{{LeonidaDayMap|x:-2915, y:4218|width=300|height=200|zoom=3}}
+|-
+|Port Gellhorn Station Garage
+|[[Port Gellhorn]]
+|'''Parking spots:''' 1
+|{{LeonidaDayMap|x:-6627, y:3654|width=300|height=200|zoom=3}}
+|-
+|Thompson Court Garage
+|[[Vice Beach]]
+|'''Parking spots:''' 2
+|{{LeonidaDayMap|x:1667, y:442|width=300|height=200|zoom=3}}
+|-
+|NE 15th Street Garage
+|[[Vice City]]
+|'''Parking spots:''' 2
+|{{LeonidaDayMap|x:-336, y:1709|width=300|height=200|zoom=3}}
+|-
+|Pegassi Residences Garage
+|[[Vice City]]
+|'''Parking spots:''' 3
+|{{LeonidaDayMap|x:3, y:-1002|width=300|height=200|zoom=3}}
+|-
+|Shore Court Garage
+|[[Vice Beach]]
+|Ultimate Edition content<br/>'''Parking spots:''' 1
+|{{LeonidaDayMap|x:1965, y:861|width=300|height=200|zoom=3}}
+|-
+|Pegassi Residences
+|[[Vice City]]
+|The Pegassi Residences safehouse from Chapter 5.
+|{{LeonidaDayMap|x:-19, y:-932|width=300|height=200|zoom=3}}
+|-
+|Del Rio Boulevard Garage
+|[[Vice City]]
+|Vanessa's Growler is inside. The door code is on the laptop.
+|{{LeonidaDayMap|x:-979, y:1377|width=300|height=200|zoom=3}}
+|-
+|Scuttlebutt Drive Garage
+|[[Key Lento]]
+|Purchasable garage.
+|{{LeonidaDayMap|x:-2418, y:-5812|width=300|height=200|zoom=3}}
+|-
+|Del Rio Boulevard Garage (Vanessa's)
+|[[Vice City]]
+|'''Unlocks in Chapter 3:''' the laptop password in the Vice City apartment is "MuffinsQueen15"<br/>the messages give the garage keycode 92665. It then becomes a property you own.
+|{{LeonidaDayMap|x:-978, y:1380|width=300|height=200|zoom=3}}
+|-
+|Southside Storage
+|[[Vice City]]
+|Reward for finding all 5 1010 Murals: the garage comes with the unique 1010 Cheetah inside. 1 parking spot.
+|{{LeonidaDayMap|x:-1405, y:-1283|width=300|height=200|zoom=3}}
+|-
+|Domestic Timbers
+|[[Vice City]]
+|Randy gives you this garage, together with the Tempesta, when you finish his questline (Randy's Wish List). 1 parking spot.
+|{{LeonidaDayMap|x:-1815, y:442|width=300|height=200|zoom=3}}
+|-
+|Caledonia Boulevard Garage (GTA+)
+|[[Vice City]]
+|The GTA+ garage: GTA+ members claim it together with the Annis Venturas BLVD Elegy, which is parked here.
+|{{LeonidaDayMap|x:-676, y:1384|width=300|height=200|zoom=3}}
+|-
+|Diablo Roofing Garage
+|[[Vice City]]
+|A garage you can buy. Price and parking spots not confirmed yet.
+|{{LeonidaDayMap|x:-1359, y:-379|width=300|height=200|zoom=3}}
+|-
+|McClane Garage
+|[[Hamlet]]
+|A garage you can buy. Price and parking spots not confirmed yet.
+|{{LeonidaDayMap|x:-2345, y:-3429|width=300|height=200|zoom=3}}
+|}
+<!-- Open GTA 6 Map: end -->
