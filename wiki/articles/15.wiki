@@ -74,7 +74,7 @@
 |-
 |Killtelligence Provisions
 |[[State of Leonida|Leonida]]
-|
+|After the first hunting mission with Bret, they give you the Killtelligence SM-69 sniper rifle.
 |{{LeonidaDayMap|x:-2790, y:7376|width=300|height=200|zoom=3}}
 |-
 |Pete

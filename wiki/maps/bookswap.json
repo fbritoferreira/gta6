@@ -100,7 +100,7 @@
 			],
 			"popup": {
 				"title": "Book Swap 2",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>A member reports the book here is Thighlander: A Tale of Two Scotsmen.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -132,7 +132,7 @@
 			],
 			"popup": {
 				"title": "Book Swap 1",
-				"description": "Location: [[Key Lento]]",
+				"description": "Location: [[Key Lento]]<br/>In a turtle bookcase by the road, in front of a house. Killer Prom by H.C. Griggs.",
 				"link": {
 					"url": "",
 					"label": ""

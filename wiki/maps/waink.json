@@ -52,7 +52,7 @@
 			],
 			"popup": {
 				"title": "C0-B8 Fairing",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A meteorite fragment is next to it.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -212,7 +212,7 @@
 			],
 			"popup": {
 				"title": "Spaceship House",
-				"description": "Location: [[Ambrosia]]",
+				"description": "Location: [[Ambrosia]]<br/>The Alien Frenchie is here too.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -388,7 +388,7 @@
 			],
 			"popup": {
 				"title": "Mermaid Display",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In the garage with the reptile terrariums, behind dirty plastic curtains, further in past the Style magazine. A member reports getting in through the trapdoor on the roof.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -564,7 +564,7 @@
 			],
 			"popup": {
 				"title": "Plunge Masters Deep Sea Chalet",
-				"description": "Location: [[Key Lento]]",
+				"description": "Location: [[Key Lento]]<br/>Scan it at the back of the building (it looks like a mural).",
 				"link": {
 					"url": "",
 					"label": ""
@@ -596,7 +596,7 @@
 			],
 			"popup": {
 				"title": "Outlaw's Cabin",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A member reports a weapon variant in the fireplace.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -852,7 +852,7 @@
 			],
 			"popup": {
 				"title": "Fleeca Field",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Scan the \"Let's Go Manatees\" sign in front of the main entrance, not the stadium itself.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -900,7 +900,7 @@
 			],
 			"popup": {
 				"title": "IAA's Friends of Freedom",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>WAiNK Landmark. The drunk man sitting by the wall is Jose Bermudez: ask him what really happened to start the secret President Russo's Bunkers questline. He sends you to his apartment on NW 4th Avenue in Little Cuba. Next to the Catalan Blvd - F bus stop.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1044,7 +1044,7 @@
 			],
 			"popup": {
 				"title": "Derelict Spy Vessel",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A secret stash in the floor of the boat holds a special gun and a note about the Russo secret.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1108,7 +1108,7 @@
 			],
 			"popup": {
 				"title": "Chariot to Valhalla",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the left side of the road.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1236,7 +1236,7 @@
 			],
 			"popup": {
 				"title": "Catalan Blvd Garden",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Located near the shore.",
 				"link": {
 					"url": "",
 					"label": ""

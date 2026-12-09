@@ -108,7 +108,7 @@
 |-
 |Hotspot - Cobia
 |[[State of Leonida|Leonida]]
-|
+|A member reports this is a freshwater spot for large catfish (Cal's fish challenge), not Cobia: use medium freshwater bait.
 |{{LeonidaDayMap|x:-3971, y:1542|width=300|height=200|zoom=3}}
 |-
 |Hotspot - Mahi-Mahi

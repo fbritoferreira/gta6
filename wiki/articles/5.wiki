@@ -128,7 +128,7 @@
 |-
 |Leonida Bay Carcass
 |[[State of Leonida|Leonida]]
-|
+|Look for the dead fish floating on the surface above it.
 |{{LeonidaDayMap|x:-5874, y:-3758|width=300|height=200|zoom=3}}
 |-
 |Underwater Hotel

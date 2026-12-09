@@ -500,7 +500,7 @@
 			],
 			"popup": {
 				"title": "Hollow Earther's Camp",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Come back later after talking to him: his whole camp has fallen into a sinkhole.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1508,7 +1508,7 @@
 			],
 			"popup": {
 				"title": "Stuntman",
-				"description": "Location: [[Vice Beach]]",
+				"description": "Location: [[Vice Beach]]<br/>A daredevil stuntman is throwing a promotional event in Ocean Beach, and he could use a hand.; Unlocked: Chapter 3",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1636,7 +1636,7 @@
 			],
 			"popup": {
 				"title": "Skunk Ape Effigy",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Unlocked: Chapter 1",
 				"link": {
 					"url": "",
 					"label": ""
@@ -2084,7 +2084,7 @@
 			],
 			"popup": {
 				"title": "Skunk Ape Effigy",
-				"description": "Location: [[Hamlet]]",
+				"description": "Location: [[Hamlet]]<br/>Unlocked: Chapter 1",
 				"link": {
 					"url": "",
 					"label": ""
@@ -2100,7 +2100,7 @@
 			],
 			"popup": {
 				"title": "Skunk Ape Effigy",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Unlocked: Chapter 1",
 				"link": {
 					"url": "",
 					"label": ""
@@ -2116,7 +2116,7 @@
 			],
 			"popup": {
 				"title": "Skunk Ape Effigy",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Unlocked: Chapter 1",
 				"link": {
 					"url": "",
 					"label": ""
@@ -2180,7 +2180,7 @@
 			],
 			"popup": {
 				"title": "Skunk Ape Effigy",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Unlocked: Chapter 1",
 				"link": {
 					"url": "",
 					"label": ""
@@ -2212,7 +2212,7 @@
 			],
 			"popup": {
 				"title": "Robbed Naked Man",
-				"description": "Location: [[Vice Beach]]",
+				"description": "Location: [[Vice Beach]]<br/>Gene, a naked man, needs help. Chase off the girls he spent the night with, drive him home and cover for him by telling his wife you are an old client: he gives you a Novak Laurent Haute Grandeur luxury watch, which is otherwise missable.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -2980,7 +2980,7 @@
 			],
 			"popup": {
 				"title": "Anti-Chimpanzee Sanctuary Protesters",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Talk to the Dodos Rising protesters by the freeway in south VCIA, then wait for Noah's message.; Unlocked: Chapter 3",
 				"link": {
 					"url": "",
 					"label": ""
@@ -6692,7 +6692,7 @@
 			],
 			"popup": {
 				"title": "Dumpster Lawyer",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>A member reports: if you carry a stash, he asks for some of it and gives you the Dumpster K17 MCD in return.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -7268,7 +7268,7 @@
 			],
 			"popup": {
 				"title": "Couch Trap Lady",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Unlocked: Chapter 2",
 				"link": {
 					"url": "",
 					"label": ""
@@ -7828,7 +7828,7 @@
 			],
 			"popup": {
 				"title": "Help a Girl with a Sofa",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Unlocked: Chapter 2",
 				"link": {
 					"url": "",
 					"label": ""
@@ -8340,7 +8340,7 @@
 			],
 			"popup": {
 				"title": "Kyle and Tootsie",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Tootsie, a pageant show cow, has escaped from her owner: you can bring her back to the owner or let her go free.",
 				"link": {
 					"url": "",
 					"label": ""

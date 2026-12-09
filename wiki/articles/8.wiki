@@ -589,7 +589,7 @@
 |-
 |SCOOP Container
 |[[Port Gellhorn]]
-|
+|A member found a Monster Futo inside.
 |{{LeonidaDayMap|x:-6391, y:3251|width=300|height=200|zoom=3}}
 |-
 |SCOOP Container
@@ -1219,7 +1219,7 @@
 |-
 |SCOOP Container
 |[[State of Leonida|Leonida]]
-|
+|Open it with the Cut-Off Tool. Random contents: members found a collectible card and some cash inside.
 |{{LeonidaDayMap|x:-3693, y:6946|width=300|height=200|zoom=3}}
 |-
 |SCOOP Box (Cigarettes)

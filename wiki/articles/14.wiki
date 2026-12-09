@@ -38,7 +38,7 @@
 |-
 |Tattoo Magazine: Circles of Hell Skull
 |[[Port Gellhorn]]
-|
+|Just behind the garage.
 |{{LeonidaDayMap|x:-6342, y:4368|width=300|height=200|zoom=3}}
 |-
 |Tattoo Magazine: Hovercraft

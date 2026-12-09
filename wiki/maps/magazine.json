@@ -84,7 +84,7 @@
 			],
 			"popup": {
 				"title": "Drive Shaft 1",
-				"description": "Location: [[Port Gellhorn]]",
+				"description": "Location: [[Port Gellhorn]]<br/>You need the cutting tool to get it.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -100,7 +100,7 @@
 			],
 			"popup": {
 				"title": "Off the Hook 3",
-				"description": "Location: [[Port Gellhorn]]",
+				"description": "Location: [[Port Gellhorn]]<br/>In the living room.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -148,7 +148,7 @@
 			],
 			"popup": {
 				"title": "Foiled 2",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A member reports it is gone after the Cellerica missions.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -180,7 +180,7 @@
 			],
 			"popup": {
 				"title": "Body Copy 3",
-				"description": "Location: [[Vice Beach]]",
+				"description": "Location: [[Vice Beach]]<br/>On the 2nd floor, on the side railing beside the fuel stop bar.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -356,7 +356,7 @@
 			],
 			"popup": {
 				"title": "11:59 2",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>A black safe box and cocaine are also here.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -388,7 +388,7 @@
 			],
 			"popup": {
 				"title": "¡Bombazo! 2",
-				"description": "Location: [[Hamlet]]",
+				"description": "Location: [[Hamlet]]<br/>In the bathroom of the right-most apartment you can enter on the lower level. The second door from the right, downstairs.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -404,7 +404,7 @@
 			],
 			"popup": {
 				"title": "Foiled 1",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Beside a metal chair leaning against the gorilla shack.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -420,7 +420,7 @@
 			],
 			"popup": {
 				"title": "Pêche 2",
-				"description": "Location: [[Key Lento]]",
+				"description": "Location: [[Key Lento]]<br/>In the first bedroom on the left of the party house on Dolphin Dr. A luxury watch (Novak Laurent Alcazar) and some drugs are in this house too. Enter the house upstairs, by the outside stairs. Its mailbox is a seal wearing a traffic cone.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -484,7 +484,7 @@
 			],
 			"popup": {
 				"title": "Trigger Happy 2",
-				"description": "Location: [[Key Lento]]",
+				"description": "Location: [[Key Lento]]<br/>A member reports it is on the dining table in the house.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1188,7 +1188,7 @@
 			],
 			"popup": {
 				"title": "Pêche #69",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Inside the store; no need to break in.",
 				"link": {
 					"url": "",
 					"label": ""

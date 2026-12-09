@@ -1268,7 +1268,7 @@
 			],
 			"popup": {
 				"title": "Towable ATM",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Inside the parking lot.",
 				"link": {
 					"url": "",
 					"label": ""

@@ -516,7 +516,7 @@
 			],
 			"popup": {
 				"title": "Hoop 94 - Kelly County",
-				"description": "Location: [[Port Gellhorn]]",
+				"description": "Location: [[Port Gellhorn]]<br/>You can't score until the trailer is moved away.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -644,7 +644,7 @@
 			],
 			"popup": {
 				"title": "Hoop 64 - Vice-Dale County",
-				"description": "Location: [[Vice Beach]]",
+				"description": "Location: [[Vice Beach]]<br/>A member reports you need a helicopter to reach it if the Y hotel is no longer your safehouse.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -772,7 +772,7 @@
 			],
 			"popup": {
 				"title": "Hoop 46 - Vice-Dale County",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>On top of the building, on the second floor.",
 				"link": {
 					"url": "",
 					"label": ""

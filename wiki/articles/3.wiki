@@ -216,42 +216,42 @@
 |-
 |Criminals: Walker Farm
 |[[Ambrosia]]
-|
+|'''Gang:''' Other Criminals. A safe at the back holds cash and completes the hideout.
 |{{LeonidaDayMap|x:-4714, y:4150|width=300|height=200|zoom=3}}
 |-
 |Final Chapter: Hog Stars Garage
 |[[Ambrosia]]
-|
+|'''Gang:''' Final Chapter MC<br/>'''Key valuables:''' Final Chapter Shortstraw Shotgun, Devil's Rope Gauntlet
 |{{LeonidaDayMap|x:-2765, y:4064|width=300|height=200|zoom=3}}
 |-
 |Criminals: Vespucci Mansion
 |[[State of Leonida|Leonida]]
-|
+|'''Gang:''' Other Criminals<br/>'''Key valuables:''' Kingpin Heathen Assault Rifle, Progen Royal Ruby Emerus
 |{{LeonidaDayMap|x:496, y:1213|width=300|height=200|zoom=3}}
 |-
 |Criminals: Ocean Beach Lab
 |[[Vice Beach]]
-|
+|'''Gang:''' Other Criminals<br/>'''Key valuables:''' Zodiac Nipper .38 Pistol
 |{{LeonidaDayMap|x:1818, y:602|width=300|height=200|zoom=3}}
 |-
 |Criminals: Industrial Weed Grow
 |[[State of Leonida|Leonida]]
-|
+|'''Gang:''' Other Criminals<br/>'''Key valuables:''' Chronic Vatra SMG, Vapid Cultivator Sandking. A member reports a safe in the upstairs office on the west end.
 |{{LeonidaDayMap|x:-5341, y:-1168|width=300|height=200|zoom=3}}
 |-
 |PTT Youngin$: Illegal Goods Store
 |[[Vice City]]
-|
+|Ultimate Edition only.<br/>'''Gang:''' PTT Youngin$<br/>'''Key valuables:''' Eris Fresh DSG9 SMG, Maibatsu Tropical Manchez
 |{{LeonidaDayMap|x:-1706, y:-1818|width=300|height=200|zoom=3}}
 |-
 |Criminals: Mill Station Radar Base
 |[[State of Leonida|Leonida]]
-|
+|'''Gang:''' Other Criminals<br/>'''Key valuables:''' Hostile Super400 Shotgun. A member reports you also need to hit the safe inside to get all key valuables.
 |{{LeonidaDayMap|x:-4947, y:-2547|width=300|height=200|zoom=3}}
 |-
 |La Polilla Negra: Watson Bay Safehouse
 |[[Watson Bay]]
-|
+|'''Gang:''' La Polilla Negra<br/>'''Key valuables:''' La Polilla Negra VF-G1 Assault Rifle, B&G Ark Royal Quantum watch, Canis Black Moth Kamacho
 |{{LeonidaDayMap|x:-4576, y:-2938|width=300|height=200|zoom=3}}
 |-
 |Small Weed Farm

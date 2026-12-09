@@ -84,7 +84,7 @@
 			],
 			"popup": {
 				"title": "Cocaine Flamingo",
-				"description": "Location: [[Hamlet]]",
+				"description": "Location: [[Hamlet]]<br/>The right one of the two flamingos standing in the field of trash, top left of the road in.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -740,7 +740,7 @@
 			],
 			"popup": {
 				"title": "Cocaine Flamingos (2)",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Two flamingos: one outside the ruins of the ship and one inside (use Focus to find the real ones among the other flamingos).",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1044,7 +1044,7 @@
 			],
 			"popup": {
 				"title": "Cocaine Flamingo",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Members report two flamingos here.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1700,7 +1700,7 @@
 			],
 			"popup": {
 				"title": "Cocaine Flamingo: Vice Beach",
-				"description": "Location: [[Vice Beach]]",
+				"description": "Location: [[Vice Beach]]<br/>On the red balcony on the second floor of the building: take the stairs on the east side. On the second-floor balcony.",
 				"link": {
 					"url": "",
 					"label": ""

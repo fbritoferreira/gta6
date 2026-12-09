@@ -644,7 +644,7 @@
 			],
 			"popup": {
 				"title": "Scuba Gear (dock)",
-				"description": "Location: [[Vice Beach]]",
+				"description": "Location: [[Vice Beach]]<br/>On the dock.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -660,7 +660,7 @@
 			],
 			"popup": {
 				"title": "Scuba Gear (dock)",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the dock.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -676,7 +676,7 @@
 			],
 			"popup": {
 				"title": "Scuba Gear (dock)",
-				"description": "Location: [[Vice Beach]]",
+				"description": "Location: [[Vice Beach]]<br/>On the dock.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -692,7 +692,7 @@
 			],
 			"popup": {
 				"title": "Scuba Gear (dock)",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the dock.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -724,7 +724,7 @@
 			],
 			"popup": {
 				"title": "Scuba Gear (dock)",
-				"description": "Location: [[Vice Beach]]",
+				"description": "Location: [[Vice Beach]]<br/>On the dock.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -740,7 +740,7 @@
 			],
 			"popup": {
 				"title": "Scuba Gear (dock)",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the dock.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -756,7 +756,7 @@
 			],
 			"popup": {
 				"title": "Scuba Gear (dock)",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the dock.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -772,7 +772,7 @@
 			],
 			"popup": {
 				"title": "Scuba Gear (dock)",
-				"description": "Location: [[Vice Beach]]",
+				"description": "Location: [[Vice Beach]]<br/>On the dock.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -788,7 +788,7 @@
 			],
 			"popup": {
 				"title": "Scuba Gear (dock)",
-				"description": "Location: [[Vice Beach]]",
+				"description": "Location: [[Vice Beach]]<br/>On the dock.",
 				"link": {
 					"url": "",
 					"label": ""

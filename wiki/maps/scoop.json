@@ -692,7 +692,7 @@
 			],
 			"popup": {
 				"title": "SCOOP Container",
-				"description": "Location: [[Port Gellhorn]]",
+				"description": "Location: [[Port Gellhorn]]<br/>A member found a Monster Futo inside.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -2708,7 +2708,7 @@
 			],
 			"popup": {
 				"title": "SCOOP Container",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Open it with the Cut-Off Tool. Random contents: members found a collectible card and some cash inside.",
 				"link": {
 					"url": "",
 					"label": ""

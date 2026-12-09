@@ -740,7 +740,7 @@
 			],
 			"popup": {
 				"title": "Criminals: Walker Farm",
-				"description": "Location: [[Ambrosia]]",
+				"description": "Location: [[Ambrosia]]<br/>Gang: Other Criminals. A safe at the back holds cash and completes the hideout.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -756,7 +756,7 @@
 			],
 			"popup": {
 				"title": "Final Chapter: Hog Stars Garage",
-				"description": "Location: [[Ambrosia]]",
+				"description": "Location: [[Ambrosia]]<br/>Gang: Final Chapter MC; Key valuables: Final Chapter Shortstraw Shotgun, Devil's Rope Gauntlet",
 				"link": {
 					"url": "",
 					"label": ""
@@ -772,7 +772,7 @@
 			],
 			"popup": {
 				"title": "Criminals: Vespucci Mansion",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Gang: Other Criminals; Key valuables: Kingpin Heathen Assault Rifle, Progen Royal Ruby Emerus",
 				"link": {
 					"url": "",
 					"label": ""
@@ -788,7 +788,7 @@
 			],
 			"popup": {
 				"title": "Criminals: Ocean Beach Lab",
-				"description": "Location: [[Vice Beach]]",
+				"description": "Location: [[Vice Beach]]<br/>Gang: Other Criminals; Key valuables: Zodiac Nipper .38 Pistol",
 				"link": {
 					"url": "",
 					"label": ""
@@ -804,7 +804,7 @@
 			],
 			"popup": {
 				"title": "Criminals: Industrial Weed Grow",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Gang: Other Criminals; Key valuables: Chronic Vatra SMG, Vapid Cultivator Sandking. A member reports a safe in the upstairs office on the west end.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -820,7 +820,7 @@
 			],
 			"popup": {
 				"title": "PTT Youngin$: Illegal Goods Store",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Ultimate Edition only.; Gang: PTT Youngin$; Key valuables: Eris Fresh DSG9 SMG, Maibatsu Tropical Manchez",
 				"link": {
 					"url": "",
 					"label": ""
@@ -836,7 +836,7 @@
 			],
 			"popup": {
 				"title": "Criminals: Mill Station Radar Base",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Gang: Other Criminals; Key valuables: Hostile Super400 Shotgun. A member reports you also need to hit the safe inside to get all key valuables.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -852,7 +852,7 @@
 			],
 			"popup": {
 				"title": "La Polilla Negra: Watson Bay Safehouse",
-				"description": "Location: [[Watson Bay]]",
+				"description": "Location: [[Watson Bay]]<br/>Gang: La Polilla Negra; Key valuables: La Polilla Negra VF-G1 Assault Rifle, B&G Ark Royal Quantum watch, Canis Black Moth Kamacho",
 				"link": {
 					"url": "",
 					"label": ""
@@ -3300,7 +3300,7 @@
 			],
 			"popup": {
 				"title": "247 - Ocean Beach",
-				"description": "Location: [[Vice Beach]]",
+				"description": "Location: [[Vice Beach]]<br/>In the UV room there is a safe: a member reports the code 1739, with a collectible card and a rare revolver inside.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -3892,7 +3892,7 @@
 			],
 			"popup": {
 				"title": "Killtelligence Provisions",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>After the first hunting mission with Bret, they give you the Killtelligence SM-69 sniper rifle.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -3988,7 +3988,7 @@
 			],
 			"popup": {
 				"title": "C0-B8 Fairing",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A meteorite fragment is next to it.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -4148,7 +4148,7 @@
 			],
 			"popup": {
 				"title": "Spaceship House",
-				"description": "Location: [[Ambrosia]]",
+				"description": "Location: [[Ambrosia]]<br/>The Alien Frenchie is here too.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -4324,7 +4324,7 @@
 			],
 			"popup": {
 				"title": "Mermaid Display",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In the garage with the reptile terrariums, behind dirty plastic curtains, further in past the Style magazine. A member reports getting in through the trapdoor on the roof.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -4500,7 +4500,7 @@
 			],
 			"popup": {
 				"title": "Plunge Masters Deep Sea Chalet",
-				"description": "Location: [[Key Lento]]",
+				"description": "Location: [[Key Lento]]<br/>Scan it at the back of the building (it looks like a mural).",
 				"link": {
 					"url": "",
 					"label": ""
@@ -4532,7 +4532,7 @@
 			],
 			"popup": {
 				"title": "Outlaw's Cabin",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A member reports a weapon variant in the fireplace.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -4788,7 +4788,7 @@
 			],
 			"popup": {
 				"title": "Fleeca Field",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Scan the \"Let's Go Manatees\" sign in front of the main entrance, not the stadium itself.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -4836,7 +4836,7 @@
 			],
 			"popup": {
 				"title": "IAA's Friends of Freedom",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>WAiNK Landmark. The drunk man sitting by the wall is Jose Bermudez: ask him what really happened to start the secret President Russo's Bunkers questline. He sends you to his apartment on NW 4th Avenue in Little Cuba. Next to the Catalan Blvd - F bus stop.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -4980,7 +4980,7 @@
 			],
 			"popup": {
 				"title": "Derelict Spy Vessel",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A secret stash in the floor of the boat holds a special gun and a note about the Russo secret.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -5044,7 +5044,7 @@
 			],
 			"popup": {
 				"title": "Chariot to Valhalla",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the left side of the road.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -5172,7 +5172,7 @@
 			],
 			"popup": {
 				"title": "Catalan Blvd Garden",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Located near the shore.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -6084,7 +6084,7 @@
 			],
 			"popup": {
 				"title": "Vice City Club De Fútbol card",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the first floor (climb the ladder), on the floor at the back in the middle. A yellow box here holds a second (random) card.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -6132,7 +6132,7 @@
 			],
 			"popup": {
 				"title": "The Legends of Ratface card: Wokester (Blue)",
-				"description": "Location: [[Key Lento]]",
+				"description": "Location: [[Key Lento]]<br/>On a bench on the patio at the side of the shop.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -6196,7 +6196,7 @@
 			],
 			"popup": {
 				"title": "Jack of Hearts card: MonaLi$a (Silver)",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Go all the way to the top, above the cockpit.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -6212,7 +6212,7 @@
 			],
 			"popup": {
 				"title": "Nine1Nine card: Chrissie (Deep Red)",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Inside the cave, near the radio by the water, on the red carpet.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -6244,7 +6244,7 @@
 			],
 			"popup": {
 				"title": "Nine1Nine card: Lavinia (Purple)",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In the red train car at the ecology shooting range; the way in is a hole on top.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -6276,7 +6276,7 @@
 			],
 			"popup": {
 				"title": "Nine1Nine card: Braelynn (Purple)",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Climb onto the collapsed roof of the church.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -6292,7 +6292,7 @@
 			],
 			"popup": {
 				"title": "Nine1Nine card: Serena (Bronze)",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Left of the shed, by the sofa.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -6308,7 +6308,7 @@
 			],
 			"popup": {
 				"title": "Nine1Nine card: Lavinia (Pink)",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Enter the building from the roof.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -6340,7 +6340,7 @@
 			],
 			"popup": {
 				"title": "Jack of Hearts card: Lexi Campbell (Bronze)",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In an underground bunker next to the wooden treehouse/hunting stand: the door in the ground is on the north side, towards the water. The card is on a mattress.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -6404,7 +6404,7 @@
 			],
 			"popup": {
 				"title": "Nine1Nine card: Braelynn (Deep Red)",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Inside the observatory: jump on the broken truck to get on the scaffold, then jump in the hole in the dome.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -6420,7 +6420,7 @@
 			],
 			"popup": {
 				"title": "Nine1Nine card: Chrissie (Purple)",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In a cave, with a box of shrooms.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -6436,7 +6436,7 @@
 			],
 			"popup": {
 				"title": "Jack of Hearts card: Kelly (Deep Red)",
-				"description": "Location: [[Port Gellhorn]]",
+				"description": "Location: [[Port Gellhorn]]<br/>Inside the caravan, in a bedroom drawer.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -6468,7 +6468,7 @@
 			],
 			"popup": {
 				"title": "Jack of Hearts card: Lexi Campbell (Gold)",
-				"description": "Location: [[Port Gellhorn]]",
+				"description": "Location: [[Port Gellhorn]]<br/>Inside the small safe in the office of the abandoned building. Go around the back, unlock the door and go into the next room. Break the safe open. The building is alarmed.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -6484,7 +6484,7 @@
 			],
 			"popup": {
 				"title": "Nine1Nine card: Chrissie (Pink)",
-				"description": "Location: [[Port Gellhorn]]",
+				"description": "Location: [[Port Gellhorn]]<br/>Inside the abandoned caravan, on a chair.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -6516,7 +6516,7 @@
 			],
 			"popup": {
 				"title": "Delights card: Jason (Standard)",
-				"description": "Location: [[Port Gellhorn]]",
+				"description": "Location: [[Port Gellhorn]]<br/>In the bathroom. A member reports it appears after Delights reopens.; Unlocked: Chapter 3",
 				"link": {
 					"url": "",
 					"label": ""
@@ -6548,7 +6548,7 @@
 			],
 			"popup": {
 				"title": "Jack of Hearts card: Zaria RI RI Luckett (Silver)",
-				"description": "Location: [[Port Gellhorn]]",
+				"description": "Location: [[Port Gellhorn]]<br/>Inside the abandoned yellow train carriage beside the tracks.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -6564,7 +6564,7 @@
 			],
 			"popup": {
 				"title": "Nine1Nine card: Julia (Bronze)",
-				"description": "Location: [[Port Gellhorn]]",
+				"description": "Location: [[Port Gellhorn]]<br/>In the shed at the base of the tower.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -6580,7 +6580,7 @@
 			],
 			"popup": {
 				"title": "Nine1Nine card: Meghan (Silver)",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the beach by the pier, beside a dirty mattress.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -6628,7 +6628,7 @@
 			],
 			"popup": {
 				"title": "Jack of Hearts card: Malena (Deep Red)",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In the rear-most room of the house, on top of a desk.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -6644,7 +6644,7 @@
 			],
 			"popup": {
 				"title": "Jack of Hearts card: Kelly (Pink)",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the floor inside the toilet; you need to break in.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -6660,7 +6660,7 @@
 			],
 			"popup": {
 				"title": "Delights card: Daisy (Standard)",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>In the back room of the Xero Food Mart in La Perle.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -6676,7 +6676,7 @@
 			],
 			"popup": {
 				"title": "Jack of Hearts card: Malena (Purple)",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>At the top of the spiral staircase.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -6756,7 +6756,7 @@
 			],
 			"popup": {
 				"title": "Delights card: Perla (Standard)",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Up on the gantry crane.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -6772,7 +6772,7 @@
 			],
 			"popup": {
 				"title": "Nine1Nine card: Jesenia (Gold)",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Upstairs, in the bedroom.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -6804,7 +6804,7 @@
 			],
 			"popup": {
 				"title": "Nine1Nine card: Georgia (Pink)",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>In the abandoned house: enter from the top or from the south.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -6820,7 +6820,7 @@
 			],
 			"popup": {
 				"title": "Jack of Hearts card: Vanessa (Gold)",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Inside the safe at the liquor store. Two members report the safe code 7869. You can also ask the clerk for the code or blow the safe open.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -6852,7 +6852,7 @@
 			],
 			"popup": {
 				"title": "Nine1Nine card: Meghan (Gold)",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On top of the big three-sided sign in the middle of the road. A yellow box on the sign holds a second (random) card.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -6868,7 +6868,7 @@
 			],
 			"popup": {
 				"title": "Nine1Nine card: Meghan (Bronze)",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>On the second floor above Vice City Pawn. Take the yellow metal stairs outside, at the back of the building (east side), and break open the white door at the top. The card is on the shelf on the right in the storage room.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -6884,7 +6884,7 @@
 			],
 			"popup": {
 				"title": "Nine1Nine card: Lenora (Pink)",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Apartment 21, 3rd floor.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -6900,7 +6900,7 @@
 			],
 			"popup": {
 				"title": "Jack of Hearts card: Jemila (Deep Red)",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>On the roof of the building.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -6916,7 +6916,7 @@
 			],
 			"popup": {
 				"title": "Jack of Hearts card: Jemila (Purple)",
-				"description": "Location: [[Vice Beach]]",
+				"description": "Location: [[Vice Beach]]<br/>Take the stairs on the side of the wall. Two packs of pills lie next to it.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -6932,7 +6932,7 @@
 			],
 			"popup": {
 				"title": "Jack of Hearts card: Lexi Campbell (Silver)",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>In the room behind the front counter, on the desk.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -6948,7 +6948,7 @@
 			],
 			"popup": {
 				"title": "Jack of Hearts card: Zaria RI RI Luckett (Bronze)",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>. On top of the billboard to the left of the building.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -6980,7 +6980,7 @@
 			],
 			"popup": {
 				"title": "Nine1Nine card: Amie (Purple)",
-				"description": "Location: [[Capri]]",
+				"description": "Location: [[Capri]]<br/>On the balcony behind the house: climb the bench, then the lower roof.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -6996,7 +6996,7 @@
 			],
 			"popup": {
 				"title": "Nine1Nine card: Julia (Gold)",
-				"description": "Location: [[Vice Beach]]",
+				"description": "Location: [[Vice Beach]]<br/>Climb the ladder in the alley to the roof, then drop down to the balcony.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -7012,7 +7012,7 @@
 			],
 			"popup": {
 				"title": "Jack of Hearts card: Pricilla Pace (Gold)",
-				"description": "Location: [[Capri]]",
+				"description": "Location: [[Capri]]<br/>On top of the water tower behind the building.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -7028,7 +7028,7 @@
 			],
 			"popup": {
 				"title": "Nine1Nine card: Louise (Gold)",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>. On the roof, on the left tower with the red flag when facing the water tower.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -7044,7 +7044,7 @@
 			],
 			"popup": {
 				"title": "Jack of Hearts card: Christel (Purple)",
-				"description": "Location: [[Vice Beach]]",
+				"description": "Location: [[Vice Beach]]<br/>Take the elevator to parking level 4, go out the doors and turn left: it's up the stairs on the left.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -7060,7 +7060,7 @@
 			],
 			"popup": {
 				"title": "Jack of Hearts card: MonaLi$a (Bronze)",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Inside the men's bathroom.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -7108,7 +7108,7 @@
 			],
 			"popup": {
 				"title": "Delights card: Crystal (Standard)",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Go through one of the office doors, take the stairs to the second floor and out onto the balcony.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -7124,7 +7124,7 @@
 			],
 			"popup": {
 				"title": "Jack of Hearts card: Brianna Blue (Purple)",
-				"description": "Location: [[Capri]]",
+				"description": "Location: [[Capri]]<br/>Inside the gas station’s break room.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -7140,7 +7140,7 @@
 			],
 			"popup": {
 				"title": "Nine1Nine card: Clarissa (Bronze)",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>On the rooftop, in front of the lounge chairs. Take the lift in the ground-floor car park.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -7156,7 +7156,7 @@
 			],
 			"popup": {
 				"title": "Delights card: Tracy (Standard)",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>You can reach the room directly from the roof.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -7188,7 +7188,7 @@
 			],
 			"popup": {
 				"title": "Delights card: Cyrus (Standard)",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>On the fridge in the purple apartment. A member reports it is on the fridge in the apartment. In the purple apartment, 4th floor on the right, stuck on the fridge.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -7204,7 +7204,7 @@
 			],
 			"popup": {
 				"title": "Nine1Nine card: Louise (Bronze)",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Climb the ladder to the roof of the Frayed Knot boat services building, then jump across the roof.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -7252,7 +7252,7 @@
 			],
 			"popup": {
 				"title": "Jack of Hearts card: Kelly (Purple)",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>On top of the red shipping container.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -7268,7 +7268,7 @@
 			],
 			"popup": {
 				"title": "Jack of Hearts card: Vanessa (Silver)",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Take an elevator to the roof, turn right twice and climb the ladder onto the roof above the elevator.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -7284,7 +7284,7 @@
 			],
 			"popup": {
 				"title": "Nine1Nine card: Clarissa (Gold)",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Climb to the very top of the building; the ladders are on the back of the tallest part.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -7316,7 +7316,7 @@
 			],
 			"popup": {
 				"title": "Nine1Nine card: Julia (Silver)",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Run up the stairs next to the ice cream shop entrance, follow the balcony to the doors on your right and take the spiral stairs to the roof. A member found it another way: go to the back of the shopping mall, through the pair of open doors and up the stairs, then up a ladder to the highest point; the card is on a balcony railing.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -7332,7 +7332,7 @@
 			],
 			"popup": {
 				"title": "Delights card: Mario (Standard)",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>On the roof of the small office: there is a ladder.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -7348,7 +7348,7 @@
 			],
 			"popup": {
 				"title": "Jack of Hearts card: Jemila (Pink)",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Follow the stairs up to a ladder at the top: climb it, the card is on the roof.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -7428,7 +7428,7 @@
 			],
 			"popup": {
 				"title": "Delights card: Nicole (Standard)",
-				"description": "Location: [[Hamlet]]",
+				"description": "Location: [[Hamlet]]<br/>Upstairs: of the four doors, the top-right room; the card is on the table on your left.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -7444,7 +7444,7 @@
 			],
 			"popup": {
 				"title": "Jack of Hearts card: Brianna Blue (Deep Red)",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Grab it during the Skunk Ape / Mr. Mangrove hunt (Chapter 1).",
 				"link": {
 					"url": "",
 					"label": ""
@@ -7460,7 +7460,7 @@
 			],
 			"popup": {
 				"title": "Nine1Nine card: Amie (Pink)",
-				"description": "Location: [[Key Lento]]",
+				"description": "Location: [[Key Lento]]<br/>In the men's toilet at the Rusty Anchor. Members found it both before and after the mission where Lucia gets out of prison.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -7492,7 +7492,7 @@
 			],
 			"popup": {
 				"title": "Nine1Nine card: Georgia (Purple)",
-				"description": "Location: [[Key Lento]]",
+				"description": "Location: [[Key Lento]]<br/>Inside the building: get in through the open door in the backyard. A yellow box at the same spot holds a second random item. A member reports it is in the building just north of the marker.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -7780,7 +7780,7 @@
 			],
 			"popup": {
 				"title": "Right Wing: America's Hero card: Right Wing vs Left Wing (Blue)",
-				"description": "Location: [[Watson Bay]]",
+				"description": "Location: [[Watson Bay]]<br/>On a barrel next to a chair, on the back porch of the small saloon-style building. Go over the wooden fence to reach it.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -7812,7 +7812,7 @@
 			],
 			"popup": {
 				"title": "Football card",
-				"description": "Location: [[Watson Bay]]",
+				"description": "Location: [[Watson Bay]]<br/>Inside the house, on the bedroom floor.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -8228,7 +8228,7 @@
 			],
 			"popup": {
 				"title": "Vice City Flamingos card: Angel Cienfuegos",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Near the railing on the building, not on the beach.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -8340,7 +8340,7 @@
 			],
 			"popup": {
 				"title": "Liberty City Wrath card: Armando Ibarra Jr.",
-				"description": "Location: [[Gloriana Key]]",
+				"description": "Location: [[Gloriana Key]]<br/>On the desk in the lifeguard tower.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -8468,7 +8468,7 @@
 			],
 			"popup": {
 				"title": "Delights card: Cleo",
-				"description": "Location: [[Port Gellhorn]]",
+				"description": "Location: [[Port Gellhorn]]<br/>Random contents (a card, cash, jewelry...). A member found the Delights: Cleo card here.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -8820,7 +8820,7 @@
 			],
 			"popup": {
 				"title": "Right Wing: America's Hero card: Red White & Boom",
-				"description": "Location: [[Port Gellhorn]]",
+				"description": "Location: [[Port Gellhorn]]<br/>On top of the washing machine.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -9188,7 +9188,7 @@
 			],
 			"popup": {
 				"title": "Vice City Flamingos card: Elias Delgado (Silver)",
-				"description": "Location: [[Watson Bay]]",
+				"description": "Location: [[Watson Bay]]<br/>Inside the shack/garage, at the bottom of the workbench, to the right of the car.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -9556,7 +9556,7 @@
 			],
 			"popup": {
 				"title": "Los Santos Panic card: Jackson Belton",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Random contents (a card, cash, jewelry...). A member found the Jackson Belton card here.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -9636,7 +9636,7 @@
 			],
 			"popup": {
 				"title": "Vice City Narcos card: Andre Stevenson",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Random contents (a card, cash, jewelry...). A member found the Andre Stevenson card here.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -9796,7 +9796,7 @@
 			],
 			"popup": {
 				"title": "Los Santos Panic card: Oluwa Mohammed",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>In the ground-floor apartment (room 2).",
 				"link": {
 					"url": "",
 					"label": ""
@@ -9940,7 +9940,7 @@
 			],
 			"popup": {
 				"title": "Vice City Flamingos card: Ulysses Whitlock (Bronze)",
-				"description": "Location: [[Capri]]",
+				"description": "Location: [[Capri]]<br/>Go in through the double white doors at the back: the card is straight ahead on a board.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -10052,7 +10052,7 @@
 			],
 			"popup": {
 				"title": "Los Santos Pounders card: Sione Apa",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Apartment 23, 3rd floor.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -11268,7 +11268,7 @@
 			],
 			"popup": {
 				"title": "Backyard Wrestling card: Danny McLean",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A member got money, another member got a Backyard Wrestling card: Danny McLean",
 				"link": {
 					"url": "",
 					"label": ""
@@ -11284,7 +11284,7 @@
 			],
 			"popup": {
 				"title": "America's Next Top Hooker card: Skyla",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>On the ground floor of the Velvet Palm Executive Motel, by the chair to the right of the reception door.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -12004,7 +12004,7 @@
 			],
 			"popup": {
 				"title": "Liberty City Swingers card: Lalo Velasco (Gold)",
-				"description": "Location: [[Capri]]",
+				"description": "Location: [[Capri]]<br/>On the shelf in the garage.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -12292,7 +12292,7 @@
 			],
 			"popup": {
 				"title": "Liberty City Swingers card: Christian Freeman",
-				"description": "Location: [[Port Gellhorn]]",
+				"description": "Location: [[Port Gellhorn]]<br/>On top of the marquee. Access via the ladder.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -12356,7 +12356,7 @@
 			],
 			"popup": {
 				"title": "Vice City Club De Fútbol card: Leon Correo (Gold)",
-				"description": "Location: [[Capri]]",
+				"description": "Location: [[Capri]]<br/>Second floor: the room on the right at the top of the main stairs.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -13396,7 +13396,7 @@
 			],
 			"popup": {
 				"title": "Liberty City Wrath card: Bruce Goosen (Standard)",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Enter the fire station and go through the door behind reception: on a shelf on the right side of the hallway.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -13412,7 +13412,7 @@
 			],
 			"popup": {
 				"title": "Liberty City Penetrators card: Wenyen Deng (Standard)",
-				"description": "Location: [[Watson Bay]]",
+				"description": "Location: [[Watson Bay]]<br/>Not on the roof: it's on the back deck of the Yellow Jack bar, behind the ATM. Walk along the propane tank on the left side of the building. The card is on an electrical box next to some crates.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -13572,7 +13572,7 @@
 			],
 			"popup": {
 				"title": "Los Santos Corkers card: Jonah Clemmons (Silver)",
-				"description": "Location: [[Watson Bay]]",
+				"description": "Location: [[Watson Bay]]<br/>Upstairs, in the bedroom.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -13588,7 +13588,7 @@
 			],
 			"popup": {
 				"title": "Los Santos Corkers card: Terrence Jackson (Silver)",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Inside a shipping container by the scrap cars.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -13620,7 +13620,7 @@
 			],
 			"popup": {
 				"title": "Los Santos Corkers card: Samuel Buono (Deep Red)",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>On a bench on the top-floor platform.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -13636,7 +13636,7 @@
 			],
 			"popup": {
 				"title": "Los Santos Corkers card: Anthony Herndon (Silver)",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In the back room: the door is alarmed, so expect a quick response. A member reports a watch here too.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -13652,7 +13652,7 @@
 			],
 			"popup": {
 				"title": "Los Santos Corkers card: Terrence Jackson (Deep Red)",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>In the back yard, on the north side of the pool next to the lounge chairs.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -13668,7 +13668,7 @@
 			],
 			"popup": {
 				"title": "Liberty City Swingers card: Mario Rugama (Deep Red)",
-				"description": "Location: [[Vice Beach]]",
+				"description": "Location: [[Vice Beach]]<br/>Go onto the roof and look for a folding chair. To get up, climb the ladder by the red door at the back of the building. A phone box on the roof holds a second (random) card.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -13684,7 +13684,7 @@
 			],
 			"popup": {
 				"title": "Liberty City Swingers card: Christian Freeman (Deep Red)",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>On the very top floor of the metro, south-east seat.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -13700,7 +13700,7 @@
 			],
 			"popup": {
 				"title": "Liberty City Swingers card: Juan Carlos Garcia (Standard)",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Beside the bench at the bus stop, on the left side of the street.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -13764,7 +13764,7 @@
 			],
 			"popup": {
 				"title": "Liberty City Swingers card: Christian Freeman (Navy Blue)",
-				"description": "Location: [[Watson Bay]]",
+				"description": "Location: [[Watson Bay]]<br/>In the alley behind the long apartment building, on a ledge next to a baseball, against the fence.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -13780,7 +13780,7 @@
 			],
 			"popup": {
 				"title": "Los Santos Panic card: Jakob Markic (Silver)",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Facing the apartment building, take the passage straight ahead: the card is on top of the washing machine.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -13828,7 +13828,7 @@
 			],
 			"popup": {
 				"title": "Liberty City Penetrators card: D'Angelou Miles (Standard)",
-				"description": "Location: [[Waning Sands]]",
+				"description": "Location: [[Waning Sands]]<br/>On a chair on the third-floor balcony, back yard side.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -13844,7 +13844,7 @@
 			],
 			"popup": {
 				"title": "Liberty City Swingers card: Lalo Velasco (Silver)",
-				"description": "Location: [[Vice Beach]]",
+				"description": "Location: [[Vice Beach]]<br/>Enter from the back alley through the black door, go up one flight and to the back of the open-air area. On the corner of a half wall in the outdoor hallway between rooms on the second floor of the Atlantis Hotel (Shore Dr, Ocean Beach); enter from the back of the building.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -13860,7 +13860,7 @@
 			],
 			"popup": {
 				"title": "Liberty City Penetrators card: Lamont Berry (Standard)",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Inside the house, on the front of the fridge.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -13892,7 +13892,7 @@
 			],
 			"popup": {
 				"title": "Los Santos Panic card: Carl Camp (Standard)",
-				"description": "Location: [[Ambrosia]]",
+				"description": "Location: [[Ambrosia]]<br/>On the bleachers outside the basketball courts, next to a backpack and a water bottle.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -13908,7 +13908,7 @@
 			],
 			"popup": {
 				"title": "Los Santos Panic card: Damarion Carter (Purple)",
-				"description": "Location: [[Vice Beach]]",
+				"description": "Location: [[Vice Beach]]<br/>On the second-floor balcony: to the right from the stairs, to the left if you take the elevator. Two members report it is on the first floor, not the second.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -13924,7 +13924,7 @@
 			],
 			"popup": {
 				"title": "Los Santos Pounders card: Dravy Mease (Silver)",
-				"description": "Location: [[Vice Beach]]",
+				"description": "Location: [[Vice Beach]]<br/>On the balcony behind the elevator: 2nd floor according to the elevator (first floor in British English).",
 				"link": {
 					"url": "",
 					"label": ""
@@ -13940,7 +13940,7 @@
 			],
 			"popup": {
 				"title": "Los Santos Pounders card: Randolph Topolski (Gold)",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>On the roof.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -13956,7 +13956,7 @@
 			],
 			"popup": {
 				"title": "Los Santos Pounders card: Zander Paton (Standard)",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the opposite side of the structure, near the steps.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -13988,7 +13988,7 @@
 			],
 			"popup": {
 				"title": "Liberty City Swingers card: Mario Rugama (Navy Blue)",
-				"description": "Location: [[Waning Sands]]",
+				"description": "Location: [[Waning Sands]]<br/>In the garage. If the side entrance on the left of the building is blocked, ram the items out of the way with a truck. The luggage in front of the garage door can be kicked away.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -14004,7 +14004,7 @@
 			],
 			"popup": {
 				"title": "Liberty City Penetrators card: Demario Richardson (Bronze)",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>In the storage unit all the way to the right.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -14020,7 +14020,7 @@
 			],
 			"popup": {
 				"title": "Los Santos Panic card: Chibuike Bello (Silver)",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>On the roof of the pawn shop: take the ladder on the north side; the card is beside the ladder.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -14036,7 +14036,7 @@
 			],
 			"popup": {
 				"title": "Los Santos Panic card: Damarion Carter (Silver)",
-				"description": "Location: [[Vice Beach]]",
+				"description": "Location: [[Vice Beach]]<br/>On the very top floor: take the front stairs all the way up to a hangout area with a desk. A member says: run along the balcony to a gate, go through it, and the card is on a set of drawers.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -14052,7 +14052,7 @@
 			],
 			"popup": {
 				"title": "Liberty City Penetrators card: Demario Richardson (Silver)",
-				"description": "Location: [[Vice Beach]]",
+				"description": "Location: [[Vice Beach]]<br/>On the highest roof: climb the ladder in the narrow alley around the building.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -14068,7 +14068,7 @@
 			],
 			"popup": {
 				"title": "Liberty City Penetrators card: Alexander Avain (Bright Orange)",
-				"description": "Location: [[Vice Beach]]",
+				"description": "Location: [[Vice Beach]]<br/>First floor of the apartment complex (the building has only a ground floor and a first floor), below the couch outside room 16.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -14084,7 +14084,7 @@
 			],
 			"popup": {
 				"title": "Vice City Manatees card: John Morgan (Green)",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Inside the locked garage, behind the gold SUV, on the framed jersey.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -14100,7 +14100,7 @@
 			],
 			"popup": {
 				"title": "Los Santos Panic card: Terrance Ericks (Gold)",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>On the roof: climb the AC unit next to the stairwell in the corner of the roof.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -14116,7 +14116,7 @@
 			],
 			"popup": {
 				"title": "Vice City Manatees card: Maleek Rivers (Silver)",
-				"description": "Location: [[Ambrosia]]",
+				"description": "Location: [[Ambrosia]]<br/>On top of the tower behind the restaurant.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -14164,7 +14164,7 @@
 			],
 			"popup": {
 				"title": "Los Santos Panic card: Jakob Markic (Purple)",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>At the train station, one floor above the street, on a bench.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -14180,7 +14180,7 @@
 			],
 			"popup": {
 				"title": "Liberty City Penetrators card: Asher Rodriguez (Standard)",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Reached through the parking garage, not inside the Fleeca bank building. Enter the Vice Seven Condominiums on the south-west corner and take the elevator to the bar floor. From there, go down the stairs to 1F: the card is by the stairs exit, near a charging station.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -14212,7 +14212,7 @@
 			],
 			"popup": {
 				"title": "Vice City Manatees card: Dominic Brizzolato (Silver)",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Inside the small construction office, on a desk surrounded by sports merch.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -14228,7 +14228,7 @@
 			],
 			"popup": {
 				"title": "Los Santos Panic card: Damarion Carter (Yellow)",
-				"description": "Location: [[Waning Sands]]",
+				"description": "Location: [[Waning Sands]]<br/>On the billboard behind the gas station.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -14260,7 +14260,7 @@
 			],
 			"popup": {
 				"title": "Vice City Manatees card: Manniken Stills (Standard)",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Inside the bathroom of the house with the open door.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -14292,7 +14292,7 @@
 			],
 			"popup": {
 				"title": "Vice City Manatees card: Jacob Schneeman (Standard)",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>On the wall beside the right elevator door on level 6.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -14340,7 +14340,7 @@
 			],
 			"popup": {
 				"title": "Vice City Club De Fútbol card: Badge (Bronze)",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Climb onto the table outside Fin & Farm, use the awning to reach the roof, cross it and use the air ducts to climb over the fence onto the football pitch. Follow the walkway to the second pitch: the card is on a bench beside a backpack.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -14356,7 +14356,7 @@
 			],
 			"popup": {
 				"title": "Vice City Club De Fútbol card: Oskar Wolff (Dusty Pink)",
-				"description": "Location: [[Capri]]",
+				"description": "Location: [[Capri]]<br/>Inside the boathouse, upstairs in the office, on the noticeboard.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -14372,7 +14372,7 @@
 			],
 			"popup": {
 				"title": "Vice City Manatees card: John Morgan (Dusty Pink)",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Inside the locked garage, behind the gold SUV, on the framed jersey.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -14436,7 +14436,7 @@
 			],
 			"popup": {
 				"title": "America's Next Top Hooker card: Diego (Standard)",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>On the first floor, on the floor to the left as soon as you enter (or down the steps if you enter from the second floor).",
 				"link": {
 					"url": "",
 					"label": ""
@@ -14452,7 +14452,7 @@
 			],
 			"popup": {
 				"title": "Vice City Manatees card: Dominic Brizzolato (Gold)",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Stuck on the wall below a decorative turtle, inside the shark's jaws in the large dome.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -14484,7 +14484,7 @@
 			],
 			"popup": {
 				"title": "Los Santos Pounders card: Sione Apa (Yellow)",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Found on the right side of the building. Near the barrels.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -14500,7 +14500,7 @@
 			],
 			"popup": {
 				"title": "Liberty City Wrath card: B'ryan Barnett (Bronze)",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>On the rooftop: take the ladder on the side.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -14516,7 +14516,7 @@
 			],
 			"popup": {
 				"title": "Vice City Club De Fútbol card: Emma Croydon (Gold)",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>On the roof of the building. Break in through a door, take the elevator to the 6th floor, then climb to the roof (there may be a guard). It is under a big satellite dish, next to a big ball. A member reports entering through the west door; the card was beside a chair near the north-facing door.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -14532,7 +14532,7 @@
 			],
 			"popup": {
 				"title": "Los Santos Pounders card: Maximus Goldbart (Deep Red)",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>On a chess table in front of the parking garage.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -14548,7 +14548,7 @@
 			],
 			"popup": {
 				"title": "Los Santos Pounders card: Tyson Brooks (Standard)",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In the garage, which also has a usable gym.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -14564,7 +14564,7 @@
 			],
 			"popup": {
 				"title": "Vice City Club De Fútbol card: Badge (Gold)",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>The cabin door only opens after a puzzle: take an in-game picture of the email at BURG facility 1, then of the email with the symbols on the PC in the back room of Popper's convenience store. Then the Evergreen cabin door opens: the card is on the shelf on the first floor. A member reports you first need to go to the Poppers convenience store and photograph the email from Marcus Fielding.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -14596,7 +14596,7 @@
 			],
 			"popup": {
 				"title": "America's Next Top Hooker card: Angel (Silver)",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Use a car to get inside; climb the AC unit or boxes inside to get back out. You can also just jump the wall.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -14612,7 +14612,7 @@
 			],
 			"popup": {
 				"title": "Los Santos Pounders card: Rider Butler (Bronze)",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>In the living room, on the shelf beside the window.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -14644,7 +14644,7 @@
 			],
 			"popup": {
 				"title": "Liberty City Wrath card: James Bowery (Navy Blue)",
-				"description": "Location: [[Waning Sands]]",
+				"description": "Location: [[Waning Sands]]<br/>On the hot tub in the garden.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -14660,7 +14660,7 @@
 			],
 			"popup": {
 				"title": "Vice City Club De Fútbol card: Anne Florence (Dusty Pink)",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>On the ground floor in front of the boats, on the blue jet ski stand below the stairs.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -14676,7 +14676,7 @@
 			],
 			"popup": {
 				"title": "Liberty City Wrath card: Christian Yee (Silver)",
-				"description": "Location: [[Capri]]",
+				"description": "Location: [[Capri]]<br/>At the top of the bleachers.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -14692,7 +14692,7 @@
 			],
 			"popup": {
 				"title": "Vice City Club De Fútbol card: Ellie Burke (Dusty Pink)",
-				"description": "Location: [[Ambrosia]]",
+				"description": "Location: [[Ambrosia]]<br/>On the steps of the rear porch.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -14708,7 +14708,7 @@
 			],
 			"popup": {
 				"title": "America's Next Top Hooker card: Boris (Silver)",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Purple drank is also at the top of the stairs.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -14724,7 +14724,7 @@
 			],
 			"popup": {
 				"title": "Vice City Club De Fútbol card: Oskar Wolff (Silver)",
-				"description": "Location: [[Vice Beach]]",
+				"description": "Location: [[Vice Beach]]<br/>On the steps of a ground-floor apartment, next to a portable speaker, in a garden with a kids' soccer net and ball.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -14740,7 +14740,7 @@
 			],
 			"popup": {
 				"title": "Liberty City Wrath card: B'ryan Barnett (Silver)",
-				"description": "Location: [[Capri]]",
+				"description": "Location: [[Capri]]<br/>On the counter of Perry’s food trailer.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -14756,7 +14756,7 @@
 			],
 			"popup": {
 				"title": "Vice City Club De Fútbol card: Badge (Dusty Pink)",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Inside the child's bedroom, at the back left of the house.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -14804,7 +14804,7 @@
 			],
 			"popup": {
 				"title": "Liberty City Wrath card: Christian Yee (Navy Blue)",
-				"description": "Location: [[Vice Beach]]",
+				"description": "Location: [[Vice Beach]]<br/>In the alley between the buildings: go up the stairs, the card is under the second staircase.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -14852,7 +14852,7 @@
 			],
 			"popup": {
 				"title": "America's Next Top Hooker card: Beverly (Silver)",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Break into the abandoned garage: the card is on the shelf between two boxes. At night an armed man may be in the garage watching TV.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -14868,7 +14868,7 @@
 			],
 			"popup": {
 				"title": "America's Next Top Hooker card: Boris (Bronze)",
-				"description": "Location: [[Vice Beach]]",
+				"description": "Location: [[Vice Beach]]<br/>Inside the back room of the gas station, on a dirty mattress (not on the roof).",
 				"link": {
 					"url": "",
 					"label": ""
@@ -14884,7 +14884,7 @@
 			],
 			"popup": {
 				"title": "America's Next Top Hooker card: Angel (Gold)",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Park a vehicle by one of the covered walkways between the garages and the house, climb up: it's on the roof of the house.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -14900,7 +14900,7 @@
 			],
 			"popup": {
 				"title": "America's Next Top Hooker card: Kalisha (Silver)",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>At the end of the jetty, on the left, next to the chair.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -14932,7 +14932,7 @@
 			],
 			"popup": {
 				"title": "Ed Comics Universe card: Diagnosis (Pink)",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>On top of a billboard sign: there is a ladder.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -14948,7 +14948,7 @@
 			],
 			"popup": {
 				"title": "Right Wing: America's Hero card: Flamer (Blue)",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>On a viewing dock on the north side of Catalan Key: on the railing at the end of the pier.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -14996,7 +14996,7 @@
 			],
 			"popup": {
 				"title": "The Legends of Ratface card: Diddler (Purple)",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>On top of the billboard: climb the ladder.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -15012,7 +15012,7 @@
 			],
 			"popup": {
 				"title": "Right Wing: America's Hero card: Right Wing's Truck (Red)",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>At the top of the tower.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -15028,7 +15028,7 @@
 			],
 			"popup": {
 				"title": "Ed Comics Universe card: Funny Bones (Light Blue)",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Inside the run-down caravan, in a drawer next to the cooker.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -15044,7 +15044,7 @@
 			],
 			"popup": {
 				"title": "Ed Comics Universe card: Ratface (Gold)",
-				"description": "Location: [[Vice Beach]]",
+				"description": "Location: [[Vice Beach]]<br/>On top of the tall red radio tower on the rooftop parking.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -15060,7 +15060,7 @@
 			],
 			"popup": {
 				"title": "Right Wing: America's Hero card: Great Uncle Sam (Red)",
-				"description": "Location: [[Vice Beach]]",
+				"description": "Location: [[Vice Beach]]<br/>Break into the back room of the gas station: the card is on the bathroom floor.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -15108,7 +15108,7 @@
 			],
 			"popup": {
 				"title": "Ed Comics Universe card: MR.I (Orange)",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Enter from the north side of the building into the homeless area, then climb the ladder: it is on the south side of the roof.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -15140,7 +15140,7 @@
 			],
 			"popup": {
 				"title": "The Legends of Ratface card: Diddler (Maroon)",
-				"description": "Location: [[Capri]]",
+				"description": "Location: [[Capri]]<br/>On top of the watchtower.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -15156,7 +15156,7 @@
 			],
 			"popup": {
 				"title": "The Legends of Ratface card: Illuminaughty (Maroon)",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>On the roof, not on the sidewalk: use the ladder round the side of Dr Froogal to get up, then drop down to the lower part of the roof. The card is by the gnome, under the painted \"What is... Out There?\" wall.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -15204,7 +15204,7 @@
 			],
 			"popup": {
 				"title": "Right Wing: America's Hero card: They (Blue)",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>On the fridge in the break room.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -15236,7 +15236,7 @@
 			],
 			"popup": {
 				"title": "Right Wing: America's Hero card: Right Wing's Truck (Blue)",
-				"description": "Location: [[Ambrosia]]",
+				"description": "Location: [[Ambrosia]]<br/>Under the bleachers at the start, on a metal shelf.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -15268,7 +15268,7 @@
 			],
 			"popup": {
 				"title": "Right Wing: America's Hero card: They (Red)",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Climb the ladder onto the billboard walkway.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -15300,7 +15300,7 @@
 			],
 			"popup": {
 				"title": "Ed Comics Universe card: Rightwing (Gold)",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Ground floor, second door from the right.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -15316,7 +15316,7 @@
 			],
 			"popup": {
 				"title": "The Legends of Ratface card: iFred (Purple)",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Inside the caravan, on a shelf in the bedroom.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -15364,7 +15364,7 @@
 			],
 			"popup": {
 				"title": "The Legends of Ratface card: Diddler (Blue)",
-				"description": "Location: [[Gloriana Key]]",
+				"description": "Location: [[Gloriana Key]]<br/>Under the stadium stairs: enter from the west side of the building, it is on the right.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -15380,7 +15380,7 @@
 			],
 			"popup": {
 				"title": "The Legends of Ratface card: Disastrous Duo (Purple)",
-				"description": "Location: [[Capri]]",
+				"description": "Location: [[Capri]]<br/>On the wooden railing of the cabin closest to the river and the dock.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -15412,7 +15412,7 @@
 			],
 			"popup": {
 				"title": "The Legends of Ratface card: iFred (Blue)",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>On the roof.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -15444,7 +15444,7 @@
 			],
 			"popup": {
 				"title": "The Legends of Ratface card: Wokester (Maroon)",
-				"description": "Location: [[Watson Bay]]",
+				"description": "Location: [[Watson Bay]]<br/>Go through the garage bay, take the left door, past the office on the right: it is in the main hallway on the ground floor, across from the bathroom.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -15716,7 +15716,7 @@
 			],
 			"popup": {
 				"title": "Drive Shaft 1",
-				"description": "Location: [[Port Gellhorn]]",
+				"description": "Location: [[Port Gellhorn]]<br/>You need the cutting tool to get it.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -15732,7 +15732,7 @@
 			],
 			"popup": {
 				"title": "Off the Hook 3",
-				"description": "Location: [[Port Gellhorn]]",
+				"description": "Location: [[Port Gellhorn]]<br/>In the living room.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -15780,7 +15780,7 @@
 			],
 			"popup": {
 				"title": "Foiled 2",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A member reports it is gone after the Cellerica missions.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -15812,7 +15812,7 @@
 			],
 			"popup": {
 				"title": "Body Copy 3",
-				"description": "Location: [[Vice Beach]]",
+				"description": "Location: [[Vice Beach]]<br/>On the 2nd floor, on the side railing beside the fuel stop bar.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -15988,7 +15988,7 @@
 			],
 			"popup": {
 				"title": "11:59 2",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>A black safe box and cocaine are also here.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -16020,7 +16020,7 @@
 			],
 			"popup": {
 				"title": "¡Bombazo! 2",
-				"description": "Location: [[Hamlet]]",
+				"description": "Location: [[Hamlet]]<br/>In the bathroom of the right-most apartment you can enter on the lower level. The second door from the right, downstairs.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -16036,7 +16036,7 @@
 			],
 			"popup": {
 				"title": "Foiled 1",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Beside a metal chair leaning against the gorilla shack.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -16052,7 +16052,7 @@
 			],
 			"popup": {
 				"title": "Pêche 2",
-				"description": "Location: [[Key Lento]]",
+				"description": "Location: [[Key Lento]]<br/>In the first bedroom on the left of the party house on Dolphin Dr. A luxury watch (Novak Laurent Alcazar) and some drugs are in this house too. Enter the house upstairs, by the outside stairs. Its mailbox is a seal wearing a traffic cone.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -16116,7 +16116,7 @@
 			],
 			"popup": {
 				"title": "Trigger Happy 2",
-				"description": "Location: [[Key Lento]]",
+				"description": "Location: [[Key Lento]]<br/>A member reports it is on the dining table in the house.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -16820,7 +16820,7 @@
 			],
 			"popup": {
 				"title": "Pêche #69",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Inside the store; no need to break in.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -18052,7 +18052,7 @@
 			],
 			"popup": {
 				"title": "Book Swap 2",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>A member reports the book here is Thighlander: A Tale of Two Scotsmen.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -18084,7 +18084,7 @@
 			],
 			"popup": {
 				"title": "Book Swap 1",
-				"description": "Location: [[Key Lento]]",
+				"description": "Location: [[Key Lento]]<br/>In a turtle bookcase by the road, in front of a house. Killer Prom by H.C. Griggs.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -18164,7 +18164,7 @@
 			],
 			"popup": {
 				"title": "Cocaine Flamingo",
-				"description": "Location: [[Hamlet]]",
+				"description": "Location: [[Hamlet]]<br/>The right one of the two flamingos standing in the field of trash, top left of the road in.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -18820,7 +18820,7 @@
 			],
 			"popup": {
 				"title": "Cocaine Flamingos (2)",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Two flamingos: one outside the ruins of the ship and one inside (use Focus to find the real ones among the other flamingos).",
 				"link": {
 					"url": "",
 					"label": ""
@@ -19124,7 +19124,7 @@
 			],
 			"popup": {
 				"title": "Cocaine Flamingo",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Members report two flamingos here.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -19780,7 +19780,7 @@
 			],
 			"popup": {
 				"title": "Cocaine Flamingo: Vice Beach",
-				"description": "Location: [[Vice Beach]]",
+				"description": "Location: [[Vice Beach]]<br/>On the red balcony on the second floor of the building: take the stairs on the east side. On the second-floor balcony.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -21396,7 +21396,7 @@
 			],
 			"popup": {
 				"title": "Bang For Your Buck",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Found on the side of the diner",
 				"link": {
 					"url": "",
 					"label": ""
@@ -21876,7 +21876,7 @@
 			],
 			"popup": {
 				"title": "Dino Golf Challenge",
-				"description": "Location: [[Ambrosia]]",
+				"description": "Location: [[Ambrosia]]<br/>A member reports the mini golf is abandoned and the club is gone after finishing the story.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -22660,7 +22660,7 @@
 			],
 			"popup": {
 				"title": "Hoop 94 - Kelly County",
-				"description": "Location: [[Port Gellhorn]]",
+				"description": "Location: [[Port Gellhorn]]<br/>You can't score until the trailer is moved away.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -22788,7 +22788,7 @@
 			],
 			"popup": {
 				"title": "Hoop 64 - Vice-Dale County",
-				"description": "Location: [[Vice Beach]]",
+				"description": "Location: [[Vice Beach]]<br/>A member reports you need a helicopter to reach it if the Y hotel is no longer your safehouse.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -22916,7 +22916,7 @@
 			],
 			"popup": {
 				"title": "Hoop 46 - Vice-Dale County",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>On top of the building, on the second floor.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -23780,7 +23780,7 @@
 			],
 			"popup": {
 				"title": "Top Fun Drones - Abandoned Mining Pit",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Location: Moreau Sawmill",
 				"link": {
 					"url": "",
 					"label": ""
@@ -23796,7 +23796,7 @@
 			],
 			"popup": {
 				"title": "Top Fun Drones - Adler Creek",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Location: Moreau Sawmill",
 				"link": {
 					"url": "",
 					"label": ""
@@ -23812,7 +23812,7 @@
 			],
 			"popup": {
 				"title": "Top Fun Drones - MacAlister Gold Mine",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Location: Moreau Sawmill",
 				"link": {
 					"url": "",
 					"label": ""
@@ -23828,7 +23828,7 @@
 			],
 			"popup": {
 				"title": "Top Fun Drones - Tallaloko Lakeside Resort",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Location: Millport",
 				"link": {
 					"url": "",
 					"label": ""
@@ -23844,7 +23844,7 @@
 			],
 			"popup": {
 				"title": "Top Fun Drones - Rushwood Logging",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Location: Millport",
 				"link": {
 					"url": "",
 					"label": ""
@@ -23860,7 +23860,7 @@
 			],
 			"popup": {
 				"title": "Top Fun Drones - Millport",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Location: Millport",
 				"link": {
 					"url": "",
 					"label": ""
@@ -23876,7 +23876,7 @@
 			],
 			"popup": {
 				"title": "Top Fun Drones - Draper Refinery West",
-				"description": "Location: [[Port Gellhorn]]",
+				"description": "Location: [[Port Gellhorn]]<br/>Location: Draper Island",
 				"link": {
 					"url": "",
 					"label": ""
@@ -23892,7 +23892,7 @@
 			],
 			"popup": {
 				"title": "Top Fun Drones - Draper Refinery East",
-				"description": "Location: [[Port Gellhorn]]",
+				"description": "Location: [[Port Gellhorn]]<br/>Location: Draper Island",
 				"link": {
 					"url": "",
 					"label": ""
@@ -23908,7 +23908,7 @@
 			],
 			"popup": {
 				"title": "Top Fun Drones - Draper Island Terminal",
-				"description": "Location: [[Port Gellhorn]]",
+				"description": "Location: [[Port Gellhorn]]<br/>Location: Draper Island",
 				"link": {
 					"url": "",
 					"label": ""
@@ -23924,7 +23924,7 @@
 			],
 			"popup": {
 				"title": "Top Fun Drones - Port Gellhorn",
-				"description": "Location: [[Port Gellhorn]]",
+				"description": "Location: [[Port Gellhorn]]<br/>Location: Port Gellhorn",
 				"link": {
 					"url": "",
 					"label": ""
@@ -23940,7 +23940,7 @@
 			],
 			"popup": {
 				"title": "Top Fun Drones - Red Apple Orchard",
-				"description": "Location: [[Port Gellhorn]]",
+				"description": "Location: [[Port Gellhorn]]<br/>Location: Port Gellhorn",
 				"link": {
 					"url": "",
 					"label": ""
@@ -23956,7 +23956,7 @@
 			],
 			"popup": {
 				"title": "Top Fun Drones - Manifest Canyon",
-				"description": "Location: [[Port Gellhorn]]",
+				"description": "Location: [[Port Gellhorn]]<br/>Location: Port Gellhorn",
 				"link": {
 					"url": "",
 					"label": ""
@@ -23972,7 +23972,7 @@
 			],
 			"popup": {
 				"title": "Top Fun Drones - Evergreen Mall",
-				"description": "Location: [[Waning Sands]]",
+				"description": "Location: [[Waning Sands]]<br/>Location: Waning Sands",
 				"link": {
 					"url": "",
 					"label": ""
@@ -23988,7 +23988,7 @@
 			],
 			"popup": {
 				"title": "Top Fun Drones - Thundergolf",
-				"description": "Location: [[Waning Sands]]",
+				"description": "Location: [[Waning Sands]]<br/>Location: Waning Sands",
 				"link": {
 					"url": "",
 					"label": ""
@@ -24004,7 +24004,7 @@
 			],
 			"popup": {
 				"title": "Top Fun Drones - Hot Skidz",
-				"description": "Location: [[Waning Sands]]",
+				"description": "Location: [[Waning Sands]]<br/>Location: Waning Sands",
 				"link": {
 					"url": "",
 					"label": ""
@@ -24020,7 +24020,7 @@
 			],
 			"popup": {
 				"title": "Top Fun Drones - Waste Transfer Services",
-				"description": "Location: [[Ambrosia]]",
+				"description": "Location: [[Ambrosia]]<br/>Location: Ambrosia",
 				"link": {
 					"url": "",
 					"label": ""
@@ -24036,7 +24036,7 @@
 			],
 			"popup": {
 				"title": "Top Fun Drones - Allied Crystal",
-				"description": "Location: [[Ambrosia]]",
+				"description": "Location: [[Ambrosia]]<br/>Location: Ambrosia",
 				"link": {
 					"url": "",
 					"label": ""
@@ -24052,7 +24052,7 @@
 			],
 			"popup": {
 				"title": "Top Fun Drones - Captain O'Malley Marina",
-				"description": "Location: [[Ambrosia]]",
+				"description": "Location: [[Ambrosia]]<br/>Location: Ambrosia",
 				"link": {
 					"url": "",
 					"label": ""
@@ -24068,7 +24068,7 @@
 			],
 			"popup": {
 				"title": "Top Fun Drones - St. Vitus Medical Center",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Location: Vice Beach",
 				"link": {
 					"url": "",
 					"label": ""
@@ -24100,7 +24100,7 @@
 			],
 			"popup": {
 				"title": "Top Fun Drones - Leaf Links",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Location: Vice Beach",
 				"link": {
 					"url": "",
 					"label": ""
@@ -24116,7 +24116,7 @@
 			],
 			"popup": {
 				"title": "Top Fun Drones - Camp Moonflower",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Location: Buckskin Swamp",
 				"link": {
 					"url": "",
 					"label": ""
@@ -24132,7 +24132,7 @@
 			],
 			"popup": {
 				"title": "Top Fun Drones - Swampy Sal's Safari Park",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Location: Buckskin Swamp",
 				"link": {
 					"url": "",
 					"label": ""
@@ -24148,7 +24148,7 @@
 			],
 			"popup": {
 				"title": "Top Fun Drones - Kowaachobee Village",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Location: Buckskin Swamp",
 				"link": {
 					"url": "",
 					"label": ""
@@ -24164,7 +24164,7 @@
 			],
 			"popup": {
 				"title": "Top Fun Drones - Tisha-Wocka Flea Market",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Location: Balsero",
 				"link": {
 					"url": "",
 					"label": ""
@@ -24180,7 +24180,7 @@
 			],
 			"popup": {
 				"title": "Top Fun Drones - Apollo Aggregates",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Location: Balsero",
 				"link": {
 					"url": "",
 					"label": ""
@@ -24196,7 +24196,7 @@
 			],
 			"popup": {
 				"title": "Top Fun Drones - Navitrak",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Location: Balsero",
 				"link": {
 					"url": "",
 					"label": ""
@@ -24212,7 +24212,7 @@
 			],
 			"popup": {
 				"title": "Top Fun Drones - Capri Lake",
-				"description": "Location: [[Capri]]",
+				"description": "Location: [[Capri]]<br/>Location: Capri",
 				"link": {
 					"url": "",
 					"label": ""
@@ -24228,7 +24228,7 @@
 			],
 			"popup": {
 				"title": "Top Fun Drones - Ravella Drive",
-				"description": "Location: [[Capri]]",
+				"description": "Location: [[Capri]]<br/>Location: Capri",
 				"link": {
 					"url": "",
 					"label": ""
@@ -24244,7 +24244,7 @@
 			],
 			"popup": {
 				"title": "Top Fun Drones - Capri Train Station",
-				"description": "Location: [[Capri]]",
+				"description": "Location: [[Capri]]<br/>Location: Capri",
 				"link": {
 					"url": "",
 					"label": ""
@@ -24260,7 +24260,7 @@
 			],
 			"popup": {
 				"title": "Top Fun Drones - Wildland Zoo",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Location: Downtown",
 				"link": {
 					"url": "",
 					"label": ""
@@ -24276,7 +24276,7 @@
 			],
 			"popup": {
 				"title": "Top Fun Drones - Shoreline Market",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Location: Downtown",
 				"link": {
 					"url": "",
 					"label": ""
@@ -24292,7 +24292,7 @@
 			],
 			"popup": {
 				"title": "Top Fun Drones - Future Leonida Art Museum",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Location: Downtown",
 				"link": {
 					"url": "",
 					"label": ""
@@ -24308,7 +24308,7 @@
 			],
 			"popup": {
 				"title": "Top Fun Drones - Ivory Tower",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Location: Dalton Island",
 				"link": {
 					"url": "",
 					"label": ""
@@ -24324,7 +24324,7 @@
 			],
 			"popup": {
 				"title": "Top Fun Drones - The Jamaica",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Location: Dalton Island",
 				"link": {
 					"url": "",
 					"label": ""
@@ -24340,7 +24340,7 @@
 			],
 			"popup": {
 				"title": "Top Fun Drones - Avarice Petroleum",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Location: Dalton Island",
 				"link": {
 					"url": "",
 					"label": ""
@@ -24356,7 +24356,7 @@
 			],
 			"popup": {
 				"title": "Top Fun Drones - Marshland Animal Park",
-				"description": "Location: [[Watson Bay]]",
+				"description": "Location: [[Watson Bay]]<br/>Location: Watson Bay",
 				"link": {
 					"url": "",
 					"label": ""
@@ -24372,7 +24372,7 @@
 			],
 			"popup": {
 				"title": "Top Fun Drones - Watson Bay",
-				"description": "Location: [[Watson Bay]]",
+				"description": "Location: [[Watson Bay]]<br/>Location: Watson Bay",
 				"link": {
 					"url": "",
 					"label": ""
@@ -24388,7 +24388,7 @@
 			],
 			"popup": {
 				"title": "Top Fun Drones - Leonida RC Raceway",
-				"description": "Location: [[Watson Bay]]",
+				"description": "Location: [[Watson Bay]]<br/>Location: Watson Bay",
 				"link": {
 					"url": "",
 					"label": ""
@@ -24404,7 +24404,7 @@
 			],
 			"popup": {
 				"title": "Top Fun Drones - Deep Roots",
-				"description": "Location: [[Hamlet]]",
+				"description": "Location: [[Hamlet]]<br/>Location: Hamlet",
 				"link": {
 					"url": "",
 					"label": ""
@@ -24420,7 +24420,7 @@
 			],
 			"popup": {
 				"title": "Top Fun Drones - Power Station South",
-				"description": "Location: [[Hamlet]]",
+				"description": "Location: [[Hamlet]]<br/>Location: Hamlet",
 				"link": {
 					"url": "",
 					"label": ""
@@ -24436,7 +24436,7 @@
 			],
 			"popup": {
 				"title": "Top Fun Drones - Power Station North",
-				"description": "Location: [[Hamlet]]",
+				"description": "Location: [[Hamlet]]<br/>Location: Hamlet",
 				"link": {
 					"url": "",
 					"label": ""
@@ -24452,7 +24452,7 @@
 			],
 			"popup": {
 				"title": "Stunst Jump LTF Airfield",
-				"description": "Location: [[Key Lento]]",
+				"description": "Location: [[Key Lento]]<br/>Challenge: Land the jump going over 65mph using a personal vehicle.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -24468,7 +24468,7 @@
 			],
 			"popup": {
 				"title": "Bonanza Harbor Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land the jump over the fishing hut.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -24484,7 +24484,7 @@
 			],
 			"popup": {
 				"title": "North Moreau Broken Bridge Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land the jump with your partner while listening to Back Country Radio.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -24500,7 +24500,7 @@
 			],
 			"popup": {
 				"title": "Macalister Gold Mine Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land a double backflip.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -24516,7 +24516,7 @@
 			],
 			"popup": {
 				"title": "US Route 628 Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land the jump on the opposite train tracks.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -24532,7 +24532,7 @@
 			],
 			"popup": {
 				"title": "Moreau Coal Mound Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land a backflip over the train tracks.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -24548,7 +24548,7 @@
 			],
 			"popup": {
 				"title": "Moreau Broken Bridge Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land the jump on the opposite train tracks.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -24564,7 +24564,7 @@
 			],
 			"popup": {
 				"title": "Dock Coal Company Freeway Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land a backflip. A member says to jump onto the first highway (heading east).",
 				"link": {
 					"url": "",
 					"label": ""
@@ -24580,7 +24580,7 @@
 			],
 			"popup": {
 				"title": "Grayson Rail Tunnel Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land the jump over a train.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -24596,7 +24596,7 @@
 			],
 			"popup": {
 				"title": "Kalaga Pond Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land the jump using a vehicle from the Pickups category.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -24612,7 +24612,7 @@
 			],
 			"popup": {
 				"title": "Mount Kalaga Visitor Center Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land a front flip over the Visitor Center.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -24628,7 +24628,7 @@
 			],
 			"popup": {
 				"title": "West Kalaga Logging Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land a front flip.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -24644,7 +24644,7 @@
 			],
 			"popup": {
 				"title": "Millport Harbor Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land the jump going over 75mph.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -24660,7 +24660,7 @@
 			],
 			"popup": {
 				"title": "Kalaga Ramp Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land a double backflip using a Maibatsu Sanchez.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -24676,7 +24676,7 @@
 			],
 			"popup": {
 				"title": "Kalaga Roadside Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land the jump over a motorhome.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -24692,7 +24692,7 @@
 			],
 			"popup": {
 				"title": "Kalaga Ridge Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land the jump with your partner.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -24708,7 +24708,7 @@
 			],
 			"popup": {
 				"title": "Mount Kalaga Lookout Point Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Chain both jumps in the National Park Trail.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -24724,7 +24724,7 @@
 			],
 			"popup": {
 				"title": "The Free State of Henry Perculay Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Chain both jumps in the National Park Trail.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -24740,7 +24740,7 @@
 			],
 			"popup": {
 				"title": "Kalaga River Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land a front flip.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -24756,7 +24756,7 @@
 			],
 			"popup": {
 				"title": "Richard Barebone Overpass North Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land the jump going over 70mph and land a backflip.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -24772,7 +24772,7 @@
 			],
 			"popup": {
 				"title": "Richard Barebone Overpass South Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land the jump going over 70mph using a vehicle from the Muscle category.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -24788,7 +24788,7 @@
 			],
 			"popup": {
 				"title": "Lake Leonida Lock Northwest Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land the jump on Interstate 27.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -24804,7 +24804,7 @@
 			],
 			"popup": {
 				"title": "Manifest Canyon Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land a front flip.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -24820,7 +24820,7 @@
 			],
 			"popup": {
 				"title": "Axiom House Stunt Jump",
-				"description": "Location: [[Port Gellhorn]]",
+				"description": "Location: [[Port Gellhorn]]<br/>Challenge: Land the jump using a Mer-Can Blast.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -24836,7 +24836,7 @@
 			],
 			"popup": {
 				"title": "Draper Island Stunt Jump",
-				"description": "Location: [[Port Gellhorn]]",
+				"description": "Location: [[Port Gellhorn]]<br/>Challenge: Land your jump on Interstate 45.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -24852,7 +24852,7 @@
 			],
 			"popup": {
 				"title": "North Kelly County Ledge Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land the jump using a vehicle from the Pickups category.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -24868,7 +24868,7 @@
 			],
 			"popup": {
 				"title": "Manifest Canyon Trail East Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Chain both jumps on the Manifest Canyon Trail.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -24884,7 +24884,7 @@
 			],
 			"popup": {
 				"title": "North Kelly County Railroad Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land a front flip over a train.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -24900,7 +24900,7 @@
 			],
 			"popup": {
 				"title": "Manifest Canyon Trail West Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Chain both jumps on the Manifest Canyon Trail.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -24916,7 +24916,7 @@
 			],
 			"popup": {
 				"title": "Lake Leonida Lock West Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land the jump using a JoBuilt Rubble.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -24932,7 +24932,7 @@
 			],
 			"popup": {
 				"title": "Mud Club Pond Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land the jump using a Vapid Marshall.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -24948,7 +24948,7 @@
 			],
 			"popup": {
 				"title": "Lake Leonida Lock East Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land the jump using an Interstate Yankee.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -24964,7 +24964,7 @@
 			],
 			"popup": {
 				"title": "Saputka River Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land the jump going over 50mph with a 3-star wanted level.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -24980,7 +24980,7 @@
 			],
 			"popup": {
 				"title": "Thundergolf Stunt Jump",
-				"description": "Location: [[Waning Sands]]",
+				"description": "Location: [[Waning Sands]]<br/>Challenge: Land a backflip over Thundergolf.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -24996,7 +24996,7 @@
 			],
 			"popup": {
 				"title": "Lake Leonida Lock Southwest Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Chain both jumps south of Lake Leonida.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -25012,7 +25012,7 @@
 			],
 			"popup": {
 				"title": "Gellhorn Drive-In Theatre Stunt Jump",
-				"description": "Location: [[Port Gellhorn]]",
+				"description": "Location: [[Port Gellhorn]]<br/>Challenge: Land the jump using a quad bike.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -25028,7 +25028,7 @@
 			],
 			"popup": {
 				"title": "Port Gellhorn Center of Praise & Purpose Stunt Jump",
-				"description": "Location: [[Port Gellhorn]]",
+				"description": "Location: [[Port Gellhorn]]<br/>Challenge: Land a backflip over the Center Of Praise & Purpose.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -25044,7 +25044,7 @@
 			],
 			"popup": {
 				"title": "Lake Leonida Lock South Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Chain both jumps south of Lake Leonida.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -25060,7 +25060,7 @@
 			],
 			"popup": {
 				"title": "Gellhorn Roadworks West Stunt Jump",
-				"description": "Location: [[Port Gellhorn]]",
+				"description": "Location: [[Port Gellhorn]]<br/>Challenge: Land the jump with a 2-star wanted level using a Maibatsu Sanchez.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -25076,7 +25076,7 @@
 			],
 			"popup": {
 				"title": "South Ambrosia Water Treatment Stunt Jump",
-				"description": "Location: [[Ambrosia]]",
+				"description": "Location: [[Ambrosia]]<br/>Challenge: Land the jump on the Aggro Feed & Farm Supply roof.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -25092,7 +25092,7 @@
 			],
 			"popup": {
 				"title": "Prairie Court Stunt Jump",
-				"description": "Location: [[Port Gellhorn]]",
+				"description": "Location: [[Port Gellhorn]]<br/>Stunt Jump Challenge: complete the jump with 2 wanted stars on a Maibatsu Sanchez. Challenge: Land the jump with a 2-star wanted level using a Maibatsu Sanchez.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -25108,7 +25108,7 @@
 			],
 			"popup": {
 				"title": "Gellhorn Roadworks East Stunt Jump",
-				"description": "Location: [[Port Gellhorn]]",
+				"description": "Location: [[Port Gellhorn]]<br/>Challenge: Land a double backflip using a Maibatsu Sanchez.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -25124,7 +25124,7 @@
 			],
 			"popup": {
 				"title": "Starlet Motel Construction Stunt Jump",
-				"description": "Location: [[Port Gellhorn]]",
+				"description": "Location: [[Port Gellhorn]]<br/>Challenge: Land the jump with a 2-star wanted level using a Maibatsu Sanchez.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -25140,7 +25140,7 @@
 			],
 			"popup": {
 				"title": "Lake Bonner Construction West Stunt Jump",
-				"description": "Location: [[Waning Sands]]",
+				"description": "Location: [[Waning Sands]]<br/>Challenge: Land a backflip.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -25156,7 +25156,7 @@
 			],
 			"popup": {
 				"title": "Howe Dairy Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land the jump over the Howe Dairy barn while listening to Gloriana Blues Radio.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -25172,7 +25172,7 @@
 			],
 			"popup": {
 				"title": "Abandoned Radio Station Stunt Jump",
-				"description": "Location: [[Port Gellhorn]]",
+				"description": "Location: [[Port Gellhorn]]<br/>Challenge: Land a front flip.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -25188,7 +25188,7 @@
 			],
 			"popup": {
 				"title": "Lake Bonner Construction East Stunt Jump",
-				"description": "Location: [[Waning Sands]]",
+				"description": "Location: [[Waning Sands]]<br/>Challenge: Land the jump on Interstate 97.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -25204,7 +25204,7 @@
 			],
 			"popup": {
 				"title": "Kelly River Stunt Jump",
-				"description": "Location: [[Ambrosia]]",
+				"description": "Location: [[Ambrosia]]<br/>Challenge: Land the jump going over 80mph using a personal vehicle.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -25220,7 +25220,7 @@
 			],
 			"popup": {
 				"title": "County Route 62 Roadworks Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land the jump going over 75mph using a vehicle from the Pickups category.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -25236,7 +25236,7 @@
 			],
 			"popup": {
 				"title": "Gellhorn Hilltop Stunt Jump",
-				"description": "Location: [[Port Gellhorn]]",
+				"description": "Location: [[Port Gellhorn]]<br/>Challenge: Land the jump using a Mer-Can Outlaw.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -25252,7 +25252,7 @@
 			],
 			"popup": {
 				"title": "South Ambrosia Broken Bridge Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land the jump with a 3-star wanted level using a vehicle from the Muscle category.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -25268,7 +25268,7 @@
 			],
 			"popup": {
 				"title": "Gellhorn Campsite Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land a front flip while listening to Symphony FM.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -25284,7 +25284,7 @@
 			],
 			"popup": {
 				"title": "Waste Transfer Services Lake Stunt Jump",
-				"description": "Location: [[Ambrosia]]",
+				"description": "Location: [[Ambrosia]]<br/>Challenge: Land the jump using a personal vehicle.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -25300,7 +25300,7 @@
 			],
 			"popup": {
 				"title": "Waste Transfer Services Pond Stunt Jump",
-				"description": "Location: [[Ambrosia]]",
+				"description": "Location: [[Ambrosia]]<br/>Challenge: Chain both jumps by the Waste Transfer Services.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -25316,7 +25316,7 @@
 			],
 			"popup": {
 				"title": "Opulence Construction Stunt Jump",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Challenge: Land the jump with your partner using a personal vehicle.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -25332,7 +25332,7 @@
 			],
 			"popup": {
 				"title": "Interstate 97 West Stunt Jump",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Challenge: Land a front flip.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -25348,7 +25348,7 @@
 			],
 			"popup": {
 				"title": "Waste Transfer Services North Stunt Jump",
-				"description": "Location: [[Ambrosia]]",
+				"description": "Location: [[Ambrosia]]<br/>Challenge: Chain both jumps by the Waste Transfer Services.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -25364,7 +25364,7 @@
 			],
 			"popup": {
 				"title": "Interstate 97 East Stunt Jump",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Challenge: Land the jump on Interstate 97.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -25380,7 +25380,7 @@
 			],
 			"popup": {
 				"title": "Dolly and Darrel Zimmermann Parking Stunt Jump",
-				"description": "Location: [[Vice Beach]]",
+				"description": "Location: [[Vice Beach]]<br/>Challenge: Land the jump using a yellow taxi.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -25396,7 +25396,7 @@
 			],
 			"popup": {
 				"title": "Waste Transfer Services South Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land the jump with distance over 350ft.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -25412,7 +25412,7 @@
 			],
 			"popup": {
 				"title": "Hoopla Construction Stunt Jump",
-				"description": "Location: [[Vice Beach]]",
+				"description": "Location: [[Vice Beach]]<br/>Challenge: Land the jump with your partner.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -25428,7 +25428,7 @@
 			],
 			"popup": {
 				"title": "Mastodon U.S.A Stunt jump",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Challenge: Land a backflip through the Black Holes sign.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -25444,7 +25444,7 @@
 			],
 			"popup": {
 				"title": "La Perle Parking Lot Stunt Jump",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Challenge: Land the jump with your partner using a stolen vehicle.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -25460,7 +25460,7 @@
 			],
 			"popup": {
 				"title": "Ocean Beach MVP Park North Stunt Jump",
-				"description": "Location: [[Vice Beach]]",
+				"description": "Location: [[Vice Beach]]<br/>Challenge: Land the jump using a stolen vehicle.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -25476,7 +25476,7 @@
 			],
 			"popup": {
 				"title": "7777 Ocean Beach Parking Stunt Jump",
-				"description": "Location: [[Vice Beach]]",
+				"description": "Location: [[Vice Beach]]<br/>Challenge: Chain both jumps from 7777 Ocean Beach to the Nolan Center while listening to Honey FM.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -25492,7 +25492,7 @@
 			],
 			"popup": {
 				"title": "Blackwell Sandrock Stunt Jump",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Challenge: Land the jump with your partner.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -25508,7 +25508,7 @@
 			],
 			"popup": {
 				"title": "Gellhorn International Raceway Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land a backflip over Gellhorn International Raceway.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -25524,7 +25524,7 @@
 			],
 			"popup": {
 				"title": "Nolan Center Parking Stunt Jump",
-				"description": "Location: [[Vice Beach]]",
+				"description": "Location: [[Vice Beach]]<br/>Challenge: Chain both jumps from 7777 Ocean Beach to the Nolan Center while listening to Honey FM.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -25540,7 +25540,7 @@
 			],
 			"popup": {
 				"title": "Gellhorn Pylons Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land the jump using a vehicle from the Pickups category.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -25556,7 +25556,7 @@
 			],
 			"popup": {
 				"title": "Vice Beach Park In Stunt Jump",
-				"description": "Location: [[Vice Beach]]",
+				"description": "Location: [[Vice Beach]]<br/>Challenge: Land the jump using a stolen vehicle.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -25572,7 +25572,7 @@
 			],
 			"popup": {
 				"title": "The Hog House Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land the jump over the abandoned barn",
 				"link": {
 					"url": "",
 					"label": ""
@@ -25588,7 +25588,7 @@
 			],
 			"popup": {
 				"title": "Leone Street Stunt Jump",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Challenge: Land the jump using a personal vehicle.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -25604,7 +25604,7 @@
 			],
 			"popup": {
 				"title": "Apollo Aggregates South Stunt Jump",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Challenge: Land the jump using a personal vehicle.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -25620,7 +25620,7 @@
 			],
 			"popup": {
 				"title": "Vice-Dale Police Parking Stunt Jump",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Challenge: Land the jump over a train using a law enforcement vehicle.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -25636,7 +25636,7 @@
 			],
 			"popup": {
 				"title": "Vice City Parking Department Ocean Beach Stunt Jump",
-				"description": "Location: [[Vice Beach]]",
+				"description": "Location: [[Vice Beach]]<br/>Challenge: Land the jump using a stolen vehicle.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -25652,7 +25652,7 @@
 			],
 			"popup": {
 				"title": "Cruda Y Asi Stunt Jump",
-				"description": "Location: [[Vice Beach]]",
+				"description": "Location: [[Vice Beach]]<br/>Challenge: Land the jump using a Grotti Cheetah while listening to Vice City FM.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -25668,7 +25668,7 @@
 			],
 			"popup": {
 				"title": "Schlott Construction West Vice-Dale County Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land the jump with a distance over 250ft.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -25684,7 +25684,7 @@
 			],
 			"popup": {
 				"title": "Ocean Beach MVP Park South Stunt Jump",
-				"description": "Location: [[Vice Beach]]",
+				"description": "Location: [[Vice Beach]]<br/>Challenge: Land a front flip.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -25700,7 +25700,7 @@
 			],
 			"popup": {
 				"title": "Sixth & Harper Parking Stunt Jump",
-				"description": "Location: [[Vice Beach]]",
+				"description": "Location: [[Vice Beach]]<br/>Challenge: Chain both jumps from Sixth & Harper to Ocean Beach Plus.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -25716,7 +25716,7 @@
 			],
 			"popup": {
 				"title": "Vice Beach Police Headquarters Stunt Jump",
-				"description": "Location: [[Vice Beach]]",
+				"description": "Location: [[Vice Beach]]<br/>Challenge: Land the jump using a law enforcement vehicle with the siren on.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -25732,7 +25732,7 @@
 			],
 			"popup": {
 				"title": "Ocean Beach Plus Parking Stunt Jump",
-				"description": "Location: [[Vice Beach]]",
+				"description": "Location: [[Vice Beach]]<br/>Challenge: Chain both jumps from Sixth & Harper to Ocean Beach Plus. You need to break the glass.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -25748,7 +25748,7 @@
 			],
 			"popup": {
 				"title": "Harrison Harbor Parking Stunt Jump",
-				"description": "Location: [[Vice Beach]]",
+				"description": "Location: [[Vice Beach]]<br/>Challenge: Land the jump using a law enforcement vehicle with the siren on.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -25764,7 +25764,7 @@
 			],
 			"popup": {
 				"title": "Interstate 404 Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land a backflip over Interstate 404.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -25780,7 +25780,7 @@
 			],
 			"popup": {
 				"title": "West Vice-Dale County Broken Bridge Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land the jump using a stolen vehicle.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -25796,7 +25796,7 @@
 			],
 			"popup": {
 				"title": "West Vice-Dale County Landfill Stunt Jump",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Challenge: Land the jump over Cargo Road.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -25812,7 +25812,7 @@
 			],
 			"popup": {
 				"title": "VCIA North Central Gate Stunt Jump",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Challenge: Land the jump with a 4-star wanted level.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -25828,7 +25828,7 @@
 			],
 			"popup": {
 				"title": "Shoreline Park Amphitheater Stunt Jump",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Challenge: Land the jump using a Declasse Burrito.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -25844,7 +25844,7 @@
 			],
 			"popup": {
 				"title": "Valdemar on the River Parking South Stunt Jump",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Challenge: Land the jump using a personal vehicle.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -25860,7 +25860,7 @@
 			],
 			"popup": {
 				"title": "Valdemar on the River Parking North Stunt Jump",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Challenge: Land the jump on West Royale Street.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -25876,7 +25876,7 @@
 			],
 			"popup": {
 				"title": "Ocean Beach Marina Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land the jump with your partner.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -25892,7 +25892,7 @@
 			],
 			"popup": {
 				"title": "Nehrling River Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land the jump with a distance over 150ft.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -25908,7 +25908,7 @@
 			],
 			"popup": {
 				"title": "Port Vice City Plus Parking Stunt Jump",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Challenge: Land the jump with a 3-star wanted level using a stolen vehicle. A member reports you need your partner with you.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -25924,7 +25924,7 @@
 			],
 			"popup": {
 				"title": "Mariner's Highway Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land the jump on the Mariner's Highway.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -25940,7 +25940,7 @@
 			],
 			"popup": {
 				"title": "Vice City Parking Department Downtown Stunt Jump",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Challenge: Land the jump using a personal vehicle.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -25956,7 +25956,7 @@
 			],
 			"popup": {
 				"title": "Downtown MVP Park Stunt Jump",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Challenge: Land the jump with your partner using a personal vehicle.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -25972,7 +25972,7 @@
 			],
 			"popup": {
 				"title": "Goliath Global Quarry Conveyor Stunt Jump",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Challenge: Land the jump on the Goliath Global roof.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -25988,7 +25988,7 @@
 			],
 			"popup": {
 				"title": "Banner Hotel & Spa Parking Stunt Jump",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Challenge: Land the jump using a personal vehicle.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -26004,7 +26004,7 @@
 			],
 			"popup": {
 				"title": "SW 4th Avenue Construction Stunt Jump",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Challenge: Land the jump inside the LPL parking lot.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -26020,7 +26020,7 @@
 			],
 			"popup": {
 				"title": "VCIA Gator Parking Stunt Jump",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Challenge: Land the jump going over 40mph using a yellow taxi.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -26036,7 +26036,7 @@
 			],
 			"popup": {
 				"title": "VCIA Concourse Stunt Jump",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Challenge: Land the jump using a yellow taxi.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -26052,7 +26052,7 @@
 			],
 			"popup": {
 				"title": "Tequesta Park In Stunt Jump",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Challenge: Land the jump with your partner using a stolen vehicle.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -26068,7 +26068,7 @@
 			],
 			"popup": {
 				"title": "Goliath Global Quarry Lakeside Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land the jump using any stolen Bravado Bison.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -26084,7 +26084,7 @@
 			],
 			"popup": {
 				"title": "Go Postal Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land the jump going over 100mph.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -26100,7 +26100,7 @@
 			],
 			"popup": {
 				"title": "Vice City Parking Department Salton Stunt Jump",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Challenge: Land the jump on Interstate 35.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -26116,7 +26116,7 @@
 			],
 			"popup": {
 				"title": "Goliath Global Quarry Storage Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land a backflip with your partner.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -26132,7 +26132,7 @@
 			],
 			"popup": {
 				"title": "Tequesta MVP Park Stunt Jump",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Challenge: Land the jump going over 50mph.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -26148,7 +26148,7 @@
 			],
 			"popup": {
 				"title": "Goliath Global Quarry Heap Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land the jump with a distance over 80ft.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -26164,7 +26164,7 @@
 			],
 			"popup": {
 				"title": "DTH Depot Parking Stunt Jump",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Challenge: Land the jump over the lower rooftop with a 4-star wanted level.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -26180,7 +26180,7 @@
 			],
 			"popup": {
 				"title": "VCIA Storage Facility Stunt Jump",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Challenge: Land the jump using a vehicle from the Vans category.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -26196,7 +26196,7 @@
 			],
 			"popup": {
 				"title": "Dalton Island Sculpture Park Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land the jump with a distance over 350ft while listening to Dirty South Classics.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -26212,7 +26212,7 @@
 			],
 			"popup": {
 				"title": "Vice City Parking Department Tequesta Stunt Jump",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Challenge: Land your jump over a metro train.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -26228,7 +26228,7 @@
 			],
 			"popup": {
 				"title": "Cargo Road Construction Stunt Jump",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Challenge: Land the jump using a convertible with the roof down.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -26244,7 +26244,7 @@
 			],
 			"popup": {
 				"title": "Goliath Global Quarry Railroad Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land the jump using a stolen Bravado Bison.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -26260,7 +26260,7 @@
 			],
 			"popup": {
 				"title": "Skorpen Brothers Recycling Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land your jump over a boat.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -26276,7 +26276,7 @@
 			],
 			"popup": {
 				"title": "US Route 82 Construction Stunt Jump",
-				"description": "Location: [[Watson Bay]]",
+				"description": "Location: [[Watson Bay]]<br/>Challenge: Land the jump over the bridge.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -26292,7 +26292,7 @@
 			],
 			"popup": {
 				"title": "Gator Plaza Parking Stunt Jump",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Challenge: Land the jump using a stolen Vapid Dominator GT.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -26308,7 +26308,7 @@
 			],
 			"popup": {
 				"title": "Peacock Estate Stunt Jump",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Challenge: Land your jump over a boat.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -26324,7 +26324,7 @@
 			],
 			"popup": {
 				"title": "Apollo Aggregates Quarry Stunt Jump",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Challenge: Land a backflip over Calderone Avenue.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -26340,7 +26340,7 @@
 			],
 			"popup": {
 				"title": "Anderson Murphy Construction Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land the jump over a boat.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -26356,7 +26356,7 @@
 			],
 			"popup": {
 				"title": "Hamlet Backyard Stunt Jump",
-				"description": "Location: [[Hamlet]]",
+				"description": "Location: [[Hamlet]]<br/>Challenge: Land the jump in the LPL parking lot.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -26372,7 +26372,7 @@
 			],
 			"popup": {
 				"title": "Peregrine Bay Coastal Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land the jump over a HVY Bulldozer.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -26388,7 +26388,7 @@
 			],
 			"popup": {
 				"title": "Ocean Sound Road Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land the jump going over 70mph using a motorcycle.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -26404,7 +26404,7 @@
 			],
 			"popup": {
 				"title": "Longneck Trail Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land the jump using a quad bike.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -26420,7 +26420,7 @@
 			],
 			"popup": {
 				"title": "Schlott Construction Key Lento Stunt Jump",
-				"description": "Location: [[Key Lento]]",
+				"description": "Location: [[Key Lento]]<br/>Challenge: Land a backflip.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -26436,7 +26436,7 @@
 			],
 			"popup": {
 				"title": "Key Lento Bridge East Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Chain both jumps on Key Lento Bridge.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -26452,7 +26452,7 @@
 			],
 			"popup": {
 				"title": "Saltrock Bridge West Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Chain both jumps on Saltrock Bridge.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -26468,7 +26468,7 @@
 			],
 			"popup": {
 				"title": "Mile Zero Air Station Southeast Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>6. Challenge: Land the jump while listening to The Chamber 106.6.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -26484,7 +26484,7 @@
 			],
 			"popup": {
 				"title": "Key Lento Bridge West Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Chain both jumps on Key Lento Bridge.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -26500,7 +26500,7 @@
 			],
 			"popup": {
 				"title": "Mile Zero Air Station South Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land the jump with a 4-star wanted level using a Mammoth Patriot.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -26516,7 +26516,7 @@
 			],
 			"popup": {
 				"title": "Saltrock Bridge East Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Chain both jumps on Saltrock Bridge.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -31412,7 +31412,7 @@
 			],
 			"popup": {
 				"title": "Gun Nut House",
-				"description": "Location: [[Key Lento]]",
+				"description": "Location: [[Key Lento]]<br/>Hauners H-AT rocket launcher in the bathtub, a Goodwin LMG 6, and a shotgun behind a suitcase in a bedroom.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -31540,7 +31540,7 @@
 			],
 			"popup": {
 				"title": "Comshot 12",
-				"description": "Location: [[Key Lento]]",
+				"description": "Location: [[Key Lento]]<br/>Climb the outdoor stairs, break into the second floor and go to the back bedroom. The shotgun leans against the wall behind the door of its en-suite bathroom.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -31748,7 +31748,7 @@
 			],
 			"popup": {
 				"title": "Gold Revolver",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Revolver. On the floor of a wrecked cabin in the middle of the Pelican Valley swamp.",
 				"link": {
 					"url": "",
 					"label": ""

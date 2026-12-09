@@ -76,7 +76,7 @@
 |-
 |Meditation Spot
 |[[Port Gellhorn]]
-|
+|Only if the first meditation (Jason's house) was missed: Lucia then texts Jason to meditate here.<br/>'''Unlocked:''' Chapter 2
 |{{LeonidaDayMap|x:-5925, y:3397|width=300|height=200|zoom=3}}
 |}
 <!-- Open GTA 6 Map: end -->

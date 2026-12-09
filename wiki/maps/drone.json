@@ -36,7 +36,7 @@
 			],
 			"popup": {
 				"title": "Top Fun Drones - Abandoned Mining Pit",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Location: Moreau Sawmill",
 				"link": {
 					"url": "",
 					"label": ""
@@ -52,7 +52,7 @@
 			],
 			"popup": {
 				"title": "Top Fun Drones - Adler Creek",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Location: Moreau Sawmill",
 				"link": {
 					"url": "",
 					"label": ""
@@ -68,7 +68,7 @@
 			],
 			"popup": {
 				"title": "Top Fun Drones - MacAlister Gold Mine",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Location: Moreau Sawmill",
 				"link": {
 					"url": "",
 					"label": ""
@@ -84,7 +84,7 @@
 			],
 			"popup": {
 				"title": "Top Fun Drones - Tallaloko Lakeside Resort",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Location: Millport",
 				"link": {
 					"url": "",
 					"label": ""
@@ -100,7 +100,7 @@
 			],
 			"popup": {
 				"title": "Top Fun Drones - Rushwood Logging",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Location: Millport",
 				"link": {
 					"url": "",
 					"label": ""
@@ -116,7 +116,7 @@
 			],
 			"popup": {
 				"title": "Top Fun Drones - Millport",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Location: Millport",
 				"link": {
 					"url": "",
 					"label": ""
@@ -132,7 +132,7 @@
 			],
 			"popup": {
 				"title": "Top Fun Drones - Draper Refinery West",
-				"description": "Location: [[Port Gellhorn]]",
+				"description": "Location: [[Port Gellhorn]]<br/>Location: Draper Island",
 				"link": {
 					"url": "",
 					"label": ""
@@ -148,7 +148,7 @@
 			],
 			"popup": {
 				"title": "Top Fun Drones - Draper Refinery East",
-				"description": "Location: [[Port Gellhorn]]",
+				"description": "Location: [[Port Gellhorn]]<br/>Location: Draper Island",
 				"link": {
 					"url": "",
 					"label": ""
@@ -164,7 +164,7 @@
 			],
 			"popup": {
 				"title": "Top Fun Drones - Draper Island Terminal",
-				"description": "Location: [[Port Gellhorn]]",
+				"description": "Location: [[Port Gellhorn]]<br/>Location: Draper Island",
 				"link": {
 					"url": "",
 					"label": ""
@@ -180,7 +180,7 @@
 			],
 			"popup": {
 				"title": "Top Fun Drones - Port Gellhorn",
-				"description": "Location: [[Port Gellhorn]]",
+				"description": "Location: [[Port Gellhorn]]<br/>Location: Port Gellhorn",
 				"link": {
 					"url": "",
 					"label": ""
@@ -196,7 +196,7 @@
 			],
 			"popup": {
 				"title": "Top Fun Drones - Red Apple Orchard",
-				"description": "Location: [[Port Gellhorn]]",
+				"description": "Location: [[Port Gellhorn]]<br/>Location: Port Gellhorn",
 				"link": {
 					"url": "",
 					"label": ""
@@ -212,7 +212,7 @@
 			],
 			"popup": {
 				"title": "Top Fun Drones - Manifest Canyon",
-				"description": "Location: [[Port Gellhorn]]",
+				"description": "Location: [[Port Gellhorn]]<br/>Location: Port Gellhorn",
 				"link": {
 					"url": "",
 					"label": ""
@@ -228,7 +228,7 @@
 			],
 			"popup": {
 				"title": "Top Fun Drones - Evergreen Mall",
-				"description": "Location: [[Waning Sands]]",
+				"description": "Location: [[Waning Sands]]<br/>Location: Waning Sands",
 				"link": {
 					"url": "",
 					"label": ""
@@ -244,7 +244,7 @@
 			],
 			"popup": {
 				"title": "Top Fun Drones - Thundergolf",
-				"description": "Location: [[Waning Sands]]",
+				"description": "Location: [[Waning Sands]]<br/>Location: Waning Sands",
 				"link": {
 					"url": "",
 					"label": ""
@@ -260,7 +260,7 @@
 			],
 			"popup": {
 				"title": "Top Fun Drones - Hot Skidz",
-				"description": "Location: [[Waning Sands]]",
+				"description": "Location: [[Waning Sands]]<br/>Location: Waning Sands",
 				"link": {
 					"url": "",
 					"label": ""
@@ -276,7 +276,7 @@
 			],
 			"popup": {
 				"title": "Top Fun Drones - Waste Transfer Services",
-				"description": "Location: [[Ambrosia]]",
+				"description": "Location: [[Ambrosia]]<br/>Location: Ambrosia",
 				"link": {
 					"url": "",
 					"label": ""
@@ -292,7 +292,7 @@
 			],
 			"popup": {
 				"title": "Top Fun Drones - Allied Crystal",
-				"description": "Location: [[Ambrosia]]",
+				"description": "Location: [[Ambrosia]]<br/>Location: Ambrosia",
 				"link": {
 					"url": "",
 					"label": ""
@@ -308,7 +308,7 @@
 			],
 			"popup": {
 				"title": "Top Fun Drones - Captain O'Malley Marina",
-				"description": "Location: [[Ambrosia]]",
+				"description": "Location: [[Ambrosia]]<br/>Location: Ambrosia",
 				"link": {
 					"url": "",
 					"label": ""
@@ -324,7 +324,7 @@
 			],
 			"popup": {
 				"title": "Top Fun Drones - St. Vitus Medical Center",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Location: Vice Beach",
 				"link": {
 					"url": "",
 					"label": ""
@@ -356,7 +356,7 @@
 			],
 			"popup": {
 				"title": "Top Fun Drones - Leaf Links",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Location: Vice Beach",
 				"link": {
 					"url": "",
 					"label": ""
@@ -372,7 +372,7 @@
 			],
 			"popup": {
 				"title": "Top Fun Drones - Camp Moonflower",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Location: Buckskin Swamp",
 				"link": {
 					"url": "",
 					"label": ""
@@ -388,7 +388,7 @@
 			],
 			"popup": {
 				"title": "Top Fun Drones - Swampy Sal's Safari Park",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Location: Buckskin Swamp",
 				"link": {
 					"url": "",
 					"label": ""
@@ -404,7 +404,7 @@
 			],
 			"popup": {
 				"title": "Top Fun Drones - Kowaachobee Village",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Location: Buckskin Swamp",
 				"link": {
 					"url": "",
 					"label": ""
@@ -420,7 +420,7 @@
 			],
 			"popup": {
 				"title": "Top Fun Drones - Tisha-Wocka Flea Market",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Location: Balsero",
 				"link": {
 					"url": "",
 					"label": ""
@@ -436,7 +436,7 @@
 			],
 			"popup": {
 				"title": "Top Fun Drones - Apollo Aggregates",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Location: Balsero",
 				"link": {
 					"url": "",
 					"label": ""
@@ -452,7 +452,7 @@
 			],
 			"popup": {
 				"title": "Top Fun Drones - Navitrak",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Location: Balsero",
 				"link": {
 					"url": "",
 					"label": ""
@@ -468,7 +468,7 @@
 			],
 			"popup": {
 				"title": "Top Fun Drones - Capri Lake",
-				"description": "Location: [[Capri]]",
+				"description": "Location: [[Capri]]<br/>Location: Capri",
 				"link": {
 					"url": "",
 					"label": ""
@@ -484,7 +484,7 @@
 			],
 			"popup": {
 				"title": "Top Fun Drones - Ravella Drive",
-				"description": "Location: [[Capri]]",
+				"description": "Location: [[Capri]]<br/>Location: Capri",
 				"link": {
 					"url": "",
 					"label": ""
@@ -500,7 +500,7 @@
 			],
 			"popup": {
 				"title": "Top Fun Drones - Capri Train Station",
-				"description": "Location: [[Capri]]",
+				"description": "Location: [[Capri]]<br/>Location: Capri",
 				"link": {
 					"url": "",
 					"label": ""
@@ -516,7 +516,7 @@
 			],
 			"popup": {
 				"title": "Top Fun Drones - Wildland Zoo",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Location: Downtown",
 				"link": {
 					"url": "",
 					"label": ""
@@ -532,7 +532,7 @@
 			],
 			"popup": {
 				"title": "Top Fun Drones - Shoreline Market",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Location: Downtown",
 				"link": {
 					"url": "",
 					"label": ""
@@ -548,7 +548,7 @@
 			],
 			"popup": {
 				"title": "Top Fun Drones - Future Leonida Art Museum",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Location: Downtown",
 				"link": {
 					"url": "",
 					"label": ""
@@ -564,7 +564,7 @@
 			],
 			"popup": {
 				"title": "Top Fun Drones - Ivory Tower",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Location: Dalton Island",
 				"link": {
 					"url": "",
 					"label": ""
@@ -580,7 +580,7 @@
 			],
 			"popup": {
 				"title": "Top Fun Drones - The Jamaica",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Location: Dalton Island",
 				"link": {
 					"url": "",
 					"label": ""
@@ -596,7 +596,7 @@
 			],
 			"popup": {
 				"title": "Top Fun Drones - Avarice Petroleum",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Location: Dalton Island",
 				"link": {
 					"url": "",
 					"label": ""
@@ -612,7 +612,7 @@
 			],
 			"popup": {
 				"title": "Top Fun Drones - Marshland Animal Park",
-				"description": "Location: [[Watson Bay]]",
+				"description": "Location: [[Watson Bay]]<br/>Location: Watson Bay",
 				"link": {
 					"url": "",
 					"label": ""
@@ -628,7 +628,7 @@
 			],
 			"popup": {
 				"title": "Top Fun Drones - Watson Bay",
-				"description": "Location: [[Watson Bay]]",
+				"description": "Location: [[Watson Bay]]<br/>Location: Watson Bay",
 				"link": {
 					"url": "",
 					"label": ""
@@ -644,7 +644,7 @@
 			],
 			"popup": {
 				"title": "Top Fun Drones - Leonida RC Raceway",
-				"description": "Location: [[Watson Bay]]",
+				"description": "Location: [[Watson Bay]]<br/>Location: Watson Bay",
 				"link": {
 					"url": "",
 					"label": ""
@@ -660,7 +660,7 @@
 			],
 			"popup": {
 				"title": "Top Fun Drones - Deep Roots",
-				"description": "Location: [[Hamlet]]",
+				"description": "Location: [[Hamlet]]<br/>Location: Hamlet",
 				"link": {
 					"url": "",
 					"label": ""
@@ -676,7 +676,7 @@
 			],
 			"popup": {
 				"title": "Top Fun Drones - Power Station South",
-				"description": "Location: [[Hamlet]]",
+				"description": "Location: [[Hamlet]]<br/>Location: Hamlet",
 				"link": {
 					"url": "",
 					"label": ""
@@ -692,7 +692,7 @@
 			],
 			"popup": {
 				"title": "Top Fun Drones - Power Station North",
-				"description": "Location: [[Hamlet]]",
+				"description": "Location: [[Hamlet]]<br/>Location: Hamlet",
 				"link": {
 					"url": "",
 					"label": ""

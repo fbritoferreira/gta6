@@ -7268,7 +7268,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box (phone box)",
-				"description": "Location: [[Vice Beach]]",
+				"description": "Location: [[Vice Beach]]<br/>Climb the ladder onto the roof: the yellow box is next to the door. A member found a Liberty City Swingers card.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -8804,7 +8804,7 @@
 			],
 			"popup": {
 				"title": "Yellow loot box",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Climb up the billboard: the box is on the north side.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -10692,7 +10692,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>The stairs to the roof are at the back of the building, in an alley.",
 				"link": {
 					"url": "",
 					"label": ""

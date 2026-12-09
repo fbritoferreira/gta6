@@ -68,7 +68,7 @@
 			],
 			"popup": {
 				"title": "Bang For Your Buck",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Found on the side of the diner",
 				"link": {
 					"url": "",
 					"label": ""
@@ -820,7 +820,7 @@
 			],
 			"popup": {
 				"title": "Dino Golf Challenge",
-				"description": "Location: [[Ambrosia]]",
+				"description": "Location: [[Ambrosia]]<br/>A member reports the mini golf is abandoned and the club is gone after finishing the story.",
 				"link": {
 					"url": "",
 					"label": ""

@@ -84,7 +84,7 @@
 			],
 			"popup": {
 				"title": "Gun Nut House",
-				"description": "Location: [[Key Lento]]",
+				"description": "Location: [[Key Lento]]<br/>Hauners H-AT rocket launcher in the bathtub, a Goodwin LMG 6, and a shotgun behind a suitcase in a bedroom.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -212,7 +212,7 @@
 			],
 			"popup": {
 				"title": "Comshot 12",
-				"description": "Location: [[Key Lento]]",
+				"description": "Location: [[Key Lento]]<br/>Climb the outdoor stairs, break into the second floor and go to the back bedroom. The shotgun leans against the wall behind the door of its en-suite bathroom.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -420,7 +420,7 @@
 			],
 			"popup": {
 				"title": "Gold Revolver",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Revolver. On the floor of a wrecked cabin in the middle of the Pelican Valley swamp.",
 				"link": {
 					"url": "",
 					"label": ""

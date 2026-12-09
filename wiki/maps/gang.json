@@ -580,7 +580,7 @@
 			],
 			"popup": {
 				"title": "Criminals: Walker Farm",
-				"description": "Location: [[Ambrosia]]",
+				"description": "Location: [[Ambrosia]]<br/>Gang: Other Criminals. A safe at the back holds cash and completes the hideout.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -596,7 +596,7 @@
 			],
 			"popup": {
 				"title": "Final Chapter: Hog Stars Garage",
-				"description": "Location: [[Ambrosia]]",
+				"description": "Location: [[Ambrosia]]<br/>Gang: Final Chapter MC; Key valuables: Final Chapter Shortstraw Shotgun, Devil's Rope Gauntlet",
 				"link": {
 					"url": "",
 					"label": ""
@@ -612,7 +612,7 @@
 			],
 			"popup": {
 				"title": "Criminals: Vespucci Mansion",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Gang: Other Criminals; Key valuables: Kingpin Heathen Assault Rifle, Progen Royal Ruby Emerus",
 				"link": {
 					"url": "",
 					"label": ""
@@ -628,7 +628,7 @@
 			],
 			"popup": {
 				"title": "Criminals: Ocean Beach Lab",
-				"description": "Location: [[Vice Beach]]",
+				"description": "Location: [[Vice Beach]]<br/>Gang: Other Criminals; Key valuables: Zodiac Nipper .38 Pistol",
 				"link": {
 					"url": "",
 					"label": ""
@@ -644,7 +644,7 @@
 			],
 			"popup": {
 				"title": "Criminals: Industrial Weed Grow",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Gang: Other Criminals; Key valuables: Chronic Vatra SMG, Vapid Cultivator Sandking. A member reports a safe in the upstairs office on the west end.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -660,7 +660,7 @@
 			],
 			"popup": {
 				"title": "PTT Youngin$: Illegal Goods Store",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Ultimate Edition only.; Gang: PTT Youngin$; Key valuables: Eris Fresh DSG9 SMG, Maibatsu Tropical Manchez",
 				"link": {
 					"url": "",
 					"label": ""
@@ -676,7 +676,7 @@
 			],
 			"popup": {
 				"title": "Criminals: Mill Station Radar Base",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Gang: Other Criminals; Key valuables: Hostile Super400 Shotgun. A member reports you also need to hit the safe inside to get all key valuables.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -692,7 +692,7 @@
 			],
 			"popup": {
 				"title": "La Polilla Negra: Watson Bay Safehouse",
-				"description": "Location: [[Watson Bay]]",
+				"description": "Location: [[Watson Bay]]<br/>Gang: La Polilla Negra; Key valuables: La Polilla Negra VF-G1 Assault Rifle, B&G Ark Royal Quantum watch, Canis Black Moth Kamacho",
 				"link": {
 					"url": "",
 					"label": ""

@@ -35,7 +35,7 @@
 |-
 |1010 Mural: Extraction Service
 |[[Vice City]]
-|
+|Across the street from the BuckMe building, in front of a parking spot.
 |{{LeonidaDayMap|x:-477, y:-125|width=300|height=200|zoom=3}}
 |-
 |1010 Mural: Compliance Theater

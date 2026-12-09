@@ -36,7 +36,7 @@
 			],
 			"popup": {
 				"title": "Stunst Jump LTF Airfield",
-				"description": "Location: [[Key Lento]]",
+				"description": "Location: [[Key Lento]]<br/>Challenge: Land the jump going over 65mph using a personal vehicle.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -52,7 +52,7 @@
 			],
 			"popup": {
 				"title": "Bonanza Harbor Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land the jump over the fishing hut.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -68,7 +68,7 @@
 			],
 			"popup": {
 				"title": "North Moreau Broken Bridge Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land the jump with your partner while listening to Back Country Radio.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -84,7 +84,7 @@
 			],
 			"popup": {
 				"title": "Macalister Gold Mine Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land a double backflip.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -100,7 +100,7 @@
 			],
 			"popup": {
 				"title": "US Route 628 Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land the jump on the opposite train tracks.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -116,7 +116,7 @@
 			],
 			"popup": {
 				"title": "Moreau Coal Mound Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land a backflip over the train tracks.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -132,7 +132,7 @@
 			],
 			"popup": {
 				"title": "Moreau Broken Bridge Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land the jump on the opposite train tracks.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -148,7 +148,7 @@
 			],
 			"popup": {
 				"title": "Dock Coal Company Freeway Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land a backflip. A member says to jump onto the first highway (heading east).",
 				"link": {
 					"url": "",
 					"label": ""
@@ -164,7 +164,7 @@
 			],
 			"popup": {
 				"title": "Grayson Rail Tunnel Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land the jump over a train.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -180,7 +180,7 @@
 			],
 			"popup": {
 				"title": "Kalaga Pond Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land the jump using a vehicle from the Pickups category.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -196,7 +196,7 @@
 			],
 			"popup": {
 				"title": "Mount Kalaga Visitor Center Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land a front flip over the Visitor Center.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -212,7 +212,7 @@
 			],
 			"popup": {
 				"title": "West Kalaga Logging Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land a front flip.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -228,7 +228,7 @@
 			],
 			"popup": {
 				"title": "Millport Harbor Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land the jump going over 75mph.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -244,7 +244,7 @@
 			],
 			"popup": {
 				"title": "Kalaga Ramp Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land a double backflip using a Maibatsu Sanchez.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -260,7 +260,7 @@
 			],
 			"popup": {
 				"title": "Kalaga Roadside Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land the jump over a motorhome.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -276,7 +276,7 @@
 			],
 			"popup": {
 				"title": "Kalaga Ridge Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land the jump with your partner.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -292,7 +292,7 @@
 			],
 			"popup": {
 				"title": "Mount Kalaga Lookout Point Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Chain both jumps in the National Park Trail.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -308,7 +308,7 @@
 			],
 			"popup": {
 				"title": "The Free State of Henry Perculay Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Chain both jumps in the National Park Trail.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -324,7 +324,7 @@
 			],
 			"popup": {
 				"title": "Kalaga River Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land a front flip.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -340,7 +340,7 @@
 			],
 			"popup": {
 				"title": "Richard Barebone Overpass North Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land the jump going over 70mph and land a backflip.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -356,7 +356,7 @@
 			],
 			"popup": {
 				"title": "Richard Barebone Overpass South Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land the jump going over 70mph using a vehicle from the Muscle category.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -372,7 +372,7 @@
 			],
 			"popup": {
 				"title": "Lake Leonida Lock Northwest Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land the jump on Interstate 27.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -388,7 +388,7 @@
 			],
 			"popup": {
 				"title": "Manifest Canyon Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land a front flip.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -404,7 +404,7 @@
 			],
 			"popup": {
 				"title": "Axiom House Stunt Jump",
-				"description": "Location: [[Port Gellhorn]]",
+				"description": "Location: [[Port Gellhorn]]<br/>Challenge: Land the jump using a Mer-Can Blast.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -420,7 +420,7 @@
 			],
 			"popup": {
 				"title": "Draper Island Stunt Jump",
-				"description": "Location: [[Port Gellhorn]]",
+				"description": "Location: [[Port Gellhorn]]<br/>Challenge: Land your jump on Interstate 45.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -436,7 +436,7 @@
 			],
 			"popup": {
 				"title": "North Kelly County Ledge Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land the jump using a vehicle from the Pickups category.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -452,7 +452,7 @@
 			],
 			"popup": {
 				"title": "Manifest Canyon Trail East Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Chain both jumps on the Manifest Canyon Trail.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -468,7 +468,7 @@
 			],
 			"popup": {
 				"title": "North Kelly County Railroad Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land a front flip over a train.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -484,7 +484,7 @@
 			],
 			"popup": {
 				"title": "Manifest Canyon Trail West Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Chain both jumps on the Manifest Canyon Trail.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -500,7 +500,7 @@
 			],
 			"popup": {
 				"title": "Lake Leonida Lock West Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land the jump using a JoBuilt Rubble.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -516,7 +516,7 @@
 			],
 			"popup": {
 				"title": "Mud Club Pond Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land the jump using a Vapid Marshall.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -532,7 +532,7 @@
 			],
 			"popup": {
 				"title": "Lake Leonida Lock East Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land the jump using an Interstate Yankee.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -548,7 +548,7 @@
 			],
 			"popup": {
 				"title": "Saputka River Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land the jump going over 50mph with a 3-star wanted level.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -564,7 +564,7 @@
 			],
 			"popup": {
 				"title": "Thundergolf Stunt Jump",
-				"description": "Location: [[Waning Sands]]",
+				"description": "Location: [[Waning Sands]]<br/>Challenge: Land a backflip over Thundergolf.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -580,7 +580,7 @@
 			],
 			"popup": {
 				"title": "Lake Leonida Lock Southwest Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Chain both jumps south of Lake Leonida.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -596,7 +596,7 @@
 			],
 			"popup": {
 				"title": "Gellhorn Drive-In Theatre Stunt Jump",
-				"description": "Location: [[Port Gellhorn]]",
+				"description": "Location: [[Port Gellhorn]]<br/>Challenge: Land the jump using a quad bike.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -612,7 +612,7 @@
 			],
 			"popup": {
 				"title": "Port Gellhorn Center of Praise & Purpose Stunt Jump",
-				"description": "Location: [[Port Gellhorn]]",
+				"description": "Location: [[Port Gellhorn]]<br/>Challenge: Land a backflip over the Center Of Praise & Purpose.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -628,7 +628,7 @@
 			],
 			"popup": {
 				"title": "Lake Leonida Lock South Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Chain both jumps south of Lake Leonida.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -644,7 +644,7 @@
 			],
 			"popup": {
 				"title": "Gellhorn Roadworks West Stunt Jump",
-				"description": "Location: [[Port Gellhorn]]",
+				"description": "Location: [[Port Gellhorn]]<br/>Challenge: Land the jump with a 2-star wanted level using a Maibatsu Sanchez.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -660,7 +660,7 @@
 			],
 			"popup": {
 				"title": "South Ambrosia Water Treatment Stunt Jump",
-				"description": "Location: [[Ambrosia]]",
+				"description": "Location: [[Ambrosia]]<br/>Challenge: Land the jump on the Aggro Feed & Farm Supply roof.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -676,7 +676,7 @@
 			],
 			"popup": {
 				"title": "Prairie Court Stunt Jump",
-				"description": "Location: [[Port Gellhorn]]",
+				"description": "Location: [[Port Gellhorn]]<br/>Stunt Jump Challenge: complete the jump with 2 wanted stars on a Maibatsu Sanchez. Challenge: Land the jump with a 2-star wanted level using a Maibatsu Sanchez.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -692,7 +692,7 @@
 			],
 			"popup": {
 				"title": "Gellhorn Roadworks East Stunt Jump",
-				"description": "Location: [[Port Gellhorn]]",
+				"description": "Location: [[Port Gellhorn]]<br/>Challenge: Land a double backflip using a Maibatsu Sanchez.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -708,7 +708,7 @@
 			],
 			"popup": {
 				"title": "Starlet Motel Construction Stunt Jump",
-				"description": "Location: [[Port Gellhorn]]",
+				"description": "Location: [[Port Gellhorn]]<br/>Challenge: Land the jump with a 2-star wanted level using a Maibatsu Sanchez.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -724,7 +724,7 @@
 			],
 			"popup": {
 				"title": "Lake Bonner Construction West Stunt Jump",
-				"description": "Location: [[Waning Sands]]",
+				"description": "Location: [[Waning Sands]]<br/>Challenge: Land a backflip.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -740,7 +740,7 @@
 			],
 			"popup": {
 				"title": "Howe Dairy Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land the jump over the Howe Dairy barn while listening to Gloriana Blues Radio.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -756,7 +756,7 @@
 			],
 			"popup": {
 				"title": "Abandoned Radio Station Stunt Jump",
-				"description": "Location: [[Port Gellhorn]]",
+				"description": "Location: [[Port Gellhorn]]<br/>Challenge: Land a front flip.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -772,7 +772,7 @@
 			],
 			"popup": {
 				"title": "Lake Bonner Construction East Stunt Jump",
-				"description": "Location: [[Waning Sands]]",
+				"description": "Location: [[Waning Sands]]<br/>Challenge: Land the jump on Interstate 97.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -788,7 +788,7 @@
 			],
 			"popup": {
 				"title": "Kelly River Stunt Jump",
-				"description": "Location: [[Ambrosia]]",
+				"description": "Location: [[Ambrosia]]<br/>Challenge: Land the jump going over 80mph using a personal vehicle.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -804,7 +804,7 @@
 			],
 			"popup": {
 				"title": "County Route 62 Roadworks Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land the jump going over 75mph using a vehicle from the Pickups category.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -820,7 +820,7 @@
 			],
 			"popup": {
 				"title": "Gellhorn Hilltop Stunt Jump",
-				"description": "Location: [[Port Gellhorn]]",
+				"description": "Location: [[Port Gellhorn]]<br/>Challenge: Land the jump using a Mer-Can Outlaw.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -836,7 +836,7 @@
 			],
 			"popup": {
 				"title": "South Ambrosia Broken Bridge Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land the jump with a 3-star wanted level using a vehicle from the Muscle category.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -852,7 +852,7 @@
 			],
 			"popup": {
 				"title": "Gellhorn Campsite Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land a front flip while listening to Symphony FM.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -868,7 +868,7 @@
 			],
 			"popup": {
 				"title": "Waste Transfer Services Lake Stunt Jump",
-				"description": "Location: [[Ambrosia]]",
+				"description": "Location: [[Ambrosia]]<br/>Challenge: Land the jump using a personal vehicle.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -884,7 +884,7 @@
 			],
 			"popup": {
 				"title": "Waste Transfer Services Pond Stunt Jump",
-				"description": "Location: [[Ambrosia]]",
+				"description": "Location: [[Ambrosia]]<br/>Challenge: Chain both jumps by the Waste Transfer Services.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -900,7 +900,7 @@
 			],
 			"popup": {
 				"title": "Opulence Construction Stunt Jump",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Challenge: Land the jump with your partner using a personal vehicle.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -916,7 +916,7 @@
 			],
 			"popup": {
 				"title": "Interstate 97 West Stunt Jump",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Challenge: Land a front flip.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -932,7 +932,7 @@
 			],
 			"popup": {
 				"title": "Waste Transfer Services North Stunt Jump",
-				"description": "Location: [[Ambrosia]]",
+				"description": "Location: [[Ambrosia]]<br/>Challenge: Chain both jumps by the Waste Transfer Services.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -948,7 +948,7 @@
 			],
 			"popup": {
 				"title": "Interstate 97 East Stunt Jump",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Challenge: Land the jump on Interstate 97.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -964,7 +964,7 @@
 			],
 			"popup": {
 				"title": "Dolly and Darrel Zimmermann Parking Stunt Jump",
-				"description": "Location: [[Vice Beach]]",
+				"description": "Location: [[Vice Beach]]<br/>Challenge: Land the jump using a yellow taxi.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -980,7 +980,7 @@
 			],
 			"popup": {
 				"title": "Waste Transfer Services South Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land the jump with distance over 350ft.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -996,7 +996,7 @@
 			],
 			"popup": {
 				"title": "Hoopla Construction Stunt Jump",
-				"description": "Location: [[Vice Beach]]",
+				"description": "Location: [[Vice Beach]]<br/>Challenge: Land the jump with your partner.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1012,7 +1012,7 @@
 			],
 			"popup": {
 				"title": "Mastodon U.S.A Stunt jump",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Challenge: Land a backflip through the Black Holes sign.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1028,7 +1028,7 @@
 			],
 			"popup": {
 				"title": "La Perle Parking Lot Stunt Jump",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Challenge: Land the jump with your partner using a stolen vehicle.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1044,7 +1044,7 @@
 			],
 			"popup": {
 				"title": "Ocean Beach MVP Park North Stunt Jump",
-				"description": "Location: [[Vice Beach]]",
+				"description": "Location: [[Vice Beach]]<br/>Challenge: Land the jump using a stolen vehicle.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1060,7 +1060,7 @@
 			],
 			"popup": {
 				"title": "7777 Ocean Beach Parking Stunt Jump",
-				"description": "Location: [[Vice Beach]]",
+				"description": "Location: [[Vice Beach]]<br/>Challenge: Chain both jumps from 7777 Ocean Beach to the Nolan Center while listening to Honey FM.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1076,7 +1076,7 @@
 			],
 			"popup": {
 				"title": "Blackwell Sandrock Stunt Jump",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Challenge: Land the jump with your partner.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1092,7 +1092,7 @@
 			],
 			"popup": {
 				"title": "Gellhorn International Raceway Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land a backflip over Gellhorn International Raceway.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1108,7 +1108,7 @@
 			],
 			"popup": {
 				"title": "Nolan Center Parking Stunt Jump",
-				"description": "Location: [[Vice Beach]]",
+				"description": "Location: [[Vice Beach]]<br/>Challenge: Chain both jumps from 7777 Ocean Beach to the Nolan Center while listening to Honey FM.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1124,7 +1124,7 @@
 			],
 			"popup": {
 				"title": "Gellhorn Pylons Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land the jump using a vehicle from the Pickups category.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1140,7 +1140,7 @@
 			],
 			"popup": {
 				"title": "Vice Beach Park In Stunt Jump",
-				"description": "Location: [[Vice Beach]]",
+				"description": "Location: [[Vice Beach]]<br/>Challenge: Land the jump using a stolen vehicle.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1156,7 +1156,7 @@
 			],
 			"popup": {
 				"title": "The Hog House Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land the jump over the abandoned barn",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1172,7 +1172,7 @@
 			],
 			"popup": {
 				"title": "Leone Street Stunt Jump",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Challenge: Land the jump using a personal vehicle.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1188,7 +1188,7 @@
 			],
 			"popup": {
 				"title": "Apollo Aggregates South Stunt Jump",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Challenge: Land the jump using a personal vehicle.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1204,7 +1204,7 @@
 			],
 			"popup": {
 				"title": "Vice-Dale Police Parking Stunt Jump",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Challenge: Land the jump over a train using a law enforcement vehicle.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1220,7 +1220,7 @@
 			],
 			"popup": {
 				"title": "Vice City Parking Department Ocean Beach Stunt Jump",
-				"description": "Location: [[Vice Beach]]",
+				"description": "Location: [[Vice Beach]]<br/>Challenge: Land the jump using a stolen vehicle.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1236,7 +1236,7 @@
 			],
 			"popup": {
 				"title": "Cruda Y Asi Stunt Jump",
-				"description": "Location: [[Vice Beach]]",
+				"description": "Location: [[Vice Beach]]<br/>Challenge: Land the jump using a Grotti Cheetah while listening to Vice City FM.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1252,7 +1252,7 @@
 			],
 			"popup": {
 				"title": "Schlott Construction West Vice-Dale County Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land the jump with a distance over 250ft.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1268,7 +1268,7 @@
 			],
 			"popup": {
 				"title": "Ocean Beach MVP Park South Stunt Jump",
-				"description": "Location: [[Vice Beach]]",
+				"description": "Location: [[Vice Beach]]<br/>Challenge: Land a front flip.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1284,7 +1284,7 @@
 			],
 			"popup": {
 				"title": "Sixth & Harper Parking Stunt Jump",
-				"description": "Location: [[Vice Beach]]",
+				"description": "Location: [[Vice Beach]]<br/>Challenge: Chain both jumps from Sixth & Harper to Ocean Beach Plus.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1300,7 +1300,7 @@
 			],
 			"popup": {
 				"title": "Vice Beach Police Headquarters Stunt Jump",
-				"description": "Location: [[Vice Beach]]",
+				"description": "Location: [[Vice Beach]]<br/>Challenge: Land the jump using a law enforcement vehicle with the siren on.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1316,7 +1316,7 @@
 			],
 			"popup": {
 				"title": "Ocean Beach Plus Parking Stunt Jump",
-				"description": "Location: [[Vice Beach]]",
+				"description": "Location: [[Vice Beach]]<br/>Challenge: Chain both jumps from Sixth & Harper to Ocean Beach Plus. You need to break the glass.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1332,7 +1332,7 @@
 			],
 			"popup": {
 				"title": "Harrison Harbor Parking Stunt Jump",
-				"description": "Location: [[Vice Beach]]",
+				"description": "Location: [[Vice Beach]]<br/>Challenge: Land the jump using a law enforcement vehicle with the siren on.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1348,7 +1348,7 @@
 			],
 			"popup": {
 				"title": "Interstate 404 Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land a backflip over Interstate 404.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1364,7 +1364,7 @@
 			],
 			"popup": {
 				"title": "West Vice-Dale County Broken Bridge Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land the jump using a stolen vehicle.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1380,7 +1380,7 @@
 			],
 			"popup": {
 				"title": "West Vice-Dale County Landfill Stunt Jump",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Challenge: Land the jump over Cargo Road.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1396,7 +1396,7 @@
 			],
 			"popup": {
 				"title": "VCIA North Central Gate Stunt Jump",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Challenge: Land the jump with a 4-star wanted level.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1412,7 +1412,7 @@
 			],
 			"popup": {
 				"title": "Shoreline Park Amphitheater Stunt Jump",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Challenge: Land the jump using a Declasse Burrito.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1428,7 +1428,7 @@
 			],
 			"popup": {
 				"title": "Valdemar on the River Parking South Stunt Jump",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Challenge: Land the jump using a personal vehicle.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1444,7 +1444,7 @@
 			],
 			"popup": {
 				"title": "Valdemar on the River Parking North Stunt Jump",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Challenge: Land the jump on West Royale Street.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1460,7 +1460,7 @@
 			],
 			"popup": {
 				"title": "Ocean Beach Marina Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land the jump with your partner.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1476,7 +1476,7 @@
 			],
 			"popup": {
 				"title": "Nehrling River Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land the jump with a distance over 150ft.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1492,7 +1492,7 @@
 			],
 			"popup": {
 				"title": "Port Vice City Plus Parking Stunt Jump",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Challenge: Land the jump with a 3-star wanted level using a stolen vehicle. A member reports you need your partner with you.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1508,7 +1508,7 @@
 			],
 			"popup": {
 				"title": "Mariner's Highway Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land the jump on the Mariner's Highway.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1524,7 +1524,7 @@
 			],
 			"popup": {
 				"title": "Vice City Parking Department Downtown Stunt Jump",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Challenge: Land the jump using a personal vehicle.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1540,7 +1540,7 @@
 			],
 			"popup": {
 				"title": "Downtown MVP Park Stunt Jump",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Challenge: Land the jump with your partner using a personal vehicle.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1556,7 +1556,7 @@
 			],
 			"popup": {
 				"title": "Goliath Global Quarry Conveyor Stunt Jump",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Challenge: Land the jump on the Goliath Global roof.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1572,7 +1572,7 @@
 			],
 			"popup": {
 				"title": "Banner Hotel & Spa Parking Stunt Jump",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Challenge: Land the jump using a personal vehicle.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1588,7 +1588,7 @@
 			],
 			"popup": {
 				"title": "SW 4th Avenue Construction Stunt Jump",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Challenge: Land the jump inside the LPL parking lot.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1604,7 +1604,7 @@
 			],
 			"popup": {
 				"title": "VCIA Gator Parking Stunt Jump",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Challenge: Land the jump going over 40mph using a yellow taxi.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1620,7 +1620,7 @@
 			],
 			"popup": {
 				"title": "VCIA Concourse Stunt Jump",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Challenge: Land the jump using a yellow taxi.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1636,7 +1636,7 @@
 			],
 			"popup": {
 				"title": "Tequesta Park In Stunt Jump",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Challenge: Land the jump with your partner using a stolen vehicle.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1652,7 +1652,7 @@
 			],
 			"popup": {
 				"title": "Goliath Global Quarry Lakeside Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land the jump using any stolen Bravado Bison.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1668,7 +1668,7 @@
 			],
 			"popup": {
 				"title": "Go Postal Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land the jump going over 100mph.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1684,7 +1684,7 @@
 			],
 			"popup": {
 				"title": "Vice City Parking Department Salton Stunt Jump",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Challenge: Land the jump on Interstate 35.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1700,7 +1700,7 @@
 			],
 			"popup": {
 				"title": "Goliath Global Quarry Storage Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land a backflip with your partner.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1716,7 +1716,7 @@
 			],
 			"popup": {
 				"title": "Tequesta MVP Park Stunt Jump",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Challenge: Land the jump going over 50mph.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1732,7 +1732,7 @@
 			],
 			"popup": {
 				"title": "Goliath Global Quarry Heap Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land the jump with a distance over 80ft.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1748,7 +1748,7 @@
 			],
 			"popup": {
 				"title": "DTH Depot Parking Stunt Jump",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Challenge: Land the jump over the lower rooftop with a 4-star wanted level.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1764,7 +1764,7 @@
 			],
 			"popup": {
 				"title": "VCIA Storage Facility Stunt Jump",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Challenge: Land the jump using a vehicle from the Vans category.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1780,7 +1780,7 @@
 			],
 			"popup": {
 				"title": "Dalton Island Sculpture Park Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land the jump with a distance over 350ft while listening to Dirty South Classics.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1796,7 +1796,7 @@
 			],
 			"popup": {
 				"title": "Vice City Parking Department Tequesta Stunt Jump",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Challenge: Land your jump over a metro train.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1812,7 +1812,7 @@
 			],
 			"popup": {
 				"title": "Cargo Road Construction Stunt Jump",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Challenge: Land the jump using a convertible with the roof down.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1828,7 +1828,7 @@
 			],
 			"popup": {
 				"title": "Goliath Global Quarry Railroad Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land the jump using a stolen Bravado Bison.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1844,7 +1844,7 @@
 			],
 			"popup": {
 				"title": "Skorpen Brothers Recycling Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land your jump over a boat.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1860,7 +1860,7 @@
 			],
 			"popup": {
 				"title": "US Route 82 Construction Stunt Jump",
-				"description": "Location: [[Watson Bay]]",
+				"description": "Location: [[Watson Bay]]<br/>Challenge: Land the jump over the bridge.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1876,7 +1876,7 @@
 			],
 			"popup": {
 				"title": "Gator Plaza Parking Stunt Jump",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Challenge: Land the jump using a stolen Vapid Dominator GT.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1892,7 +1892,7 @@
 			],
 			"popup": {
 				"title": "Peacock Estate Stunt Jump",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Challenge: Land your jump over a boat.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1908,7 +1908,7 @@
 			],
 			"popup": {
 				"title": "Apollo Aggregates Quarry Stunt Jump",
-				"description": "Location: [[Vice City]]",
+				"description": "Location: [[Vice City]]<br/>Challenge: Land a backflip over Calderone Avenue.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1924,7 +1924,7 @@
 			],
 			"popup": {
 				"title": "Anderson Murphy Construction Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land the jump over a boat.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1940,7 +1940,7 @@
 			],
 			"popup": {
 				"title": "Hamlet Backyard Stunt Jump",
-				"description": "Location: [[Hamlet]]",
+				"description": "Location: [[Hamlet]]<br/>Challenge: Land the jump in the LPL parking lot.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1956,7 +1956,7 @@
 			],
 			"popup": {
 				"title": "Peregrine Bay Coastal Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land the jump over a HVY Bulldozer.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1972,7 +1972,7 @@
 			],
 			"popup": {
 				"title": "Ocean Sound Road Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land the jump going over 70mph using a motorcycle.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1988,7 +1988,7 @@
 			],
 			"popup": {
 				"title": "Longneck Trail Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land the jump using a quad bike.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -2004,7 +2004,7 @@
 			],
 			"popup": {
 				"title": "Schlott Construction Key Lento Stunt Jump",
-				"description": "Location: [[Key Lento]]",
+				"description": "Location: [[Key Lento]]<br/>Challenge: Land a backflip.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -2020,7 +2020,7 @@
 			],
 			"popup": {
 				"title": "Key Lento Bridge East Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Chain both jumps on Key Lento Bridge.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -2036,7 +2036,7 @@
 			],
 			"popup": {
 				"title": "Saltrock Bridge West Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Chain both jumps on Saltrock Bridge.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -2052,7 +2052,7 @@
 			],
 			"popup": {
 				"title": "Mile Zero Air Station Southeast Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>6. Challenge: Land the jump while listening to The Chamber 106.6.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -2068,7 +2068,7 @@
 			],
 			"popup": {
 				"title": "Key Lento Bridge West Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Chain both jumps on Key Lento Bridge.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -2084,7 +2084,7 @@
 			],
 			"popup": {
 				"title": "Mile Zero Air Station South Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land the jump with a 4-star wanted level using a Mammoth Patriot.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -2100,7 +2100,7 @@
 			],
 			"popup": {
 				"title": "Saltrock Bridge East Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Chain both jumps on Saltrock Bridge.",
 				"link": {
 					"url": "",
 					"label": ""
