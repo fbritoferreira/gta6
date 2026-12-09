@@ -1,0 +1,100 @@
+<!-- Open GTA 6 Map: from here to the end marker is updated from https://github.com/fbritoferreira/gta6 (CC BY 4.0). Edit the text outside it. -->
+==Interactive Map==
+{{LeonidaDayMap
+|width=100%
+|height=600
+|x:-662, y:1171, title:Vice City Pawn, description:Vice City
+|x:-618, y:1654, title:La Perle Pawn Shop, description:Vice City
+|x:-1446, y:-605, title:Salton Pawn Shop, description:Vice City
+|x:-2547, y:-3629, title:Hamlet Pawn, description:Hamlet
+|x:-3251, y:-6554, title:Brian's Lockup, description:Key Lento
+|x:-2682, y:-6054, title:Donnie, description:Key Lento
+|x:-6445, y:3283, title:Moses, description:Port Gellhorn
+|x:-6432, y:3696, title:Dunk's Trailer, description:Port Gellhorn
+|x:-2634, y:854, title:Randy, description:Vice City
+|x:-2790, y:7376, title:Killtelligence Provisions, description:Leonida
+|x:-7194, y:3504, title:Pete, description:Port Gellhorn
+|x:-810, y:1421, title:Tyrone, description:Vice City
+|x:-1210, y:86, title:Yasmani, description:Vice City
+|x:-2000, y:-5712, title:Kenton, description:Key Lento
+}}
+
+==Locations==
+14 locations recorded on Open GTA 6 Map.<ref>[https://fbritoferreira.github.io/gta6/ Open GTA 6 Map], data under CC BY 4.0.</ref>
+{| class="wikitable sortable"
+! Name
+! Area
+! Details
+! style="width:300px;" | Location
+|-
+|Vice City Pawn
+|[[Vice City]]
+|A pawn shop in Crosstown, Vice City.
+|{{LeonidaDayMap|x:-662, y:1171|width=300|height=200|zoom=3}}
+|-
+|La Perle Pawn Shop
+|[[Vice City]]
+|A pawn shop in La Perle, Vice City.
+|{{LeonidaDayMap|x:-618, y:1654|width=300|height=200|zoom=3}}
+|-
+|Salton Pawn Shop
+|[[Vice City]]
+|A pawn shop in Salton, Vice City.
+|{{LeonidaDayMap|x:-1446, y:-605|width=300|height=200|zoom=3}}
+|-
+|Hamlet Pawn
+|[[Hamlet]]
+|A pawn shop in Hamlet.
+|{{LeonidaDayMap|x:-2547, y:-3629|width=300|height=200|zoom=3}}
+|-
+|Brian's Lockup
+|[[Key Lento]]
+|Brian will pay for any narcotics, jewelry and marked bills dropped off at his lockup.<br/>'''Unlocked:''' Chapter 1<br/>'''Narcotics:''' Very low<br/>'''Jewelry:''' Very low<br/>'''Marked bills:''' Very low
+|{{LeonidaDayMap|x:-3251, y:-6554|width=300|height=200|zoom=3}}
+|-
+|Donnie
+|[[Key Lento]]
+|Chapter 1 fence.
+|{{LeonidaDayMap|x:-2682, y:-6054|width=300|height=200|zoom=3}}
+|-
+|Moses
+|[[Port Gellhorn]]
+|Moses will buy low-key untracked vehicles at his auto shop, and offers repairs and resprays. He'll also register them as personal vehicles, for a fee.<br/>'''Unlocked:''' Chapter 2
+|{{LeonidaDayMap|x:-6445, y:3283|width=300|height=200|zoom=3}}
+|-
+|Dunk's Trailer
+|[[Port Gellhorn]]
+|Dunk will pay what little he can for any stolen goods dropped off at his trailer.<br/>'''Unlocked:''' Chapter 2<br/>'''Narcotics:''' Low<br/>'''Jewelry:''' Low<br/>'''Marked bills:''' Very low
+|{{LeonidaDayMap|x:-6432, y:3696|width=300|height=200|zoom=3}}
+|-
+|Randy
+|[[Vice City]]
+|Chapter 3 onward.
+|{{LeonidaDayMap|x:-2634, y:854|width=300|height=200|zoom=3}}
+|-
+|Killtelligence Provisions
+|[[State of Leonida|Leonida]]
+|
+|{{LeonidaDayMap|x:-2790, y:7376|width=300|height=200|zoom=3}}
+|-
+|Pete
+|[[Port Gellhorn]]
+|
+|{{LeonidaDayMap|x:-7194, y:3504|width=300|height=200|zoom=3}}
+|-
+|Tyrone
+|[[Vice City]]
+|
+|{{LeonidaDayMap|x:-810, y:1421|width=300|height=200|zoom=3}}
+|-
+|Yasmani
+|[[Vice City]]
+|
+|{{LeonidaDayMap|x:-1210, y:86|width=300|height=200|zoom=3}}
+|-
+|Kenton
+|[[Key Lento]]
+|
+|{{LeonidaDayMap|x:-2000, y:-5712|width=300|height=200|zoom=3}}
+|}
+<!-- Open GTA 6 Map: end -->
