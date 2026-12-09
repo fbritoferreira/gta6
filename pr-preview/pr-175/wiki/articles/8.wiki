@@ -1,0 +1,2224 @@
+<!-- Open GTA 6 Map: from here to the end marker is updated from https://github.com/fbritoferreira/gta6 (CC BY 4.0). Edit the text outside it. -->
+==Interactive Map==
+{{LeonidaDayMap
+|width=100%
+|height=600
+|x:-2569, y:-6297, title:SCOOP Container (garage), description:Key Lento
+|x:-8091, y:-6793, title:SCOOP Container (island), description:Leonida
+|x:-7996, y:-6650, title:SCOOP Container (armory), description:Leonida
+|x:-7752, y:3174, title:SCOOP Container (Wyman kit car), description:Leonida
+|x:-3949, y:-4111, title:SCOOP Container, description:Leonida
+|x:-7735, y:-6554, title:SCOOP Container (dock), description:Leonida
+|x:-7499, y:-6513, title:SCOOP Container (boat), description:Leonida
+|x:-2333, y:-3565, title:SCOOP Container, description:Hamlet
+|x:-5711, y:4252, title:SCOOP Container, description:Port Gellhorn
+|x:-1401, y:-133, title:SCOOP Container (yacht warehouse), description:Vice City
+|x:-3946, y:-2057, title:SCOOP Containers (dozer), description:Watson Bay
+|x:-3290, y:-5200, title:SCOOP Containers (two), description:Leonida
+|x:-3023, y:4000, title:SCOOP Container, description:Ambrosia
+|x:-2839, y:-3526, title:SCOOP Container, description:Hamlet
+|x:-2466, y:5883, title:SCOOP Container, description:Leonida
+|x:-972, y:1053, title:SCOOP Crate (wooden), description:Vice City
+|x:-6240, y:1148, title:SCOOP Container, description:Leonida
+|x:-2742, y:4767, title:SCOOP Container (football field), description:Ambrosia
+|x:-7308, y:5187, title:SCOOP Container (on the blue containers), description:Port Gellhorn
+|x:-2117, y:314, title:SCOOP Container, description:Vice City
+|x:-3372, y:4445, title:SCOOP Container, description:Ambrosia
+|x:-677, y:-2876, title:SCOOP Containers (2), description:Leonida
+|x:-4037, y:5025, title:SCOOP Container, description:Leonida
+|x:-5179, y:4071, title:SCOOP Container, description:Leonida
+|x:-3068, y:-3553, title:SCOOP Container, description:Hamlet
+|x:-1754, y:530, title:SCOOP Container, description:Vice City
+|x:-3879, y:5357, title:SCOOP Container, description:Leonida
+|x:-3232, y:-6745, title:SCOOP Container, description:Key Lento
+|x:-5355, y:8087, title:SCOOP Container, description:Leonida
+|x:-5412, y:8089, title:SCOOP Container, description:Leonida
+|x:-1098, y:7602, title:SCOOP Container, description:Leonida
+|x:-826, y:7111, title:SCOOP Container (muscle car), description:Leonida
+|x:-683, y:6638, title:SCOOP Container (drugs), description:Leonida
+|x:-7225, y:3463, title:SCOOP Container, description:Port Gellhorn
+|x:-167, y:2016, title:SCOOP Container, description:Vice City
+|x:-7512, y:5764, title:SCOOP Container, description:Port Gellhorn
+|x:-5078, y:2706, title:SCOOP Container, description:Leonida
+|x:-5263, y:-2239, title:SCOOP Container, description:Leonida
+|x:-6356, y:4480, title:SCOOP Container (Molotovs), description:Port Gellhorn
+|x:-7836, y:4121, title:SCOOP Container (weapons cache), description:Port Gellhorn
+|x:-6391, y:3251, title:SCOOP Container, description:Port Gellhorn
+|x:-4810, y:1456, title:SCOOP Container, description:Leonida
+|x:245, y:-323, title:SCOOP Crate, description:Vice City
+|x:-5245, y:8094, title:SCOOP Container (Hillinger Boomer), description:Leonida
+|x:1922, y:-994, title:SCOOP Container (boat), description:Leonida
+|x:1919, y:-1015, title:SCOOP Container, description:Leonida
+|x:-5186, y:2387, title:SCOOP Container, description:Leonida
+|x:2016, y:-1150, title:SCOOP Container, description:Leonida
+|x:-6426, y:3697, title:SCOOP Container (Hobo shotgun), description:Port Gellhorn
+|x:-2649, y:-3615, title:SCOOP Container, description:Hamlet
+|x:-6558, y:3325, title:SCOOP Container, description:Port Gellhorn
+|x:-3702, y:5647, title:SCOOP Container, description:Leonida
+|x:-1939, y:-5519, title:SCOOP Container (acid), description:Key Lento
+|x:-6349, y:2734, title:SCOOP Container (HAT launcher), description:Port Gellhorn
+|x:740, y:356, title:SCOOP Container (weapons), description:Vice City
+|x:-5435, y:3718, title:SCOOP Container (construction site), description:Port Gellhorn
+|x:-540, y:1154, title:SCOOP Container Crosstown, description:Vice City
+|x:-2554, y:-6153, title:SCOOP Container (scuba gear), description:Key Lento
+|x:-2831, y:4106, title:SCOOP Container Ambrosia #4, description:Ambrosia
+|x:-8517, y:4838, title:SCOOP Container Port Gellhorn #3, description:Leonida
+|x:-454, y:1455, title:SCOOP Container Bayside, description:Vice City
+|x:-4657, y:4197, title:SCOOP Container Thrillbilly Mud Club #3, description:Ambrosia
+|x:-4400, y:5587, title:SCOOP Container (warehouse), description:Leonida
+|x:-3205, y:1490, title:SCOOP Container, description:Leonida
+|x:1143, y:-64, title:SCOOP Container (back of the ship), description:Leonida
+|x:-5281, y:-1782, title:SCOOP Container (Big Pine), description:Leonida
+|x:-2429, y:1155, title:SCOOP Container, description:Vice City
+|x:883, y:-194, title:SCOOP Container (scissor lift), description:Vice Beach
+|x:145, y:224, title:SCOOP Container ($330), description:Vice City
+|x:-3745, y:-655, title:Wooden Crate (cash), description:Vice City
+|x:-1875, y:-1504, title:SCOOP Container (VCIA), description:Vice City
+|x:-4225, y:-369, title:SCOOP Container (impound), description:Vice City
+|x:-2422, y:-3112, title:SCOOP Container (cash), description:Hamlet
+|x:-1102, y:6499, title:SCOOP Container (behind the bar), description:Leonida
+|x:-4002, y:455, title:SCOOP Container (boat), description:Leonida
+|x:1002, y:545, title:SCOOP Container (construction workers), description:Vice Beach
+|x:-6741, y:4028, title:SCOOP Container (behind the gun shop), description:Port Gellhorn
+|x:-6236, y:3475, title:SCOOP Crate (warehouse), description:Port Gellhorn
+|x:-1647, y:545, title:SCOOP Container (railroad), description:Vice City
+|x:-5072, y:-2514, title:SCOOP Container ($332), description:Leonida
+|x:-6968, y:-111, title:SCOOP Container (construction site), description:Capri
+|x:-395, y:2281, title:SCOOP Container (Decor District), description:Vice City
+|x:-651, y:1477, title:SCOOP Crate (garage), description:Vice City
+|x:-1905, y:756, title:SCOOP Containers (cargo ship), description:Vice City
+|x:-4309, y:5584, title:SCOOP Container (blue container), description:Leonida
+|x:-6659, y:3634, title:SCOOP Crate (train car), description:Port Gellhorn
+|x:-2192, y:-5586, title:SCOOP Container (acid), description:Key Lento
+|x:-6398, y:3406, title:SCOOP Container (construction site), description:Port Gellhorn
+|x:-1880, y:-4050, title:SCOOP Container, description:Leonida
+|x:-6516, y:-1244, title:SCOOP Crate (frag grenades), description:Capri
+|x:-6398, y:3529, title:SCOOP Container (lumber yard), description:Port Gellhorn
+|x:-3150, y:7012, title:SCOOP Container (gas station), description:Leonida
+|x:-1460, y:7332, title:SCOOP Crate (greenhouse), description:Leonida
+|x:-1620, y:-13, title:SCOOP Crate (train wagon), description:Vice City
+|x:-1263, y:-341, title:SCOOP Container (forklift), description:Vice City
+|x:-1320, y:-256, title:SCOOP Container (barge), description:Vice City
+|x:-7707, y:1973, title:SCOOP Container (dumpster), description:Leonida
+|x:-965, y:1144, title:SCOOP Crate (garage), description:Vice City
+|x:-1262, y:7638, title:SCOOP Crate (closed), description:Leonida
+|x:-6353, y:3362, title:SCOOP Crate (Pawn & Gun), description:Port Gellhorn
+|x:-1072, y:7590, title:SCOOP Crate (drugs), description:Leonida
+|x:-994, y:1318, title:SCOOP Container (parking lot), description:Vice City
+|x:-2558, y:-3705, title:SCOOP Crate (weed, warehouse), description:Hamlet
+|x:-2117, y:421, title:SCOOP Crates (2), description:Vice City
+|x:-1388, y:-1831, title:SCOOP Container (weed), description:Vice City
+|x:-1756, y:416, title:SCOOP Crate (alley), description:Vice City
+|x:453, y:-1328, title:SCOOP Container (water treatment plant), description:Gloriana Key
+|x:-6376, y:2960, title:SCOOP Container, description:Port Gellhorn
+|x:-1660, y:846, title:SCOOP Container, description:Vice City
+|x:-2376, y:-2826, title:SCOOP Container (farm), description:Hamlet
+|x:-796, y:4421, title:SCOOP Container (warehouse), description:Waning Sands
+|x:-2479, y:4003, title:SCOOP Container (floating platform), description:Ambrosia
+|x:-6645, y:3720, title:SCOOP Container, description:Port Gellhorn
+|x:-5445, y:6922, title:SCOOP Container (jewelry), description:Leonida
+|x:-6160, y:3973, title:SCOOP Container (Smokescreen Carbon RS), description:Port Gellhorn
+|x:-1121, y:-503, title:SCOOP Container (dock), description:Vice City
+|x:-1115, y:-487, title:SCOOP Container (dock, second), description:Vice City
+|x:-6393, y:3890, title:SCOOP Wooden Box (back of the shop), description:Port Gellhorn
+|x:-8433, y:2038, title:SCOOP Container (yellow ship, Crude Islands), description:Leonida
+|x:-8459, y:1972, title:SCOOP Container (yellow ship, jewelry crate), description:Leonida
+|x:-2815, y:554, title:SCOOP Container (forklift needed), description:Vice City
+|x:-7354, y:-6258, title:SCOOP Container (grenade launcher), description:Leonida
+|x:-7425, y:-6512, title:SCOOP Container (explosives), description:Leonida
+|x:-1842, y:-1032, title:SCOOP Container (Cut-off Tool), description:Vice City
+|x:-981, y:7185, title:SCOOP Container (medkits), description:Leonida
+|x:-4168, y:6887, title:SCOOP Container (factory), description:Leonida
+|x:-1174, y:-583, title:SCOOP Box (by the workbench), description:Vice City
+|x:-539, y:1375, title:SCOOP Crate (cigarettes), description:Vice City
+|x:-4018, y:-1411, title:SCOOP Container (on the container stack), description:Leonida
+|x:-345, y:5053, title:SCOOP Container, description:Leonida
+|x:-1344, y:-184, title:SCOOP Box (warehouse), description:Vice City
+|x:-1582, y:644, title:SCOOP Crate (garage, jewelry), description:Vice City
+|x:-640, y:-709, title:SCOOP Containers (2), description:Vice City
+|x:-926, y:6887, title:SCOOP Container (rare weapon), description:Leonida
+|x:-160, y:-927, title:SCOOP Container (construction site, '72 Cliffhanger), description:Vice City
+|x:-4563, y:-3222, title:SCOOP Box (Marina warehouse), description:Watson Bay
+|x:-4585, y:-3252, title:SCOOP Box (Marina warehouse entrance), description:Watson Bay
+|x:1305, y:-649, title:SCOOP Container ($3,000), description:Vice Beach
+|x:1158, y:-320, title:SCOOP Container (crane), description:Vice Beach
+|x:-326, y:449, title:SCOOP Box (Sahara Arena loading bay), description:Vice City
+|x:1190, y:-488, title:SCOOP Container (chocolate bars), description:Vice Beach
+|x:891, y:-354, title:SCOOP Container (3 bricks of cocaine), description:Vice Beach
+|x:729, y:-490, title:SCOOP Container (scuba gear), description:Leonida
+|x:-6741, y:2501, title:SCOOP Container (sticky bombs, drift car garage), description:Port Gellhorn
+|x:-1983, y:8333, title:SCOOP Container (visible from the water), description:Leonida
+|x:156, y:-1825, title:SCOOP Containers, description:Gloriana Key
+|x:858, y:1433, title:SCOOP Containers (wasteland), description:Leonida
+|x:1781, y:-925, title:SCOOP Container (North Dalton Island), description:Leonida
+|x:1778, y:-898, title:SCOOP Crate (North Dalton Island), description:Leonida
+|x:-2927, y:-3529, title:SCOOP Container (BF Bandito muck spreader), description:Hamlet
+|x:-6743, y:3924, title:SCOOP Container (behind the red shed), description:Port Gellhorn
+|x:-2906, y:6551, title:SCOOP Crate (cocaine), description:Leonida
+|x:-822, y:446, title:SCOOP Container (roadside), description:Vice City
+|x:-3564, y:3642, title:SCOOP Wooden Box (medicine), description:Ambrosia
+|x:-828, y:2237, title:SCOOP Container (cocaine), description:Vice City
+|x:-971, y:-271, title:Scoop Container, description:Vice City
+|x:-3232, y:4474, title:Scoop container use cutting wheel, description:Ambrosia
+|x:722, y:-870, title:Scoop Container (On Ship), description:Leonida
+|x:-6348, y:-328, title:Scoop container, description:Capri
+|x:-6261, y:-164, title:Scoop box, description:Capri
+|x:-1536, y:720, title:Scoop container, description:Vice City
+|x:-833, y:2241, title:Loop containers, description:Vice City
+|x:-6037, y:-269, title:Scoop box, description:Capri
+|x:-2351, y:1485, title:SCOOP Container, description:Leonida
+|x:-2305, y:510, title:SCOOP box, description:Vice City
+|x:-5402, y:-73, title:Scoop box, description:Leonida
+|x:-3693, y:6946, title:SCOOP Container, description:Leonida
+|x:-1470, y:2775, title:SCOOP Box (Cigarettes), description:Leonida
+|x:-2410, y:552, title:Scoop Container - Explosives, description:Vice City
+|x:-2135, y:645, title:Scoop Container - Train Yard, description:Vice City
+|x:-1674, y:39, title:Box, description:Vice City
+|x:-6651, y:2652, title:SCOOP Container (Gellhorn Raceway), description:Port Gellhorn
+|x:-7566, y:1948, title:SCOOP Container (warehouse), description:Leonida
+|x:-582, y:664, title:SCOOP Container (garage), description:Vice City
+|x:-1685, y:8444, title:SCOOP Container, description:Leonida
+|x:-6076, y:4359, title:SCOOP Container (behind the motel), description:Port Gellhorn
+|x:-3800, y:4264, title:SCOOP Container (behind the barn), description:Ambrosia
+|x:-4820, y:-1673, title:SCOOP Container (Molotovs), description:Leonida
+|x:-4161, y:-2986, title:SCOOP Container (RV park), description:Watson Bay
+|x:-1145, y:-2450, title:SCOOP Container (Peacock Estates), description:Vice City
+|x:-5773, y:-2608, title:SCOOP Container (blocked), description:Watson Bay
+|x:-1649, y:771, title:SCOOP Container (on the boat), description:Vice City
+|x:-4569, y:6861, title:SCOOP Container (Mount Kalaga roadside), description:Leonida
+|x:-3150, y:8620, title:SCOOP Container (beach), description:Leonida
+|x:1611, y:-50, title:SCOOP Container (top of the building), description:Vice Beach
+|x:-5493, y:-569, title:SCOOP Container (jewelry), description:Leonida
+|x:-1277, y:6399, title:SCOOP Crate (behind the citrus store), description:Leonida
+|x:-287, y:4084, title:SCOOP Container (shopping plaza), description:Waning Sands
+|x:-1617, y:8344, title:SCOOP Container (above the bunker), description:Leonida
+|x:-1939, y:6480, title:SCOOP Container (beers and a cash box), description:Leonida
+|x:-7329, y:-6200, title:SCOOP Container (medkits), description:Leonida
+|x:-1616, y:-966, title:SCOOP Container (wallet), description:Vice City
+|x:-3284, y:-12, title:SCOOP Container (cocaine), description:Leonida
+|x:-2207, y:6017, title:SCOOP Crate (shed), description:Leonida
+|x:37, y:2251, title:SCOOP Container (construction site, 14th floor), description:Vice City
+|x:-2579, y:-2165, title:SCOOP Container (blocked by crates), description:Vice City
+|x:464, y:3284, title:SCOOP Container (boat storage), description:Leonida
+|x:-448, y:4759, title:SCOOP Container (Molotovs), description:Waning Sands
+|x:-3572, y:-2937, title:SCOOP Box (Marshland sign), description:Hamlet
+|x:-1525, y:256, title:SCOOP Crate (two bricks of cocaine), description:Vice City
+|x:-7846, y:4315, title:SCOOP Container (wallet), description:Port Gellhorn
+|x:-7709, y:5003, title:SCOOP Container (top of the stack), description:Port Gellhorn
+|x:-1745, y:9101, title:SCOOP Container (island), description:Leonida
+|x:-5474, y:-1094, title:SCOOP Container, description:Leonida
+|x:-4813, y:-395, title:SCOOP Crate (Molotovs), description:Leonida
+|x:1946, y:-1057, title:SCOOP Container (forklift), description:Leonida
+|x:-2181, y:-2427, title:SCOOP Container (blocked), description:Vice City
+|x:-1336, y:9016, title:SCOOP Container, description:Leonida
+|x:-6773, y:508, title:SCOOP Crate (behind the steps), description:Capri
+|x:-3485, y:7553, title:SCOOP Container (ARMS), description:Leonida
+|x:-3528, y:-2020, title:SCOOP Box (mechanic's workshop), description:Leonida
+|x:-1956, y:6013, title:SCOOP Container, description:Leonida
+|x:-1396, y:834, title:SCOOP Crate (storage area), description:Vice City
+|x:-851, y:251, title:SCOOP Crate (construction site), description:Vice City
+|x:-4249, y:194, title:Cocaine container, description:Leonida
+|x:1989, y:1762, title:Scoop container, description:Vice Beach
+|x:-1023, y:1148, title:Scoop Molotov, description:Vice City
+|x:-3299, y:-5216, title:SCOOP Containers 12.5, description:Leonida
+|x:1952, y:-1058, title:dalton dockyard, description:Leonida
+|x:-500, y:331, title:Loading bay box, description:Vice City
+|x:-2900, y:-3531, title:SCOOP Container (Torture Room), description:Hamlet
+|x:963, y:2847, title:container with drugs, description:Vice Beach
+|x:-1032, y:6588, title:SCOOP Containers (behind the logs), description:Leonida
+|x:-1691, y:-2409, title:Scoop container southside, description:Vice City
+|x:-3727, y:-760, title:Scoop Crate, description:Vice City
+|x:-1155, y:-394, title:SCOOP Small Container, description:Vice City
+|x:-5178, y:2388, title:Scoop, description:Leonida
+|x:-1911, y:-3413, title:SCOOP Box, description:Hamlet
+|x:-966, y:7110, title:Scoop container(hard), description:Leonida
+|x:-4727, y:-418, title:SCOOP Container, description:Leonida
+|x:1539, y:1068, title:Container car, description:Vice Beach
+|x:107, y:3242, title:SCOOP Box (Explosives), description:Leonida
+|x:-2517, y:-3918, title:Scoop Box behind the house, description:Hamlet
+|x:-1641, y:735, title:Scoop Contanier (Chips), description:Vice City
+|x:-6525, y:3901, title:scoop box, description:Port Gellhorn
+|x:-4071, y:-14, title:SCOOP loot box, description:Vice City
+|x:-5173, y:-3154, title:cocaine, description:Watson Bay
+|x:-5410, y:6862, title:SCOOP Container (Cocaine), description:Leonida
+|x:514, y:-721, title:3x SCOOP Containers, description:Leonida
+|x:-7570, y:5150, title:L33F JO3N1N, description:Port Gellhorn
+|x:-6770, y:2348, title:SCOOP Crate (Sticky Bombs), description:Port Gellhorn
+|x:-6118, y:5227, title:Sticky Bombs SCOOP Box, description:Port Gellhorn
+|x:-1487, y:647, title:Scoop Container (Over River Scrapyard), description:Vice City
+|x:957, y:2840, title:Scoop container, description:Vice Beach
+|x:-947, y:1251, title:Scoop Container, description:Vice City
+|x:-1698, y:-2394, title:Scoop, description:Vice City
+|x:-2236, y:-2869, title:SCOOP Container, description:Hamlet
+|x:-2043, y:-3020, title:SCOOP Container, description:Hamlet
+|x:-4763, y:1865, title:SCOOP Container, description:Leonida
+|x:-3896, y:-2052, title:Royal Sanchez, description:Watson Bay
+|x:112, y:4317, title:SCOOP Box (Explosives), description:Waning Sands
+|x:-2596, y:-2611, title:Scoop Wood Box, description:Hamlet
+|x:-4935, y:-293, title:SCOOP Container, description:Leonida
+|x:-1695, y:786, title:SCOOP Container, description:Vice City
+|x:-2452, y:5737, title:SCOOP Container, description:Leonida
+|x:-2245, y:-2542, title:SCOOP Container, description:Vice City
+|x:-3733, y:-2218, title:SCOOP Container, description:Watson Bay
+|x:-3001, y:3069, title:SCOOP Container, description:Ambrosia
+|x:48, y:2114, title:SCOOP Container, description:Vice City
+|x:-2871, y:-2763, title:SCOOP Container, description:Hamlet
+|x:-5100, y:1820, title:SCOOP Container, description:Leonida
+|x:-1830, y:-2852, title:SCOOP Container, description:Leonida
+|x:-4422, y:-2027, title:SCOOP Container, description:Watson Bay
+|x:-2330, y:685, title:SCOOP Container, description:Vice City
+|x:-1476, y:-2658, title:SCOOP Container, description:Vice City
+|x:-2525, y:817, title:SCOOP Container, description:Vice City
+|x:-5164, y:-3187, title:SCOOP Container, description:Watson Bay
+|x:-147, y:-899, title:SCOOP Container, description:Vice City
+|x:-5099, y:1609, title:SCOOP Container, description:Leonida
+|x:-2813, y:-2880, title:SCOOP Container, description:Hamlet
+|x:-1796, y:2005, title:SCOOP Container, description:Leonida
+|x:-5865, y:-1044, title:SCOOP Container, description:Capri
+|x:783, y:-1785, title:SCOOP Container, description:Gloriana Key
+|x:-1389, y:-29, title:SCOOP Container, description:Vice City
+|x:943, y:2169, title:SCOOP Container, description:Vice Beach
+|x:-3540, y:-1050, title:SCOOP Container, description:Leonida
+|x:-1828, y:-1024, title:SCOOP Container, description:Vice City
+|x:-5042, y:2725, title:SCOOP Container, description:Leonida
+|x:-5310, y:1623, title:SCOOP Container, description:Leonida
+|x:-240, y:2275, title:SCOOP Container, description:Vice City
+|x:-5571, y:5334, title:SCOOP Container, description:Leonida
+|x:-2386, y:2555, title:SCOOP Container, description:Ambrosia
+|x:-4992, y:-3084, title:SCOOP Container, description:Watson Bay
+|x:-577, y:2264, title:SCOOP Container, description:Vice City
+|x:-2028, y:-2056, title:SCOOP Container, description:Vice City
+|x:-1408, y:-3367, title:SCOOP Container, description:Leonida
+|x:-1995, y:440, title:SCOOP Container, description:Vice City
+|x:-1037, y:3660, title:SCOOP Container, description:Leonida
+|x:-3122, y:-2205, title:SCOOP Container, description:Hamlet
+|x:-3152, y:2773, title:SCOOP Container, description:Leonida
+|x:-1139, y:-423, title:SCOOP Container, description:Vice City
+|x:402, y:-1394, title:SCOOP Container, description:Gloriana Key
+|x:1605, y:-905, title:SCOOP Container, description:Leonida
+|x:1360, y:547, title:SCOOP Container, description:Vice Beach
+|x:-2105, y:920, title:SCOOP Container, description:Vice City
+|x:-4978, y:-3304, title:SCOOP Container, description:Watson Bay
+|x:-3030, y:-2069, title:SCOOP Container, description:Leonida
+|x:-9395, y:2696, title:SCOOP Container, description:Leonida
+|x:-1582, y:-969, title:SCOOP Container, description:Vice City
+|x:-6229, y:3680, title:SCOOP Container, description:Port Gellhorn
+|x:-2189, y:1137, title:SCOOP Container, description:Vice City
+|x:-2232, y:750, title:SCOOP Container, description:Vice City
+|x:-4994, y:1618, title:SCOOP Container, description:Leonida
+|x:-3079, y:3118, title:SCOOP Container, description:Ambrosia
+|x:579, y:-1223, title:SCOOP Container, description:Gloriana Key
+|x:-5972, y:-593, title:SCOOP Container, description:Capri
+|x:-4130, y:3124, title:SCOOP Container, description:Leonida
+|x:-1532, y:-806, title:SCOOP Container, description:Vice City
+|x:384, y:-363, title:SCOOP Container, description:Leonida
+|x:-4703, y:1861, title:SCOOP Container, description:Leonida
+|x:-6269, y:-6781, title:SCOOP Container, description:Leonida
+|x:-6005, y:-2442, title:SCOOP Container, description:Watson Bay
+|x:-1931, y:-4085, title:SCOOP Container, description:Leonida
+|x:-2256, y:-5659, title:SCOOP Container, description:Key Lento
+|x:-646, y:235, title:SCOOP Container, description:Vice City
+|x:-2864, y:3245, title:SCOOP Container, description:Ambrosia
+|x:-6027, y:2183, title:SCOOP Container, description:Port Gellhorn
+|x:-2767, y:-3517, title:SCOOP Container, description:Hamlet
+|x:-4097, y:470, title:SCOOP Container, description:Leonida
+|x:-688, y:3835, title:SCOOP Container, description:Waning Sands
+|x:-5034, y:-1086, title:SCOOP Container, description:Leonida
+|x:-870, y:6612, title:SCOOP Container, description:Leonida
+|x:-6242, y:-537, title:SCOOP Container, description:Capri
+|x:-1302, y:1366, title:SCOOP Container, description:Vice City
+|x:-2319, y:858, title:SCOOP Container, description:Vice City
+|x:-1583, y:298, title:SCOOP Container, description:Vice City
+|x:-2149, y:456, title:SCOOP Container, description:Vice City
+|x:-1892, y:-2217, title:SCOOP Container, description:Vice City
+|x:-2643, y:-2845, title:SCOOP Container, description:Hamlet
+|x:-5233, y:-2857, title:SCOOP Container, description:Watson Bay
+|x:-5714, y:-2699, title:SCOOP Container, description:Watson Bay
+|x:-1195, y:-2984, title:SCOOP Container, description:Leonida
+|x:-1431, y:273, title:SCOOP Container, description:Vice City
+|x:-3578, y:7850, title:SCOOP Container, description:Leonida
+|x:-7014, y:4669, title:SCOOP Container (container ship deck), description:Leonida
+|x:-890, y:-1436, title:SCOOP Container (6th floor), description:Vice City
+|x:-5428, y:1162, title:SCOOP Crate (Hog House back yard), description:Leonida
+|x:-2026, y:-2226, title:SCOOP Container (car park east of the cemetery), description:Vice City
+|x:-2955, y:7477, title:SCOOP Crate (barn), description:Leonida
+|x:783, y:-1775, title:SCOOP Crate, description:Gloriana Key
+|x:-2794, y:-1745, title:SCOOP Crate, description:Leonida
+|x:-2939, y:2305, title:SCOOP Box (sticky bombs), description:Leonida
+|x:-2415, y:-1825, title:SCOOP Box (sticky bombs), description:Vice City
+|x:-2511, y:9129, title:SCOOP Container, description:Leonida
+|x:-2896, y:3184, title:SCOOP Container (train tracks), description:Ambrosia
+|x:-2894, y:4146, title:SCOOP Container, description:Ambrosia
+|x:-2500, y:-2675, title:SCOOP Wood Box (behind the cabin), description:Hamlet
+|x:-3388, y:-2258, title:SCOOP Crate (car parts), description:Leonida
+|x:-528, y:4416, title:SCOOP Container (yellow box and shovel), description:Waning Sands
+|x:1015, y:3216, title:SCOOP Crate (Flamingo Island seaplanes), description:Vice Beach
+|x:1036, y:2222, title:SCOOP Container (medical supplies), description:Vice Beach
+|x:-4343, y:-284, title:SCOOP Container, description:Vice City
+|x:990, y:-250, title:SCOOP Crate (behind the chain-link fence), description:Vice Beach
+|x:-5256, y:-854, title:SCOOP Container (on top of containers), description:Leonida
+|x:-3712, y:5573, title:SCOOP Container (hangar entrance), description:Leonida
+|x:-7872, y:4713, title:SCOOP Container (Cuban Hermes), description:Port Gellhorn
+|x:-4129, y:6972, title:SCOOP Container (lumber yard), description:Leonida
+|x:1524, y:319, title:SCOOP Container (explosives), description:Vice Beach
+|x:-2006, y:343, title:SCOOP Crate (warehouse), description:Vice City
+|x:-2787, y:-789, title:SCOOP Container (airport), description:Leonida
+|x:-7011, y:-6349, title:SCOOP Container (Duke 556), description:Leonida
+|x:-7184, y:-6281, title:SCOOP Container (sticky bombs), description:Leonida
+|x:-7216, y:-6414, title:SCOOP Crate (sniper ammo), description:Leonida
+|x:403, y:3315, title:SCOOP Crate (boat storage bay), description:Leonida
+|x:-7046, y:-6795, title:SCOOP Container (ammunition), description:Leonida
+|x:-6625, y:-6712, title:SCOOP Container (beer), description:Leonida
+|x:-1099, y:-2422, title:SCOOP Crate (first floor), description:Leonida
+|x:-1478, y:-3420, title:SCOOP Container (sticky bombs), description:Leonida
+}}
+
+==Locations==
+368 locations recorded on Open GTA 6 Map.<ref>[https://fbritoferreira.github.io/gta6/ Open GTA 6 Map], data under CC BY 4.0.</ref>
+{| class="wikitable sortable"
+! Name
+! Area
+! Details
+! style="width:300px;" | Location
+|-
+|SCOOP Container (garage)
+|[[Key Lento]]
+|Open it with the Cut-Off Tool. Inside the garage<br/>the door has an alarm. A member found the Tyson Brooks card (Los Santos Pounders) inside.
+|{{LeonidaDayMap|x:-2569, y:-6297|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (island)
+|[[State of Leonida|Leonida]]
+|Open it with the Cut-Off Tool. A yellow container on the island.
+|{{LeonidaDayMap|x:-8091, y:-6793|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (armory)
+|[[State of Leonida|Leonida]]
+|Open it with the Cut-Off Tool. A container full of guns on the island.
+|{{LeonidaDayMap|x:-7996, y:-6650|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (Wyman kit car)
+|[[State of Leonida|Leonida]]
+|Open it with the Cut-Off Tool. A member found a Wyman kit car inside.
+|{{LeonidaDayMap|x:-7752, y:3174|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[State of Leonida|Leonida]]
+|Open it with the Cut-Off Tool.
+|{{LeonidaDayMap|x:-3949, y:-4111|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (dock)
+|[[State of Leonida|Leonida]]
+|On the dock. Open it with the Cut-Off Tool<br/>a member found sticky bombs inside.
+|{{LeonidaDayMap|x:-7735, y:-6554|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (boat)
+|[[State of Leonida|Leonida]]
+|On the boat. Open it with the Cut-Off Tool<br/>a member found cocaine inside.
+|{{LeonidaDayMap|x:-7499, y:-6513|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[Hamlet]]
+|Open it with the Cut-Off Tool<br/>a member found Molotov cocktails inside.
+|{{LeonidaDayMap|x:-2333, y:-3565|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[Port Gellhorn]]
+|Behind the red container. Open it with the Cut-Off Tool.
+|{{LeonidaDayMap|x:-5711, y:4252|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (yacht warehouse)
+|[[Vice City]]
+|Open it with the Cut-Off Tool.
+|{{LeonidaDayMap|x:-1401, y:-133|width=300|height=200|zoom=3}}
+|-
+|SCOOP Containers (dozer)
+|[[Watson Bay]]
+|Use the dozer to move the other shipping containers.
+|{{LeonidaDayMap|x:-3946, y:-2057|width=300|height=200|zoom=3}}
+|-
+|SCOOP Containers (two)
+|[[State of Leonida|Leonida]]
+|Open them with the Cut-Off Tool. One is blocked with wood: drive into it to get access.
+|{{LeonidaDayMap|x:-3290, y:-5200|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[Ambrosia]]
+|In the lot right next to the hideout. Open it with the Cut-Off Tool.
+|{{LeonidaDayMap|x:-3023, y:4000|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[Hamlet]]
+|Open it with the Cut-Off Tool.
+|{{LeonidaDayMap|x:-2839, y:-3526|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[State of Leonida|Leonida]]
+|In the yard behind the tractors, next to the red shed. Open it with the Cut-Off Tool.
+|{{LeonidaDayMap|x:-2466, y:5883|width=300|height=200|zoom=3}}
+|-
+|SCOOP Crate (wooden)
+|[[Vice City]]
+|Behind the buildings, in the corner. Open it with the Cut-Off Tool.
+|{{LeonidaDayMap|x:-972, y:1053|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[State of Leonida|Leonida]]
+|Hidden behind some large bales: move them with a vehicle.
+|{{LeonidaDayMap|x:-6240, y:1148|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (football field)
+|[[Ambrosia]]
+|Open it with the Cut-Off Tool.
+|{{LeonidaDayMap|x:-2742, y:4767|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (on the blue containers)
+|[[Port Gellhorn]]
+|On top of some blue containers: you need a bigger vehicle to climb up. A member found a retro bike, drugs and a magazine inside.
+|{{LeonidaDayMap|x:-7308, y:5187|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[Vice City]]
+|Upstairs.
+|{{LeonidaDayMap|x:-2117, y:314|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[Ambrosia]]
+|Open it with the Cut-Off Tool.
+|{{LeonidaDayMap|x:-3372, y:4445|width=300|height=200|zoom=3}}
+|-
+|SCOOP Containers (2)
+|[[State of Leonida|Leonida]]
+|Two containers close to each other. Open them with the Cut-Off Tool.
+|{{LeonidaDayMap|x:-677, y:-2876|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[State of Leonida|Leonida]]
+|Across the river from the jump ramp.
+|{{LeonidaDayMap|x:-4037, y:5025|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[State of Leonida|Leonida]]
+|Open it with the Cut-Off Tool.
+|{{LeonidaDayMap|x:-5179, y:4071|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[Hamlet]]
+|Open it with the Cut-Off Tool. Boxes block the door: drive into them.
+|{{LeonidaDayMap|x:-3068, y:-3553|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[Vice City]]
+|Open it with the Cut-Off Tool.
+|{{LeonidaDayMap|x:-1754, y:530|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[State of Leonida|Leonida]]
+|A member found some cash inside.
+|{{LeonidaDayMap|x:-3879, y:5357|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[Key Lento]]
+|Move a couple of crates with the forklift.
+|{{LeonidaDayMap|x:-3232, y:-6745|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[State of Leonida|Leonida]]
+|Open it with the Cut-Off Tool. Scuba diving gear may be inside.
+|{{LeonidaDayMap|x:-5355, y:8087|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[State of Leonida|Leonida]]
+|Open it with the Cut-Off Tool. Molotov Cocktails may be inside.
+|{{LeonidaDayMap|x:-5412, y:8089|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[State of Leonida|Leonida]]
+|Full of weapons and ammunition.
+|{{LeonidaDayMap|x:-1098, y:7602|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (muscle car)
+|[[State of Leonida|Leonida]]
+|A classic muscle car is inside.
+|{{LeonidaDayMap|x:-826, y:7111|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (drugs)
+|[[State of Leonida|Leonida]]
+|A stash of drugs inside.
+|{{LeonidaDayMap|x:-683, y:6638|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[Port Gellhorn]]
+|Next to the big building at the airport.
+|{{LeonidaDayMap|x:-7225, y:3463|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[Vice City]]
+|Next to the building. Lots of jewelry inside.
+|{{LeonidaDayMap|x:-167, y:2016|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[Port Gellhorn]]
+|On the beach.
+|{{LeonidaDayMap|x:-7512, y:5764|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[State of Leonida|Leonida]]
+|Open it with the Cut-Off Tool.
+|{{LeonidaDayMap|x:-5078, y:2706|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[State of Leonida|Leonida]]
+|Behind the building with the fireplace. A member found rocket ammo.
+|{{LeonidaDayMap|x:-5263, y:-2239|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (Molotovs)
+|[[Port Gellhorn]]
+|Round the back of the building, in front of the van.
+|{{LeonidaDayMap|x:-6356, y:4480|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (weapons cache)
+|[[Port Gellhorn]]
+|Move the green dumpster with a dozer and open the container with the Cut-Off Tool: a huge weapons cache.
+|{{LeonidaDayMap|x:-7836, y:4121|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[Port Gellhorn]]
+|
+|{{LeonidaDayMap|x:-6391, y:3251|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[State of Leonida|Leonida]]
+|At the back of the building.
+|{{LeonidaDayMap|x:-4810, y:1456|width=300|height=200|zoom=3}}
+|-
+|SCOOP Crate
+|[[Vice City]]
+|
+|{{LeonidaDayMap|x:245, y:-323|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (Hillinger Boomer)
+|[[State of Leonida|Leonida]]
+|A Hillinger Boomer inside.
+|{{LeonidaDayMap|x:-5245, y:8094|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (boat)
+|[[State of Leonida|Leonida]]
+|On the boat.
+|{{LeonidaDayMap|x:1922, y:-994|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[State of Leonida|Leonida]]
+|You need to move two pallets.
+|{{LeonidaDayMap|x:1919, y:-1015|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[State of Leonida|Leonida]]
+|
+|{{LeonidaDayMap|x:-5186, y:2387|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[State of Leonida|Leonida]]
+|On the roof of the building.
+|{{LeonidaDayMap|x:2016, y:-1150|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (Hobo shotgun)
+|[[Port Gellhorn]]
+|Force it open. A Shrewsbury Hobo shotgun inside<br/>3 members found a Deever Tech GLR40 grenade launcher instead.
+|{{LeonidaDayMap|x:-6426, y:3697|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[Hamlet]]
+|
+|{{LeonidaDayMap|x:-2649, y:-3615|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[Port Gellhorn]]
+|Random contents.
+|{{LeonidaDayMap|x:-6558, y:3325|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[State of Leonida|Leonida]]
+|Behind the barn.
+|{{LeonidaDayMap|x:-3702, y:5647|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (acid)
+|[[Key Lento]]
+|Acid (drugs) inside.
+|{{LeonidaDayMap|x:-1939, y:-5519|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (HAT launcher)
+|[[Port Gellhorn]]
+|Between the two buildings behind the store.
+|{{LeonidaDayMap|x:-6349, y:2734|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (weapons)
+|[[Vice City]]
+|Several guns inside, including a grenade launcher.
+|{{LeonidaDayMap|x:740, y:356|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (construction site)
+|[[Port Gellhorn]]
+|
+|{{LeonidaDayMap|x:-5435, y:3718|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container: Crosstown
+|[[Vice City]]
+|
+|{{LeonidaDayMap|x:-540, y:1154|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (scuba gear)
+|[[Key Lento]]
+|Open it with the Cut-Off Tool. Scuba gear and a wrench inside. Things block the door: push them away with a car.
+|{{LeonidaDayMap|x:-2554, y:-6153|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container: Ambrosia #4
+|[[Ambrosia]]
+|Hidden by abandoned buildings.
+|{{LeonidaDayMap|x:-2831, y:4106|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container: Port Gellhorn #3
+|[[State of Leonida|Leonida]]
+|Under other containers<br/>boxes block the door: move them with the bulldozer nearby.
+|{{LeonidaDayMap|x:-8517, y:4838|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container: Bayside
+|[[Vice City]]
+|On top of other containers.
+|{{LeonidaDayMap|x:-454, y:1455|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container: Thrillbilly Mud Club #3
+|[[Ambrosia]]
+|Open it with the Cut-Off Tool. Inside, in the brick shed (rightmost stall) on a server-farm shelf, a member found the Chico Bonez card (Backyard Wrestling).
+|{{LeonidaDayMap|x:-4657, y:4197|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (warehouse)
+|[[State of Leonida|Leonida]]
+|Inside the warehouse. A member found Molotov cocktails in it.
+|{{LeonidaDayMap|x:-4400, y:5587|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[State of Leonida|Leonida]]
+|Open it with the cut-off tool.
+|{{LeonidaDayMap|x:-3205, y:1490|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (back of the ship)
+|[[State of Leonida|Leonida]]
+|At the back of the ship. A member found narcotics inside.
+|{{LeonidaDayMap|x:1143, y:-64|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (Big Pine)
+|[[State of Leonida|Leonida]]
+|Off-road in the abandoned construction zone. Inside: a torture cell and a living space.
+|{{LeonidaDayMap|x:-5281, y:-1782|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[Vice City]]
+|A member found drugs inside.
+|{{LeonidaDayMap|x:-2429, y:1155|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (scissor lift)
+|[[Vice Beach]]
+|Use the scissor lift to reach it<br/>it is on the other side. A member found a gun, body armor and explosives inside.
+|{{LeonidaDayMap|x:883, y:-194|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container ($330)
+|[[Vice City]]
+|Only a small yellow box with cash inside.
+|{{LeonidaDayMap|x:145, y:224|width=300|height=200|zoom=3}}
+|-
+|Wooden Crate (cash)
+|[[Vice City]]
+|A member found money in the crate.
+|{{LeonidaDayMap|x:-3745, y:-655|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (VCIA)
+|[[Vice City]]
+|'''Yellow container:''' use the forklift to move the boxes and open it.
+|{{LeonidaDayMap|x:-1875, y:-1504|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (impound)
+|[[Vice City]]
+|On the right, next to the other containers.
+|{{LeonidaDayMap|x:-4225, y:-369|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (cash)
+|[[Hamlet]]
+|Move some things out of the way first. Inside, blow up the propane tank: the cash can then be taken from the ATMs.
+|{{LeonidaDayMap|x:-2422, y:-3112|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (behind the bar)
+|[[State of Leonida|Leonida]]
+|Behind the bar.
+|{{LeonidaDayMap|x:-1102, y:6499|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (boat)
+|[[State of Leonida|Leonida]]
+|On the boat right in front of the construction site.
+|{{LeonidaDayMap|x:-4002, y:455|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (construction workers)
+|[[Vice Beach]]
+|Near the construction workers.
+|{{LeonidaDayMap|x:1002, y:545|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (behind the gun shop)
+|[[Port Gellhorn]]
+|Round the back of the gun shop. A member found a grenade launcher inside.
+|{{LeonidaDayMap|x:-6741, y:4028|width=300|height=200|zoom=3}}
+|-
+|SCOOP Crate (warehouse)
+|[[Port Gellhorn]]
+|A wooden SCOOP crate inside this warehouse.
+|{{LeonidaDayMap|x:-6236, y:3475|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (railroad)
+|[[Vice City]]
+|On the tracks behind the boxcars.
+|{{LeonidaDayMap|x:-1647, y:545|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container ($332)
+|[[State of Leonida|Leonida]]
+|A member found $332 inside.
+|{{LeonidaDayMap|x:-5072, y:-2514|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (construction site)
+|[[Capri]]
+|In the construction zone.
+|{{LeonidaDayMap|x:-6968, y:-111|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (Decor District)
+|[[Vice City]]
+|To the right of the big white building, inside the gated lot, next to a red container.
+|{{LeonidaDayMap|x:-395, y:2281|width=300|height=200|zoom=3}}
+|-
+|SCOOP Crate (garage)
+|[[Vice City]]
+|A wooden SCOOP crate in a big garage you can enter.
+|{{LeonidaDayMap|x:-651, y:1477|width=300|height=200|zoom=3}}
+|-
+|SCOOP Containers (cargo ship)
+|[[Vice City]]
+|'''On the cargo ship:''' one SCOOP container at each end of the stack, bottom row.
+|{{LeonidaDayMap|x:-1905, y:756|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (blue container)
+|[[State of Leonida|Leonida]]
+|Behind the blue container.
+|{{LeonidaDayMap|x:-4309, y:5584|width=300|height=200|zoom=3}}
+|-
+|SCOOP Crate (train car)
+|[[Port Gellhorn]]
+|In the train car.
+|{{LeonidaDayMap|x:-6659, y:3634|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (acid)
+|[[Key Lento]]
+|A member found acid inside.
+|{{LeonidaDayMap|x:-2192, y:-5586|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (construction site)
+|[[Port Gellhorn]]
+|At the construction site.
+|{{LeonidaDayMap|x:-6398, y:3406|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[State of Leonida|Leonida]]
+|Move the object blocking the door.
+|{{LeonidaDayMap|x:-1880, y:-4050|width=300|height=200|zoom=3}}
+|-
+|SCOOP Crate (frag grenades)
+|[[Capri]]
+|Against the container across from the parking lot. A member found frag grenades inside.
+|{{LeonidaDayMap|x:-6516, y:-1244|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (lumber yard)
+|[[Port Gellhorn]]
+|In the lumber yard. A member found sticky bombs inside.
+|{{LeonidaDayMap|x:-6398, y:3529|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (gas station)
+|[[State of Leonida|Leonida]]
+|Next to the gas station.
+|{{LeonidaDayMap|x:-3150, y:7012|width=300|height=200|zoom=3}}
+|-
+|SCOOP Crate (greenhouse)
+|[[State of Leonida|Leonida]]
+|In the greenhouse. A member found cash.
+|{{LeonidaDayMap|x:-1460, y:7332|width=300|height=200|zoom=3}}
+|-
+|SCOOP Crate (train wagon)
+|[[Vice City]]
+|Inside the abandoned blue train wagon. A member found 3 Driip vapes.
+|{{LeonidaDayMap|x:-1620, y:-13|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (forklift)
+|[[Vice City]]
+|'''Heavy things block it:''' clear them with the forklift.
+|{{LeonidaDayMap|x:-1263, y:-341|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (barge)
+|[[Vice City]]
+|On the barge.
+|{{LeonidaDayMap|x:-1320, y:-256|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (dumpster)
+|[[State of Leonida|Leonida]]
+|Next to the dumpster.
+|{{LeonidaDayMap|x:-7707, y:1973|width=300|height=200|zoom=3}}
+|-
+|SCOOP Crate (garage)
+|[[Vice City]]
+|Open the garage and walk in.
+|{{LeonidaDayMap|x:-965, y:1144|width=300|height=200|zoom=3}}
+|-
+|SCOOP Crate (closed)
+|[[State of Leonida|Leonida]]
+|A closed wooden crate.
+|{{LeonidaDayMap|x:-1262, y:7638|width=300|height=200|zoom=3}}
+|-
+|SCOOP Crate (Pawn & Gun)
+|[[Port Gellhorn]]
+|At the back of the Pawn & Gun.
+|{{LeonidaDayMap|x:-6353, y:3362|width=300|height=200|zoom=3}}
+|-
+|SCOOP Crate (drugs)
+|[[State of Leonida|Leonida]]
+|A closed wooden crate with some drugs.
+|{{LeonidaDayMap|x:-1072, y:7590|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (parking lot)
+|[[Vice City]]
+|There is a SCOOP container against the East side of the building, in the parking lot. It has an Oubliette Coquette inside.
+|{{LeonidaDayMap|x:-994, y:1318|width=300|height=200|zoom=3}}
+|-
+|SCOOP Crate (weed, warehouse)
+|[[Hamlet]]
+|In a warehouse. A member found weed.
+|{{LeonidaDayMap|x:-2558, y:-3705|width=300|height=200|zoom=3}}
+|-
+|SCOOP Crates (2)
+|[[Vice City]]
+|Two boxes inside.
+|{{LeonidaDayMap|x:-2117, y:421|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (weed)
+|[[Vice City]]
+|There is a container at this location With weed in it!! there are a couple pallets in front of it that can be moved with the forklift nearby or your vehicle
+|{{LeonidaDayMap|x:-1388, y:-1831|width=300|height=200|zoom=3}}
+|-
+|SCOOP Crate (alley)
+|[[Vice City]]
+|In the alley.
+|{{LeonidaDayMap|x:-1756, y:416|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (water treatment plant)
+|[[Gloriana Key]]
+|Use a forklift or an excavator to move the objects out of the way. A member found rifles and ammo inside.
+|{{LeonidaDayMap|x:453, y:-1328|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[Port Gellhorn]]
+|A member found a Cypher with a flames livery here.
+|{{LeonidaDayMap|x:-6376, y:2960|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[Vice City]]
+|
+|{{LeonidaDayMap|x:-1660, y:846|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (farm)
+|[[Hamlet]]
+|Next to the farm machinery.
+|{{LeonidaDayMap|x:-2376, y:-2826|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (warehouse)
+|[[Waning Sands]]
+|On the left side of the hall, next to the pallets.
+|{{LeonidaDayMap|x:-796, y:4421|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (floating platform)
+|[[Ambrosia]]
+|On the floating platform behind all the containers.
+|{{LeonidaDayMap|x:-2479, y:4003|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[Port Gellhorn]]
+|Between two containers.
+|{{LeonidaDayMap|x:-6645, y:3720|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (jewelry)
+|[[State of Leonida|Leonida]]
+|Orange container with jewelry inside.
+|{{LeonidaDayMap|x:-5445, y:6922|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (Smokescreen Carbon RS)
+|[[Port Gellhorn]]
+|Use the bulldozer nearby to get to the container. A member found a Smokescreen Carbon RS inside.
+|{{LeonidaDayMap|x:-6160, y:3973|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (dock)
+|[[Vice City]]
+|Container located next to the water with some objects in front of the front door we must move with the forklift or other methods
+|{{LeonidaDayMap|x:-1121, y:-503|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (dock, second)
+|[[Vice City]]
+|There is a second container in between the lobster traps and the dumpster, both these containers in this area I found jewelry
+|{{LeonidaDayMap|x:-1115, y:-487|width=300|height=200|zoom=3}}
+|-
+|SCOOP Wooden Box (back of the shop)
+|[[Port Gellhorn]]
+|In the back of the shop, contains Drip Vape (3)
+|{{LeonidaDayMap|x:-6393, y:3890|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (yellow ship, Crude Islands)
+|[[State of Leonida|Leonida]]
+|Contains a video arcade game and 2 bricks of cocaine in washing machine
+|{{LeonidaDayMap|x:-8433, y:2038|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (yellow ship, jewelry crate)
+|[[State of Leonida|Leonida]]
+|On big yellow ship in Crude Islands. Contains wooden crate with Jewelry
+|{{LeonidaDayMap|x:-8459, y:1972|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (forklift needed)
+|[[Vice City]]
+|You'll need a forklift.
+|{{LeonidaDayMap|x:-2815, y:554|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (grenade launcher)
+|[[State of Leonida|Leonida]]
+|Open it with the Cut-off Tool. Contained a grenade launcher.
+|{{LeonidaDayMap|x:-7354, y:-6258|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (explosives)
+|[[State of Leonida|Leonida]]
+|Open it with the Cut-off Tool. Contained explosives.
+|{{LeonidaDayMap|x:-7425, y:-6512|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (Cut-off Tool)
+|[[Vice City]]
+|Open it with the Cut-off Tool. Contained medicine.
+|{{LeonidaDayMap|x:-1842, y:-1032|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (medkits)
+|[[State of Leonida|Leonida]]
+|Contained only medkits.
+|{{LeonidaDayMap|x:-981, y:7185|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (factory)
+|[[State of Leonida|Leonida]]
+|To the right of the yellow excavator.
+|{{LeonidaDayMap|x:-4168, y:6887|width=300|height=200|zoom=3}}
+|-
+|SCOOP Box (by the workbench)
+|[[Vice City]]
+|Inside, near the workbench.
+|{{LeonidaDayMap|x:-1174, y:-583|width=300|height=200|zoom=3}}
+|-
+|SCOOP Crate (cigarettes)
+|[[Vice City]]
+|Cigarettes inside.
+|{{LeonidaDayMap|x:-539, y:1375|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (on the container stack)
+|[[State of Leonida|Leonida]]
+|On top of a pile of containers. Contained a Western Sandblasted Cliffhanger.
+|{{LeonidaDayMap|x:-4018, y:-1411|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[State of Leonida|Leonida]]
+|
+|{{LeonidaDayMap|x:-345, y:5053|width=300|height=200|zoom=3}}
+|-
+|SCOOP Box (warehouse)
+|[[Vice City]]
+|Inside, next to the IBC tank.
+|{{LeonidaDayMap|x:-1344, y:-184|width=300|height=200|zoom=3}}
+|-
+|SCOOP Crate (garage, jewelry)
+|[[Vice City]]
+|In the garage, jewelry inside.
+|{{LeonidaDayMap|x:-1582, y:644|width=300|height=200|zoom=3}}
+|-
+|SCOOP Containers (2)
+|[[Vice City]]
+|There’s 2 containers here. The workers will call the cops and attack you.
+|{{LeonidaDayMap|x:-640, y:-709|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (rare weapon)
+|[[State of Leonida|Leonida]]
+|Contained a rare weapon.
+|{{LeonidaDayMap|x:-926, y:6887|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (construction site, '72 Cliffhanger)
+|[[Vice City]]
+|Security will throw hands. It has a ‘72 Cliffhanger inside.
+|{{LeonidaDayMap|x:-160, y:-927|width=300|height=200|zoom=3}}
+|-
+|SCOOP Box (Marina warehouse)
+|[[Watson Bay]]
+|Inside the warehouse.
+|{{LeonidaDayMap|x:-4563, y:-3222|width=300|height=200|zoom=3}}
+|-
+|SCOOP Box (Marina warehouse entrance)
+|[[Watson Bay]]
+|Near the entrance.
+|{{LeonidaDayMap|x:-4585, y:-3252|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container ($3,000)
+|[[Vice Beach]]
+|You can shoot the propane tank to clear the debris. You’ll get a 3 star wanted level but there’s $3,000 worth of Acid inside.
+|{{LeonidaDayMap|x:1305, y:-649|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (crane)
+|[[Vice Beach]]
+|You have to wait for them to lower it with the crane.
+|{{LeonidaDayMap|x:1158, y:-320|width=300|height=200|zoom=3}}
+|-
+|SCOOP Box (Sahara Arena loading bay)
+|[[Vice City]]
+|Inside the Sahara arena, in the loading bay
+|{{LeonidaDayMap|x:-326, y:449|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (chocolate bars)
+|[[Vice Beach]]
+|It has chocolate bars inside.
+|{{LeonidaDayMap|x:1190, y:-488|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (3 bricks of cocaine)
+|[[Vice Beach]]
+|You have to use the lift or parkour from the containers next to it. I found a special Cargo H&L .38 revolver and 3 bricks of cocaine inside.
+|{{LeonidaDayMap|x:891, y:-354|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (scuba gear)
+|[[State of Leonida|Leonida]]
+|It has scuba gear inside.
+|{{LeonidaDayMap|x:729, y:-490|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (sticky bombs, drift car garage)
+|[[Port Gellhorn]]
+|Inside where the Drift Car is.
+|{{LeonidaDayMap|x:-6741, y:2501|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (visible from the water)
+|[[State of Leonida|Leonida]]
+|Visible from the water
+|{{LeonidaDayMap|x:-1983, y:8333|width=300|height=200|zoom=3}}
+|-
+|SCOOP Containers
+|[[Gloriana Key]]
+|
+|{{LeonidaDayMap|x:156, y:-1825|width=300|height=200|zoom=3}}
+|-
+|SCOOP Containers (wasteland)
+|[[State of Leonida|Leonida]]
+|At the far end of the wasteland, in front of the pontoon.
+|{{LeonidaDayMap|x:858, y:1433|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (North Dalton Island)
+|[[State of Leonida|Leonida]]
+|in between blue trailer and drone challenge
+|{{LeonidaDayMap|x:1781, y:-925|width=300|height=200|zoom=3}}
+|-
+|SCOOP Crate (North Dalton Island)
+|[[State of Leonida|Leonida]]
+|scoop crate between drone van and container
+|{{LeonidaDayMap|x:1778, y:-898|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (BF Bandito muck spreader)
+|[[Hamlet]]
+|In a Container next to the Bravado
+|{{LeonidaDayMap|x:-2927, y:-3529|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (behind the red shed)
+|[[Port Gellhorn]]
+|Behind the red shed.
+|{{LeonidaDayMap|x:-6743, y:3924|width=300|height=200|zoom=3}}
+|-
+|SCOOP Crate (cocaine)
+|[[State of Leonida|Leonida]]
+|Crate containing cocaine
+|{{LeonidaDayMap|x:-2906, y:6551|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (roadside)
+|[[Vice City]]
+|On the side of the road.
+|{{LeonidaDayMap|x:-822, y:446|width=300|height=200|zoom=3}}
+|-
+|SCOOP Wooden Box (medicine)
+|[[Ambrosia]]
+|Contient des médicaments
+|{{LeonidaDayMap|x:-3564, y:3642|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (cocaine)
+|[[Vice City]]
+|Found cocaine,have to clear out the boxes in front of it with a tractor.
+|{{LeonidaDayMap|x:-828, y:2237|width=300|height=200|zoom=3}}
+|-
+|Scoop Container
+|[[Vice City]]
+|
+|{{LeonidaDayMap|x:-971, y:-271|width=300|height=200|zoom=3}}
+|-
+|Scoop container use cutting wheel
+|[[Ambrosia]]
+|Need cutting wheel close to car park
+|{{LeonidaDayMap|x:-3232, y:4474|width=300|height=200|zoom=3}}
+|-
+|Scoop Container (On Ship)
+|[[State of Leonida|Leonida]]
+|On the Ship
+|{{LeonidaDayMap|x:722, y:-870|width=300|height=200|zoom=3}}
+|-
+|Scoop container
+|[[Capri]]
+|Close to the blue building
+|{{LeonidaDayMap|x:-6348, y:-328|width=300|height=200|zoom=3}}
+|-
+|Scoop box
+|[[Capri]]
+|Beside the sadium and the jackals building. Close to blue container
+|{{LeonidaDayMap|x:-6261, y:-164|width=300|height=200|zoom=3}}
+|-
+|Scoop container
+|[[Vice City]]
+|If you enter from the rear you will find this
+|{{LeonidaDayMap|x:-1536, y:720|width=300|height=200|zoom=3}}
+|-
+|Loop containers
+|[[Vice City]]
+|I dont have name and description idea. Im French
+|{{LeonidaDayMap|x:-833, y:2241|width=300|height=200|zoom=3}}
+|-
+|Scoop box
+|[[Capri]]
+|Close to the white car, between the two bulding
+|{{LeonidaDayMap|x:-6037, y:-269|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[State of Leonida|Leonida]]
+|
+|{{LeonidaDayMap|x:-2351, y:1485|width=300|height=200|zoom=3}}
+|-
+|SCOOP box
+|[[Vice City]]
+|In front of cargo containers
+|{{LeonidaDayMap|x:-2305, y:510|width=300|height=200|zoom=3}}
+|-
+|Scoop box
+|[[State of Leonida|Leonida]]
+|On the construction site
+|{{LeonidaDayMap|x:-5402, y:-73|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[State of Leonida|Leonida]]
+|
+|{{LeonidaDayMap|x:-3693, y:6946|width=300|height=200|zoom=3}}
+|-
+|SCOOP Box (Cigarettes)
+|[[State of Leonida|Leonida]]
+|Down the ally behind the building
+|{{LeonidaDayMap|x:-1470, y:2775|width=300|height=200|zoom=3}}
+|-
+|Scoop Container - Explosives
+|[[Vice City]]
+|Scoop Container near the pallets of wood. contained a box of frag grenades
+|{{LeonidaDayMap|x:-2410, y:552|width=300|height=200|zoom=3}}
+|-
+|Scoop Container - Train Yard
+|[[Vice City]]
+|Scoop Container in the train yard - Contained Explosive box for myself.
+|{{LeonidaDayMap|x:-2135, y:645|width=300|height=200|zoom=3}}
+|-
+|Box
+|[[Vice City]]
+|A box with cigar inside
+|{{LeonidaDayMap|x:-1674, y:39|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (Gellhorn Raceway)
+|[[Port Gellhorn]]
+|Inside Gellhorn International Raceway, behind the charging station.
+|{{LeonidaDayMap|x:-6651, y:2652|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (warehouse)
+|[[State of Leonida|Leonida]]
+|Inside the warehouse. Contents are random.
+|{{LeonidaDayMap|x:-7566, y:1948|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (garage)
+|[[Vice City]]
+|In the garage. Contents are random.
+|{{LeonidaDayMap|x:-582, y:664|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[State of Leonida|Leonida]]
+|Destroy the gas cylinders to clear the door.
+|{{LeonidaDayMap|x:-1685, y:8444|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (behind the motel)
+|[[Port Gellhorn]]
+|In the yard behind the motel.
+|{{LeonidaDayMap|x:-6076, y:4359|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (behind the barn)
+|[[Ambrosia]]
+|Behind the barn.
+|{{LeonidaDayMap|x:-3800, y:4264|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (Molotovs)
+|[[State of Leonida|Leonida]]
+|
+|{{LeonidaDayMap|x:-4820, y:-1673|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (RV park)
+|[[Watson Bay]]
+|Contents are random.
+|{{LeonidaDayMap|x:-4161, y:-2986|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (Peacock Estates)
+|[[Vice City]]
+|In the south-east corner of the construction site.
+|{{LeonidaDayMap|x:-1145, y:-2450|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (blocked)
+|[[Watson Bay]]
+|Move the excavator out of the way to clear the door.
+|{{LeonidaDayMap|x:-5773, y:-2608|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (on the boat)
+|[[Vice City]]
+|On the boat.
+|{{LeonidaDayMap|x:-1649, y:771|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (Mount Kalaga roadside)
+|[[State of Leonida|Leonida]]
+|On the side of the road.
+|{{LeonidaDayMap|x:-4569, y:6861|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (beach)
+|[[State of Leonida|Leonida]]
+|On the beach.
+|{{LeonidaDayMap|x:-3150, y:8620|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (top of the building)
+|[[Vice Beach]]
+|At the top of the building: use the construction stairs.
+|{{LeonidaDayMap|x:1611, y:-50|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (jewelry)
+|[[State of Leonida|Leonida]]
+|Jewelry inside the container. The Trigger Happy magazine is in here too.
+|{{LeonidaDayMap|x:-5493, y:-569|width=300|height=200|zoom=3}}
+|-
+|SCOOP Crate (behind the citrus store)
+|[[State of Leonida|Leonida]]
+|Behind the citrus store at the gas station.
+|{{LeonidaDayMap|x:-1277, y:6399|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (shopping plaza)
+|[[Waning Sands]]
+|In the shopping plaza courtyard.
+|{{LeonidaDayMap|x:-287, y:4084|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (above the bunker)
+|[[State of Leonida|Leonida]]
+|In the forest, above the bunker.
+|{{LeonidaDayMap|x:-1617, y:8344|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (beers and a cash box)
+|[[State of Leonida|Leonida]]
+|A big SCOOP container with beers and a small box of money.
+|{{LeonidaDayMap|x:-1939, y:6480|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (medkits)
+|[[State of Leonida|Leonida]]
+|A member found health items inside.
+|{{LeonidaDayMap|x:-7329, y:-6200|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (wallet)
+|[[Vice City]]
+|Only a wallet inside, but a crate with a grenade launcher is nearby.
+|{{LeonidaDayMap|x:-1616, y:-966|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (cocaine)
+|[[State of Leonida|Leonida]]
+|Move the crate with a forklift: cocaine inside.
+|{{LeonidaDayMap|x:-3284, y:-12|width=300|height=200|zoom=3}}
+|-
+|SCOOP Crate (shed)
+|[[State of Leonida|Leonida]]
+|Inside the shed.
+|{{LeonidaDayMap|x:-2207, y:6017|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (construction site, 14th floor)
+|[[Vice City]]
+|On the 14th floor of the building under construction.
+|{{LeonidaDayMap|x:37, y:2251|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (blocked by crates)
+|[[Vice City]]
+|Near the big tower, blocked by crates. Use Focus.
+|{{LeonidaDayMap|x:-2579, y:-2165|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (boat storage)
+|[[State of Leonida|Leonida]]
+|At the boat storage.
+|{{LeonidaDayMap|x:464, y:3284|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (Molotovs)
+|[[Waning Sands]]
+|Molotovs inside. Use the bulldozer from the construction site.
+|{{LeonidaDayMap|x:-448, y:4759|width=300|height=200|zoom=3}}
+|-
+|SCOOP Box (Marshland sign)
+|[[Hamlet]]
+|By the Marshland sign. A member found a protein bar inside.
+|{{LeonidaDayMap|x:-3572, y:-2937|width=300|height=200|zoom=3}}
+|-
+|SCOOP Crate (two bricks of cocaine)
+|[[Vice City]]
+|A SCOOP crate with two $1,200 bricks of cocaine. It is also a stop in Boobie Time: don't pick it up during that mission, it glitches and you lose it.
+|{{LeonidaDayMap|x:-1525, y:256|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (wallet)
+|[[Port Gellhorn]]
+|A member found a wallet inside.
+|{{LeonidaDayMap|x:-7846, y:4315|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (top of the stack)
+|[[Port Gellhorn]]
+|On top of the containers, after the stunt jump.
+|{{LeonidaDayMap|x:-7709, y:5003|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (island)
+|[[State of Leonida|Leonida]]
+|Near the spot where you get shot by the blow dart. A member found cigarettes inside.
+|{{LeonidaDayMap|x:-1745, y:9101|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[State of Leonida|Leonida]]
+|Located east of the Industrial Weed Grow, on top of some other industrial containers. Destroy the debris by shooting the propane tank in-front.
+|{{LeonidaDayMap|x:-5474, y:-1094|width=300|height=200|zoom=3}}
+|-
+|SCOOP Crate (Molotovs)
+|[[State of Leonida|Leonida]]
+|A member found Molotov cocktails inside.
+|{{LeonidaDayMap|x:-4813, y:-395|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (forklift)
+|[[State of Leonida|Leonida]]
+|Move the crates in front of it with the pallet truck/forklift next to it, then open it.
+|{{LeonidaDayMap|x:1946, y:-1057|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (blocked)
+|[[Vice City]]
+|Some stuff is blocking it: move it with a truck or a forklift.
+|{{LeonidaDayMap|x:-2181, y:-2427|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[State of Leonida|Leonida]]
+|A member found sticky bombs inside.
+|{{LeonidaDayMap|x:-1336, y:9016|width=300|height=200|zoom=3}}
+|-
+|SCOOP Crate (behind the steps)
+|[[Capri]]
+|Tucked a little behind the steps.
+|{{LeonidaDayMap|x:-6773, y:508|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (ARMS)
+|[[State of Leonida|Leonida]]
+|Full of weapons. Near the drone racing tent.
+|{{LeonidaDayMap|x:-3485, y:7553|width=300|height=200|zoom=3}}
+|-
+|SCOOP Box (mechanic's workshop)
+|[[State of Leonida|Leonida]]
+|On the wall inside the mechanic's workshop.
+|{{LeonidaDayMap|x:-3528, y:-2020|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[State of Leonida|Leonida]]
+|
+|{{LeonidaDayMap|x:-1956, y:6013|width=300|height=200|zoom=3}}
+|-
+|SCOOP Crate (storage area)
+|[[Vice City]]
+|A smaller crate inside the storage area.
+|{{LeonidaDayMap|x:-1396, y:834|width=300|height=200|zoom=3}}
+|-
+|SCOOP Crate (construction site)
+|[[Vice City]]
+|In the corner of the construction site.
+|{{LeonidaDayMap|x:-851, y:251|width=300|height=200|zoom=3}}
+|-
+|Cocaine container
+|[[State of Leonida|Leonida]]
+|2 bags of cocaine (400$ each)
+|{{LeonidaDayMap|x:-4249, y:194|width=300|height=200|zoom=3}}
+|-
+|Scoop container
+|[[Vice Beach]]
+|Scoop container with money in
+|{{LeonidaDayMap|x:1989, y:1762|width=300|height=200|zoom=3}}
+|-
+|Scoop Molotov
+|[[Vice City]]
+|Inside the cargo container
+|{{LeonidaDayMap|x:-1023, y:1148|width=300|height=200|zoom=3}}
+|-
+|SCOOP Containers 12.5
+|[[State of Leonida|Leonida]]
+|
+|{{LeonidaDayMap|x:-3299, y:-5216|width=300|height=200|zoom=3}}
+|-
+|dalton dockyard
+|[[State of Leonida|Leonida]]
+|jewelry
+|{{LeonidaDayMap|x:1952, y:-1058|width=300|height=200|zoom=3}}
+|-
+|Loading bay box
+|[[Vice City]]
+|A scoop box that's right at the loading bay with cigars
+|{{LeonidaDayMap|x:-500, y:331|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (Torture Room)
+|[[Hamlet]]
+|
+|{{LeonidaDayMap|x:-2900, y:-3531|width=300|height=200|zoom=3}}
+|-
+|container with drugs
+|[[Vice Beach]]
+|need to push the oil bucket to get it
+|{{LeonidaDayMap|x:963, y:2847|width=300|height=200|zoom=3}}
+|-
+|SCOOP Containers (behind the logs)
+|[[State of Leonida|Leonida]]
+|In the sawmill behind the logs
+|{{LeonidaDayMap|x:-1032, y:6588|width=300|height=200|zoom=3}}
+|-
+|Scoop container southside
+|[[Vice City]]
+|
+|{{LeonidaDayMap|x:-1691, y:-2409|width=300|height=200|zoom=3}}
+|-
+|Scoop Crate
+|[[Vice City]]
+|On the barge, sticky bombs.
+|{{LeonidaDayMap|x:-3727, y:-760|width=300|height=200|zoom=3}}
+|-
+|SCOOP Small Container
+|[[Vice City]]
+|Small box with speargun inside
+|{{LeonidaDayMap|x:-1155, y:-394|width=300|height=200|zoom=3}}
+|-
+|Scoop
+|[[State of Leonida|Leonida]]
+|
+|{{LeonidaDayMap|x:-5178, y:2388|width=300|height=200|zoom=3}}
+|-
+|SCOOP Box
+|[[Hamlet]]
+|Near the fence
+|{{LeonidaDayMap|x:-1911, y:-3413|width=300|height=200|zoom=3}}
+|-
+|Scoop container(hard)
+|[[State of Leonida|Leonida]]
+|On top of 3 other containers. Need helicopter to get to.
+|{{LeonidaDayMap|x:-966, y:7110|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[State of Leonida|Leonida]]
+|Lot of Weapons, ammo, frag grenades and a body armour.
+|{{LeonidaDayMap|x:-4727, y:-418|width=300|height=200|zoom=3}}
+|-
+|Container car
+|[[Vice Beach]]
+|Carro dentro do conteiner
+|{{LeonidaDayMap|x:1539, y:1068|width=300|height=200|zoom=3}}
+|-
+|SCOOP Box (Explosives)
+|[[State of Leonida|Leonida]]
+|Found behind the truck closest to the building
+|{{LeonidaDayMap|x:107, y:3242|width=300|height=200|zoom=3}}
+|-
+|Scoop Box behind the house
+|[[Hamlet]]
+|I found a grenade launcher here.
+|{{LeonidaDayMap|x:-2517, y:-3918|width=300|height=200|zoom=3}}
+|-
+|Scoop Contanier (Chips)
+|[[Vice City]]
+|From the Boat South-East
+|{{LeonidaDayMap|x:-1641, y:735|width=300|height=200|zoom=3}}
+|-
+|scoop box
+|[[Port Gellhorn]]
+|inside the aluminium and red garage
+|{{LeonidaDayMap|x:-6525, y:3901|width=300|height=200|zoom=3}}
+|-
+|SCOOP loot box
+|[[Vice City]]
+|behind some containers
+|{{LeonidaDayMap|x:-4071, y:-14|width=300|height=200|zoom=3}}
+|-
+|cocaine
+|[[Watson Bay]]
+|on the left as you enter
+|{{LeonidaDayMap|x:-5173, y:-3154|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (Cocaine)
+|[[State of Leonida|Leonida]]
+|Scoop box
+|{{LeonidaDayMap|x:-5410, y:6862|width=300|height=200|zoom=3}}
+|-
+|3x SCOOP Containers
+|[[State of Leonida|Leonida]]
+|There’s 3 here, you can see them all from the road. All the workers and security guards will attack you.
+|{{LeonidaDayMap|x:514, y:-721|width=300|height=200|zoom=3}}
+|-
+|L33F JO3N1N
+|[[Port Gellhorn]]
+|3 ATMs in the container.
+|{{LeonidaDayMap|x:-7570, y:5150|width=300|height=200|zoom=3}}
+|-
+|SCOOP Crate (Sticky Bombs)
+|[[Port Gellhorn]]
+|Found in the back of the garage
+|{{LeonidaDayMap|x:-6770, y:2348|width=300|height=200|zoom=3}}
+|-
+|Sticky Bombs SCOOP Box
+|[[Port Gellhorn]]
+|SCOOP Container that holds sticky bombs
+|{{LeonidaDayMap|x:-6118, y:5227|width=300|height=200|zoom=3}}
+|-
+|Scoop Container (Over River Scrapyard)
+|[[Vice City]]
+|Contains a Dinka Donk Verus
+|{{LeonidaDayMap|x:-1487, y:647|width=300|height=200|zoom=3}}
+|-
+|Scoop container
+|[[Vice Beach]]
+|
+|{{LeonidaDayMap|x:957, y:2840|width=300|height=200|zoom=3}}
+|-
+|Scoop Container
+|[[Vice City]]
+|Behind the building across the street from Aunt Zolas Soul Food
+|{{LeonidaDayMap|x:-947, y:1251|width=300|height=200|zoom=3}}
+|-
+|Scoop
+|[[Vice City]]
+|It's North East of Mall. Found money and Yellow box in the back of container.
+|{{LeonidaDayMap|x:-1698, y:-2394|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[Hamlet]]
+|Under the overpass, near the yellow shipping containers.
+|{{LeonidaDayMap|x:-2236, y:-2869|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[Hamlet]]
+|Between Power Pole and Green Shipping Container
+|{{LeonidaDayMap|x:-2043, y:-3020|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[State of Leonida|Leonida]]
+|In the parking lot, in a pile of containers
+|{{LeonidaDayMap|x:-4763, y:1865|width=300|height=200|zoom=3}}
+|-
+|Royal Sanchez
+|[[Watson Bay]]
+|Freight container with vehicle inside.
+|{{LeonidaDayMap|x:-3896, y:-2052|width=300|height=200|zoom=3}}
+|-
+|SCOOP Box (Explosives)
+|[[Waning Sands]]
+|Behind the building next to some pavers
+|{{LeonidaDayMap|x:112, y:4317|width=300|height=200|zoom=3}}
+|-
+|Scoop Wood Box
+|[[Hamlet]]
+|Random loot inside.
+|{{LeonidaDayMap|x:-2596, y:-2611|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[State of Leonida|Leonida]]
+|Open it with the Cut-Off Tool.
+|{{LeonidaDayMap|x:-4935, y:-293|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[Vice City]]
+|Open it with the Cut-Off Tool.
+|{{LeonidaDayMap|x:-1695, y:786|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[State of Leonida|Leonida]]
+|Open it with the Cut-Off Tool.
+|{{LeonidaDayMap|x:-2452, y:5737|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[Vice City]]
+|Open it with the Cut-Off Tool.
+|{{LeonidaDayMap|x:-2245, y:-2542|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[Watson Bay]]
+|Open it with the Cut-Off Tool.
+|{{LeonidaDayMap|x:-3733, y:-2218|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[Ambrosia]]
+|Open it with the Cut-Off Tool.
+|{{LeonidaDayMap|x:-3001, y:3069|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[Vice City]]
+|Open it with the Cut-Off Tool.
+|{{LeonidaDayMap|x:48, y:2114|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[Hamlet]]
+|Open it with the Cut-Off Tool.
+|{{LeonidaDayMap|x:-2871, y:-2763|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[State of Leonida|Leonida]]
+|Open it with the Cut-Off Tool.
+|{{LeonidaDayMap|x:-5100, y:1820|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[State of Leonida|Leonida]]
+|Open it with the Cut-Off Tool.
+|{{LeonidaDayMap|x:-1830, y:-2852|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[Watson Bay]]
+|Open it with the Cut-Off Tool.
+|{{LeonidaDayMap|x:-4422, y:-2027|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[Vice City]]
+|Open it with the Cut-Off Tool.
+|{{LeonidaDayMap|x:-2330, y:685|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[Vice City]]
+|Open it with the Cut-Off Tool.
+|{{LeonidaDayMap|x:-1476, y:-2658|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[Vice City]]
+|Open it with the Cut-Off Tool.
+|{{LeonidaDayMap|x:-2525, y:817|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[Watson Bay]]
+|Open it with the Cut-Off Tool.
+|{{LeonidaDayMap|x:-5164, y:-3187|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[Vice City]]
+|Open it with the Cut-Off Tool.
+|{{LeonidaDayMap|x:-147, y:-899|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[State of Leonida|Leonida]]
+|Open it with the Cut-Off Tool.
+|{{LeonidaDayMap|x:-5099, y:1609|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[Hamlet]]
+|Open it with the Cut-Off Tool.
+|{{LeonidaDayMap|x:-2813, y:-2880|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[State of Leonida|Leonida]]
+|Open it with the Cut-Off Tool.
+|{{LeonidaDayMap|x:-1796, y:2005|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[Capri]]
+|Open it with the Cut-Off Tool.
+|{{LeonidaDayMap|x:-5865, y:-1044|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[Gloriana Key]]
+|Open it with the Cut-Off Tool.
+|{{LeonidaDayMap|x:783, y:-1785|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[Vice City]]
+|Open it with the Cut-Off Tool.
+|{{LeonidaDayMap|x:-1389, y:-29|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[Vice Beach]]
+|Open it with the Cut-Off Tool.
+|{{LeonidaDayMap|x:943, y:2169|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[State of Leonida|Leonida]]
+|Open it with the Cut-Off Tool.
+|{{LeonidaDayMap|x:-3540, y:-1050|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[Vice City]]
+|Open it with the Cut-Off Tool.
+|{{LeonidaDayMap|x:-1828, y:-1024|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[State of Leonida|Leonida]]
+|Open it with the Cut-Off Tool.
+|{{LeonidaDayMap|x:-5042, y:2725|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[State of Leonida|Leonida]]
+|Open it with the Cut-Off Tool.
+|{{LeonidaDayMap|x:-5310, y:1623|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[Vice City]]
+|Open it with the Cut-Off Tool.
+|{{LeonidaDayMap|x:-240, y:2275|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[State of Leonida|Leonida]]
+|Open it with the Cut-Off Tool.
+|{{LeonidaDayMap|x:-5571, y:5334|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[Ambrosia]]
+|Open it with the Cut-Off Tool.
+|{{LeonidaDayMap|x:-2386, y:2555|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[Watson Bay]]
+|Open it with the Cut-Off Tool.
+|{{LeonidaDayMap|x:-4992, y:-3084|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[Vice City]]
+|Open it with the Cut-Off Tool.
+|{{LeonidaDayMap|x:-577, y:2264|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[Vice City]]
+|Open it with the Cut-Off Tool.
+|{{LeonidaDayMap|x:-2028, y:-2056|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[State of Leonida|Leonida]]
+|Open it with the Cut-Off Tool.
+|{{LeonidaDayMap|x:-1408, y:-3367|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[Vice City]]
+|Open it with the Cut-Off Tool.
+|{{LeonidaDayMap|x:-1995, y:440|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[State of Leonida|Leonida]]
+|Open it with the Cut-Off Tool.
+|{{LeonidaDayMap|x:-1037, y:3660|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[Hamlet]]
+|Open it with the Cut-Off Tool.
+|{{LeonidaDayMap|x:-3122, y:-2205|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[State of Leonida|Leonida]]
+|Open it with the Cut-Off Tool.
+|{{LeonidaDayMap|x:-3152, y:2773|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[Vice City]]
+|Open it with the Cut-Off Tool.
+|{{LeonidaDayMap|x:-1139, y:-423|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[Gloriana Key]]
+|Open it with the Cut-Off Tool.
+|{{LeonidaDayMap|x:402, y:-1394|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[State of Leonida|Leonida]]
+|Open it with the Cut-Off Tool.
+|{{LeonidaDayMap|x:1605, y:-905|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[Vice Beach]]
+|Open it with the Cut-Off Tool.
+|{{LeonidaDayMap|x:1360, y:547|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[Vice City]]
+|Open it with the Cut-Off Tool.
+|{{LeonidaDayMap|x:-2105, y:920|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[Watson Bay]]
+|Open it with the Cut-Off Tool.
+|{{LeonidaDayMap|x:-4978, y:-3304|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[State of Leonida|Leonida]]
+|Open it with the Cut-Off Tool.
+|{{LeonidaDayMap|x:-3030, y:-2069|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[State of Leonida|Leonida]]
+|Open it with the Cut-Off Tool.
+|{{LeonidaDayMap|x:-9395, y:2696|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[Vice City]]
+|Open it with the Cut-Off Tool.
+|{{LeonidaDayMap|x:-1582, y:-969|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[Port Gellhorn]]
+|Open it with the Cut-Off Tool.
+|{{LeonidaDayMap|x:-6229, y:3680|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[Vice City]]
+|Open it with the Cut-Off Tool.
+|{{LeonidaDayMap|x:-2189, y:1137|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[Vice City]]
+|Open it with the Cut-Off Tool.
+|{{LeonidaDayMap|x:-2232, y:750|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[State of Leonida|Leonida]]
+|Open it with the Cut-Off Tool.
+|{{LeonidaDayMap|x:-4994, y:1618|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[Ambrosia]]
+|Open it with the Cut-Off Tool.
+|{{LeonidaDayMap|x:-3079, y:3118|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[Gloriana Key]]
+|Open it with the Cut-Off Tool.
+|{{LeonidaDayMap|x:579, y:-1223|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[Capri]]
+|Open it with the Cut-Off Tool.
+|{{LeonidaDayMap|x:-5972, y:-593|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[State of Leonida|Leonida]]
+|Open it with the Cut-Off Tool.
+|{{LeonidaDayMap|x:-4130, y:3124|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[Vice City]]
+|Open it with the Cut-Off Tool.
+|{{LeonidaDayMap|x:-1532, y:-806|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[State of Leonida|Leonida]]
+|Open it with the Cut-Off Tool.
+|{{LeonidaDayMap|x:384, y:-363|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[State of Leonida|Leonida]]
+|Open it with the Cut-Off Tool.
+|{{LeonidaDayMap|x:-4703, y:1861|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[State of Leonida|Leonida]]
+|Open it with the Cut-Off Tool.
+|{{LeonidaDayMap|x:-6269, y:-6781|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[Watson Bay]]
+|Open it with the Cut-Off Tool.
+|{{LeonidaDayMap|x:-6005, y:-2442|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[State of Leonida|Leonida]]
+|Open it with the Cut-Off Tool.
+|{{LeonidaDayMap|x:-1931, y:-4085|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[Key Lento]]
+|Open it with the Cut-Off Tool.
+|{{LeonidaDayMap|x:-2256, y:-5659|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[Vice City]]
+|Open it with the Cut-Off Tool.
+|{{LeonidaDayMap|x:-646, y:235|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[Ambrosia]]
+|Open it with the Cut-Off Tool.
+|{{LeonidaDayMap|x:-2864, y:3245|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[Port Gellhorn]]
+|Open it with the Cut-Off Tool.
+|{{LeonidaDayMap|x:-6027, y:2183|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[Hamlet]]
+|Open it with the Cut-Off Tool.
+|{{LeonidaDayMap|x:-2767, y:-3517|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[State of Leonida|Leonida]]
+|Open it with the Cut-Off Tool.
+|{{LeonidaDayMap|x:-4097, y:470|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[Waning Sands]]
+|Open it with the Cut-Off Tool.
+|{{LeonidaDayMap|x:-688, y:3835|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[State of Leonida|Leonida]]
+|Open it with the Cut-Off Tool.
+|{{LeonidaDayMap|x:-5034, y:-1086|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[State of Leonida|Leonida]]
+|Open it with the Cut-Off Tool.
+|{{LeonidaDayMap|x:-870, y:6612|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[Capri]]
+|Open it with the Cut-Off Tool.
+|{{LeonidaDayMap|x:-6242, y:-537|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[Vice City]]
+|Open it with the Cut-Off Tool.
+|{{LeonidaDayMap|x:-1302, y:1366|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[Vice City]]
+|Open it with the Cut-Off Tool.
+|{{LeonidaDayMap|x:-2319, y:858|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[Vice City]]
+|Open it with the Cut-Off Tool.
+|{{LeonidaDayMap|x:-1583, y:298|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[Vice City]]
+|Open it with the Cut-Off Tool.
+|{{LeonidaDayMap|x:-2149, y:456|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[Vice City]]
+|Open it with the Cut-Off Tool.
+|{{LeonidaDayMap|x:-1892, y:-2217|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[Hamlet]]
+|Open it with the Cut-Off Tool.
+|{{LeonidaDayMap|x:-2643, y:-2845|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[Watson Bay]]
+|Open it with the Cut-Off Tool.
+|{{LeonidaDayMap|x:-5233, y:-2857|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[Watson Bay]]
+|Open it with the Cut-Off Tool.
+|{{LeonidaDayMap|x:-5714, y:-2699|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[State of Leonida|Leonida]]
+|Open it with the Cut-Off Tool.
+|{{LeonidaDayMap|x:-1195, y:-2984|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[Vice City]]
+|Open it with the Cut-Off Tool.
+|{{LeonidaDayMap|x:-1431, y:273|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[State of Leonida|Leonida]]
+|Open it with the Cut-Off Tool.
+|{{LeonidaDayMap|x:-3578, y:7850|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (container ship deck)
+|[[State of Leonida|Leonida]]
+|On the deck of the small container ship.
+|{{LeonidaDayMap|x:-7014, y:4669|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (6th floor)
+|[[Vice City]]
+|On the 6th floor. A member found Macizo Cigars inside.
+|{{LeonidaDayMap|x:-890, y:-1436|width=300|height=200|zoom=3}}
+|-
+|SCOOP Crate (Hog House back yard)
+|[[State of Leonida|Leonida]]
+|Wooden crate in the back yard, next to the red shipping container.
+|{{LeonidaDayMap|x:-5428, y:1162|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (car park east of the cemetery)
+|[[Vice City]]
+|In the small car park east of the cemetery.
+|{{LeonidaDayMap|x:-2026, y:-2226|width=300|height=200|zoom=3}}
+|-
+|SCOOP Crate (barn)
+|[[State of Leonida|Leonida]]
+|In the barn, in the back right corner.
+|{{LeonidaDayMap|x:-2955, y:7477|width=300|height=200|zoom=3}}
+|-
+|SCOOP Crate
+|[[Gloriana Key]]
+|A small SCOOP crate, not a container: break it open (e.g. with a crowbar), no Cut-Off Tool needed.
+|{{LeonidaDayMap|x:783, y:-1775|width=300|height=200|zoom=3}}
+|-
+|SCOOP Crate
+|[[State of Leonida|Leonida]]
+|SCOOP crate.
+|{{LeonidaDayMap|x:-2794, y:-1745|width=300|height=200|zoom=3}}
+|-
+|SCOOP Box (sticky bombs)
+|[[State of Leonida|Leonida]]
+|A wooden SCOOP box with sticky bombs inside.
+|{{LeonidaDayMap|x:-2939, y:2305|width=300|height=200|zoom=3}}
+|-
+|SCOOP Box (sticky bombs)
+|[[Vice City]]
+|A wooden crate with sticky bombs inside.
+|{{LeonidaDayMap|x:-2415, y:-1825|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[State of Leonida|Leonida]]
+|A SCOOP container behind another container.
+|{{LeonidaDayMap|x:-2511, y:9129|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (train tracks)
+|[[Ambrosia]]
+|By the train tracks.
+|{{LeonidaDayMap|x:-2896, y:3184|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[Ambrosia]]
+|
+|{{LeonidaDayMap|x:-2894, y:4146|width=300|height=200|zoom=3}}
+|-
+|SCOOP Wood Box (behind the cabin)
+|[[Hamlet]]
+|Behind the cabin, next to the truck.
+|{{LeonidaDayMap|x:-2500, y:-2675|width=300|height=200|zoom=3}}
+|-
+|SCOOP Crate (car parts)
+|[[State of Leonida|Leonida]]
+|Pry it open. Under a shelter by the waterfront, between a blue barrel and a yellow concrete barrier. Car parts and loot inside.
+|{{LeonidaDayMap|x:-3388, y:-2258|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (yellow box and shovel)
+|[[Waning Sands]]
+|A yellow box with money and a shovel inside.
+|{{LeonidaDayMap|x:-528, y:4416|width=300|height=200|zoom=3}}
+|-
+|SCOOP Crate (Flamingo Island seaplanes)
+|[[Vice Beach]]
+|Two bags of weed inside.
+|{{LeonidaDayMap|x:1015, y:3216|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (medical supplies)
+|[[Vice Beach]]
+|
+|{{LeonidaDayMap|x:1036, y:2222|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[Vice City]]
+|
+|{{LeonidaDayMap|x:-4343, y:-284|width=300|height=200|zoom=3}}
+|-
+|SCOOP Crate (behind the chain-link fence)
+|[[Vice Beach]]
+|In the corner behind the chain-link fence. Contains quad parts.
+|{{LeonidaDayMap|x:990, y:-250|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (on top of containers)
+|[[State of Leonida|Leonida]]
+|On top of other containers.
+|{{LeonidaDayMap|x:-5256, y:-854|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (hangar entrance)
+|[[State of Leonida|Leonida]]
+|Green box to open at the right-side entrance of the hangar.
+|{{LeonidaDayMap|x:-3712, y:5573|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (Cuban Hermes)
+|[[Port Gellhorn]]
+|The SCOOP container next to the Albany Cuban Hermes.
+|{{LeonidaDayMap|x:-7872, y:4713|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (lumber yard)
+|[[State of Leonida|Leonida]]
+|
+|{{LeonidaDayMap|x:-4129, y:6972|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (explosives)
+|[[Vice Beach]]
+|
+|{{LeonidaDayMap|x:1524, y:319|width=300|height=200|zoom=3}}
+|-
+|SCOOP Crate (warehouse)
+|[[Vice City]]
+|Inside the warehouse.
+|{{LeonidaDayMap|x:-2006, y:343|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (airport)
+|[[State of Leonida|Leonida]]
+|
+|{{LeonidaDayMap|x:-2787, y:-789|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (Duke 556)
+|[[State of Leonida|Leonida]]
+|Contains a Duke 556 assault rifle.
+|{{LeonidaDayMap|x:-7011, y:-6349|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (sticky bombs)
+|[[State of Leonida|Leonida]]
+|Mostly sticky bombs.
+|{{LeonidaDayMap|x:-7184, y:-6281|width=300|height=200|zoom=3}}
+|-
+|SCOOP Crate (sniper ammo)
+|[[State of Leonida|Leonida]]
+|Sniper ammunition.
+|{{LeonidaDayMap|x:-7216, y:-6414|width=300|height=200|zoom=3}}
+|-
+|SCOOP Crate (boat storage bay)
+|[[State of Leonida|Leonida]]
+|Behind the third boat storage bay.
+|{{LeonidaDayMap|x:403, y:3315|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (ammunition)
+|[[State of Leonida|Leonida]]
+|On the side of a hangar.
+|{{LeonidaDayMap|x:-7046, y:-6795|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (beer)
+|[[State of Leonida|Leonida]]
+|A SCOOP container full of beer.
+|{{LeonidaDayMap|x:-6625, y:-6712|width=300|height=200|zoom=3}}
+|-
+|SCOOP Crate (first floor)
+|[[State of Leonida|Leonida]]
+|A wooden SCOOP crate on the first floor: break it open.
+|{{LeonidaDayMap|x:-1099, y:-2422|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (sticky bombs)
+|[[State of Leonida|Leonida]]
+|A member found sticky bombs inside.
+|{{LeonidaDayMap|x:-1478, y:-3420|width=300|height=200|zoom=3}}
+|}
+<!-- Open GTA 6 Map: end -->
