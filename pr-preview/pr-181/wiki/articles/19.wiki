@@ -1,0 +1,234 @@
+<!-- Open GTA 6 Map: from here to the end marker is updated from https://github.com/fbritoferreira/gta6 (CC BY 4.0). Edit the text outside it. -->
+==Interactive Map==
+{{LeonidaDayMap
+|width=100%
+|height=600
+|x:-3441, y:-4367, title:Easter Egg "He Must Be Found", description:Leonida
+|x:-4043, y:-3774, title:Easter Egg Fisherwoman Swallowed by a Python, description:Leonida
+|x:1431, y:2203, title:Easter Egg Dexter's Apartment, description:Leonida
+|x:-3571, y:-4083, title:Easter Egg Skunk Ape Attack Video, description:Leonida
+|x:-6337, y:4373, title:Easter Egg Satan, description:Port Gellhorn
+|x:-6604, y:508, title:Easter Egg Lucia Possessed, description:Capri
+|x:84, y:-1621, title:Easter Egg Killer Whale, description:Vice City
+|x:-200, y:2031, title:Easter Egg Sex Doll Warehouse, description:Vice City
+|x:-7266, y:-3928, title:Easter Egg SOS Phone Video, description:Leonida
+|x:-648, y:677, title:Easter Egg Haunted Marbelle Hotel, description:Vice City
+|x:-3794, y:7781, title:Easter Egg Moreau Watchtower, description:Leonida
+|x:-3931, y:7881, title:Easter Egg Mineshaft Carcasses, description:Leonida
+|x:389, y:408, title:Easter Egg QR Code (real website), description:Vice City
+|x:-6666, y:-87, title:Easter Egg Bugstar Van, description:Capri
+|x:-2771, y:-6503, title:Dexter's Garage, description:Key Lento
+|x:-3951, y:-4600, title:Abandoned Semi-Submersible, description:Leonida
+|x:-1998, y:-5532, title:Flamingo Garage Lounge, description:Key Lento
+|x:-2649, y:-4151, title:Alien Encounter (abandoned building), description:Hamlet
+|x:-2235, y:-5560, title:Gary's Not the Only One, description:Key Lento
+|x:-1937, y:-5351, title:Brian and Lori's House, description:Key Lento
+|x:-1733, y:339, title:Domestobot, description:Vice City
+|x:-8055, y:-6790, title:Bird Cult Ritual, description:Leonida
+|x:-8034, y:-6738, title:Bird Cult Clue, description:Leonida
+|x:-1870, y:-5347, title:Teens' Party Aftermath, description:Key Lento
+|x:-2349, y:-5550, title:Michael De Santa's Boat, description:Key Lento
+|x:-1186, y:-4540, title:Dog Family, description:Leonida
+|x:-5612, y:1087, title:Cat House, description:Leonida
+|x:-3202, y:4073, title:Spaceship Sighting, description:Ambrosia
+|x:-7466, y:359, title:Pink Leopard Dog, description:Capri
+|x:-2763, y:8909, title:Saw Easter Egg, description:Leonida
+|x:-3962, y:-4104, title:Crab Lab Puzzle, description:Leonida
+|x:1409, y:1741, title:#NoFlushers QR Code Flyer, description:Vice Beach
+|x:-621, y:733, title:Mysterious Purple Drank, description:Vice City
+|x:-4081, y:2833, title:Locked-up Bear, description:Leonida
+|x:-4082, y:7391, title:Super Mario Block, description:Leonida
+|x:-6558, y:-43, title:Breaking Bad Pest Control Front, description:Capri
+|x:-2550, y:8459, title:Hyde Island Kidnap Challenge, description:Leonida
+|x:-2754, y:7524, title:Ghost (foggy road), description:Leonida
+|x:-6499, y:2929, title:Poolside Porn Set, description:Port Gellhorn
+|x:1931, y:398, title:Scarface, description:Vice Beach
+|x:591, y:390, title:Dante's Basement (glitch), description:Vice City
+|x:-2029, y:-5660, title:Skunk Ape Flyer, description:Key Lento
+|x:-5756, y:6628, title:#NoFlushers QR Code, description:Leonida
+|x:-2627, y:-6029, title:Invincible Stalker, description:Key Lento
+|x:-3355, y:4249, title:Old Goliath Tree Carving, description:Ambrosia
+|x:-2647, y:-6031, title:Tower Lever and Button, description:Key Lento
+|x:-1498, y:2981, title:Self-Aware NPC House, description:Leonida
+|x:-3354, y:5345, title:Tommy Vercetti? (vineyard), description:Leonida
+|x:-2899, y:-3345, title:Grove Street (San Andreas reference), description:Hamlet
+|x:-3694, y:4260, title:Sex Toy Shed, description:Ambrosia
+|x:-8067, y:-435, title:Phone with an Attack Video (small camp), description:Leonida
+|x:-4424, y:-4459, title:Harmless Crocodiles (riverbank), description:Leonida
+|x:-4426, y:7421, title:Dead Man Under the Bridge, description:Leonida
+|x:-3953, y:-3916, title:Hanging Body with Alligators, description:Leonida
+|x:-1799, y:8522, title:Bunker (door code 3612), description:Leonida
+|x:553, y:1400, title:Piano Playing Previous GTA Themes, description:Leonida
+|x:-5571, y:6868, title:Burning House, description:Leonida
+|x:-2848, y:-3720, title:Artificial Leg, description:Hamlet
+|x:245, y:4994, title:#NoFlushers QR Code (men's bathroom), description:Leonida
+|x:-1906, y:8384, title:Cloned Bodies Bunker, description:Leonida
+|x:-7381, y:-6364, title:Birthday Pizza Party, description:Leonida
+|x:-5702, y:6793, title:Satanic Room (Benson Real Estate office), description:Leonida
+|x:-2201, y:7968, title:Caravan with Two Bodies, description:Leonida
+|x:-3088, y:-5776, title:Cool Dog on a Jet Ski, description:Leonida
+|x:654, y:6329, title:St. Lucia Lighthouse Ghosts, description:Leonida
+|x:524, y:6418, title:The Ghost's House, description:Leonida
+|x:1158, y:6472, title:The Ghost Ship, description:Leonida
+|x:-9237, y:3521, title:Stranded Hovercraft, description:Leonida
+|x:-1109, y:6499, title:#NoFlushers QR Code (bar bathroom), description:Leonida
+|x:-2577, y:-6293, title:Murder House, description:Key Lento
+|x:-6377, y:-6232, title:Leviathan Graffiti, description:Leonida
+|x:2446, y:-1735, title:Man Underwater (Kraken sculpture), description:Leonida
+|x:-2621, y:-6020, title:Vice City Portal Step 1, description:Key Lento
+|x:-950, y:-665, title:Vice City Portal Step 2, description:Vice City
+|x:-2030, y:-5565, title:Vice City Portal Step 3, description:Key Lento
+|x:-2881, y:719, title:Keyboard Demo, description:Vice City
+|x:-1570, y:-3631, title:Vice City Portal Final Step, description:Leonida
+|x:-7276, y:-3902, title:#SendBeer Sign, description:Leonida
+|x:-6656, y:7, title:Halloween House with a Ghostbusters Car, description:Capri
+|x:-1575, y:2948, title:Mannequin House, description:Leonida
+|x:-346, y:1512, title:#NoFlushers QR Code (shower), description:Vice City
+|x:-3997, y:2123, title:#NoFlushers QR Code (women's bathroom), description:Leonida
+|x:-5339, y:3515, title:Tommy Vercetti Garden Gnome, description:Port Gellhorn
+|x:-3555, y:6567, title:Hidden Party Cave, description:Leonida
+|x:-1470, y:3904, title:The Voice in the Tall Grass, description:Leonida
+|x:766, y:1383, title:Furry Mansion Hideout, description:Vice Beach
+|x:-1315, y:6932, title:Teenage Mutant Ninja Turtles Reference, description:Leonida
+|x:-6623, y:6796, title:Cool Dog on a Jet Ski (Dog Island), description:Leonida
+|x:-819, y:-558, title:#NoFlushers QR Code (Zenith gym), description:Vice City
+|x:-1422, y:7051, title:Mushroom Trip, description:Leonida
+|x:-5860, y:5524, title:Four Horses Monument (globe), description:Leonida
+|x:-6440, y:-1876, title:Disco-Potty, description:Leonida
+|x:-5517, y:6871, title:Ghost Cat, description:Leonida
+|x:-4937, y:-3410, title:Banana Robber's Car, description:Watson Bay
+|x:-2622, y:6827, title:Telefon call, description:Leonida
+|x:-8780, y:-6767, title:Underwater Base, description:Leonida
+|x:-7228, y:-1876, title:Cartel boat, description:Leonida
+|x:-6511, y:2859, title:Mini Football With Dog, description:Port Gellhorn
+|x:-3995, y:4002, title:Buddy? Check on Kyle, description:Ambrosia
+|x:-7474, y:349, title:RED DEAD REDEMPTION 2 - Assault on Braithwaite Manor, description:Capri
+|x:-7193, y:612, title:Splattered House, description:Capri
+|x:-3266, y:6311, title:Alien Abduction Video, description:Leonida
+|x:-6234, y:3319, title:Gnomes and Action Figures (billboard), description:Port Gellhorn
+|x:-468, y:-308, title:Megamundo Studios, description:Vice City
+|x:-7160, y:-3126, title:Leviathan Bones, description:Leonida
+|x:-5386, y:6977, title:Wrecked Muscle Car (Sid Thompson's house), description:Leonida
+|x:-3206, y:4082, title:Dog in an Alien Costume, description:Ambrosia
+|x:-3415, y:5106, title:Crocodile in a Cupboard, description:Leonida
+|x:-4156, y:7402, title:Mysterious Hotel Sewer, description:Leonida
+|x:-6014, y:-2441, title:Plane With a Crocodile Mouth, description:Watson Bay
+|x:-3887, y:8132, title:Conspiracy Van, description:Leonida
+|x:-2974, y:-3056, title:No Flushers Movement Building, description:Hamlet
+|x:-3404, y:4180, title:Pizza on the Roof (Breaking Bad reference), description:Ambrosia
+|x:-2659, y:-4735, title:Coin-Operated Telescope, description:Key Lento
+|x:145, y:3385, title:Serial Killer Victim 1 (Waning Sands), description:Leonida
+|x:100, y:3566, title:Serial Killer Victim 2 (Waning Sands), description:Waning Sands
+|x:11, y:3413, title:Serial Killer Victim 3 (Waning Sands), description:Waning Sands
+|x:-123, y:3450, title:Serial Killer Victim 4 (Waning Sands), description:Waning Sands
+|x:-72, y:3595, title:Serial Killer's House (Waning Sands), description:Waning Sands
+|x:-7426, y:439, title:Synthesizer Demo (music studio), description:Capri
+|x:-6380, y:-2249, title:Dog Town, description:Watson Bay
+|x:-4750, y:5474, title:Dead Fish in the Toilet, description:Leonida
+|x:-1109, y:6351, title:Jurassic Park Explorer, description:Leonida
+|x:-2350, y:-5568, title:Crime Scene Trailer, description:Key Lento
+|x:-5658, y:6735, title:Ghost Cat Meow, description:Leonida
+|x:-5685, y:6795, title:Ghost Bombay Cat, description:Leonida
+|x:-5466, y:6975, title:Ghost Cat Encounter, description:Leonida
+|x:-4617, y:-3291, title:Fishing Spots List (garage workbench), description:Watson Bay
+|x:-6129, y:393, title:Phone Under the Bridge, description:Leonida
+|x:-6853, y:113, title:Piano Demo (GTA IV theme), description:Capri
+|x:-2037, y:7621, title:Dead Biker (trail), description:Leonida
+|x:-2693, y:-6153, title:Call Kirk Flyer, description:Key Lento
+|x:-4613, y:-3848, title:Marshland Gym, description:Leonida
+|x:-2348, y:-5607, title:Streetbeefs easter egg, description:Key Lento
+|x:-1130, y:237, title:Baby Bonnet Cat, description:Vice City
+|x:-5837, y:5267, title:Police Cat, description:Port Gellhorn
+|x:-10728, y:-6009, title:The Freedom Raft, description:Leonida
+|x:-2957, y:-4130, title:Bird Cult Clue (Birdgate Hoax sign), description:Leonida
+|x:-4140, y:442, title:Sex Robots (shipping container), description:Leonida
+|x:-7329, y:559, title:Four Cats in a Garage, description:Capri
+|x:-1163, y:-220, title:President Russo's Bunkers Jose Bermudez's Apartment, description:Vice City
+|x:-6275, y:-6840, title:The Monsters Are Real (graffiti), description:Leonida
+|x:134, y:5307, title:President Russo's Bunkers Sharktooth Island Bunker, description:Leonida
+|x:-3339, y:6241, title:Skydiving Accident, description:Leonida
+|x:-5576, y:-3020, title:Sea Monster Graffiti, description:Watson Bay
+|x:-979, y:5994, title:Influencer Gym, description:Leonida
+|x:-7992, y:-299, title:Mutant Crocodile, description:Leonida
+|x:-2297, y:-5538, title:Arugula, Shirley's Dog, description:Key Lento
+|x:-5228, y:-3560, title:Simulation Message, description:Leonida
+|x:-1422, y:-6009, title:Body Tied to a Plank, description:Leonida
+|x:-3255, y:4069, title:Rottweiler House, description:Ambrosia
+|x:-3807, y:7445, title:Mannequin Town, description:Leonida
+|x:1616, y:-2323, title:Kraken Airplane Sculpture, description:Leonida
+|x:-2245, y:-5263, title:Skunk Ape Flyer, description:Key Lento
+|x:-2462, y:-5592, title:Naked Photoshoot, description:Leonida
+|x:-6786, y:3816, title:Trailer Roof Mini Golf, description:Port Gellhorn
+|x:-1044, y:6064, title:Decomposing Cow, description:Leonida
+|x:178, y:2912, title:#NoFlushers Sticker (locked men's room), description:Leonida
+|x:-1356, y:2835, title:Peewees Letters Reward, description:Leonida
+|x:-1906, y:-3961, title:Mutant Crocodile, description:Leonida
+|x:-3564, y:-3539, title:Inflatable Dangers, description:Hamlet
+|x:-2888, y:6897, title:Dam Controls, description:Leonida
+|x:1684, y:1843, title:Flat Earther, description:Vice Beach
+|x:-847, y:1392, title:Ragdoll the Cat, description:Vice City
+|x:-6490, y:4203, title:Microwave Mailbox, description:Port Gellhorn
+|x:-5166, y:459, title:Photo of Ulfsstaðr, description:Leonida
+|x:-2948, y:-6524, title:"I Knew You Would Do This" Note, description:Key Lento
+|x:-2748, y:6463, title:Big Ball in a Tree, description:Leonida
+|x:-2656, y:4399, title:Kidnap Torture Chair, description:Ambrosia
+|x:-7334, y:525, title:Influencer's Garage Gym, description:Capri
+|x:2070, y:1980, title:Dog's Hidden Den, description:Vice Beach
+|x:485, y:1298, title:Caged Puma (garage), description:Leonida
+|x:478, y:1207, title:Pet Gopher Tortoise, description:Leonida
+|x:338, y:4414, title:Old Lady Phone Sex, description:Waning Sands
+|x:854, y:3412, title:Scam Call Center, description:Leonida
+|x:-162, y:3099, title:Torture Room (hammer and saw), description:Waning Sands
+|x:-6052, y:-4910, title:Tenebrae Lux Break the Fourth Wall, description:Leonida
+|x:650, y:6938, title:Sperm Whale, description:Leonida
+|x:-288, y:3738, title:Arthur Morgan Plushie, description:Waning Sands
+|x:-16, y:676, title:Nude Party Beach House, description:Leonida
+|x:-3999, y:-2431, title:Aliens Took My Dad, description:Watson Bay
+|x:-7146, y:76, title:Makeshift Rooftop Mini Golf, description:Capri
+|x:-623, y:675, title:Gunther Griffin Paper Company, description:Vice City
+|x:-4599, y:2632, title:Easter Egg QR Code (NoFlushers), description:Leonida
+|x:-5208, y:296, title:Prosthetic Leg (radio tower), description:Leonida
+|x:-5267, y:4295, title:Firework Box (under the bridge), description:Leonida
+|x:1927, y:1587, title:Treatment Room 03, description:Vice Beach
+|x:-6171, y:-5084, title:Terrible Tim, description:Leonida
+|x:-2482, y:-5970, title:Rad Dads Redemption Tour Poster, description:Key Lento
+|x:-5649, y:110, title:Friday the 13th Machete, description:Capri
+|x:-169, y:2187, title:Diva Dog, description:Vice City
+|x:-4982, y:5966, title:Wishing Well, description:Leonida
+|x:-2591, y:-3124, title:BMX Stunt Video, description:Hamlet
+|x:-7985, y:-506, title:Camp with Dead Bodies, description:Leonida
+|x:-2162, y:-5766, title:Toy Versions of 3D Universe Vehicles, description:Key Lento
+|x:-2987, y:7009, title:Mine Entrance, description:Leonida
+|x:-2041, y:3793, title:Trapped Yorkshire Terrier (Midway Motel), description:Ambrosia
+|x:-3161, y:6950, title:Martha's Letter, description:Leonida
+|x:-1877, y:-1920, title:Murder House, description:Vice City
+|x:-2609, y:6878, title:Dead Brother, description:Leonida
+|x:-7422, y:541, title:Grandma's BDSM Room, description:Capri
+|x:-720, y:6932, title:Platypus Sister Ship, description:Leonida
+|x:-309, y:3752, title:Ride 'Em Chihuahua, description:Waning Sands
+|x:-6752, y:841, title:Pool Slide, description:Capri
+|x:2051, y:1944, title:President Russo Memorial, description:Vice Beach
+|x:-684, y:1614, title:Cat House, description:Vice City
+|x:-2296, y:-5447, title:Donut Dick (pool floats), description:Key Lento
+|x:-2823, y:-3433, title:QR Code (Antichasse), description:Hamlet
+|x:-5869, y:5234, title:Leonida Gay Guide Farmer, description:Port Gellhorn
+|x:-827, y:1402, title:Glory Souls II Poster, description:Vice City
+|x:-3867, y:711, title:QR Code (#NoFlushers, Adventure Golf bathroom), description:Leonida
+|x:-388, y:1830, title:Arcade Machine Colours, description:Vice City
+|x:-4918, y:-3240, title:Extra BASE Jump (Watson Bay water tower), description:Watson Bay
+|x:-1894, y:7983, title:President Russo Connection, description:Leonida
+|x:1911, y:824, title:Nudist Gym, description:Vice Beach
+|x:-422, y:1284, title:Secret Foot Pics Room, description:Vice City
+|x:1440, y:1985, title:Captive Flamingo, description:Vice Beach
+|x:-1163, y:1487, title:Yago Memorial, description:Vice City
+|x:-7962, y:-6738, title:LISTEN + LOOK UP Graffiti, description:Leonida
+|x:-7318, y:738, title:Pole Dance Studio (garage), description:Capri
+|x:-4986, y:-2506, title:Experimental Drug (max health upgrade), description:Leonida
+|x:-6540, y:3927, title:Serial Killer Victim (pink car, junkyard), description:Port Gellhorn
+|x:1959, y:1136, title:Scott Storch at the Piano, description:Vice Beach
+|x:-19, y:3522, title:Video Recording Setup (garage), description:Waning Sands
+|x:-19, y:3511, title:Usable Treadmill (garage), description:Waning Sands
+}}
+
+225 locations recorded on Open GTA 6 Map.<ref>[https://fbritoferreira.github.io/gta6/ Open GTA 6 Map], data under CC BY 4.0.</ref>
+<!-- Open GTA 6 Map: end -->
