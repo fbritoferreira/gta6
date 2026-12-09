@@ -1,0 +1,94 @@
+<!-- Open GTA 6 Map: from here to the end marker is updated from https://github.com/fbritoferreira/gta6 (CC BY 4.0). Edit the text outside it. -->
+==Interactive Map==
+{{LeonidaDayMap
+|width=100%
+|height=600
+|x:-5213, y:-7306, title:Styling Magazine Lucia Make-up, description:Leonida
+|x:-2746, y:-6078, title:Styling Magazine Lucia Make-up, description:Key Lento
+|x:-1568, y:2950, title:Styling Magazine (Lucia's make-up), description:Leonida
+|x:-2804, y:-3322, title:Styling Magazine Lucia Buzz Cut, description:Hamlet
+|x:-2628, y:-3469, title:Styling Magazine Gothic Garnet, description:Hamlet
+|x:-235, y:2029, title:Styling Magazine Floral Bun with Wavy Framing, description:Vice City
+|x:1461, y:119, title:Styling Magazine Cat Eyes (Orange Neon & Purple), description:Vice Beach
+|x:-6131, y:4381, title:Styling Magazine Smokey Blue Make-up, description:Port Gellhorn
+|x:1955, y:1817, title:Styling Magazine Pixie Cut, description:Vice Beach
+|x:-5236, y:-7273, title:Styling Magazine Pop Star Make-up, description:Leonida
+|x:1756, y:-203, title:Styling Magazine Spiky Bun & Framing, description:Vice Beach
+|x:-970, y:1508, title:Styling Magazine Rose High Twin Buns, description:Vice City
+|x:-1620, y:455, title:Styling Magazine 80s Pop Shimmer, description:Vice City
+}}
+
+==Locations==
+13 locations recorded on Open GTA 6 Map.<ref>[https://fbritoferreira.github.io/gta6/ Open GTA 6 Map], data under CC BY 4.0.</ref>
+{| class="wikitable sortable"
+! Name
+! Area
+! Details
+! style="width:300px;" | Location
+|-
+|Styling Magazine: Lucia Make-up
+|[[State of Leonida|Leonida]]
+|Outside the staff-only door, next to a chair. Scan it to unlock a make-up style for Lucia.
+|{{LeonidaDayMap|x:-5213, y:-7306|width=300|height=200|zoom=3}}
+|-
+|Styling Magazine: Lucia Make-up
+|[[Key Lento]]
+|On top of the bed. Scannable with Waink.
+|{{LeonidaDayMap|x:-2746, y:-6078|width=300|height=200|zoom=3}}
+|-
+|Styling Magazine (Lucia's make-up)
+|[[State of Leonida|Leonida]]
+|A styling magazine that unlocks a new make-up style for Lucia.
+|{{LeonidaDayMap|x:-1568, y:2950|width=300|height=200|zoom=3}}
+|-
+|Styling Magazine: Lucia Buzz Cut
+|[[Hamlet]]
+|On the coffee table.
+|{{LeonidaDayMap|x:-2804, y:-3322|width=300|height=200|zoom=3}}
+|-
+|Styling Magazine: Gothic Garnet
+|[[Hamlet]]
+|Unlocks the Gothic make-up style for Lucia. The entrance is right across the street from the police station.
+|{{LeonidaDayMap|x:-2628, y:-3469|width=300|height=200|zoom=3}}
+|-
+|Styling Magazine: Floral Bun with Wavy Framing
+|[[Vice City]]
+|Unlocks a Lucia hairstyle.
+|{{LeonidaDayMap|x:-235, y:2029|width=300|height=200|zoom=3}}
+|-
+|Styling Magazine: Cat Eyes (Orange Neon & Purple)
+|[[Vice Beach]]
+|Make-up style. In the penthouse: take the elevator.
+|{{LeonidaDayMap|x:1461, y:119|width=300|height=200|zoom=3}}
+|-
+|Styling Magazine: Smokey Blue Make-up
+|[[Port Gellhorn]]
+|On the floor by the pool.
+|{{LeonidaDayMap|x:-6131, y:4381|width=300|height=200|zoom=3}}
+|-
+|Styling Magazine: Pixie Cut
+|[[Vice Beach]]
+|'''On the rooftop:''' drop down to the terrace, next to the small pool.
+|{{LeonidaDayMap|x:1955, y:1817|width=300|height=200|zoom=3}}
+|-
+|Styling Magazine: Pop Star Make-up
+|[[State of Leonida|Leonida]]
+|Scan the book next to the chair at the back of the house.
+|{{LeonidaDayMap|x:-5236, y:-7273|width=300|height=200|zoom=3}}
+|-
+|Styling Magazine: Spiky Bun & Framing
+|[[Vice Beach]]
+|A style from a style magazine, in Ocean Beach. On the rooftop of the Annabelle skyscraper: enter from the side of the building on Thompson Avenue, through a white door that leads to the elevator.
+|{{LeonidaDayMap|x:1756, y:-203|width=300|height=200|zoom=3}}
+|-
+|Styling Magazine: Rose High Twin Buns
+|[[Vice City]]
+|A style from a style magazine, in La Perle.
+|{{LeonidaDayMap|x:-970, y:1508|width=300|height=200|zoom=3}}
+|-
+|Styling Magazine: 80s Pop Shimmer
+|[[Vice City]]
+|A style from a style magazine, in Little Cuba.
+|{{LeonidaDayMap|x:-1620, y:455|width=300|height=200|zoom=3}}
+|}
+<!-- Open GTA 6 Map: end -->

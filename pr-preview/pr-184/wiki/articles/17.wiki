@@ -1,0 +1,244 @@
+<!-- Open GTA 6 Map: from here to the end marker is updated from https://github.com/fbritoferreira/gta6 (CC BY 4.0). Edit the text outside it. -->
+==Interactive Map==
+{{LeonidaDayMap
+|width=100%
+|height=600
+|x:-2016, y:8854, title:Hotspot - Tiger Grouper, description:Leonida
+|x:-4934, y:8230, title:Hotspot - Black Grouper, description:Leonida
+|x:-355, y:7331, title:Hotspot - Hogfish, description:Leonida
+|x:-1680, y:7078, title:Hotspot - Largemouth Bass, description:Leonida
+|x:1110, y:5552, title:Hotspot - Stoplight Parrotfish, description:Leonida
+|x:-6621, y:4624, title:Hotspot - Black Drum, description:Leonida
+|x:-2234, y:4605, title:Hotspot - Sea Rock Bass, description:Leonida
+|x:-2086, y:4515, title:Hotspot - Channel Catfish, description:Leonida
+|x:-9059, y:4410, title:Hotspot - Yellowfin Tuna, description:Leonida
+|x:2445, y:2819, title:Hotspot - Atlantic Spadefish, description:Leonida
+|x:-4374, y:2486, title:Hotspot - Redfin Pickerel, description:Leonida
+|x:-3971, y:1542, title:Hotspot - Cobia, description:Leonida
+|x:-8493, y:1478, title:Hotspot - Mahi-Mahi, description:Leonida
+|x:2790, y:1354, title:Hotspot - Common Snook, description:Leonida
+|x:458, y:592, title:Hotspot - Florida Gar, description:Leonida
+|x:-3357, y:464, title:Hotspot - Salt Fish, description:Leonida
+|x:-4915, y:-544, title:Hotspot - Candy Fish, description:Leonida
+|x:-8528, y:-1382, title:Hotspot - Yellowtail Snapper, description:Leonida
+|x:-7219, y:-1734, title:Hotspot - Red Northern Snapper, description:Leonida
+|x:2589, y:-2304, title:Hotspot - Green Moray Eel, description:Leonida
+|x:541, y:-2448, title:Hotspot - Red Lionfish, description:Leonida
+|x:-3475, y:-2886, title:Hotspot - Great Barracuda, description:Leonida
+|x:-6045, y:-3174, title:Hotspot - Spanish Mackerel, description:Leonida
+|x:-4218, y:-3805, title:Hotspot - Littlehead Porgy, description:Leonida
+|x:-7133, y:-4227, title:Hotspot - Redbreast Sunfish, description:Leonida
+|x:-7482, y:-4682, title:Hotspot - Blue Striped Grunt, description:Leonida
+|x:-3482, y:-4749, title:Hotspot - Atlantic Herring, description:Leonida
+|x:-1165, y:-5622, title:Hotspot - Lake Chubsucker, description:Leonida
+|x:-3843, y:-5811, title:Hotspot - Striped Bass, description:Leonida
+|x:-1718, y:-6214, title:Hotspot - Greater Amberjack, description:Leonida
+|x:-2518, y:-6803, title:Hotspot - Spotted Moray Eel, description:Leonida
+|x:-8256, y:-6906, title:Hotspot - Permit, description:Leonida
+|x:-4966, y:-7341, title:Hotspot - American Eel, description:Leonida
+|x:-3894, y:-7558, title:Hotspot - Bluegill, description:Leonida
+|x:-2278, y:-8317, title:Hotspot - Atlantic Tarpon, description:Leonida
+|x:-2238, y:-8320, title:Hotspot - Atlantic Spadefish, description:Leonida
+|x:-2120, y:8912, title:Hotspot - Striped Bass, description:Leonida
+|x:-2589, y:-8398, title:Hotspot - Northern Red Snapper, description:Leonida
+}}
+
+==Locations==
+38 locations recorded on Open GTA 6 Map.<ref>[https://fbritoferreira.github.io/gta6/ Open GTA 6 Map], data under CC BY 4.0.</ref>
+{| class="wikitable sortable"
+! Name
+! Area
+! Details
+! style="width:300px;" | Location
+|-
+|Hotspot - Tiger Grouper
+|[[State of Leonida|Leonida]]
+|
+|{{LeonidaDayMap|x:-2016, y:8854|width=300|height=200|zoom=3}}
+|-
+|Hotspot - Black Grouper
+|[[State of Leonida|Leonida]]
+|
+|{{LeonidaDayMap|x:-4934, y:8230|width=300|height=200|zoom=3}}
+|-
+|Hotspot - Hogfish
+|[[State of Leonida|Leonida]]
+|
+|{{LeonidaDayMap|x:-355, y:7331|width=300|height=200|zoom=3}}
+|-
+|Hotspot - Largemouth Bass
+|[[State of Leonida|Leonida]]
+|
+|{{LeonidaDayMap|x:-1680, y:7078|width=300|height=200|zoom=3}}
+|-
+|Hotspot - Stoplight Parrotfish
+|[[State of Leonida|Leonida]]
+|
+|{{LeonidaDayMap|x:1110, y:5552|width=300|height=200|zoom=3}}
+|-
+|Hotspot - Black Drum
+|[[State of Leonida|Leonida]]
+|
+|{{LeonidaDayMap|x:-6621, y:4624|width=300|height=200|zoom=3}}
+|-
+|Hotspot - Sea Rock Bass
+|[[State of Leonida|Leonida]]
+|
+|{{LeonidaDayMap|x:-2234, y:4605|width=300|height=200|zoom=3}}
+|-
+|Hotspot - Channel Catfish
+|[[State of Leonida|Leonida]]
+|
+|{{LeonidaDayMap|x:-2086, y:4515|width=300|height=200|zoom=3}}
+|-
+|Hotspot - Yellowfin Tuna
+|[[State of Leonida|Leonida]]
+|
+|{{LeonidaDayMap|x:-9059, y:4410|width=300|height=200|zoom=3}}
+|-
+|Hotspot - Atlantic Spadefish
+|[[State of Leonida|Leonida]]
+|
+|{{LeonidaDayMap|x:2445, y:2819|width=300|height=200|zoom=3}}
+|-
+|Hotspot - Redfin Pickerel
+|[[State of Leonida|Leonida]]
+|
+|{{LeonidaDayMap|x:-4374, y:2486|width=300|height=200|zoom=3}}
+|-
+|Hotspot - Cobia
+|[[State of Leonida|Leonida]]
+|
+|{{LeonidaDayMap|x:-3971, y:1542|width=300|height=200|zoom=3}}
+|-
+|Hotspot - Mahi-Mahi
+|[[State of Leonida|Leonida]]
+|
+|{{LeonidaDayMap|x:-8493, y:1478|width=300|height=200|zoom=3}}
+|-
+|Hotspot - Common Snook
+|[[State of Leonida|Leonida]]
+|
+|{{LeonidaDayMap|x:2790, y:1354|width=300|height=200|zoom=3}}
+|-
+|Hotspot - Florida Gar
+|[[State of Leonida|Leonida]]
+|
+|{{LeonidaDayMap|x:458, y:592|width=300|height=200|zoom=3}}
+|-
+|Hotspot - Salt Fish
+|[[State of Leonida|Leonida]]
+|
+|{{LeonidaDayMap|x:-3357, y:464|width=300|height=200|zoom=3}}
+|-
+|Hotspot - Candy Fish
+|[[State of Leonida|Leonida]]
+|
+|{{LeonidaDayMap|x:-4915, y:-544|width=300|height=200|zoom=3}}
+|-
+|Hotspot - Yellowtail Snapper
+|[[State of Leonida|Leonida]]
+|
+|{{LeonidaDayMap|x:-8528, y:-1382|width=300|height=200|zoom=3}}
+|-
+|Hotspot - Red Northern Snapper
+|[[State of Leonida|Leonida]]
+|
+|{{LeonidaDayMap|x:-7219, y:-1734|width=300|height=200|zoom=3}}
+|-
+|Hotspot - Green Moray Eel
+|[[State of Leonida|Leonida]]
+|
+|{{LeonidaDayMap|x:2589, y:-2304|width=300|height=200|zoom=3}}
+|-
+|Hotspot - Red Lionfish
+|[[State of Leonida|Leonida]]
+|
+|{{LeonidaDayMap|x:541, y:-2448|width=300|height=200|zoom=3}}
+|-
+|Hotspot - Great Barracuda
+|[[State of Leonida|Leonida]]
+|
+|{{LeonidaDayMap|x:-3475, y:-2886|width=300|height=200|zoom=3}}
+|-
+|Hotspot - Spanish Mackerel
+|[[State of Leonida|Leonida]]
+|
+|{{LeonidaDayMap|x:-6045, y:-3174|width=300|height=200|zoom=3}}
+|-
+|Hotspot - Littlehead Porgy
+|[[State of Leonida|Leonida]]
+|
+|{{LeonidaDayMap|x:-4218, y:-3805|width=300|height=200|zoom=3}}
+|-
+|Hotspot - Redbreast Sunfish
+|[[State of Leonida|Leonida]]
+|
+|{{LeonidaDayMap|x:-7133, y:-4227|width=300|height=200|zoom=3}}
+|-
+|Hotspot - Blue Striped Grunt
+|[[State of Leonida|Leonida]]
+|
+|{{LeonidaDayMap|x:-7482, y:-4682|width=300|height=200|zoom=3}}
+|-
+|Hotspot - Atlantic Herring
+|[[State of Leonida|Leonida]]
+|
+|{{LeonidaDayMap|x:-3482, y:-4749|width=300|height=200|zoom=3}}
+|-
+|Hotspot - Lake Chubsucker
+|[[State of Leonida|Leonida]]
+|
+|{{LeonidaDayMap|x:-1165, y:-5622|width=300|height=200|zoom=3}}
+|-
+|Hotspot - Striped Bass
+|[[State of Leonida|Leonida]]
+|
+|{{LeonidaDayMap|x:-3843, y:-5811|width=300|height=200|zoom=3}}
+|-
+|Hotspot - Greater Amberjack
+|[[State of Leonida|Leonida]]
+|
+|{{LeonidaDayMap|x:-1718, y:-6214|width=300|height=200|zoom=3}}
+|-
+|Hotspot - Spotted Moray Eel
+|[[State of Leonida|Leonida]]
+|
+|{{LeonidaDayMap|x:-2518, y:-6803|width=300|height=200|zoom=3}}
+|-
+|Hotspot - Permit
+|[[State of Leonida|Leonida]]
+|
+|{{LeonidaDayMap|x:-8256, y:-6906|width=300|height=200|zoom=3}}
+|-
+|Hotspot - American Eel
+|[[State of Leonida|Leonida]]
+|
+|{{LeonidaDayMap|x:-4966, y:-7341|width=300|height=200|zoom=3}}
+|-
+|Hotspot - Bluegill
+|[[State of Leonida|Leonida]]
+|
+|{{LeonidaDayMap|x:-3894, y:-7558|width=300|height=200|zoom=3}}
+|-
+|Hotspot - Atlantic Tarpon
+|[[State of Leonida|Leonida]]
+|
+|{{LeonidaDayMap|x:-2278, y:-8317|width=300|height=200|zoom=3}}
+|-
+|Hotspot - Atlantic Spadefish
+|[[State of Leonida|Leonida]]
+|Part of Cal's fishing quest.
+|{{LeonidaDayMap|x:-2238, y:-8320|width=300|height=200|zoom=3}}
+|-
+|Hotspot - Striped Bass
+|[[State of Leonida|Leonida]]
+|Around the waters surrounding the small island in Partridge Bay. Needs a Medium Saltwater Lure.
+|{{LeonidaDayMap|x:-2120, y:8912|width=300|height=200|zoom=3}}
+|-
+|Hotspot - Northern Red Snapper
+|[[State of Leonida|Leonida]]
+|Fishing spot for Northern Red Snapper.
+|{{LeonidaDayMap|x:-2589, y:-8398|width=300|height=200|zoom=3}}
+|}
+<!-- Open GTA 6 Map: end -->
