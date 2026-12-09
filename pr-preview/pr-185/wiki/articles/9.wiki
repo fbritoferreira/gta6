@@ -1,0 +1,274 @@
+<!-- Open GTA 6 Map: from here to the end marker is updated from https://github.com/fbritoferreira/gta6 (CC BY 4.0). Edit the text outside it. -->
+==Interactive Map==
+{{LeonidaDayMap
+|width=100%
+|height=600
+|x:-454, y:-2783, title:Luxury Watch, description:Leonida
+|x:-7340, y:297, title:Luxury Watch, description:Capri
+|x:-1918, y:6998, title:Luxury Watch Crowex Ambassador, description:Leonida
+|x:-11, y:3512, title:Luxury Watch B&G Ark Royal Ashore, description:Waning Sands
+|x:-6373, y:3203, title:Crowex Octane 'Orca', description:Port Gellhorn
+|x:-1939, y:-5441, title:Luxury Watch (VR Gamer house safe), description:Key Lento
+|x:-652, y:653, title:Luxury Watch (safe), description:Vice City
+|x:-7084, y:448, title:Novak Laurent Argonaut, description:Capri
+|x:800, y:1411, title:Kaleidoscope, description:Leonida
+|x:-1852, y:-5379, title:Luxury Watch, description:Key Lento
+|x:654, y:1152, title:Ashure Chrono, description:Leonida
+|x:426, y:1409, title:Crowex Ambassador, description:Leonida
+|x:-6743, y:30, title:B&G Ark Royal Quantum, description:Capri
+|x:-8371, y:-297, title:B&G Ark Royal Ashore, description:Leonida
+|x:-6653, y:-247, title:Luxury Watch B&G Ark Royal Ashore, description:Capri
+|x:1450, y:110, title:Luxury Watch Crowex Submerge 'Ratface', description:Vice Beach
+|x:-1210, y:-59, title:Luxury Watch (safe), description:Vice City
+|x:-2357, y:705, title:Luxury Watch B&G Ark Royal Ashore (gang hideout), description:Vice City
+|x:-1212, y:-43, title:Luxury Watch Novak, description:Vice City
+|x:-5391, y:-3108, title:Luxury Watch Crowex Octane Elite, description:Watson Bay
+|x:237, y:-328, title:Luxury Watch, description:Vice City
+|x:-4578, y:-2926, title:Luxury Watch B&G Ark Royal Quantum, description:Watson Bay
+|x:888, y:2394, title:Luxury Watch B&G Ark Royal Quantum, description:Vice Beach
+|x:-1054, y:763, title:Luxury Watch (safe), description:Vice City
+|x:-7433, y:443, title:Luxury Watch Crowex Ambassador, description:Capri
+|x:-2585, y:4100, title:Luxury Watch B&G Ark Royal, description:Ambrosia
+|x:-1138, y:396, title:Luxury Watch Crowex Ambassador, description:Vice City
+|x:2128, y:1375, title:Luxury Watch (follow the dog), description:Vice Beach
+|x:-2334, y:-773, title:Luxury Watch B&G Ark Royal Ashore (Black Ceramic), description:Leonida
+|x:-1685, y:-1962, title:Luxury Watch (PTT community centre), description:Vice City
+|x:1627, y:-178, title:Luxury Watch Novak Laurent Haute Grandeur, description:Vice Beach
+|x:-1637, y:-582, title:Luxury Watch Crowex Octane Pluto, description:Vice City
+|x:-6636, y:75, title:Luxury Watch B&G Ark Royal Ashore Chrono, description:Capri
+|x:-8343, y:-327, title:Luxury Watch (sunken yacht safe), description:Leonida
+|x:-2072, y:-5682, title:Luxury Watch (party house), description:Key Lento
+|x:-1738, y:335, title:Luxury Watch Crowex Submerge (Domestobot), description:Vice City
+|x:-1717, y:-2159, title:Luxury Watch B&G Ark Royal Ashore, description:Vice City
+|x:-1552, y:597, title:Luxury Watch B&G Ark Royal Ashore, description:Vice City
+|x:-942, y:7102, title:Novak Watch, description:Leonida
+|x:1918, y:-1638, title:Luxury Watch B&G Ark Royal Shore Chrono (beach), description:Leonida
+|x:-7450, y:359, title:Luxury Watch Novak Argonaut, description:Capri
+|x:531, y:4253, title:Luxury Watch (dog's stash), description:Waning Sands
+|x:577, y:1423, title:Luxury Watch Novak Laurent Haute Grandeur (Platinum & Lacquered Red), description:Leonida
+}}
+
+==Locations==
+43 locations recorded on Open GTA 6 Map.<ref>[https://fbritoferreira.github.io/gta6/ Open GTA 6 Map], data under CC BY 4.0.</ref>
+{| class="wikitable sortable"
+! Name
+! Area
+! Details
+! style="width:300px;" | Location
+|-
+|Luxury Watch
+|[[State of Leonida|Leonida]]
+|On the second floor, on the south-west (pool) side. Jump in from the roof.
+|{{LeonidaDayMap|x:-454, y:-2783|width=300|height=200|zoom=3}}
+|-
+|Luxury Watch
+|[[Capri]]
+|In the second-floor bedroom, on the right side table.
+|{{LeonidaDayMap|x:-7340, y:297|width=300|height=200|zoom=3}}
+|-
+|Luxury Watch: Crowex Ambassador
+|[[State of Leonida|Leonida]]
+|
+|{{LeonidaDayMap|x:-1918, y:6998|width=300|height=200|zoom=3}}
+|-
+|Luxury Watch: B&G Ark Royal Ashore
+|[[Waning Sands]]
+|In the bedroom, on the dresser across from the bed.
+|{{LeonidaDayMap|x:-11, y:3512|width=300|height=200|zoom=3}}
+|-
+|Crowex Octane 'Orca'
+|[[Port Gellhorn]]
+|In one of the back rooms of the bowling alley.
+|{{LeonidaDayMap|x:-6373, y:3203|width=300|height=200|zoom=3}}
+|-
+|Luxury Watch (VR Gamer house safe)
+|[[Key Lento]]
+|In the safe.
+|{{LeonidaDayMap|x:-1939, y:-5441|width=300|height=200|zoom=3}}
+|-
+|Luxury Watch (safe)
+|[[Vice City]]
+|Stored inside a safe. The access code is on the second floor.
+|{{LeonidaDayMap|x:-652, y:653|width=300|height=200|zoom=3}}
+|-
+|Novak Laurent Argonaut
+|[[Capri]]
+|On top of the bed in the master bedroom.
+|{{LeonidaDayMap|x:-7084, y:448|width=300|height=200|zoom=3}}
+|-
+|Kaleidoscope
+|[[State of Leonida|Leonida]]
+|On a table in an upstairs bedroom.
+|{{LeonidaDayMap|x:800, y:1411|width=300|height=200|zoom=3}}
+|-
+|Luxury Watch
+|[[Key Lento]]
+|In the apartment bedroom.
+|{{LeonidaDayMap|x:-1852, y:-5379|width=300|height=200|zoom=3}}
+|-
+|Ashure Chrono
+|[[State of Leonida|Leonida]]
+|On the table upstairs.
+|{{LeonidaDayMap|x:654, y:1152|width=300|height=200|zoom=3}}
+|-
+|Crowex Ambassador
+|[[State of Leonida|Leonida]]
+|On the table in the bedroom.
+|{{LeonidaDayMap|x:426, y:1409|width=300|height=200|zoom=3}}
+|-
+|B&G Ark Royal Quantum
+|[[Capri]]
+|In the safe at the VR gamer's house.
+|{{LeonidaDayMap|x:-6743, y:30|width=300|height=200|zoom=3}}
+|-
+|B&G Ark Royal Ashore
+|[[State of Leonida|Leonida]]
+|Inside the safe.
+|{{LeonidaDayMap|x:-8371, y:-297|width=300|height=200|zoom=3}}
+|-
+|Luxury Watch: B&G Ark Royal Ashore
+|[[Capri]]
+|In the upstairs bedroom.
+|{{LeonidaDayMap|x:-6653, y:-247|width=300|height=200|zoom=3}}
+|-
+|Luxury Watch: Crowex Submerge 'Ratface'
+|[[Vice Beach]]
+|On the penthouse floor, to the right after the door.
+|{{LeonidaDayMap|x:1450, y:110|width=300|height=200|zoom=3}}
+|-
+|Luxury Watch (safe)
+|[[Vice City]]
+|In a safe.
+|{{LeonidaDayMap|x:-1210, y:-59|width=300|height=200|zoom=3}}
+|-
+|Luxury Watch: B&G Ark Royal Ashore (gang hideout)
+|[[Vice City]]
+|In the gang hideout, one of the key valuables.
+|{{LeonidaDayMap|x:-2357, y:705|width=300|height=200|zoom=3}}
+|-
+|Luxury Watch: Novak
+|[[Vice City]]
+|In the room next to the bathroom with the cart.
+|{{LeonidaDayMap|x:-1212, y:-43|width=300|height=200|zoom=3}}
+|-
+|Luxury Watch: Crowex Octane Elite
+|[[Watson Bay]]
+|In the upstairs safe (code 1886).
+|{{LeonidaDayMap|x:-5391, y:-3108|width=300|height=200|zoom=3}}
+|-
+|Luxury Watch
+|[[Vice City]]
+|In the storage room.
+|{{LeonidaDayMap|x:237, y:-328|width=300|height=200|zoom=3}}
+|-
+|Luxury Watch: B&G Ark Royal Quantum
+|[[Watson Bay]]
+|On a desk inside the house, in the La Polilla Negra operation.
+|{{LeonidaDayMap|x:-4578, y:-2926|width=300|height=200|zoom=3}}
+|-
+|Luxury Watch: B&G Ark Royal Quantum
+|[[Vice Beach]]
+|In the garage next to the Vapid Brimstone Golfer.
+|{{LeonidaDayMap|x:888, y:2394|width=300|height=200|zoom=3}}
+|-
+|Luxury Watch (safe)
+|[[Vice City]]
+|Two men talk in a room on the right as you walk in<br/>the safe there holds a luxury watch.
+|{{LeonidaDayMap|x:-1054, y:763|width=300|height=200|zoom=3}}
+|-
+|Luxury Watch: Crowex Ambassador
+|[[Capri]]
+|Upstairs, on the TV stand.
+|{{LeonidaDayMap|x:-7433, y:443|width=300|height=200|zoom=3}}
+|-
+|Luxury Watch: B&G Ark Royal
+|[[Ambrosia]]
+|In the safe of the house where the man uses VR.
+|{{LeonidaDayMap|x:-2585, y:4100|width=300|height=200|zoom=3}}
+|-
+|Luxury Watch: Crowex Ambassador
+|[[Vice City]]
+|Inside the building, next to a ladder to the roof.
+|{{LeonidaDayMap|x:-1138, y:396|width=300|height=200|zoom=3}}
+|-
+|Luxury Watch (follow the dog)
+|[[Vice Beach]]
+|In the morning a dog on the beach leads you to the watch.
+|{{LeonidaDayMap|x:2128, y:1375|width=300|height=200|zoom=3}}
+|-
+|Luxury Watch: B&G Ark Royal Ashore (Black Ceramic)
+|[[State of Leonida|Leonida]]
+|In the airport's lost and found room: go inside the airport but stay in front, don't go past security.
+|{{LeonidaDayMap|x:-2334, y:-773|width=300|height=200|zoom=3}}
+|-
+|Luxury Watch (PTT community centre)
+|[[Vice City]]
+|On the table in the main room of the gang hideout.
+|{{LeonidaDayMap|x:-1685, y:-1962|width=300|height=200|zoom=3}}
+|-
+|Luxury Watch: Novak Laurent Haute Grandeur
+|[[Vice Beach]]
+|Up on the roof, south-west corner, on the couch.
+|{{LeonidaDayMap|x:1627, y:-178|width=300|height=200|zoom=3}}
+|-
+|Luxury Watch: Crowex Octane Pluto
+|[[Vice City]]
+|Third floor of the purple house (the one with the note on the fridge).
+|{{LeonidaDayMap|x:-1637, y:-582|width=300|height=200|zoom=3}}
+|-
+|Luxury Watch: B&G Ark Royal Ashore Chrono
+|[[Capri]]
+|In the safe between the two bedrooms.
+|{{LeonidaDayMap|x:-6636, y:75|width=300|height=200|zoom=3}}
+|-
+|Luxury Watch (sunken yacht safe)
+|[[State of Leonida|Leonida]]
+|In the safe inside the sunken yacht.
+|{{LeonidaDayMap|x:-8343, y:-327|width=300|height=200|zoom=3}}
+|-
+|Luxury Watch (party house)
+|[[Key Lento]]
+|Go up the outside stairs and enter through the upstairs door. In the first room on the left, on the table.
+|{{LeonidaDayMap|x:-2072, y:-5682|width=300|height=200|zoom=3}}
+|-
+|Luxury Watch: Crowex Submerge (Domestobot)
+|[[Vice City]]
+|Flip off Domestobot and he will open up a secret compartment within him that’s contain a luxury watch as well as $1,800 in cash.
+|{{LeonidaDayMap|x:-1738, y:335|width=300|height=200|zoom=3}}
+|-
+|Luxury Watch: B&G Ark Royal Ashore
+|[[Vice City]]
+|Inside the house. In the kitchen, next to the collectible weed.
+|{{LeonidaDayMap|x:-1717, y:-2159|width=300|height=200|zoom=3}}
+|-
+|Luxury Watch: B&G Ark Royal Ashore
+|[[Vice City]]
+|On a table next to the safe.
+|{{LeonidaDayMap|x:-1552, y:597|width=300|height=200|zoom=3}}
+|-
+|Novak Watch
+|[[State of Leonida|Leonida]]
+|In the yellow SCOOP container at the very top of the container stack (you need the Cut-Off Tool). Climb up with the construction machine and the truck, or land with a helicopter.
+|{{LeonidaDayMap|x:-942, y:7102|width=300|height=200|zoom=3}}
+|-
+|Luxury Watch: B&G Ark Royal Shore Chrono (beach)
+|[[State of Leonida|Leonida]]
+|Follow the dog on the beach: it leads you to a spot among the bushes with a wallet and the watch. If the dog is not there, come back later. Members report the watch only showing up when playing as Lucia.
+|{{LeonidaDayMap|x:1918, y:-1638|width=300|height=200|zoom=3}}
+|-
+|Luxury Watch: Novak Argonaut
+|[[Capri]]
+|Upstairs, on the table in the bedroom.
+|{{LeonidaDayMap|x:-7450, y:359|width=300|height=200|zoom=3}}
+|-
+|Luxury Watch (dog's stash)
+|[[Waning Sands]]
+|A random dog event on the beach to the south leads you to this spot, where you find a luxury watch. The dog also drops a wallet with some cash.
+|{{LeonidaDayMap|x:531, y:4253|width=300|height=200|zoom=3}}
+|-
+|Luxury Watch: Novak Laurent Haute Grandeur (Platinum & Lacquered Red)
+|[[State of Leonida|Leonida]]
+|Only after meeting Gene (the naked man asking for help at Ocean Beach). Jump on the car at the front, climb onto the roof and go round to the back balcony: it is on a round table.
+|{{LeonidaDayMap|x:577, y:1423|width=300|height=200|zoom=3}}
+|}
+<!-- Open GTA 6 Map: end -->

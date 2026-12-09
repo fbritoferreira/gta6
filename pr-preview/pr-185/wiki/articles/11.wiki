@@ -1,0 +1,700 @@
+<!-- Open GTA 6 Map: from here to the end marker is updated from https://github.com/fbritoferreira/gta6 (CC BY 4.0). Edit the text outside it. -->
+==Interactive Map==
+{{LeonidaDayMap
+|width=100%
+|height=600
+|x:-855, y:1378, title:Ahol Street Art, description:Vice City
+|x:-599, y:1908, title:Ahol Street Art Wheel, description:Vice City
+|x:-592, y:-70, title:Ahol Street Art Wheel 379, description:Vice City
+|x:-490, y:-171, title:Ahol Street Art Chair 135, description:Vice City
+|x:-699, y:-280, title:Ahol Street Art Pallet 353, description:Vice City
+|x:-1186, y:-1024, title:Ahol Street Art Mattress 72, description:Vice City
+|x:-442, y:1459, title:Ahol Street Art Mattress 168, description:Vice City
+|x:-1228, y:-703, title:Ahol Street Art Mattress 433, description:Vice City
+|x:-1284, y:327, title:Ahol Street Art Mattress 292, description:Vice City
+|x:1948, y:798, title:Ahol Street Art Mattress 74, description:Vice Beach
+|x:1856, y:31, title:Ahol Street Art Mattress 62, description:Vice Beach
+|x:-1140, y:1456, title:Ahol Street Art Mattress 181, description:Vice City
+|x:-1890, y:-2095, title:Ahol Street Art Mattress 133, description:Vice City
+|x:-1523, y:-30, title:Ahol Street Art Mattress 252, description:Vice City
+|x:-1384, y:823, title:Ahol Street Art Wheel 186, description:Vice City
+|x:-770, y:935, title:Ahol Street Art Tires 262, description:Vice City
+|x:-893, y:-291, title:Ahol Street Art Wheel 311, description:Vice City
+|x:-1054, y:1179, title:Ahol Street Art Wheel 296, description:Vice City
+|x:-569, y:1169, title:Ahol Street Art Containers, description:Vice City
+|x:-1166, y:1283, title:Ahol Street Art Tires, description:Vice City
+|x:-180, y:2047, title:Ahol Street Art Chair 337, description:Vice City
+|x:-942, y:1182, title:Ahol Street Art Tires 460, description:Vice City
+|x:-1587, y:-708, title:Ahol Street Art Tires 140, description:Vice City
+|x:-1463, y:-1318, title:Ahol Street Art Geographies of Trash, description:Vice City
+|x:-651, y:-1244, title:Ahol Street Art Tires 44, description:Vice City
+|x:1388, y:676, title:Ahol Street Art Tires 188, description:Vice Beach
+|x:-1102, y:-108, title:Ahol Street Art Wheel 498, description:Vice City
+|x:-1275, y:1005, title:Ahol Street Art Wheel 429, description:Vice City
+|x:-610, y:1499, title:Ahol Street Art Wheel 78, description:Vice City
+|x:-886, y:848, title:Ahol Street Art Wheel 114, description:Vice City
+|x:-1230, y:583, title:Ahol Street Art Wheel 216, description:Vice City
+|x:-1061, y:1565, title:Ahol Street Art Buckets, description:Vice City
+|x:-726, y:1217, title:Ahol Street Art Chair, description:Vice City
+|x:-1317, y:1212, title:Ahol Street Art Chair 98, description:Vice City
+|x:-382, y:2288, title:Ahol Street Art TV 367, description:Vice City
+|x:0, y:2255, title:Ahol Street Art Cone 435, description:Vice City
+|x:-237, y:2238, title:Ahol Street Art Buckets 212, description:Vice City
+|x:-455, y:1664, title:Ahol Street Art Cone 246, description:Vice City
+|x:-1218, y:-47, title:Ahol Street Art Wheel 468, description:Vice City
+|x:-941, y:1647, title:Ahol Street Art TV 137, description:Vice City
+|x:-582, y:1141, title:Ahol Street Art Fridge 442, description:Vice City
+|x:-1019, y:1342, title:Ahol Street Art Fridge 136, description:Vice City
+|x:-1316, y:-467, title:Ahol Street Art Fridge 207, description:Vice City
+|x:-1194, y:-711, title:Ahol Street Art Pallet 108, description:Vice City
+|x:1596, y:1272, title:Ahol Street Art Fridge 53, description:Vice Beach
+|x:1820, y:1271, title:Ahol Street Art Fridge 25, description:Vice Beach
+|x:-1130, y:-1586, title:Ahol Street Art Fridge 187, description:Vice City
+|x:-1144, y:-1778, title:Ahol Street Art Fridge 199, description:Vice City
+|x:-1706, y:393, title:Ahol Street Art Fridge 49, description:Vice City
+|x:-738, y:449, title:Ahol Street Art Fridge 319, description:Vice City
+|x:1814, y:188, title:Ahol Street Art Armchair 11, description:Vice Beach
+|x:1866, y:320, title:Ahol Street Art Container 290, description:Vice Beach
+|x:-1249, y:-1726, title:Ahol Street Art Pallet 432, description:Vice City
+|x:1692, y:1380, title:Ahol Street Art, description:Vice Beach
+|x:1690, y:805, title:Ahol Street Art TV 458, description:Vice Beach
+|x:-1117, y:-889, title:Ahol Street Art Buckets 394, description:Vice City
+|x:-436, y:1845, title:Ahol Street Art Stiffs Glue, description:Vice City
+|x:-1088, y:790, title:Ahol Street Art Eye Cone, description:Vice City
+|x:1823, y:1086, title:Ahol Street Art Buckets, description:Vice Beach
+|x:1626, y:388, title:Ahol Street Art Safety Cone, description:Vice Beach
+|x:1799, y:773, title:Ahol Street Art Containers, description:Vice Beach
+|x:1652, y:963, title:Ahol Street Art Chair 145, description:Vice Beach
+|x:1545, y:1769, title:Ahol Street Art Folding Chair, description:Vice Beach
+|x:-569, y:1757, title:Ahol Street Art Cone 183, description:Vice City
+|x:-498, y:834, title:Ahol Street Art Armchairs, description:Vice City
+|x:2011, y:-490, title:Ahol Street Art Pallet 434, description:Vice Beach
+|x:1964, y:912, title:Ahol Street Art Pallet 134, description:Vice Beach
+|x:-1716, y:-1759, title:Ahol Street Art Pallet 154, description:Vice City
+|x:1530, y:1075, title:Ahol Street Art Palette 234, description:Vice Beach
+|x:1353, y:636, title:Ahol Street Art TV 170, description:Vice Beach
+|x:1483, y:488, title:Ahol Street Art Palette 253, description:Vice Beach
+|x:1893, y:-236, title:Ahol Street Art Container 23, description:Vice Beach
+|x:-1172, y:-92, title:Ahol Street Art Rim, description:Vice City
+|x:-1301, y:-1481, title:Ahol Street Art (Peacock Bay, under the highway), description:Vice City
+|x:-585, y:648, title:Ahol Street Art Transversal 346, description:Vice City
+|x:-1306, y:667, title:Ahol Street Art Armchair 487, description:Vice City
+|x:1547, y:2078, title:Ahol Street Art Geographies of Trash (TVs), description:Vice Beach
+|x:1379, y:1443, title:Ahol Street Art Geographies of Trash (pallets), description:Vice Beach
+|x:-814, y:-129, title:Ahol Street Art Pallet 353, description:Vice City
+|x:-1817, y:-2069, title:Ahol Street Art Traffic Barrel, description:Vice City
+|x:-799, y:476, title:Ahol Street Art Chair (The Vault), description:Vice City
+|x:-430, y:2140, title:Ahol Street Art Container 410, description:Vice City
+|x:1750, y:1743, title:Ahol Street Art Can 211, description:Vice Beach
+|x:1364, y:425, title:Ahol Street Art Geographies of Trash (buckets), description:Vice Beach
+|x:1685, y:1090, title:Ahol Street Art Bucket 313, description:Vice Beach
+|x:-1091, y:107, title:Ahol Street Art Container 415, description:Vice City
+|x:-952, y:-1430, title:Ahol Street Art Cone 293, description:Vice City
+|x:-1359, y:-1871, title:Ahol Street Art Buckets 129, description:Vice City
+|x:-1770, y:-2179, title:Ahol Street Art Pallet 50, description:Vice City
+|x:-460, y:1034, title:Ahol Street Art TV 355, description:Vice City
+|x:-682, y:1683, title:Ahol Street Art Container 97, description:Vice City
+|x:-1310, y:-968, title:Ahol Street Art Buckets 171, description:Vice City
+|x:1605, y:-31, title:Ahol Street Art Buckets 195, description:Vice Beach
+|x:1369, y:1245, title:Ahol Street Art Armchair 205, description:Vice Beach
+|x:-700, y:-542, title:Ahol Street Art Cone 29, description:Vice City
+|x:-341, y:1369, title:Ahol Street Art Armchair 489, description:Vice City
+|x:1501, y:2182, title:Ahol Street Art Container 241, description:Leonida
+|x:2083, y:1470, title:Ahol Street Art Container 474, description:Vice Beach
+|x:-1218, y:412, title:Ahol Street Art Armchair 215, description:Vice City
+|x:-1107, y:-2243, title:Ahol Street Art Chair 370, description:Vice City
+|x:-862, y:-986, title:Ahol Street Art Chair 286, description:Vice City
+|x:1808, y:579, title:Ahol Street Art Buckets 310, description:Vice Beach
+|x:1922, y:1703, title:Ahol Street Art Buckets 437, description:Vice Beach
+|x:-847, y:258, title:Ahol Street Art Cone 492, description:Vice City
+|x:1656, y:87, title:Ahol Street Art Cone 344, description:Vice Beach
+|x:-1025, y:-367, title:Ahol Street Art Cone 12, description:Vice City
+|x:-553, y:374, title:Ahol Street Art Cone 200, description:Vice City
+|x:-667, y:303, title:Ahol Street Art Container 451, description:Vice City
+|x:1475, y:320, title:Ahol Street Art Pallet 113, description:Vice Beach
+|x:-1202, y:-1289, title:Ahol Street Art TV 422, description:Vice City
+|x:-457, y:-381, title:Ahol Street Art Pallet 307, description:Vice City
+|x:-667, y:-131, title:Ahol Street Art Container 453, description:Vice City
+|x:-1364, y:-422, title:Cone 163, description:Vice City
+|x:1685, y:1142, title:Ahol Street Art Armchair 251, description:Vice Beach
+}}
+
+==Locations==
+114 locations recorded on Open GTA 6 Map.<ref>[https://fbritoferreira.github.io/gta6/ Open GTA 6 Map], data under CC BY 4.0.</ref>
+{| class="wikitable sortable"
+! Name
+! Area
+! Details
+! style="width:300px;" | Location
+|-
+|Ahol Street Art
+|[[Vice City]]
+|A piece of Ahol street art.
+|{{LeonidaDayMap|x:-855, y:1378|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Wheel
+|[[Vice City]]
+|A piece of Ahol street art showing a wheel.
+|{{LeonidaDayMap|x:-599, y:1908|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Wheel 379
+|[[Vice City]]
+|A wheel cap at the entrance to the alleyway, between a yellow bollard and the wall.
+|{{LeonidaDayMap|x:-592, y:-70|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Chair 135
+|[[Vice City]]
+|A chair painted with black and white stripes, next to the dumpster in the alley.
+|{{LeonidaDayMap|x:-490, y:-171|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Pallet 353
+|[[Vice City]]
+|A pallet with painted eyes, just at the start of the alleyway on the right.
+|{{LeonidaDayMap|x:-699, y:-280|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Mattress 72
+|[[Vice City]]
+|In front of the stairs up to the house, on the road side.
+|{{LeonidaDayMap|x:-1186, y:-1024|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Mattress 168
+|[[Vice City]]
+|On the corner where the road comes into the lot.
+|{{LeonidaDayMap|x:-442, y:1459|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Mattress 433
+|[[Vice City]]
+|Along the short side of the red building, next to an AC unit.
+|{{LeonidaDayMap|x:-1228, y:-703|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Mattress 292
+|[[Vice City]]
+|Behind the fence, leaning against the wall.
+|{{LeonidaDayMap|x:-1284, y:327|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Mattress 74
+|[[Vice Beach]]
+|Between a brown power pole and a window, leaning against the wall.
+|{{LeonidaDayMap|x:1948, y:798|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Mattress 62
+|[[Vice Beach]]
+|Tucked around a corner next to the green dustbin and proper aganced a short wall is a matriss painted with a face
+|{{LeonidaDayMap|x:1856, y:31|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Mattress 181
+|[[Vice City]]
+|Just inside the gated area, next to a red skip.
+|{{LeonidaDayMap|x:-1140, y:1456|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Mattress 133
+|[[Vice City]]
+|Inside the bin area, leaning against the wall.
+|{{LeonidaDayMap|x:-1890, y:-2095|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Mattress 252
+|[[Vice City]]
+|Next to a green bin at the end of a parking space.
+|{{LeonidaDayMap|x:-1523, y:-30|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Wheel 186
+|[[Vice City]]
+|Behind the corner shops, in the back alley.
+|{{LeonidaDayMap|x:-1384, y:823|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Tires 262
+|[[Vice City]]
+|Between an orange construction sign and a garage marked "Keep Clear".
+|{{LeonidaDayMap|x:-770, y:935|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Wheel 311
+|[[Vice City]]
+|Under the overpass, by a support pillar.
+|{{LeonidaDayMap|x:-893, y:-291|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Wheel 296
+|[[Vice City]]
+|Down the alley, by a red concrete bollard: a wheel rim with red decoration.
+|{{LeonidaDayMap|x:-1054, y:1179|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Containers
+|[[Vice City]]
+|Under the steps, by the mailboxes.
+|{{LeonidaDayMap|x:-569, y:1169|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Tires
+|[[Vice City]]
+|Behind the red wall of Jeff's Discount Centre: a stack of tires.
+|{{LeonidaDayMap|x:-1166, y:1283|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Chair 337
+|[[Vice City]]
+|In the front doorway of the building.
+|{{LeonidaDayMap|x:-180, y:2047|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Tires 460
+|[[Vice City]]
+|Just inside the open gated area, in front of a red skip.
+|{{LeonidaDayMap|x:-942, y:1182|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Tires 140
+|[[Vice City]]
+|In the grassy corner with the rubbish and green dumpsters.
+|{{LeonidaDayMap|x:-1587, y:-708|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Geographies of Trash
+|[[Vice City]]
+|
+|{{LeonidaDayMap|x:-1463, y:-1318|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Tires 44
+|[[Vice City]]
+|
+|{{LeonidaDayMap|x:-651, y:-1244|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Tires 188
+|[[Vice Beach]]
+|In the corner of the car park, by the large red skip: a stack of tires painted green.
+|{{LeonidaDayMap|x:1388, y:676|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Wheel 498
+|[[Vice City]]
+|Behind the Euroform van, next to the silver shutters: a wheel painted with stripes.
+|{{LeonidaDayMap|x:-1102, y:-108|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Wheel 429
+|[[Vice City]]
+|Behind the petrol station, under the "GAS -" sign on the wall: a painted wheel.
+|{{LeonidaDayMap|x:-1275, y:1005|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Wheel 78
+|[[Vice City]]
+|On the right-hand corner of the building, under the purple graffiti.
+|{{LeonidaDayMap|x:-610, y:1499|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Wheel 114
+|[[Vice City]]
+|On the right side of the building, under the yellow graffiti.
+|{{LeonidaDayMap|x:-886, y:848|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Wheel 216
+|[[Vice City]]
+|On the corner of VCA, propped up by a telephone pole.
+|{{LeonidaDayMap|x:-1230, y:583|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Buckets
+|[[Vice City]]
+|'''Geographies of Trash:''' buckets on the corner, on a maintenance box.
+|{{LeonidaDayMap|x:-1061, y:1565|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Chair
+|[[Vice City]]
+|A striped black and white chair leaning against a wall.
+|{{LeonidaDayMap|x:-726, y:1217|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Chair 98
+|[[Vice City]]
+|
+|{{LeonidaDayMap|x:-1317, y:1212|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: TV 367
+|[[Vice City]]
+|'''Decor District:''' next to the dumpster by the blue and black building.
+|{{LeonidaDayMap|x:-382, y:2288|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Cone 435
+|[[Vice City]]
+|'''Decor District:''' at the construction site entrance, on the right.
+|{{LeonidaDayMap|x:0, y:2255|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Buckets 212
+|[[Vice City]]
+|'''Decor District:''' buckets looking out of a dumpster like eyes, under the big "Tetes" lettering on the side of the building.
+|{{LeonidaDayMap|x:-237, y:2238|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Cone 246
+|[[Vice City]]
+|'''Crosstown:''' across the street from 247 - Bayside, by a wall that says "SAUTE".
+|{{LeonidaDayMap|x:-455, y:1664|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Wheel 468
+|[[Vice City]]
+|Tucked in the alcove of the blue building next to the dirt mound: a wheel covered in striped paint.
+|{{LeonidaDayMap|x:-1218, y:-47|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: TV 137
+|[[Vice City]]
+|On the ground outside the store.
+|{{LeonidaDayMap|x:-941, y:1647|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Fridge 442
+|[[Vice City]]
+|At the base of the Brian Bradley ad sign: a fridge with blue paint on its side.
+|{{LeonidaDayMap|x:-582, y:1141|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Fridge 136
+|[[Vice City]]
+|At the corner of the Tropical Thrift: a fridge painted blue.
+|{{LeonidaDayMap|x:-1019, y:1342|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Fridge 207
+|[[Vice City]]
+|Down the middle of an alleyway, between some old boxes and a green dumpster: a fridge painted blue.
+|{{LeonidaDayMap|x:-1316, y:-467|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Pallet 108
+|[[Vice City]]
+|A painted pallet with boxes on it, by the fence.
+|{{LeonidaDayMap|x:-1194, y:-711|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Fridge 53
+|[[Vice Beach]]
+|Just inside an alleyway by some rubbish: a fridge painted blue.
+|{{LeonidaDayMap|x:1596, y:1272|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Fridge 25
+|[[Vice Beach]]
+|Next to a green dumpster at the end of a parking spot: a fridge painted blue.
+|{{LeonidaDayMap|x:1820, y:1271|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Fridge 187
+|[[Vice City]]
+|Just inside an alleyway, next to a green cabinet and cardboard boxes: a fridge painted blue.
+|{{LeonidaDayMap|x:-1130, y:-1586|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Fridge 199
+|[[Vice City]]
+|Just under the overhang of some flats: a fridge painted blue.
+|{{LeonidaDayMap|x:-1144, y:-1778|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Fridge 49
+|[[Vice City]]
+|Under a telephone pole next to Logan's Machine Shop: a fridge painted blue.
+|{{LeonidaDayMap|x:-1706, y:393|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Fridge 319
+|[[Vice City]]
+|On the sidewalk next to a staircase: a fridge painted blue.
+|{{LeonidaDayMap|x:-738, y:449|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Armchair 11
+|[[Vice Beach]]
+|
+|{{LeonidaDayMap|x:1814, y:188|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Container 290
+|[[Vice Beach]]
+|Ocean Beach.
+|{{LeonidaDayMap|x:1866, y:320|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Pallet 432
+|[[Vice City]]
+|On the road next to the bus pull-over.
+|{{LeonidaDayMap|x:-1249, y:-1726|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art
+|[[Vice Beach]]
+|Between the bank and Ammu-Nation.
+|{{LeonidaDayMap|x:1692, y:1380|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: TV 458
+|[[Vice Beach]]
+|By the dumpster.
+|{{LeonidaDayMap|x:1690, y:805|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Buckets 394
+|[[Vice City]]
+|To the left of the Food Mart entrance, Tequesta.
+|{{LeonidaDayMap|x:-1117, y:-889|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Stiffs Glue
+|[[Vice City]]
+|By the bus stop.
+|{{LeonidaDayMap|x:-436, y:1845|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Eye Cone
+|[[Vice City]]
+|Next to the trash can.
+|{{LeonidaDayMap|x:-1088, y:790|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Buckets
+|[[Vice Beach]]
+|'''Geographies of Trash:''' Buckets.
+|{{LeonidaDayMap|x:1823, y:1086|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Safety Cone
+|[[Vice Beach]]
+|
+|{{LeonidaDayMap|x:1626, y:388|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Containers
+|[[Vice Beach]]
+|'''Geographies of Trash:''' under the metal garage door.
+|{{LeonidaDayMap|x:1799, y:773|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Chair 145
+|[[Vice Beach]]
+|
+|{{LeonidaDayMap|x:1652, y:963|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Folding Chair
+|[[Vice Beach]]
+|A folding chair under the stairs.
+|{{LeonidaDayMap|x:1545, y:1769|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Cone 183
+|[[Vice City]]
+|La Perla.
+|{{LeonidaDayMap|x:-569, y:1757|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Armchairs
+|[[Vice City]]
+|'''Geographies of Trash:''' Armchairs.
+|{{LeonidaDayMap|x:-498, y:834|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Pallet 434
+|[[Vice Beach]]
+|On a pallet leaning on a shop door, Ocean Beach.
+|{{LeonidaDayMap|x:2011, y:-490|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Pallet 134
+|[[Vice Beach]]
+|Ocean Beach. Against the white building, between the drain spout and the power pole.
+|{{LeonidaDayMap|x:1964, y:912|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Pallet 154
+|[[Vice City]]
+|Southside. Leaning on the side of the gas station store, next to the staff entrance.
+|{{LeonidaDayMap|x:-1716, y:-1759|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Palette 234
+|[[Vice Beach]]
+|
+|{{LeonidaDayMap|x:1530, y:1075|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: TV 170
+|[[Vice Beach]]
+|
+|{{LeonidaDayMap|x:1353, y:636|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Palette 253
+|[[Vice Beach]]
+|
+|{{LeonidaDayMap|x:1483, y:488|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Container 23
+|[[Vice Beach]]
+|
+|{{LeonidaDayMap|x:1893, y:-236|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Rim
+|[[Vice City]]
+|A painted rim against the wall, near the garage door.
+|{{LeonidaDayMap|x:-1172, y:-92|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art (Peacock Bay, under the highway)
+|[[Vice City]]
+|Under the highway.
+|{{LeonidaDayMap|x:-1301, y:-1481|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Transversal 346
+|[[Vice City]]
+|Go inside.
+|{{LeonidaDayMap|x:-585, y:648|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Armchair 487
+|[[Vice City]]
+|At the corner of the building.
+|{{LeonidaDayMap|x:-1306, y:667|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Geographies of Trash (TVs)
+|[[Vice Beach]]
+|Corner of the building.
+|{{LeonidaDayMap|x:1547, y:2078|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Geographies of Trash (pallets)
+|[[Vice Beach]]
+|Leaning against a container.
+|{{LeonidaDayMap|x:1379, y:1443|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Pallet 353
+|[[Vice City]]
+|
+|{{LeonidaDayMap|x:-814, y:-129|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Traffic Barrel
+|[[Vice City]]
+|On an orange traffic barrel at a construction site in Southside, next to metal cages and blue portable toilets.
+|{{LeonidaDayMap|x:-1817, y:-2069|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Chair (The Vault)
+|[[Vice City]]
+|Up the stairs on the left side of the building.
+|{{LeonidaDayMap|x:-799, y:476|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Container 410
+|[[Vice City]]
+|Across from the art museum.
+|{{LeonidaDayMap|x:-430, y:2140|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Can 211
+|[[Vice Beach]]
+|
+|{{LeonidaDayMap|x:1750, y:1743|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Geographies of Trash (buckets)
+|[[Vice Beach]]
+|In a parking space at the side of the buildings.
+|{{LeonidaDayMap|x:1364, y:425|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Bucket 313
+|[[Vice Beach]]
+|Ocean Beach.
+|{{LeonidaDayMap|x:1685, y:1090|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Container 415
+|[[Vice City]]
+|A piece of Ahol street art showing a container, in Little Cuba.
+|{{LeonidaDayMap|x:-1091, y:107|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Cone 293
+|[[Vice City]]
+|A piece of Ahol street art showing a traffic cone, in Starfish Island. Near the road, on the plot.
+|{{LeonidaDayMap|x:-952, y:-1430|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Buckets 129
+|[[Vice City]]
+|A piece of Ahol street art showing buckets, in Peacock Bay. Near the banana tree.
+|{{LeonidaDayMap|x:-1359, y:-1871|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Pallet 50
+|[[Vice City]]
+|A wooden pallet painted with what look like eyes, in Southside.
+|{{LeonidaDayMap|x:-1770, y:-2179|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: TV 355
+|[[Vice City]]
+|A piece of Ahol street art showing a TV, in Bayside.
+|{{LeonidaDayMap|x:-460, y:1034|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Container 97
+|[[Vice City]]
+|A piece of Ahol street art showing a container, in La Perle.
+|{{LeonidaDayMap|x:-682, y:1683|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Buckets 171
+|[[Vice City]]
+|A piece of Ahol street art showing buckets, in Salton.
+|{{LeonidaDayMap|x:-1310, y:-968|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Buckets 195
+|[[Vice Beach]]
+|A piece of Ahol street art showing buckets, in Ocean Beach.
+|{{LeonidaDayMap|x:1605, y:-31|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Armchair 205
+|[[Vice Beach]]
+|A piece of Ahol street art showing an armchair, in Ocean Beach.
+|{{LeonidaDayMap|x:1369, y:1245|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Cone 29
+|[[Vice City]]
+|A piece of Ahol street art showing a traffic cone, in Downtown.
+|{{LeonidaDayMap|x:-700, y:-542|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Armchair 489
+|[[Vice City]]
+|A piece of Ahol street art showing an armchair, in Bayside.
+|{{LeonidaDayMap|x:-341, y:1369|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Container 241
+|[[State of Leonida|Leonida]]
+|A piece of Ahol street art showing a container, in Washington Beach.
+|{{LeonidaDayMap|x:1501, y:2182|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Container 474
+|[[Vice Beach]]
+|A piece of Ahol street art showing a container, in Washington Beach.
+|{{LeonidaDayMap|x:2083, y:1470|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Armchair 215
+|[[Vice City]]
+|A piece of Ahol street art showing an armchair, in Little Cuba.
+|{{LeonidaDayMap|x:-1218, y:412|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Chair 370
+|[[Vice City]]
+|A piece of Ahol street art showing a chair, in Peacock Bay.
+|{{LeonidaDayMap|x:-1107, y:-2243|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Chair 286
+|[[Vice City]]
+|A piece of Ahol street art showing a chair, in Tequesta.
+|{{LeonidaDayMap|x:-862, y:-986|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Buckets 310
+|[[Vice Beach]]
+|A piece of Ahol street art showing buckets, in Ocean Beach.
+|{{LeonidaDayMap|x:1808, y:579|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Buckets 437
+|[[Vice Beach]]
+|A piece of Ahol street art showing buckets, in Washington Beach.
+|{{LeonidaDayMap|x:1922, y:1703|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Cone 492
+|[[Vice City]]
+|A piece of Ahol street art showing a traffic cone, in Downtown.
+|{{LeonidaDayMap|x:-847, y:258|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Cone 344
+|[[Vice Beach]]
+|A piece of Ahol street art showing a traffic cone, in Ocean Beach.
+|{{LeonidaDayMap|x:1656, y:87|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Cone 12
+|[[Vice City]]
+|A piece of Ahol street art showing a traffic cone, in Downtown.
+|{{LeonidaDayMap|x:-1025, y:-367|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Cone 200
+|[[Vice City]]
+|A piece of Ahol street art showing a traffic cone, in Downtown.
+|{{LeonidaDayMap|x:-553, y:374|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Container 451
+|[[Vice City]]
+|A piece of Ahol street art showing a container, in Downtown.
+|{{LeonidaDayMap|x:-667, y:303|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Pallet 113
+|[[Vice Beach]]
+|A piece of Ahol street art showing a pallet, in Ocean Beach.
+|{{LeonidaDayMap|x:1475, y:320|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: TV 422
+|[[Vice City]]
+|A piece of Ahol street art showing a TV, in Tequesta.
+|{{LeonidaDayMap|x:-1202, y:-1289|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Pallet 307
+|[[Vice City]]
+|A piece of Ahol street art showing a pallet, in Downtown.
+|{{LeonidaDayMap|x:-457, y:-381|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Container 453
+|[[Vice City]]
+|In the shopping centre.
+|{{LeonidaDayMap|x:-667, y:-131|width=300|height=200|zoom=3}}
+|-
+|Cone 163
+|[[Vice City]]
+|
+|{{LeonidaDayMap|x:-1364, y:-422|width=300|height=200|zoom=3}}
+|-
+|Ahol Street Art: Armchair 251
+|[[Vice Beach]]
+|In the alley, next to four trash cans.
+|{{LeonidaDayMap|x:1685, y:1142|width=300|height=200|zoom=3}}
+|}
+<!-- Open GTA 6 Map: end -->

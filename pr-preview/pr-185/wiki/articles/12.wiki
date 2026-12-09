@@ -1,0 +1,94 @@
+<!-- Open GTA 6 Map: from here to the end marker is updated from https://github.com/fbritoferreira/gta6 (CC BY 4.0). Edit the text outside it. -->
+==Interactive Map==
+{{LeonidaDayMap
+|width=100%
+|height=600
+|x:-2170, y:-5286, title:Styling Magazine Square Goatee (Jason), description:Key Lento
+|x:-2187, y:-5369, title:Styling Magazine Beard Style, description:Key Lento
+|x:-4930, y:-2990, title:Styling Magazine Cowboy Horseshoe Mustache, description:Watson Bay
+|x:-338, y:-2588, title:Styling Magazine Light Blonde Wavy Spikes, description:Leonida
+|x:-245, y:2183, title:Styling Magazine Van Dyke, description:Vice City
+|x:-5150, y:-3127, title:Styling Magazine Mutton Chops, description:Watson Bay
+|x:-2620, y:655, title:Styling Magazine Lumberjack, description:Vice City
+|x:-2647, y:460, title:Styling Magazine Jason Hair Style, description:Vice City
+|x:-289, y:1109, title:Styling Magazine Rainbow Leopard Buzz Cut, description:Vice City
+|x:-6974, y:3743, title:Styling Magazine Platinum Undercut Mullet, description:Port Gellhorn
+|x:-1222, y:-1443, title:Styling Magazine Hipster Mustache, description:Vice City
+|x:-1828, y:-2445, title:Styling Magazine Green & Red Shards Buzz Cut, description:Vice City
+|x:1709, y:1045, title:Styling Magazine Blonde-Brown Side Part Curtains, description:Vice Beach
+}}
+
+==Locations==
+13 locations recorded on Open GTA 6 Map.<ref>[https://fbritoferreira.github.io/gta6/ Open GTA 6 Map], data under CC BY 4.0.</ref>
+{| class="wikitable sortable"
+! Name
+! Area
+! Details
+! style="width:300px;" | Location
+|-
+|Styling Magazine: Square Goatee (Jason)
+|[[Key Lento]]
+|Inside the trailer, on the bed. Scan it to unlock the square goatee for Jason.
+|{{LeonidaDayMap|x:-2170, y:-5286|width=300|height=200|zoom=3}}
+|-
+|Styling Magazine: Beard Style
+|[[Key Lento]]
+|'''On the bed:''' read it to unlock a new beard style.
+|{{LeonidaDayMap|x:-2187, y:-5369|width=300|height=200|zoom=3}}
+|-
+|Styling Magazine: Cowboy Horseshoe Mustache
+|[[Watson Bay]]
+|On the chair in the bedroom.
+|{{LeonidaDayMap|x:-4930, y:-2990|width=300|height=200|zoom=3}}
+|-
+|Styling Magazine: Light Blonde Wavy Spikes
+|[[State of Leonida|Leonida]]
+|On a bed next to the pool. Jason's magazine.
+|{{LeonidaDayMap|x:-338, y:-2588|width=300|height=200|zoom=3}}
+|-
+|Styling Magazine: Van Dyke
+|[[Vice City]]
+|In the middle of the shopping center, by the big round structure with stairs.
+|{{LeonidaDayMap|x:-245, y:2183|width=300|height=200|zoom=3}}
+|-
+|Styling Magazine: Mutton Chops
+|[[Watson Bay]]
+|At the Plaza Island Motel.
+|{{LeonidaDayMap|x:-5150, y:-3127|width=300|height=200|zoom=3}}
+|-
+|Styling Magazine: Lumberjack
+|[[Vice City]]
+|On the couch in the trailer: scan it to unlock the Lumberjack facial hair style.
+|{{LeonidaDayMap|x:-2620, y:655|width=300|height=200|zoom=3}}
+|-
+|Styling Magazine: Jason Hair Style
+|[[Vice City]]
+|'''On the coffee table:''' scan it.
+|{{LeonidaDayMap|x:-2647, y:460|width=300|height=200|zoom=3}}
+|-
+|Styling Magazine: Rainbow Leopard Buzz Cut
+|[[Vice City]]
+|A hairstyle from a style magazine (Jason), in Bayside.
+|{{LeonidaDayMap|x:-289, y:1109|width=300|height=200|zoom=3}}
+|-
+|Styling Magazine: Platinum Undercut Mullet
+|[[Port Gellhorn]]
+|A style from a style magazine, in Port Gellhorn.
+|{{LeonidaDayMap|x:-6974, y:3743|width=300|height=200|zoom=3}}
+|-
+|Styling Magazine: Hipster Mustache
+|[[Vice City]]
+|A style from a style magazine, in Tequesta. On the hotel's terrace level, on an elevated wooden platform.
+|{{LeonidaDayMap|x:-1222, y:-1443|width=300|height=200|zoom=3}}
+|-
+|Styling Magazine: Green & Red Shards Buzz Cut
+|[[Vice City]]
+|A style from a style magazine, in Southside.
+|{{LeonidaDayMap|x:-1828, y:-2445|width=300|height=200|zoom=3}}
+|-
+|Styling Magazine: Blonde-Brown Side Part Curtains
+|[[Vice Beach]]
+|A style from a style magazine, in Vice Beach. On the roof of the Emerald Hotel by the pool: go in the front entrance and take the elevator to the roof.
+|{{LeonidaDayMap|x:1709, y:1045|width=300|height=200|zoom=3}}
+|}
+<!-- Open GTA 6 Map: end -->
