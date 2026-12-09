@@ -31,6 +31,134 @@
 			"categoryId": "1",
 			"id": "1",
 			"position": [
+				904,
+				5536
+			],
+			"popup": {
+				"title": "Burg Facility 2",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>The computer in the base hints at 3 or 4 more around the map, marked by yellow buoys.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "2",
+			"position": [
+				-1544,
+				-6820
+			],
+			"popup": {
+				"title": "Burg Facility 5",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Under a yellow buoy. It starts the chain of finding meteorites in safes.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "3",
+			"position": [
+				-8804,
+				-6710
+			],
+			"popup": {
+				"title": "Burg Facility 1",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Under a yellow buoy. There is a safe inside with a meteorite (code 80085).",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "4",
+			"position": [
+				-7624,
+				-4728
+			],
+			"popup": {
+				"title": "Burg Facility 4",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Under a yellow buoy.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "5",
+			"position": [
+				-9600,
+				3280
+			],
+			"popup": {
+				"title": "Burg Facility 3",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Under a yellow buoy.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "6",
+			"position": [
+				-1517,
+				-7117
+			],
+			"popup": {
+				"title": "Wrecked Submarine",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A submarine on the sea floor; a meteorite fragment lies beneath it.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "7",
+			"position": [
+				-1214,
+				-6038
+			],
+			"popup": {
+				"title": "Freighter Wreck",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A sunken cargo ship on the sea floor; a meteorite fragment lies inside.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "8",
+			"position": [
+				-7474,
+				-2928
+			],
+			"popup": {
+				"title": "Aquatic Bones",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A huge animal skeleton on the sea floor.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "9",
+			"position": [
 				-585,
 				-5453
 			],
@@ -45,7 +173,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "2",
+			"id": "10",
 			"position": [
 				-2583,
 				-6812
@@ -61,7 +189,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "3",
+			"id": "11",
 			"position": [
 				-4371,
 				-8117
@@ -77,7 +205,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "4",
+			"id": "12",
 			"position": [
 				-488,
 				-5302
@@ -93,7 +221,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "5",
+			"id": "13",
 			"position": [
 				-902,
 				-6230
@@ -109,7 +237,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "6",
+			"id": "14",
 			"position": [
 				-3307,
 				-7978
@@ -125,7 +253,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "7",
+			"id": "15",
 			"position": [
 				-5739,
 				-2972
@@ -141,7 +269,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "8",
+			"id": "16",
 			"position": [
 				-1873,
 				-7047
@@ -157,7 +285,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "9",
+			"id": "17",
 			"position": [
 				-5874,
 				-3758
@@ -173,7 +301,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "10",
+			"id": "18",
 			"position": [
 				-2996,
 				-6292
@@ -189,7 +317,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "11",
+			"id": "19",
 			"position": [
 				-2626,
 				-7159
@@ -205,7 +333,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "12",
+			"id": "20",
 			"position": [
 				2443,
 				-1750
@@ -221,7 +349,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "13",
+			"id": "21",
 			"position": [
 				-4290,
 				-5833
@@ -237,7 +365,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "14",
+			"id": "22",
 			"position": [
 				-1009,
 				-5738
@@ -253,7 +381,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "15",
+			"id": "23",
 			"position": [
 				-2793,
 				-6914
@@ -269,7 +397,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "16",
+			"id": "24",
 			"position": [
 				-7772,
 				-520
@@ -285,7 +413,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "17",
+			"id": "25",
 			"position": [
 				-1463,
 				-5986
@@ -301,7 +429,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "18",
+			"id": "26",
 			"position": [
 				-2425,
 				-7042
@@ -317,7 +445,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "19",
+			"id": "27",
 			"position": [
 				-8003,
 				1944
@@ -333,7 +461,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "20",
+			"id": "28",
 			"position": [
 				-1097,
 				-5471
@@ -349,7 +477,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "21",
+			"id": "29",
 			"position": [
 				-800,
 				-6351
@@ -365,7 +493,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "22",
+			"id": "30",
 			"position": [
 				-3881,
 				-7581
@@ -381,7 +509,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "23",
+			"id": "31",
 			"position": [
 				-3230,
 				-7506
@@ -397,7 +525,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "24",
+			"id": "32",
 			"position": [
 				-1401,
 				-5669
@@ -413,7 +541,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "25",
+			"id": "33",
 			"position": [
 				-760,
 				-6601

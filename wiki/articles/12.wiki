@@ -3,6 +3,11 @@
 {{LeonidaDayMap
 |width=100%
 |height=600
+|x:-2170, y:-5286, title:Styling Magazine Square Goatee (Jason), description:Key Lento
+|x:-2187, y:-5369, title:Styling Magazine Beard Style, description:Key Lento
+|x:-4930, y:-2990, title:Styling Magazine Cowboy Horseshoe Mustache, description:Watson Bay
+|x:-338, y:-2588, title:Styling Magazine Light Blonde Wavy Spikes, description:Leonida
+|x:-245, y:2183, title:Styling Magazine Van Dyke, description:Vice City
 |x:-5150, y:-3127, title:Styling Magazine Mutton Chops, description:Watson Bay
 |x:-2620, y:655, title:Styling Magazine Lumberjack, description:Vice City
 |x:-2647, y:460, title:Styling Magazine Jason Hair Style, description:Vice City
@@ -14,12 +19,37 @@
 }}
 
 ==Locations==
-8 locations recorded on Open GTA 6 Map.<ref>[https://fbritoferreira.github.io/gta6/ Open GTA 6 Map], data under CC BY 4.0.</ref>
+13 locations recorded on Open GTA 6 Map.<ref>[https://fbritoferreira.github.io/gta6/ Open GTA 6 Map], data under CC BY 4.0.</ref>
 {| class="wikitable sortable"
 ! Name
 ! Area
 ! Details
 ! style="width:300px;" | Location
+|-
+|Styling Magazine: Square Goatee (Jason)
+|[[Key Lento]]
+|Inside the trailer, on the bed. Scan it to unlock the square goatee for Jason.
+|{{LeonidaDayMap|x:-2170, y:-5286|width=300|height=200|zoom=3}}
+|-
+|Styling Magazine: Beard Style
+|[[Key Lento]]
+|'''On the bed:''' read it to unlock a new beard style.
+|{{LeonidaDayMap|x:-2187, y:-5369|width=300|height=200|zoom=3}}
+|-
+|Styling Magazine: Cowboy Horseshoe Mustache
+|[[Watson Bay]]
+|On the chair in the bedroom.
+|{{LeonidaDayMap|x:-4930, y:-2990|width=300|height=200|zoom=3}}
+|-
+|Styling Magazine: Light Blonde Wavy Spikes
+|[[State of Leonida|Leonida]]
+|On a bed next to the pool. Jason's magazine.
+|{{LeonidaDayMap|x:-338, y:-2588|width=300|height=200|zoom=3}}
+|-
+|Styling Magazine: Van Dyke
+|[[Vice City]]
+|In the middle of the shopping center, by the big round structure with stairs.
+|{{LeonidaDayMap|x:-245, y:2183|width=300|height=200|zoom=3}}
 |-
 |Styling Magazine: Mutton Chops
 |[[Watson Bay]]
