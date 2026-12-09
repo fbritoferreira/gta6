@@ -14154,6 +14154,22 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "884",
+			"position": [
+				-5037,
+				4480
+			],
+			"popup": {
+				"title": "Jump Off the Bridge",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A couple dares you to jump off the bridge. If you do, they steal your car and leave it about a mile away.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

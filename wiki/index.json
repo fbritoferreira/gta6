@@ -9,12 +9,12 @@
     {
       "title": "Map:GTA VI: Collectible Cards",
       "path": "maps/card.json",
-      "markers": 604
+      "markers": 603
     },
     {
       "title": "Map:GTA VI: SCOOP Containers",
       "path": "maps/scoop.json",
-      "markers": 369
+      "markers": 368
     },
     {
       "title": "Map:GTA VI: WAiNK Scans",
@@ -154,7 +154,7 @@
     {
       "title": "Map:GTA VI: Random Events",
       "path": "maps/event.json",
-      "markers": 883
+      "markers": 884
     },
     {
       "title": "Map:GTA VI: Safes",
@@ -179,7 +179,7 @@
     {
       "title": "Map:GTA VI: 100% Completion",
       "path": "maps/completion.json",
-      "markers": 2358
+      "markers": 2357
     }
   ],
   "articles": [

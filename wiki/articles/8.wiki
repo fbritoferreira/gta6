@@ -3,7 +3,6 @@
 {{LeonidaDayMap
 |width=100%
 |height=600
-|x:-6567, y:3985, title:SCOOP Container (billboard), description:Port Gellhorn
 |x:-2569, y:-6297, title:SCOOP Container (garage), description:Key Lento
 |x:-8091, y:-6793, title:SCOOP Container (island), description:Leonida
 |x:-7996, y:-6650, title:SCOOP Container (armory), description:Leonida
@@ -54,7 +53,7 @@
 |x:2016, y:-1150, title:SCOOP Container, description:Leonida
 |x:-6426, y:3697, title:SCOOP Container (Hobo shotgun), description:Port Gellhorn
 |x:-2649, y:-3615, title:SCOOP Container, description:Hamlet
-|x:-6558, y:3325, title:SCOOP Container (buggy), description:Port Gellhorn
+|x:-6558, y:3325, title:SCOOP Container, description:Port Gellhorn
 |x:-3702, y:5647, title:SCOOP Container, description:Leonida
 |x:-1939, y:-5519, title:SCOOP Container (acid), description:Key Lento
 |x:-6349, y:2734, title:SCOOP Container (HAT launcher), description:Port Gellhorn
@@ -375,17 +374,12 @@
 }}
 
 ==Locations==
-369 locations recorded on Open GTA 6 Map.<ref>[https://fbritoferreira.github.io/gta6/ Open GTA 6 Map], data under CC BY 4.0.</ref>
+368 locations recorded on Open GTA 6 Map.<ref>[https://fbritoferreira.github.io/gta6/ Open GTA 6 Map], data under CC BY 4.0.</ref>
 {| class="wikitable sortable"
 ! Name
 ! Area
 ! Details
 ! style="width:300px;" | Location
-|-
-|SCOOP Container (billboard)
-|[[Port Gellhorn]]
-|Open it with the Cut-Off Tool. On top of the billboard. A member found the Bill Norton card (Vice City Flamingos) inside.
-|{{LeonidaDayMap|x:-6567, y:3985|width=300|height=200|zoom=3}}
 |-
 |SCOOP Container (garage)
 |[[Key Lento]]
@@ -637,9 +631,9 @@
 |
 |{{LeonidaDayMap|x:-2649, y:-3615|width=300|height=200|zoom=3}}
 |-
-|SCOOP Container (buggy)
+|SCOOP Container
 |[[Port Gellhorn]]
-|A buggy inside.
+|Random contents.
 |{{LeonidaDayMap|x:-6558, y:3325|width=300|height=200|zoom=3}}
 |-
 |SCOOP Container
