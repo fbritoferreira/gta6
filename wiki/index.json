@@ -92,6 +92,11 @@
       "markers": 33
     },
     {
+      "title": "Map:GTA VI: Kitty Litter Labs",
+      "path": "maps/kittylab.json",
+      "markers": 20
+    },
+    {
       "title": "Map:GTA VI: Yellow Loot Boxes",
       "path": "maps/loot.json",
       "markers": 903
@@ -291,6 +296,38 @@
     {
       "title": "Standard Issue Weapons",
       "path": "articles/21.wiki"
+    },
+    {
+      "title": "Yellow Loot Boxes",
+      "path": "articles/22.wiki"
+    },
+    {
+      "title": "Meteorites",
+      "path": "articles/23.wiki"
+    },
+    {
+      "title": "Safes in GTA VI",
+      "path": "articles/24.wiki"
+    },
+    {
+      "title": "Towable ATMs",
+      "path": "articles/25.wiki"
+    },
+    {
+      "title": "Doubloons",
+      "path": "articles/26.wiki"
+    },
+    {
+      "title": "Treasures in GTA VI",
+      "path": "articles/27.wiki"
+    },
+    {
+      "title": "Messages in a Bottle",
+      "path": "articles/28.wiki"
+    },
+    {
+      "title": "Take Out Kitty Litter",
+      "path": "articles/29.wiki"
     }
   ]
 }

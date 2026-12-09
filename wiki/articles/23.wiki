@@ -1,0 +1,336 @@
+<!-- Open GTA 6 Map: from here to the end marker is updated from https://github.com/fbritoferreira/gta6 (CC BY 4.0). Edit the text outside it. -->
+==Interactive Map==
+{{LeonidaDayMap
+|width=100%
+|height=600
+|x:-2851, y:-7034, title:Meteorite Fragment, description:Leonida
+|x:-2912, y:-7190, title:Meteorite Fragment, description:Leonida
+|x:-2874, y:-7085, title:Meteorite Fragment, description:Leonida
+|x:-2522, y:-6630, title:Meteorite Fragment, description:Leonida
+|x:-1802, y:-5846, title:Meteorite Fragment, description:Leonida
+|x:-3110, y:6250, title:Meteorite Fragment, description:Leonida
+|x:-5539, y:-6704, title:Meteorite Fragment, description:Leonida
+|x:-4486, y:-7443, title:Meteorite Fragment, description:Leonida
+|x:-6618, y:-5814, title:Meteorite Fragment, description:Leonida
+|x:-4509, y:-4598, title:Meteorite, description:Leonida
+|x:-6064, y:-4912, title:Meteorite (Dudz Island), description:Leonida
+|x:-5763, y:-6218, title:Meteorite Fragment, description:Leonida
+|x:-6109, y:-6496, title:Meteorite Fragment, description:Leonida
+|x:-7754, y:-6048, title:Meteorite Fragment, description:Leonida
+|x:-2749, y:8893, title:Meteorite Fragment, description:Leonida
+|x:-5024, y:6822, title:Meteorite Fragment, description:Leonida
+|x:-4314, y:6560, title:Meteorite Fragment, description:Leonida
+|x:-3447, y:6352, title:Meteorite Fragment, description:Leonida
+|x:-2486, y:7048, title:Meteorite Fragment, description:Leonida
+|x:-6383, y:695, title:Meteorite Fragment, description:Leonida
+|x:-4518, y:2663, title:Meteorite Fragments (Selkie Hole), description:Leonida
+|x:-7181, y:1058, title:Meteorite Fragment, description:Capri
+|x:-7172, y:1080, title:Meteorite Fragment, description:Capri
+|x:-7229, y:1488, title:Meteorite Fragment (beached whale), description:Leonida
+|x:-7360, y:1681, title:Meteorite Fragment, description:Leonida
+|x:-7796, y:1928, title:Meteorite Fragment, description:Leonida
+|x:-2995, y:8413, title:Meteorite Fragment, description:Leonida
+|x:-4082, y:2033, title:Meteorite Fragment, description:Leonida
+|x:-6502, y:-2591, title:Meteorite Fragment, description:Leonida
+|x:-3414, y:8567, title:Meteorite Fragment, description:Leonida
+|x:-7264, y:-3912, title:Meteorite Fragment, description:Leonida
+|x:-7688, y:-5581, title:Meteorite Fragment, description:Leonida
+|x:-3446, y:8317, title:Meteorite Fragment, description:Leonida
+|x:-8762, y:501, title:Meteorite Fragment, description:Leonida
+|x:-5263, y:8136, title:Meteorite Fragment, description:Leonida
+|x:-5134, y:7494, title:Meteorite Fragment, description:Leonida
+|x:-1506, y:2990, title:Meteorite Fragment, description:Leonida
+|x:-7834, y:-5400, title:Meteorite Fragment, description:Leonida
+|x:-9132, y:2343, title:Meteorite Fragment, description:Leonida
+|x:-2844, y:6313, title:Meteorite Fragment, description:Leonida
+|x:-1025, y:8389, title:Meteorite Fragment, description:Leonida
+|x:-5416, y:7887, title:Meteorite Fragment, description:Leonida
+|x:-2825, y:9219, title:Meteorite Fragment, description:Leonida
+|x:-9208, y:2115, title:Meteorite Fragment, description:Leonida
+|x:-5927, y:7652, title:Meteorite Fragment, description:Leonida
+|x:-4681, y:8004, title:Meteorite Fragment, description:Leonida
+|x:-6793, y:5820, title:Meteorite Fragment, description:Port Gellhorn
+|x:327, y:4401, title:Meteorite Fragment (office), description:Waning Sands
+|x:-7824, y:262, title:Meteorite Fragment, description:Leonida
+|x:-3799, y:7734, title:Meteorite Fragment, description:Leonida
+|x:-8285, y:5558, title:Meteorite Fragment, description:Leonida
+|x:-9275, y:3922, title:Meteorite Fragment, description:Leonida
+|x:-8686, y:3279, title:Meteorite Fragment, description:Leonida
+|x:-9121, y:1851, title:Meteorite Fragment, description:Leonida
+|x:-4807, y:7658, title:Meteorite Fragment, description:Leonida
+|x:-22, y:6001, title:Meteorite Fragment, description:Leonida
+|x:789, y:6265, title:Meteorite Fragment, description:Leonida
+|x:507, y:6435, title:Meteorite Fragment, description:Leonida
+|x:-7524, y:5779, title:Meteorite Fragment, description:Port Gellhorn
+|x:-3461, y:6480, title:Meteorite Fragment, description:Leonida
+|x:-3364, y:-7964, title:Meteorite Fragment (jet dive site), description:Leonida
+|x:-480, y:6541, title:Meteorite Fragment, description:Leonida
+|x:-7948, y:476, title:Meteorite Fragment, description:Leonida
+|x:-7759, y:153, title:Meteorite Fragment, description:Leonida
+|x:-7715, y:58, title:Meteorite Fragment, description:Leonida
+|x:-2572, y:6380, title:Meteorite Fragment, description:Leonida
+|x:-5750, y:-6606, title:Meteorite Fragment, description:Leonida
+|x:-3040, y:-6298, title:Meteorite Fragment, description:Leonida
+|x:379, y:4453, title:Meteorite Fragment (pool), description:Waning Sands
+|x:-2917, y:6648, title:Meteorite Fragment, description:Leonida
+|x:-4606, y:5836, title:Meteorite Fragment, description:Leonida
+|x:-4813, y:6497, title:Meteorite Fragment, description:Leonida
+|x:-3059, y:8774, title:Meteorite Fragment, description:Leonida
+|x:-8495, y:4938, title:Meteorite Fragment, description:Leonida
+|x:-5270, y:6666, title:Meteorite Fragment, description:Leonida
+|x:-7633, y:-4826, title:Meteorite Fragment (underwater station), description:Leonida
+|x:-4263, y:6344, title:Meteorite Fragment, description:Leonida
+|x:-654, y:6877, title:Meteorite Fragment, description:Leonida
+|x:-2841, y:6216, title:Meteorite Fragment Mount Kalaga #9, description:Leonida
+|x:-1042, y:7722, title:Meteorite Fragment Lummox County #23, description:Leonida
+|x:-3003, y:6820, title:Meteorite Fragment Mount Kalaga #10, description:Leonida
+|x:-3027, y:7077, title:Meteorite Fragment Mount Kalaga #11, description:Leonida
+|x:-7692, y:-760, title:Meteorite Fragment (Belpoint Strait 1), description:Leonida
+|x:-7649, y:-760, title:Meteorite Fragment (Belpoint Strait 2), description:Leonida
+|x:-7641, y:-742, title:Meteorite Fragment (Belpoint Strait 3), description:Leonida
+|x:-3180, y:-5959, title:Meteorite Fragment Mariana County #12, description:Leonida
+|x:-3042, y:-5856, title:Meteorite Fragment Key Lento #4, description:Leonida
+|x:-5311, y:7356, title:Meteorite Fragment Lummox County #24, description:Leonida
+|x:-8437, y:-7003, title:Meteorite Fragment near Goose Key, description:Leonida
+|x:-8850, y:3033, title:Meteorite Fragment (beach), description:Leonida
+|x:-9632, y:3272, title:Meteorite Fragment (Underwater Facility 3), description:Leonida
+|x:-8800, y:-6716, title:Meteorite Fragment (Underwater Facility 1 safe), description:Leonida
+|x:-1544, y:-6836, title:Meteorite Fragment (Underwater Facility 5), description:Leonida
+|x:-8024, y:-4712, title:Meteorite Fragment (sunken sub), description:Leonida
+|x:-4243, y:7815, title:Meteorite Fragment, description:Leonida
+|x:-4726, y:6943, title:Meteorite Fragment (island), description:Leonida
+|x:-3290, y:9180, title:Meteorite Fragment (deep underwater), description:Leonida
+|x:-4323, y:2706, title:Meteorite Fragment (underground cave pool), description:Leonida
+|x:1622, y:-2326, title:Meteorite Fragment (Kraken), description:Leonida
+|x:-5784, y:6429, title:Meteorite Fragment (Grayson bridge), description:Leonida
+|x:-1412, y:-5597, title:Meteorite Fragment (crashed yacht), description:Leonida
+|x:-4128, y:8283, title:Meteorite Fragment (under the bridge), description:Leonida
+|x:-4144, y:2744, title:Meteorite Fragment (underwater cave), description:Leonida
+|x:245, y:5605, title:Meteorite Fragment (tree), description:Leonida
+|x:-4323, y:8381, title:Meteorite Fragment (jagged rocks), description:Leonida
+|x:-3191, y:6123, title:Meteorite Fragments (pond, x2), description:Leonida
+|x:-2423, y:7136, title:Meteorite Fragments (lake), description:Leonida
+|x:-2568, y:7004, title:Meteorite Fragment (cliff rock), description:Leonida
+|x:-7466, y:-2714, title:Meteorite Fragment (underwater), description:Leonida
+|x:-7736, y:-900, title:Meteorite Fragments (shipwreck, x5), description:Leonida
+|x:-4285, y:2814, title:Meteorite Fragment (Selkie Hole tunnel), description:Leonida
+|x:-1420, y:-5963, title:Meteorite Fragment (helicopter wreck), description:Leonida
+|x:-9682, y:3436, title:Meteorite Fragment (near Underwater Facility 3), description:Leonida
+|x:902, y:5568, title:Meteorite Fragment (Underwater Facility 2), description:Leonida
+|x:-1497, y:-7056, title:Meteorite Fragment (beneath the submarine), description:Leonida
+|x:-1976, y:8338, title:Meteorite Fragment (shore, below the cliff), description:Leonida
+|x:-1230, y:-6059, title:Meteorite Fragment (sunken cargo ship), description:Leonida
+|x:-7210, y:5817, title:Meteorite Fragment, description:Leonida
+|x:-2867, y:6078, title:Meteorite Fragment (behind the waterfall), description:Leonida
+|x:-850, y:-6678, title:Meteorite Fragment (plane crash), description:Leonida
+|x:-2104, y:8081, title:Meteorite Fragment (dead tree), description:Leonida
+|x:-8804, y:-6707, title:Meteorite Fragment (Underwater Facility, north leg), description:Leonida
+|x:-4588, y:2697, title:Meteorite Fragment (lake, follow the yellow cable), description:Leonida
+|x:-4444, y:6210, title:Meteorite Fragment (by the puddle), description:Leonida
+|x:-7592, y:-541, title:Meteorite Fragment (use the metal detector), description:Leonida
+|x:-1068, y:7884, title:Meteorite Fragment, description:Leonida
+|x:-2432, y:6454, title:Meteorite Fragments (water mill, 2), description:Leonida
+|x:-6551, y:6615, title:Meteorite Fragment (corner of the water), description:Leonida
+|x:-2037, y:8276, title:Meteorite Fragment (Frampton Islands), description:Leonida
+|x:-1572, y:7784, title:Meteorite Fragment (uprooted tree), description:Leonida
+|x:-4464, y:2793, title:Meteorite Fragment (underwater cave), description:Leonida
+|x:-1091, y:-5471, title:Meteorite Fragment (sunken plane tail), description:Leonida
+|x:-1003, y:-5740, title:Meteorite Fragment (wrecked sailing ship), description:Leonida
+|x:-5651, y:149, title:Meteorite Fragment (under the deck), description:Capri
+|x:-2435, y:-7044, title:Meteorite Fragment (under the fishing vessel), description:Leonida
+|x:-3954, y:-7695, title:Meteorite, description:Leonida
+|x:-4068, y:-7663, title:Meteorite, description:Leonida
+|x:2410, y:-1744, title:Meteorite Fragment (underwater, by the Kraken sculpture), description:Leonida
+|x:-5738, y:-2977, title:Meteorite near Underwater found, description:Leonida
+|x:-581, y:-5457, title:Meterorite, description:Leonida
+|x:767, y:5548, title:METEORITE FRAGMENT, description:Leonida
+|x:-7758, y:-514, title:Meteorite Fragment (dinosaur skeleton), description:Leonida
+|x:-5871, y:-3763, title:Meteorite Fragment (next to a skeleton), description:Leonida
+|x:-4834, y:7343, title:Meteorite, description:Leonida
+|x:-820, y:-6368, title:Meteorite Fragment (under the shipwreck), description:Leonida
+|x:-4206, y:2689, title:Meteorite Fragment (Selkie Hole), description:Leonida
+|x:-930, y:-6266, title:Meteorite Fragment (sunken fishing boat), description:Leonida
+|x:-5869, y:-3757, title:Meteorite Fragment (east of the Leonida Bay carcass), description:Leonida
+|x:-4484, y:7976, title:Meteorite Fragment (in a hole), description:Leonida
+|x:-2480, y:7432, title:Meteorite Fragment (riverbank), description:Leonida
+|x:-5784, y:7265, title:Meteorite Fragment (underwater), description:Leonida
+|x:-8301, y:5101, title:Meteorite Fragment (Draper Island shore), description:Port Gellhorn
+|x:-1389, y:-6822, title:Meteorite Fragment (south-east of Facility 5), description:Leonida
+|x:312, y:4457, title:Meteorite Fragment (roof), description:Waning Sands
+|x:-4840, y:6421, title:Meteorite Fragment (near the truck crash), description:Leonida
+|x:-4937, y:8486, title:Meteorite Fragment (underwater, Lummox County), description:Leonida
+|x:-2657, y:6579, title:Meteorite Fragment (Mount Kalaga), description:Leonida
+|x:-3479, y:7283, title:Meteorid, description:Leonida
+|x:-3008, y:8379, title:Meteorite, description:Leonida
+|x:-4291, y:6676, title:Meteorito Monte Kalaga, description:Leonida
+|x:-4240, y:6373, title:Meteorite, description:Leonida
+|x:-3244, y:9155, title:Meteorite, description:Leonida
+|x:-4960, y:7535, title:FeatherStone Islands, description:Leonida
+|x:-5581, y:6272, title:Meteorite, description:Leonida
+|x:2356, y:-1717, title:Second meteorite, description:Leonida
+|x:-3185, y:8574, title:Saint attaway islands, description:Leonida
+|x:1627, y:-2337, title:Meteorite, description:Leonida
+|x:-7943, y:3806, title:Meterorite at the bottom of the sea bed., description:Leonida
+|x:-467, y:6530, title:Meteorite next to one in pipe, description:Leonida
+|x:-4248, y:-6029, title:Meteorite, description:Leonida
+|x:845, y:5512, title:Meteorite, description:Leonida
+|x:890, y:5378, title:Meteorite, description:Leonida
+|x:-8645, y:-6734, title:Burg base meteorites, description:Leonida
+|x:-9718, y:3321, title:Meteorite fragment near Facility 3, description:Leonida
+|x:-4535, y:6919, title:Meteorite Under Smoking Sticks, description:Leonida
+|x:-3461, y:6326, title:Météorite 120, description:Leonida
+|x:-8036, y:1946, title:Seflie Circle Meteor, description:Leonida
+|x:-7299, y:-3912, title:Meteorite North Leonida Bay, description:Leonida
+|x:-464, y:-5264, title:Meteorite, description:Leonida
+|x:-1061, y:2116, title:(trash), description:Leonida
+|x:-6418, y:-941, title:Meteorite, description:Leonida
+|x:-3511, y:7664, title:Machine Meteorite, description:Leonida
+|x:-968, y:7597, title:Meteorite Fragment, description:Leonida
+|x:-4018, y:5968, title:Meteorite Fragment, description:Leonida
+|x:-2763, y:6534, title:Meteorite Fragment, description:Leonida
+|x:-2758, y:7037, title:Meteorite Fragment, description:Leonida
+|x:-68, y:5896, title:Meteorite Fragment, description:Leonida
+|x:-1445, y:-6873, title:Meteorite Fragment, description:Leonida
+|x:-3690, y:6556, title:Meteorite Fragment, description:Leonida
+|x:-2154, y:6921, title:Meteorite Fragment, description:Leonida
+|x:-4802, y:6578, title:Meteorite Fragment, description:Leonida
+|x:-4783, y:6536, title:Meteorite Fragment, description:Leonida
+|x:-3192, y:6111, title:Meteorite Fragment, description:Leonida
+|x:-4461, y:7710, title:Meteorite Fragment, description:Leonida
+|x:-1291, y:-6179, title:Meteorite Fragment, description:Leonida
+|x:-775, y:-6591, title:Meteorite Fragment, description:Leonida
+|x:-5106, y:-7545, title:Meteorite Fragment, description:Leonida
+|x:-5194, y:-7572, title:Meteorite Fragment, description:Leonida
+|x:-7594, y:-645, title:Meteorite Fragment, description:Leonida
+|x:-7545, y:-515, title:Meteorite Fragment, description:Leonida
+|x:-6885, y:-3086, title:Meteorite Fragment, description:Leonida
+|x:-7611, y:-1845, title:Meteorite Fragment, description:Leonida
+|x:-7572, y:-1966, title:Meteorite Fragment, description:Leonida
+|x:-6971, y:-2800, title:Meteorite Fragment, description:Leonida
+|x:-6893, y:-2861, title:Meteorite Fragment, description:Leonida
+|x:-8519, y:1507, title:Meteorite Fragment, description:Leonida
+|x:-8550, y:1383, title:Meteorite Fragment, description:Leonida
+|x:-8745, y:1559, title:Meteorite Fragment, description:Leonida
+|x:-7722, y:1474, title:Meteorite Fragment, description:Leonida
+|x:-7800, y:1453, title:Meteorite Fragment, description:Leonida
+|x:-7817, y:1405, title:Meteorite Fragment, description:Leonida
+|x:-7886, y:362, title:Meteorite Fragment, description:Leonida
+|x:-8408, y:3147, title:Meteorite Fragment, description:Leonida
+|x:-8166, y:3158, title:Meteorite Fragment, description:Leonida
+|x:-7830, y:2663, title:Meteorite Fragment, description:Leonida
+|x:-7838, y:2743, title:Meteorite Fragment, description:Leonida
+|x:-7686, y:2551, title:Meteorite Fragment, description:Leonida
+|x:-6989, y:-5155, title:Meteorite Fragment, description:Leonida
+|x:-7016, y:-5240, title:Meteorite Fragment, description:Leonida
+|x:-7058, y:-5240, title:Meteorite Fragment, description:Leonida
+|x:-6013, y:-7312, title:Meteorite Fragment, description:Leonida
+|x:-6011, y:-7258, title:Meteorite Fragment, description:Leonida
+|x:-5861, y:-7372, title:Meteorite Fragment, description:Leonida
+|x:-4892, y:-5595, title:Meteorite Fragment, description:Leonida
+|x:-4834, y:-5684, title:Meteorite Fragment, description:Leonida
+|x:2595, y:1109, title:Meteorite Fragment, description:Leonida
+|x:2673, y:1024, title:Meteorite Fragment, description:Leonida
+|x:2629, y:1084, title:Meteorite Fragment, description:Leonida
+|x:2635, y:1136, title:Meteorite Fragment, description:Leonida
+|x:2041, y:2990, title:Meteorite Fragment, description:Leonida
+|x:2065, y:2872, title:Meteorite Fragment, description:Leonida
+|x:2005, y:2865, title:Meteorite Fragment, description:Leonida
+|x:1996, y:2826, title:Meteorite Fragment, description:Leonida
+|x:1497, y:3273, title:Meteorite Fragment, description:Leonida
+|x:1388, y:3377, title:Meteorite Fragment, description:Leonida
+|x:1577, y:3261, title:Meteorite Fragment, description:Leonida
+|x:-6437, y:-3507, title:Meteorite Fragment, description:Leonida
+|x:-6676, y:-3306, title:Meteorite Fragment, description:Leonida
+|x:-8047, y:3781, title:Meteorite Fragment, description:Leonida
+|x:-7996, y:3781, title:Meteorite Fragment, description:Leonida
+|x:-7922, y:3783, title:Meteorite Fragment, description:Leonida
+|x:-8928, y:2655, title:Meteorite Fragment, description:Leonida
+|x:-8823, y:2711, title:Meteorite Fragment, description:Leonida
+|x:-8915, y:2548, title:Meteorite Fragment, description:Leonida
+|x:-5476, y:7338, title:Meteorite Fragment, description:Leonida
+|x:-5553, y:7300, title:Meteorite Fragment, description:Leonida
+|x:-4557, y:8297, title:Meteorite Fragment, description:Leonida
+|x:-4554, y:8393, title:Meteorite Fragment, description:Leonida
+|x:-4421, y:8739, title:Meteorite Fragment, description:Leonida
+|x:-4393, y:8908, title:Meteorite Fragment, description:Leonida
+|x:-2328, y:8863, title:Meteorite Fragment, description:Leonida
+|x:-2150, y:8967, title:Meteorite Fragment, description:Leonida
+|x:-1994, y:8685, title:Meteorite Fragment, description:Leonida
+|x:-4630, y:-7693, title:Meteorite Fragment, description:Leonida
+|x:-4742, y:-7667, title:Meteorite Fragment, description:Leonida
+|x:-4574, y:-7749, title:Meteorite Fragment, description:Leonida
+|x:-7583, y:-1262, title:Meteorite Fragment, description:Leonida
+|x:-7654, y:-1314, title:Meteorite Fragment, description:Leonida
+|x:-7687, y:-1191, title:Meteorite Fragment, description:Leonida
+|x:-7232, y:843, title:Meteorite Fragment, description:Leonida
+|x:-7246, y:898, title:Meteorite Fragment, description:Leonida
+|x:-7322, y:958, title:Meteorite Fragment, description:Leonida
+|x:-8747, y:1669, title:Meteorite Fragment, description:Leonida
+|x:-8732, y:1698, title:Meteorite Fragment, description:Leonida
+|x:-8301, y:920, title:Meteorite Fragment, description:Leonida
+|x:-8199, y:914, title:Meteorite Fragment, description:Leonida
+|x:-8156, y:933, title:Meteorite Fragment, description:Leonida
+|x:2530, y:-1374, title:Meteorite Fragment, description:Leonida
+|x:-505, y:-4941, title:Meteorite Fragment, description:Leonida
+|x:-447, y:-4971, title:Meteorite Fragment, description:Leonida
+|x:-474, y:-5055, title:Meteorite Fragment, description:Leonida
+|x:-8011, y:1889, title:Meteorite Fragment, description:Leonida
+|x:-8017, y:1817, title:Meteorite Fragment, description:Leonida
+|x:-7551, y:-4782, title:Meteorite Fragment, description:Leonida
+|x:-7447, y:-4743, title:Meteorite Fragment, description:Leonida
+|x:-7331, y:-4696, title:Meteorite Fragment, description:Leonida
+|x:-1274, y:-6673, title:Meteorite Fragment, description:Leonida
+|x:-1353, y:-6758, title:Meteorite Fragment, description:Leonida
+|x:-1509, y:-6677, title:Meteorite Fragment, description:Leonida
+|x:2507, y:50, title:Meteorite Fragment, description:Leonida
+|x:2533, y:-90, title:Meteorite Fragment, description:Leonida
+|x:-8303, y:3714, title:Meteorite Fragment, description:Leonida
+|x:-8270, y:3866, title:Meteorite Fragment, description:Leonida
+|x:-8286, y:3647, title:Meteorite Fragment, description:Leonida
+|x:-8404, y:4011, title:Meteorite Fragment, description:Leonida
+|x:-8745, y:2274, title:Meteorite Fragment, description:Leonida
+|x:-8808, y:2220, title:Meteorite Fragment, description:Leonida
+|x:-8927, y:2238, title:Meteorite Fragment, description:Leonida
+|x:-8890, y:2284, title:Meteorite Fragment, description:Leonida
+|x:-672, y:7114, title:Meteorite Fragment, description:Leonida
+|x:-675, y:7689, title:Meteorite Fragment, description:Leonida
+|x:-5014, y:8256, title:Meteorite Fragment, description:Leonida
+|x:-4685, y:8705, title:Meteorite Fragment, description:Leonida
+|x:-7348, y:6096, title:Meteorite Fragment, description:Leonida
+|x:-7160, y:6409, title:Meteorite Fragment, description:Leonida
+|x:-5331, y:-7606, title:Meteorite Fragment, description:Leonida
+|x:-7504, y:-2507, title:Meteorite Fragment, description:Leonida
+|x:1758, y:-2318, title:Meteorite Fragment, description:Leonida
+|x:-8486, y:4213, title:Meteorite Fragment, description:Leonida
+|x:-8460, y:4136, title:Meteorite Fragment, description:Leonida
+|x:-8638, y:-6659, title:Meteorite Fragment, description:Leonida
+|x:875, y:5278, title:Meteorite Fragment, description:Leonida
+|x:-9637, y:3373, title:Meteorite Fragment, description:Leonida
+|x:-7598, y:-4726, title:Meteorite Fragment, description:Leonida
+|x:-4559, y:-5670, title:Meteorite Fragment, description:Leonida
+|x:-4679, y:-5876, title:Meteorite Fragment, description:Leonida
+|x:-4536, y:-6144, title:Meteorite Fragment, description:Leonida
+|x:1523, y:3167, title:Meteorite Fragment, description:Leonida
+|x:1592, y:3157, title:Meteorite Fragment, description:Leonida
+|x:-6538, y:-3165, title:Meteorite Fragment, description:Leonida
+|x:-8356, y:3439, title:Meteorite Fragment, description:Leonida
+|x:-8391, y:3574, title:Meteorite Fragment, description:Leonida
+|x:-3211, y:9089, title:Meteorite Fragment, description:Leonida
+|x:-6256, y:6761, title:Meteorite Fragment, description:Leonida
+|x:-6061, y:6841, title:Meteorite Fragment, description:Leonida
+|x:-6023, y:6872, title:Meteorite Fragment, description:Leonida
+|x:-4409, y:2707, title:Meteorite Fragment, description:Leonida
+|x:-4280, y:2718, title:Meteorite Fragment, description:Leonida
+|x:-4134, y:2692, title:Meteorite Fragment, description:Leonida
+|x:-9177, y:-6880, title:Meteorite Fragments (underwater, 2), description:Leonida
+|x:-5865, y:5550, title:Meteorite Fragment (inside the globe), description:Leonida
+|x:-8812, y:-6763, title:Meteorite Fragments (west of Burg Facility 1), description:Leonida
+|x:-8767, y:-6798, title:Meteorite Fragments (ocean floor, Underwater Base), description:Leonida
+|x:-7481, y:-4144, title:Meteorite Fragment (island north of Mile Zero), description:Leonida
+|x:-7264, y:-5277, title:Meteorite Fragment (underwater cliff), description:Leonida
+|x:-2807, y:6896, title:Meteorite Fragment (Dawson Dam reservoir exit), description:Leonida
+|x:-1398, y:-5707, title:Meteorite Fragment (underwater cave), description:Leonida
+}}
+
+327 locations recorded on Open GTA 6 Map.<ref>[https://fbritoferreira.github.io/gta6/ Open GTA 6 Map], data under CC BY 4.0.</ref>
+<!-- Open GTA 6 Map: end -->
