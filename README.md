@@ -101,7 +101,7 @@ and activities. Cocaine flamingos have their own map, `Map:GTA VI: Cocaine Flami
 packages (weed, cash, mailboxes); `pnpm validate` fails when a data sync files one as a hidden package. `Map:GTA VI: 100% Completion` combines the completion items into one map with a layer each, and a layers button (`showLegend`) to show or hide them.
 
 Some articles also carry a generated block: the interactive map and a sortable table of every location (`ARTICLES` in
-`scripts/export-wiki.ts`, for example `Payday Loans`, `Bank Jobs`, `Stick Ups`, `Meditation Spots`). The build writes each block to
+`scripts/export-wiki.ts`, for example `Payday Loans`, `Bank Jobs`, `Stick Ups`, `Meditation Spots`, `SCOOP Containers`). The build writes each block to
 `wiki/articles/<n>.wiki`. The block sits between two HTML comments that start with `<!-- Open GTA 6 Map`; the sync
 replaces only the text between them, so the rest of the article stays as editors wrote it. A page without both comments
 is skipped, so to add an article, put the comments on the page and add it to `ARTICLES`.

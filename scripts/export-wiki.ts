@@ -195,6 +195,7 @@ export const ARTICLES: { title: string; kind: string; type?: RegExp }[] = [
   { title: "Underwater Discoveries", kind: "underwater" },
   { title: "Unique Races", kind: "race" },
   { title: "Meditation Spots", kind: "meditation" },
+  { title: "SCOOP Containers", kind: "other", type: /^scoop container$/i }, // filed under Other
 ];
 
 export const SECTION_START =
