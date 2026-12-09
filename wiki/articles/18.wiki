@@ -1,0 +1,124 @@
+<!-- Open GTA 6 Map: from here to the end marker is updated from https://github.com/fbritoferreira/gta6 (CC BY 4.0). Edit the text outside it. -->
+==Interactive Map==
+{{LeonidaDayMap
+|width=100%
+|height=600
+|x:-2563, y:-3402, title:Sara's Unisex Salon, description:Hamlet
+|x:-2573, y:-3552, title:Kurt's Barber Shop, description:Hamlet
+|x:-3203, y:-6688, title:Barnacle Beauties, description:Key Lento
+|x:-4954, y:-3357, title:Lori Scott Hair & Beauty, description:Watson Bay
+|x:-6938, y:179, title:Hair By Clair, description:Capri
+|x:-1200, y:-1750, title:AU Courant, description:Vice City
+|x:-1053, y:150, title:Salon Pérez, description:Vice City
+|x:-2806, y:755, title:Bellissima Hair Salon, description:Vice City
+|x:-1299, y:816, title:Salon Belle, description:Vice City
+|x:-1206, y:1130, title:Fabiola’s Unisex Salon, description:Vice City
+|x:-624, y:1190, title:Crosstown Cutz, description:Vice City
+|x:-291, y:1808, title:Clip & Fade, description:Vice City
+|x:1910, y:1619, title:Oomph!, description:Vice Beach
+|x:1853, y:598, title:Gabriel Wexler, description:Vice Beach
+|x:-1232, y:2899, title:A Better You, description:Leonida
+|x:-6326, y:3290, title:Pearl House Hair Salon, description:Port Gellhorn
+|x:-2774, y:4339, title:Captain Starlings Barber Shop, description:Ambrosia
+|x:-160, y:2189, title:Onyx Salon, description:Vice City
+}}
+
+==Locations==
+18 locations recorded on Open GTA 6 Map.<ref>[https://fbritoferreira.github.io/gta6/ Open GTA 6 Map], data under CC BY 4.0.</ref>
+{| class="wikitable sortable"
+! Name
+! Area
+! Details
+! style="width:300px;" | Location
+|-
+|Sara's Unisex Salon
+|[[Hamlet]]
+|A salon with signature styles for Jason and Lucia, including facial hair, makeup and nails. Only open with the Ultimate Edition.
+|{{LeonidaDayMap|x:-2563, y:-3402|width=300|height=200|zoom=3}}
+|-
+|Kurt's Barber Shop
+|[[Hamlet]]
+|A barber shop in Route 61, Hamlet.
+|{{LeonidaDayMap|x:-2573, y:-3552|width=300|height=200|zoom=3}}
+|-
+|Barnacle Beauties
+|[[Key Lento]]
+|Laidback salon known for its relaxed beachy vibes.<br/>'''Style:''' Unisex
+|{{LeonidaDayMap|x:-3203, y:-6688|width=300|height=200|zoom=3}}
+|-
+|Lori Scott Hair & Beauty
+|[[Watson Bay]]
+|Beauty salon offering simple everyday styles.<br/>'''Style:''' Unisex
+|{{LeonidaDayMap|x:-4954, y:-3357|width=300|height=200|zoom=3}}
+|-
+|Hair By Clair
+|[[Capri]]
+|Luxury beauty salon for timeless cuts and sophisticated styling.<br/>'''Style:''' Beauty Salon
+|{{LeonidaDayMap|x:-6938, y:179|width=300|height=200|zoom=3}}
+|-
+|AU Courant
+|[[Vice City]]
+|Trendy beauty salon featuring the latest styles.<br/>'''Style:''' Unisex
+|{{LeonidaDayMap|x:-1200, y:-1750|width=300|height=200|zoom=3}}
+|-
+|Salon Pérez
+|[[Vice City]]
+|The local favorite, a relaxed barbershop offering classic styles.<br/>'''Style:''' Barber
+|{{LeonidaDayMap|x:-1053, y:150|width=300|height=200|zoom=3}}
+|-
+|Bellissima Hair Salon
+|[[Vice City]]
+|A small hair salon offering quick trims and basic cuts.<br/>'''Style:''' Unisex
+|{{LeonidaDayMap|x:-2806, y:755|width=300|height=200|zoom=3}}
+|-
+|Salon Belle
+|[[Vice City]]
+|Micro beauty salon specializing in braids and waves.<br/>'''Style:''' Beauty Salon
+|{{LeonidaDayMap|x:-1299, y:816|width=300|height=200|zoom=3}}
+|-
+|Fabiola’s Unisex Salon
+|[[Vice City]]
+|Beauty salon known for its trendy braids and curls.<br/>'''Style:''' Beauty Salon
+|{{LeonidaDayMap|x:-1206, y:1130|width=300|height=200|zoom=3}}
+|-
+|Crosstown Cutz
+|[[Vice City]]
+|Popular barbershop and hangout spot known for its fades and tapers.<br/>'''Style:''' Barber
+|{{LeonidaDayMap|x:-624, y:1190|width=300|height=200|zoom=3}}
+|-
+|Clip & Fade
+|[[Vice City]]
+|Stockyard's take on the beauty salon, with Snapmaticable styles and cocktails.<br/>'''Style:''' Barber
+|{{LeonidaDayMap|x:-291, y:1808|width=300|height=200|zoom=3}}
+|-
+|Oomph!
+|[[Vice Beach]]
+|High-end beauty salon with high-end styles for high-end people.<br/>'''Style:''' Beauty Salon
+|{{LeonidaDayMap|x:1910, y:1619|width=300|height=200|zoom=3}}
+|-
+|Gabriel Wexler
+|[[Vice Beach]]
+|Popular beauty salon offering the best in day-to-night styling.<br/>'''Style:''' Beauty Salon
+|{{LeonidaDayMap|x:1853, y:598|width=300|height=200|zoom=3}}
+|-
+|A Better You
+|[[State of Leonida|Leonida]]
+|Boutique salon specializing in uniquely conformative styles.<br/>'''Style:''' Beauty Salon
+|{{LeonidaDayMap|x:-1232, y:2899|width=300|height=200|zoom=3}}
+|-
+|Pearl House Hair Salon
+|[[Port Gellhorn]]
+|The best Port Gellhorn has to offer, a salon for no-frills choppy cuts.<br/>'''Style:''' Unisex
+|{{LeonidaDayMap|x:-6326, y:3290|width=300|height=200|zoom=3}}
+|-
+|Captain Starlings Barber Shop
+|[[Ambrosia]]
+|Classic barbershop favored by bikers and renegades.<br/>'''Style:''' Unisex
+|{{LeonidaDayMap|x:-2774, y:4339|width=300|height=200|zoom=3}}
+|-
+|Onyx Salon
+|[[Vice City]]
+|
+|{{LeonidaDayMap|x:-160, y:2189|width=300|height=200|zoom=3}}
+|}
+<!-- Open GTA 6 Map: end -->
