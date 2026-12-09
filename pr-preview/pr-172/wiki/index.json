@@ -12,6 +12,11 @@
       "markers": 604
     },
     {
+      "title": "Map:GTA VI: SCOOP Containers",
+      "path": "maps/scoop.json",
+      "markers": 369
+    },
+    {
       "title": "Map:GTA VI: WAiNK Scans",
       "path": "maps/waink.json",
       "markers": 128
