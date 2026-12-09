@@ -15,12 +15,28 @@
 	"defaultSort": "",
 	"description": "Marker data from [https://github.com/fbritoferreira/gta6 Open GTA 6 Map] (CC BY 4.0).",
 	"useMarkerClustering": true,
-	"showLegend": false,
+	"showLegend": true,
 	"categories": [
 		{
 			"id": "1",
 			"listId": 1,
-			"name": "Video Game, Pool or Mini Golf",
+			"name": "Video Game",
+			"color": "#b8c0ff",
+			"symbol": "",
+			"symbolColor": ""
+		},
+		{
+			"id": "2",
+			"listId": 2,
+			"name": "Pool",
+			"color": "#b8c0ff",
+			"symbol": "",
+			"symbolColor": ""
+		},
+		{
+			"id": "3",
+			"listId": 3,
+			"name": "Mini Golf",
 			"color": "#b8c0ff",
 			"symbol": "",
 			"symbolColor": ""
@@ -30,22 +46,6 @@
 		{
 			"categoryId": "1",
 			"id": "1",
-			"position": [
-				-2483,
-				-5661
-			],
-			"popup": {
-				"title": "Tiki Touchdown",
-				"description": "Location: [[Key Lento]]<br/>A clothes free resort",
-				"link": {
-					"url": "",
-					"label": ""
-				}
-			}
-		},
-		{
-			"categoryId": "1",
-			"id": "2",
 			"position": [
 				-1875,
 				7990
@@ -61,7 +61,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "3",
+			"id": "2",
 			"position": [
 				-5146,
 				6896
@@ -77,7 +77,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "4",
+			"id": "3",
 			"position": [
 				-1101,
 				6493
@@ -93,7 +93,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "5",
+			"id": "4",
 			"position": [
 				-2787,
 				4512
@@ -109,7 +109,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "6",
+			"id": "5",
 			"position": [
 				-2022,
 				3898
@@ -125,7 +125,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "7",
+			"id": "6",
 			"position": [
 				-2022,
 				3898
@@ -133,6 +133,22 @@
 			"popup": {
 				"title": "Street Trash 3: Dezombifier",
 				"description": "Location: [[Ambrosia]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "7",
+			"position": [
+				-6368,
+				3878
+			],
+			"popup": {
+				"title": "Bang For Your Buck",
+				"description": "Location: [[Port Gellhorn]]",
 				"link": {
 					"url": "",
 					"label": ""
@@ -147,22 +163,6 @@
 				3878
 			],
 			"popup": {
-				"title": "Bang For Your Buck",
-				"description": "Location: [[Port Gellhorn]]",
-				"link": {
-					"url": "",
-					"label": ""
-				}
-			}
-		},
-		{
-			"categoryId": "1",
-			"id": "9",
-			"position": [
-				-6368,
-				3878
-			],
-			"popup": {
 				"title": "Street Trash 3: Dezombifier",
 				"description": "Location: [[Port Gellhorn]]",
 				"link": {
@@ -173,7 +173,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "10",
+			"id": "9",
 			"position": [
 				-6355,
 				2768
@@ -189,7 +189,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "11",
+			"id": "10",
 			"position": [
 				1853,
 				1878
@@ -205,7 +205,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "12",
+			"id": "11",
 			"position": [
 				-378,
 				1814
@@ -221,7 +221,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "13",
+			"id": "12",
 			"position": [
 				-387,
 				1568
@@ -237,7 +237,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "14",
+			"id": "13",
 			"position": [
 				-5318,
 				1085
@@ -253,7 +253,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "15",
+			"id": "14",
 			"position": [
 				-1098,
 				733
@@ -269,7 +269,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "16",
+			"id": "15",
 			"position": [
 				-2752,
 				704
@@ -285,7 +285,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "17",
+			"id": "16",
 			"position": [
 				285,
 				525
@@ -301,7 +301,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "18",
+			"id": "17",
 			"position": [
 				1600,
 				301
@@ -317,7 +317,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "19",
+			"id": "18",
 			"position": [
 				1600,
 				301
@@ -333,7 +333,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "20",
+			"id": "19",
 			"position": [
 				-278,
 				-45
@@ -349,13 +349,29 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "21",
+			"id": "20",
 			"position": [
 				-278,
 				-45
 			],
 			"popup": {
 				"title": "Street Trash 3: Dezombifier",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "21",
+			"position": [
+				-678,
+				-102
+			],
+			"popup": {
+				"title": "Bang For Your Buck",
 				"description": "Location: [[Vice City]]",
 				"link": {
 					"url": "",
@@ -371,22 +387,6 @@
 				-102
 			],
 			"popup": {
-				"title": "Bang For Your Buck",
-				"description": "Location: [[Vice City]]",
-				"link": {
-					"url": "",
-					"label": ""
-				}
-			}
-		},
-		{
-			"categoryId": "1",
-			"id": "23",
-			"position": [
-				-678,
-				-102
-			],
-			"popup": {
 				"title": "Street Trash 3: Dezombifier",
 				"description": "Location: [[Vice City]]",
 				"link": {
@@ -397,7 +397,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "24",
+			"id": "23",
 			"position": [
 				509,
 				-496
@@ -413,7 +413,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "25",
+			"id": "24",
 			"position": [
 				-1728,
 				-2429
@@ -429,7 +429,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "26",
+			"id": "25",
 			"position": [
 				-1728,
 				-2429
@@ -445,7 +445,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "27",
+			"id": "26",
 			"position": [
 				-3974,
 				-3056
@@ -461,7 +461,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "28",
+			"id": "27",
 			"position": [
 				-2579,
 				-3293
@@ -477,7 +477,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "29",
+			"id": "28",
 			"position": [
 				-5219,
 				-3453
@@ -493,7 +493,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "30",
+			"id": "29",
 			"position": [
 				-2582,
 				-3856
@@ -509,7 +509,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "31",
+			"id": "30",
 			"position": [
 				-2246,
 				-5270
@@ -525,7 +525,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "32",
+			"id": "31",
 			"position": [
 				-6426,
 				-6349
@@ -540,56 +540,24 @@
 			}
 		},
 		{
-			"categoryId": "1",
+			"categoryId": "2",
+			"id": "32",
+			"position": [
+				-2483,
+				-5661
+			],
+			"popup": {
+				"title": "Tiki Touchdown",
+				"description": "Location: [[Key Lento]]<br/>A clothes free resort",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "2",
 			"id": "33",
-			"position": [
-				-4496,
-				3837
-			],
-			"popup": {
-				"title": "Dino Golf Challenge",
-				"description": "Location: [[Ambrosia]]",
-				"link": {
-					"url": "",
-					"label": ""
-				}
-			}
-		},
-		{
-			"categoryId": "1",
-			"id": "34",
-			"position": [
-				-272,
-				3738
-			],
-			"popup": {
-				"title": "Frontier Adventure Golf",
-				"description": "Location: [[Waning Sands]]",
-				"link": {
-					"url": "",
-					"label": ""
-				}
-			}
-		},
-		{
-			"categoryId": "1",
-			"id": "35",
-			"position": [
-				-3878,
-				707
-			],
-			"popup": {
-				"title": "King Gator Adventure Golf",
-				"description": "Location: [[State of Leonida|Leonida]]",
-				"link": {
-					"url": "",
-					"label": ""
-				}
-			}
-		},
-		{
-			"categoryId": "1",
-			"id": "36",
 			"position": [
 				-1101,
 				6496
@@ -604,8 +572,8 @@
 			}
 		},
 		{
-			"categoryId": "1",
-			"id": "37",
+			"categoryId": "2",
+			"id": "34",
 			"position": [
 				355,
 				4422
@@ -620,8 +588,8 @@
 			}
 		},
 		{
-			"categoryId": "1",
-			"id": "38",
+			"categoryId": "2",
+			"id": "35",
 			"position": [
 				-2016,
 				3910
@@ -636,8 +604,8 @@
 			}
 		},
 		{
-			"categoryId": "1",
-			"id": "39",
+			"categoryId": "2",
+			"id": "36",
 			"position": [
 				-6381,
 				3571
@@ -652,8 +620,8 @@
 			}
 		},
 		{
-			"categoryId": "1",
-			"id": "40",
+			"categoryId": "2",
+			"id": "37",
 			"position": [
 				-4144,
 				1014
@@ -668,8 +636,8 @@
 			}
 		},
 		{
-			"categoryId": "1",
-			"id": "41",
+			"categoryId": "2",
+			"id": "38",
 			"position": [
 				-272,
 				896
@@ -684,8 +652,8 @@
 			}
 		},
 		{
-			"categoryId": "1",
-			"id": "42",
+			"categoryId": "2",
+			"id": "39",
 			"position": [
 				-2832,
 				832
@@ -700,8 +668,8 @@
 			}
 		},
 		{
-			"categoryId": "1",
-			"id": "43",
+			"categoryId": "2",
+			"id": "40",
 			"position": [
 				-2794,
 				746
@@ -716,8 +684,8 @@
 			}
 		},
 		{
-			"categoryId": "1",
-			"id": "44",
+			"categoryId": "2",
+			"id": "41",
 			"position": [
 				13,
 				-938
@@ -732,8 +700,8 @@
 			}
 		},
 		{
-			"categoryId": "1",
-			"id": "45",
+			"categoryId": "2",
+			"id": "42",
 			"position": [
 				2032,
 				-1270
@@ -748,8 +716,8 @@
 			}
 		},
 		{
-			"categoryId": "1",
-			"id": "46",
+			"categoryId": "2",
+			"id": "43",
 			"position": [
 				-1037,
 				-1302
@@ -764,8 +732,8 @@
 			}
 		},
 		{
-			"categoryId": "1",
-			"id": "47",
+			"categoryId": "2",
+			"id": "44",
 			"position": [
 				-5293,
 				-2960
@@ -780,8 +748,8 @@
 			}
 		},
 		{
-			"categoryId": "1",
-			"id": "48",
+			"categoryId": "2",
+			"id": "45",
 			"position": [
 				-2589,
 				-3898
@@ -796,8 +764,8 @@
 			}
 		},
 		{
-			"categoryId": "1",
-			"id": "49",
+			"categoryId": "2",
+			"id": "46",
 			"position": [
 				-2250,
 				-5280
@@ -812,8 +780,8 @@
 			}
 		},
 		{
-			"categoryId": "1",
-			"id": "50",
+			"categoryId": "2",
+			"id": "47",
 			"position": [
 				-6326,
 				-6445
@@ -828,8 +796,8 @@
 			}
 		},
 		{
-			"categoryId": "1",
-			"id": "51",
+			"categoryId": "2",
+			"id": "48",
 			"position": [
 				-3238,
 				-6528
@@ -837,6 +805,54 @@
 			"popup": {
 				"title": "Pool - Isla Tropical",
 				"description": "Location: [[Key Lento]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "3",
+			"id": "49",
+			"position": [
+				-4496,
+				3837
+			],
+			"popup": {
+				"title": "Dino Golf Challenge",
+				"description": "Location: [[Ambrosia]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "3",
+			"id": "50",
+			"position": [
+				-272,
+				3738
+			],
+			"popup": {
+				"title": "Frontier Adventure Golf",
+				"description": "Location: [[Waning Sands]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "3",
+			"id": "51",
+			"position": [
+				-3878,
+				707
+			],
+			"popup": {
+				"title": "King Gator Adventure Golf",
+				"description": "Location: [[State of Leonida|Leonida]]",
 				"link": {
 					"url": "",
 					"label": ""

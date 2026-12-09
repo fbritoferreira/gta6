@@ -24,7 +24,7 @@
     {
       "title": "Map:GTA VI: Magazines, Books and Comics",
       "path": "maps/magazine.json",
-      "markers": 189
+      "markers": 145
     },
     {
       "title": "Map:GTA VI: Underwater Discoveries",
@@ -179,7 +179,7 @@
     {
       "title": "Map:GTA VI: 100% Completion",
       "path": "maps/completion.json",
-      "markers": 2357
+      "markers": 2294
     }
   ],
   "articles": [
@@ -258,6 +258,14 @@
     {
       "title": "Secrets and Easter Eggs in GTA VI",
       "path": "articles/19.wiki"
+    },
+    {
+      "title": "Shooting Ranges in GTA VI",
+      "path": "articles/20.wiki"
+    },
+    {
+      "title": "Standard Issue Weapons",
+      "path": "articles/21.wiki"
     }
   ]
 }
