@@ -24,7 +24,7 @@
     {
       "title": "Map:GTA VI: Magazines, Books and Comics",
       "path": "maps/magazine.json",
-      "markers": 145
+      "markers": 144
     },
     {
       "title": "Map:GTA VI: Underwater Discoveries",
@@ -209,7 +209,7 @@
     {
       "title": "Map:GTA VI: 100% Completion",
       "path": "maps/completion.json",
-      "markers": 2294
+      "markers": 2293
     }
   ],
   "articles": [

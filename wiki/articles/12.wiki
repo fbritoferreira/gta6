@@ -4,7 +4,6 @@
 |width=100%
 |height=600
 |x:-2170, y:-5286, title:Styling Magazine Square Goatee (Jason), description:Key Lento
-|x:-2187, y:-5369, title:Styling Magazine Beard Style, description:Key Lento
 |x:-4930, y:-2990, title:Styling Magazine Cowboy Horseshoe Mustache, description:Watson Bay
 |x:-338, y:-2588, title:Styling Magazine Light Blonde Wavy Spikes, description:Leonida
 |x:-245, y:2183, title:Styling Magazine Van Dyke, description:Vice City
@@ -29,11 +28,6 @@
 |[[Key Lento]]
 |Inside the trailer, on the bed. Scan it to unlock the square goatee for Jason.
 |{{LeonidaDayMap|x:-2170, y:-5286|width=300|height=200|zoom=3}}
-|-
-|Styling Magazine: Beard Style
-|[[Key Lento]]
-|'''On the bed:''' read it to unlock a new beard style.
-|{{LeonidaDayMap|x:-2187, y:-5369|width=300|height=200|zoom=3}}
 |-
 |Styling Magazine: Cowboy Horseshoe Mustache
 |[[Watson Bay]]
