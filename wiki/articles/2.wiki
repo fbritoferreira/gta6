@@ -1,4 +1,4 @@
-<!-- Open GTA 6 Map: from here to the end marker is updated from https://github.com/fbritoferreira/gta6 (CC BY 4.0). Edit the text outside it. -->
+<!-- Locations: from here to the end marker is updated automatically. Edit the text outside it. -->
 ==Interactive Map==
 {{LeonidaDayMap
 |width=100%
@@ -28,7 +28,6 @@
 }}
 
 ==Locations==
-22 locations recorded on Open GTA 6 Map.<ref>[https://fbritoferreira.github.io/gta6/ Open GTA 6 Map], data under CC BY 4.0.</ref>
 {| class="wikitable sortable"
 ! Name
 ! Area
@@ -145,4 +144,4 @@
 |Large bank with marked bills on site. A viable robbery target now that you have a dye pack jammer.<br/>'''Robbery:''' Vault<br/>'''Security:''' High<br/>'''Take value:''' $95,000 - $140,000
 |{{LeonidaDayMap|x:1776, y:1146|width=300|height=200|zoom=3}}
 |}
-<!-- Open GTA 6 Map: end -->
+<!-- Locations: end -->

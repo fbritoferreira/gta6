@@ -1,4 +1,4 @@
-<!-- Open GTA 6 Map: from here to the end marker is updated from https://github.com/fbritoferreira/gta6 (CC BY 4.0). Edit the text outside it. -->
+<!-- Locations: from here to the end marker is updated automatically. Edit the text outside it. -->
 ==Interactive Map==
 {{LeonidaDayMap
 |width=100%
@@ -17,7 +17,6 @@
 }}
 
 ==Locations==
-11 locations recorded on Open GTA 6 Map.<ref>[https://fbritoferreira.github.io/gta6/ Open GTA 6 Map], data under CC BY 4.0.</ref>
 {| class="wikitable sortable"
 ! Name
 ! Area
@@ -79,4 +78,4 @@
 |Only if the first meditation (Jason's house) was missed: Lucia then texts Jason to meditate here.<br/>'''Unlocked:''' Chapter 2
 |{{LeonidaDayMap|x:-5925, y:3397|width=300|height=200|zoom=3}}
 |}
-<!-- Open GTA 6 Map: end -->
+<!-- Locations: end -->

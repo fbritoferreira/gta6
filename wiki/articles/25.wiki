@@ -1,4 +1,4 @@
-<!-- Open GTA 6 Map: from here to the end marker is updated from https://github.com/fbritoferreira/gta6 (CC BY 4.0). Edit the text outside it. -->
+<!-- Locations: from here to the end marker is updated automatically. Edit the text outside it. -->
 ==Interactive Map==
 {{LeonidaDayMap
 |width=100%
@@ -126,5 +126,4 @@
 |x:-5137, y:-3524, title:Towable ATM Watson Bay #5, description:Watson Bay
 }}
 
-121 locations recorded on Open GTA 6 Map.<ref>[https://fbritoferreira.github.io/gta6/ Open GTA 6 Map], data under CC BY 4.0.</ref>
-<!-- Open GTA 6 Map: end -->
+<!-- Locations: end -->

@@ -1,4 +1,4 @@
-<!-- Open GTA 6 Map: from here to the end marker is updated from https://github.com/fbritoferreira/gta6 (CC BY 4.0). Edit the text outside it. -->
+<!-- Locations: from here to the end marker is updated automatically. Edit the text outside it. -->
 ==Interactive Map==
 {{LeonidaDayMap
 |width=100%
@@ -49,7 +49,6 @@
 }}
 
 ==Locations==
-43 locations recorded on Open GTA 6 Map.<ref>[https://fbritoferreira.github.io/gta6/ Open GTA 6 Map], data under CC BY 4.0.</ref>
 {| class="wikitable sortable"
 ! Name
 ! Area
@@ -271,4 +270,4 @@
 |Only after meeting Gene (the naked man asking for help at Ocean Beach). Jump on the car at the front, climb onto the roof and go round to the back balcony: it is on a round table.
 |{{LeonidaDayMap|x:577, y:1423|width=300|height=200|zoom=3}}
 |}
-<!-- Open GTA 6 Map: end -->
+<!-- Locations: end -->
