@@ -4714,6 +4714,86 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "294",
+			"position": [
+				-4339,
+				5603
+			],
+			"popup": {
+				"title": "Lockbox (by the basketball hoop)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A small lockbox. Random contents: a member found the Lupin Juarez card here.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "295",
+			"position": [
+				-382,
+				2244
+			],
+			"popup": {
+				"title": "Lockbox (office)",
+				"description": "Location: [[Vice City]]<br/>A black lockbox in the office, in the same room as the card pinned to the wall. Random contents: a member found the J.D. Wild card here.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "296",
+			"position": [
+				-6423,
+				2730
+			],
+			"popup": {
+				"title": "Mailbox",
+				"description": "Location: [[Port Gellhorn]]<br/>Kick or shoot to open. Random contents: a card, cash, or nothing... Use focus to find mailboxes with loot. A member found the Bingo Johnson card here.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "297",
+			"position": [
+				-2713,
+				-3561
+			],
+			"popup": {
+				"title": "Mailbox",
+				"description": "Location: [[Hamlet]]<br/>Kick or shoot to open. Random contents: a card, cash, or nothing... Use focus to find mailboxes with loot. A member found the Katie K card here.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "298",
+			"position": [
+				-6648,
+				80
+			],
+			"popup": {
+				"title": "Mailbox",
+				"description": "Location: [[Capri]]<br/>Kick or shoot to open. Random contents: a card, cash, or nothing... Use focus to find mailboxes with loot. In front of the house with the luxury watch. A member found the Ricardo Zamudio card here.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

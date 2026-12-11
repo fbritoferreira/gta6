@@ -372,6 +372,7 @@
 |x:-6625, y:-6712, title:SCOOP Container (beer), description:Leonida
 |x:-1099, y:-2422, title:SCOOP Crate (first floor), description:Leonida
 |x:-1478, y:-3420, title:SCOOP Container (sticky bombs), description:Leonida
+|x:-6917, y:-5772, title:SCOOP Container (military base), description:Leonida
 }}
 
 ==Locations==
@@ -2225,5 +2226,10 @@
 |[[State of Leonida|Leonida]]
 |A member found sticky bombs inside.
 |{{LeonidaDayMap|x:-1478, y:-3420|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (military base)
+|[[State of Leonida|Leonida]]
+|Open it with the Cut-Off Tool. Guarded by soldiers: sneak in on foot or land nearby by helicopter. A member found a Vice City Flamingos card inside.
+|{{LeonidaDayMap|x:-6917, y:-5772|width=300|height=200|zoom=3}}
 |}
 <!-- Locations: end -->

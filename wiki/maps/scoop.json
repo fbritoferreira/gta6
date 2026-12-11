@@ -5930,6 +5930,22 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "370",
+			"position": [
+				-6917,
+				-5772
+			],
+			"popup": {
+				"title": "SCOOP Container (military base)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Open it with the Cut-Off Tool. Guarded by soldiers: sneak in on foot or land nearby by helicopter. A member found a Vice City Flamingos card inside.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

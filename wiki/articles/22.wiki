@@ -15,9 +15,11 @@
 |x:-2857, y:-6330, title:Yellow Loot Box, description:Key Lento
 |x:-7311, y:3046, title:Yellow Loot Box, description:Port Gellhorn
 |x:-2284, y:-5608, title:Yellow Loot Box, description:Key Lento
+|x:-2152, y:-5178, title:Yellow Loot Box, description:Key Lento
 |x:-6503, y:3842, title:Yellow Loot Box, description:Port Gellhorn
 |x:-6387, y:3866, title:Yellow Loot Box, description:Port Gellhorn
 |x:-2587, y:4035, title:Yellow Loot Box, description:Ambrosia
+|x:-7521, y:3246, title:Yellow Loot Box, description:Port Gellhorn
 |x:-7251, y:3416, title:Yellow Loot Box, description:Port Gellhorn
 |x:-4483, y:-6926, title:Yellow Loot Box, description:Leonida
 |x:-564, y:2261, title:Yellow Loot Box, description:Vice City
@@ -906,6 +908,11 @@
 |x:1358, y:555, title:Yellow Loot Box (phone box on the wall), description:Vice Beach
 |x:-3461, y:7564, title:Yellow Loot Box (Vice City Flamingos card), description:Leonida
 |x:-5009, y:-2500, title:Yellow Loot Box (water tower), description:Leonida
+|x:-6855, y:1160, title:Yellow Loot Box (next to two chairs), description:Capri
+|x:-2551, y:-5978, title:Yellow Loot Box (phone box), description:Key Lento
+|x:-5267, y:8130, title:Yellow Loot Box (blue shipping container), description:Leonida
+|x:27, y:1201, title:Yellow Loot Box (roof), description:Leonida
+|x:-6796, y:1719, title:Yellow Loot Box, description:Leonida
 }}
 
 <!-- Locations: end -->
