@@ -1,0 +1,129 @@
+<!-- Locations: from here to the end marker is updated automatically. Edit the text outside it. -->
+==Interactive Map==
+{{LeonidaDayMap
+|width=100%
+|height=600
+|x:-6384, y:3910, title:Towable ATM, description:Port Gellhorn
+|x:-6358, y:3523, title:Towable ATM, description:Port Gellhorn
+|x:-810, y:2838, title:Towable ATM, description:Leonida
+|x:-6336, y:2736, title:Towable ATM, description:Port Gellhorn
+|x:1382, y:2464, title:Towable ATM, description:Vice Beach
+|x:-102, y:2339, title:Towable ATM, description:Vice City
+|x:-310, y:2317, title:Towable ATM, description:Vice City
+|x:-150, y:2307, title:Towable ATM, description:Vice City
+|x:1510, y:2173, title:Towable ATM, description:Leonida
+|x:934, y:2083, title:Towable ATM, description:Vice Beach
+|x:-179, y:2064, title:Towable ATM, description:Vice City
+|x:-67, y:1923, title:Towable ATM, description:Vice City
+|x:1510, y:1827, title:Towable ATM, description:Vice Beach
+|x:1594, y:1814, title:Towable ATM, description:Vice Beach
+|x:1475, y:1750, title:Towable ATM, description:Vice Beach
+|x:-618, y:1648, title:Towable ATM, description:Vice City
+|x:-429, y:1626, title:Towable ATM, description:Vice City
+|x:-346, y:1619, title:Towable ATM, description:Vice City
+|x:-970, y:1584, title:Towable ATM, description:Vice City
+|x:-496, y:1507, title:Towable ATM, description:Vice City
+|x:-3219, y:1437, title:Towable ATM, description:Leonida
+|x:1904, y:1411, title:Towable ATM, description:Vice Beach
+|x:1722, y:1347, title:Towable ATM, description:Vice Beach
+|x:1734, y:1200, title:Towable ATM, description:Vice Beach
+|x:-707, y:1162, title:Towable ATM, description:Vice City
+|x:-2045, y:1146, title:Towable ATM, description:Vice City
+|x:1706, y:1094, title:Towable ATM, description:Vice Beach
+|x:-1158, y:1030, title:Towable ATM, description:Vice City
+|x:-1354, y:1011, title:Towable ATM, description:Vice City
+|x:2026, y:947, title:Towable ATM, description:Vice Beach
+|x:-410, y:877, title:Towable ATM, description:Vice City
+|x:-1363, y:800, title:Towable ATM, description:Vice City
+|x:1658, y:800, title:Towable ATM, description:Vice Beach
+|x:-579, y:784, title:Towable ATM, description:Vice City
+|x:-710, y:739, title:Towable ATM, description:Vice City
+|x:1587, y:634, title:Towable ATM, description:Vice Beach
+|x:1363, y:506, title:Towable ATM, description:Vice Beach
+|x:-2410, y:458, title:Towable ATM, description:Vice City
+|x:1606, y:416, title:Towable ATM, description:Vice Beach
+|x:1421, y:358, title:Towable ATM, description:Vice Beach
+|x:-502, y:346, title:Towable ATM, description:Vice City
+|x:1808, y:326, title:Towable ATM, description:Vice Beach
+|x:-330, y:256, title:Towable ATM, description:Vice City
+|x:1616, y:202, title:Towable ATM, description:Vice Beach
+|x:-550, y:198, title:Towable ATM, description:Vice City
+|x:-1971, y:189, title:Towable ATM, description:Vice City
+|x:1824, y:176, title:Towable ATM, description:Vice Beach
+|x:-1213, y:154, title:Towable ATM, description:Vice City
+|x:-832, y:70, title:Towable ATM, description:Vice City
+|x:1741, y:61, title:Towable ATM, description:Vice Beach
+|x:1664, y:35, title:Towable ATM, description:Vice Beach
+|x:-566, y:26, title:Towable ATM, description:Vice City
+|x:-74, y:-16, title:Towable ATM, description:Vice City
+|x:-531, y:-96, title:Towable ATM, description:Vice City
+|x:-899, y:-109, title:Towable ATM, description:Vice City
+|x:-195, y:-109, title:Towable ATM, description:Vice City
+|x:-896, y:-147, title:Towable ATM, description:Vice City
+|x:-1478, y:-160, title:Towable ATM, description:Vice City
+|x:-749, y:-179, title:Towable ATM, description:Vice City
+|x:-685, y:-266, title:Towable ATM, description:Vice City
+|x:-541, y:-336, title:Towable ATM, description:Vice City
+|x:285, y:-362, title:Towable ATM, description:Vice City
+|x:432, y:-403, title:Towable ATM, description:Leonida
+|x:682, y:-477, title:Towable ATM, description:Leonida
+|x:-563, y:-493, title:Towable ATM, description:Vice City
+|x:-861, y:-512, title:Towable ATM, description:Vice City
+|x:-429, y:-525, title:Towable ATM, description:Vice City
+|x:-810, y:-538, title:Towable ATM, description:Vice City
+|x:-429, y:-602, title:Towable ATM, description:Vice City
+|x:-701, y:-608, title:Towable ATM, description:Vice City
+|x:-806, y:-640, title:Towable ATM, description:Vice City
+|x:-1270, y:-698, title:Towable ATM, description:Vice City
+|x:-656, y:-790, title:Towable ATM, description:Vice City
+|x:-1309, y:-867, title:Towable ATM, description:Vice City
+|x:-819, y:-979, title:Towable ATM, description:Vice City
+|x:-307, y:-1030, title:Towable ATM, description:Vice City
+|x:-941, y:-1101, title:Towable ATM, description:Vice City
+|x:-813, y:-1248, title:Towable ATM, description:Vice City
+|x:-848, y:-1334, title:Towable ATM, description:Vice City
+|x:-1056, y:-1475, title:Towable ATM, description:Vice City
+|x:-1702, y:-1782, title:Towable ATM, description:Vice City
+|x:-1312, y:-1798, title:Towable ATM, description:Vice City
+|x:-1232, y:-1888, title:Towable ATM, description:Vice City
+|x:-1664, y:-2080, title:Towable ATM, description:Vice City
+|x:-1766, y:-2205, title:Towable ATM, description:Vice City
+|x:-1952, y:-2464, title:Towable ATM, description:Vice City
+|x:-2595, y:-3194, title:Towable ATM, description:Hamlet
+|x:-2218, y:-3238, title:Towable ATM, description:Hamlet
+|x:-2541, y:-3322, title:Towable ATM, description:Hamlet
+|x:-2106, y:-5472, title:Towable ATM, description:Key Lento
+|x:-2125, y:-5517, title:Towable ATM, description:Key Lento
+|x:-2694, y:-6154, title:Towable ATM, description:Key Lento
+|x:-6390, y:-6394, title:Towable ATM, description:Leonida
+|x:-1449, y:2785, title:Towable ATM, description:Leonida
+|x:-2250, y:3762, title:Towable ATM, description:Ambrosia
+|x:-6838, y:552, title:Towable ATM, description:Capri
+|x:-1435, y:6355, title:Towable ATM Lummox County, description:Leonida
+|x:-4081, y:7158, title:Towable ATM Lummox County #2, description:Leonida
+|x:-191, y:3933, title:Towable ATM Waning Sands, description:Waning Sands
+|x:-6933, y:290, title:Towable ATM Capri, description:Capri
+|x:-4918, y:-3362, title:Towable ATM Watson Bay, description:Watson Bay
+|x:-1794, y:2715, title:Towable ATM Belville #3, description:Leonida
+|x:-3143, y:4268, title:Towable ATM Ambrosia, description:Ambrosia
+|x:28, y:4012, title:Towable ATM Waning Sands #2, description:Waning Sands
+|x:-5067, y:-3279, title:Towable ATM Watson Bay #2, description:Watson Bay
+|x:-174, y:4055, title:Towable ATM Waning Sands #3, description:Waning Sands
+|x:-458, y:4783, title:Towable ATM Leonard County #2, description:Waning Sands
+|x:-307, y:4236, title:Towable ATM Waning Sands #4, description:Waning Sands
+|x:-2762, y:4373, title:Towable ATM Ambrosia #2, description:Ambrosia
+|x:-4836, y:-3377, title:Towable ATM Watson Bay #3, description:Watson Bay
+|x:333, y:4159, title:Towable ATM Waning Sands #5, description:Waning Sands
+|x:-6904, y:48, title:Towable ATM Capri #2, description:Capri
+|x:-1274, y:2881, title:Towable ATM Belville #4, description:Leonida
+|x:-68, y:4029, title:Towable ATM Waning Sands #6, description:Waning Sands
+|x:-6807, y:249, title:Towable ATM Capri #3, description:Capri
+|x:-4081, y:7194, title:Towable ATM Lummox County #3, description:Leonida
+|x:-7086, y:317, title:Towable ATM Capri #4, description:Capri
+|x:-6967, y:321, title:Towable ATM Capri #5, description:Capri
+|x:-4929, y:-3383, title:Towable ATM Watson Bay #4, description:Watson Bay
+|x:-1270, y:6330, title:Towable ATM Millport, description:Leonida
+|x:-5137, y:-3524, title:Towable ATM Watson Bay #5, description:Watson Bay
+}}
+
+<!-- Locations: end -->
