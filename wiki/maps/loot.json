@@ -36,7 +36,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box (gas station roof)",
-				"description": "Location: [[Port Gellhorn]]<br/>Random contents (a card, cash, jewelry...). A member found the Axel Hughes card (Backyard Wrestling) here. On the roof of the gas station.",
+				"description": "Location: [[Port Gellhorn]]<br/>Random contents (a card, cash, jewelry...). Can contain the Axel Hughes card (Backyard Wrestling). On the roof of the gas station.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -52,7 +52,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[Key Lento]]<br/>Random contents (a card, cash, jewelry...). In the garage of the house. A member found the Ali Zeidan card here.",
+				"description": "Location: [[Key Lento]]<br/>Random contents (a card, cash, jewelry...). In the garage of the house. Can contain the Ali Zeidan card.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -68,7 +68,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>Random contents (a card, cash, jewelry...). A closed yellow metal box on the shoreline. A member found $549 in cash.",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Random contents (a card, cash, jewelry...). A closed yellow metal box on the shoreline. Can contain $549 in cash.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -84,7 +84,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[Port Gellhorn]]<br/>Random contents (a card, cash, jewelry...). On the first level of the water tower. A member found cash.",
+				"description": "Location: [[Port Gellhorn]]<br/>Random contents (a card, cash, jewelry...). On the first level of the water tower. Can contain cash.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -100,7 +100,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[Hamlet]]<br/>Random contents (a card, cash, jewelry...). In the back corner of the building, under the shelves. A member found the J.D. Wild card.",
+				"description": "Location: [[Hamlet]]<br/>Random contents (a card, cash, jewelry...). In the back corner of the building, under the shelves. Can contain the J.D. Wild card.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -116,7 +116,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>Random contents (a card, cash, jewelry...). At the back of the tent. A member found cash.",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Random contents (a card, cash, jewelry...). At the back of the tent. Can contain cash.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -132,7 +132,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>Random contents (a card, cash, jewelry...). Up the stairs. A member found sunglasses.",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Random contents (a card, cash, jewelry...). Up the stairs. Can contain sunglasses.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -148,7 +148,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[Port Gellhorn]]<br/>Random contents (a card, cash, jewelry...). At the back of a big building. A member found the Lionel Taber card.",
+				"description": "Location: [[Port Gellhorn]]<br/>Random contents (a card, cash, jewelry...). At the back of a big building. Can contain the Lionel Taber card.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -164,7 +164,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>Random contents (a card, cash, jewelry...). A member found drugs in it; more drugs are scattered around the huts.",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Random contents (a card, cash, jewelry...). Can contain drugs; more drugs are scattered around the huts.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -180,7 +180,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[Key Lento]]<br/>Random contents (a card, cash, jewelry...). A member found the Romss card.",
+				"description": "Location: [[Key Lento]]<br/>Random contents (a card, cash, jewelry...). Can contain the Romss card.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -196,7 +196,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[Port Gellhorn]]<br/>Random contents (a card, cash, jewelry...). A yellow case on the side of the house. A member found the Carl Kasey card (Vice City Narcos).",
+				"description": "Location: [[Port Gellhorn]]<br/>Random contents (a card, cash, jewelry...). A yellow case on the side of the house. Can contain the Carl Kasey card (Vice City Narcos).",
 				"link": {
 					"url": "",
 					"label": ""
@@ -228,7 +228,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[Key Lento]]<br/>Random contents (a card, cash, jewelry...). A member found the Los Santos Pounders: Granian Beach card here. At the top of the tower, in the phone box.",
+				"description": "Location: [[Key Lento]]<br/>Random contents (a card, cash, jewelry...). Can contain the Los Santos Pounders: Granian Beach card. At the top of the tower, in the phone box.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -244,7 +244,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[Port Gellhorn]]<br/>Random contents (a card, cash, jewelry...). Inside the building. A member found the Seo-Jun Kim card.",
+				"description": "Location: [[Port Gellhorn]]<br/>Random contents (a card, cash, jewelry...). Inside the building. Can contain the Seo-Jun Kim card.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -276,7 +276,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[Ambrosia]]<br/>Random contents (a card, cash, jewelry...). In the warehouse. A member found $180.",
+				"description": "Location: [[Ambrosia]]<br/>Random contents (a card, cash, jewelry...). In the warehouse. Can contain $180.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -292,7 +292,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[Port Gellhorn]]<br/>Random contents (a card, cash, jewelry...). A member found the Crystal card (America's Next Top Hooker) here. In a yellow box at the top of the tower.",
+				"description": "Location: [[Port Gellhorn]]<br/>Random contents (a card, cash, jewelry...). Can contain the Crystal card (America's Next Top Hooker). In a yellow box at the top of the tower.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -308,7 +308,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[Port Gellhorn]]<br/>Random contents (a card, cash, jewelry...). A yellow telephone box. A member found the Delord Nathan Alford card.",
+				"description": "Location: [[Port Gellhorn]]<br/>Random contents (a card, cash, jewelry...). A yellow telephone box. Can contain the Delord Nathan Alford card.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -388,7 +388,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>Random contents (a card, cash, jewelry...). In a lock box inside a blue storage container. A member found the Brandon Roncevic card (Lob Dunks).",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Random contents (a card, cash, jewelry...). In a lock box inside a blue storage container. Can contain the Brandon Roncevic card (Lob Dunks).",
 				"link": {
 					"url": "",
 					"label": ""
@@ -404,7 +404,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>Random contents (a card, cash, jewelry...). A yellow lock box on the beach. A member found the Crystal card (America's Next Top Hooker).",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Random contents (a card, cash, jewelry...). A yellow lock box on the beach. Can contain the Crystal card (America's Next Top Hooker).",
 				"link": {
 					"url": "",
 					"label": ""
@@ -420,7 +420,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>Random contents (a card, cash, jewelry...). Near the warehouse of the drug deal gone wrong. A member found the Gerry Northgate card (Vice City Club de Futbol).",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Random contents (a card, cash, jewelry...). Near the warehouse of the drug deal gone wrong. Can contain the Gerry Northgate card (Vice City Club de Futbol).",
 				"link": {
 					"url": "",
 					"label": ""
@@ -468,7 +468,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>A member found the Liberty City Wrath: Tyson Briggs card here.",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Can contain the Liberty City Wrath: Tyson Briggs card.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -484,7 +484,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[Vice City]]<br/>A member found the Vice City Club De Fútbol: Gerry Northgate card here. In the next garage under the bridge.",
+				"description": "Location: [[Vice City]]<br/>Can contain the Vice City Club De Fútbol: Gerry Northgate card. In the next garage under the bridge.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -628,7 +628,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>On the roof of the sunken yacht. A member found a brick of cocaine in it.",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the roof of the sunken yacht. Can contain a brick of cocaine.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -644,7 +644,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>A member found the Vice City Manatees: Ali Zeidan card here. Under the ramp.",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Can contain the Vice City Manatees: Ali Zeidan card. Under the ramp.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -660,7 +660,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>A member found 4 acid packs (about $190 each) in it.",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Can contain 4 acid packs (about $190 each).",
 				"link": {
 					"url": "",
 					"label": ""
@@ -692,7 +692,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>A member found Molotov cocktails in it.",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Can contain Molotov cocktails.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -740,7 +740,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[Vice City]]<br/>A member found the Delights: Crystal card here. Top floor by the roof access. Another card lies on the floor here.",
+				"description": "Location: [[Vice City]]<br/>Can contain the Delights: Crystal card. Top floor by the roof access. Another card lies on the floor here.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -788,7 +788,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[Ambrosia]]<br/>In the small building, on the table. A member found $72 in cash in it.",
+				"description": "Location: [[Ambrosia]]<br/>In the small building, on the table. Can contain $72 in cash.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -804,7 +804,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[Port Gellhorn]]<br/>A member found the Liberty City Penetrators: Taylor Blanc card here. Behind the house.",
+				"description": "Location: [[Port Gellhorn]]<br/>Can contain the Liberty City Penetrators: Taylor Blanc card. Behind the house.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -852,7 +852,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[Port Gellhorn]]<br/>Random contents (a card, cash, jewelry...). A member found the Axel Hughes card (Backyard Wrestling) here. Outside, at the back of a shop, in a phone box.",
+				"description": "Location: [[Port Gellhorn]]<br/>Random contents (a card, cash, jewelry...). Can contain the Axel Hughes card (Backyard Wrestling). Outside, at the back of a shop, in a phone box.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -884,7 +884,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[Vice Beach]]<br/>Random contents (a card, cash, jewelry...). A member found the Bryson Powers rookie card (Vice City Narcos) here. In an emergency phone box on a structure on the rooftop, south corner.",
+				"description": "Location: [[Vice Beach]]<br/>Random contents (a card, cash, jewelry...). Can contain the Bryson Powers rookie card (Vice City Narcos). In an emergency phone box on a structure on the rooftop, south corner.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -996,7 +996,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>Random contents (a card, cash, jewelry...). A member found the Tyson Brooks card (Los Santos Pounders) here. In the yellow lockbox at the camp.",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Random contents (a card, cash, jewelry...). Can contain the Tyson Brooks card (Los Santos Pounders). In the yellow lockbox at the camp.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1012,7 +1012,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[Port Gellhorn]]<br/>Random contents (a card, cash, jewelry...). A member found the Xavier Gomez card (Los Santos Corkers) here.",
+				"description": "Location: [[Port Gellhorn]]<br/>Random contents (a card, cash, jewelry...). Can contain the Xavier Gomez card (Los Santos Corkers).",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1044,7 +1044,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>Random contents (a card, cash, jewelry...). In the construction site toilet, right next to the jump. A member found the Vicki card (Delights) here.",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Random contents (a card, cash, jewelry...). In the construction site toilet, right next to the jump. Can contain the Vicki card (Delights).",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1076,7 +1076,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[Vice City]]<br/>Random contents (a card, cash, jewelry...). A member found the Luke X card (Backyard Wrestling) here. In the emergency phone box on the roof of the Flash FM building.",
+				"description": "Location: [[Vice City]]<br/>Random contents (a card, cash, jewelry...). Can contain the Luke X card (Backyard Wrestling). In the emergency phone box on the roof of the Flash FM building.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1108,7 +1108,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[Port Gellhorn]]<br/>Random contents (a card, cash, jewelry...). A member found a weed stash worth $300 here.",
+				"description": "Location: [[Port Gellhorn]]<br/>Random contents (a card, cash, jewelry...). Can contain a weed stash worth $300.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1124,7 +1124,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[Key Lento]]<br/>Random contents (a card, cash, jewelry...). A member found the Antoine Bello card (Vice City Narcos) here. In a toolbox on the roof.",
+				"description": "Location: [[Key Lento]]<br/>Random contents (a card, cash, jewelry...). Can contain the Antoine Bello card (Vice City Narcos). In a toolbox on the roof.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1140,7 +1140,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[Vice City]]<br/>Random contents (a card, cash, jewelry...). A member found the Lucky card (Delights) here. In the yellow phone box on the rooftop.",
+				"description": "Location: [[Vice City]]<br/>Random contents (a card, cash, jewelry...). Can contain the Lucky card (Delights). In the yellow phone box on the rooftop.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1380,7 +1380,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>Hidden among the furniture. A member found $500 here.",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Hidden among the furniture. Can contain $500.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1476,7 +1476,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>At the top of the silo. A member found cash inside.",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>At the top of the silo. Can contain cash.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1556,7 +1556,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[Port Gellhorn]]<br/>A member found Crystal (drugs) inside.",
+				"description": "Location: [[Port Gellhorn]]<br/>Can contain Crystal (drugs).",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1604,7 +1604,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>In the yellow phone box on the corner. A member found the Christian Delgado card here.",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In the yellow phone box on the corner. Can contain the Christian Delgado card.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1636,7 +1636,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>On top of the tower. A member found money inside.",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On top of the tower. Can contain money.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1700,7 +1700,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>On the trash cans. A member found the Sammy Woodsworth card here.",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the trash cans. Can contain the Sammy Woodsworth card.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1716,7 +1716,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>Next to the Waterfall meditation spot. A member found adrenaline and $160 inside.",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Next to the Waterfall meditation spot. Can contain adrenaline and $160.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1732,7 +1732,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>A member found the Armando Ibarra Jr. card here.",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Can contain the Armando Ibarra Jr. card.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1844,7 +1844,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>A member found the Bambi card here.",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Can contain the Bambi card.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1860,7 +1860,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>Right behind the house. A member found a card inside.",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Right behind the house. Can contain a card.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1876,7 +1876,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>Inside the bridge checkpoint, behind an alarmed door. A member found cash.",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Inside the bridge checkpoint, behind an alarmed door. Can contain cash.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1892,7 +1892,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>On the roof of the last building. A member found the Bambi (Standard) card here.",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the roof of the last building. Can contain the Bambi (Standard) card.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1972,7 +1972,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[Key Lento]]<br/>On the roof: climb the stairs to the rooftop. A member found the Seo-Jun Kim card here.",
+				"description": "Location: [[Key Lento]]<br/>On the roof: climb the stairs to the rooftop. Can contain the Seo-Jun Kim card.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -2004,7 +2004,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>In the yellow phone box behind the Mart. A member found a Vice City Manatees card here.",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In the yellow phone box behind the Mart. Can contain a Vice City Manatees card.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -2020,7 +2020,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[Vice City]]<br/>In the phone box on top of the cell tower. A member found the Chico Bonez (Standard) card here.",
+				"description": "Location: [[Vice City]]<br/>In the phone box on top of the cell tower. Can contain the Chico Bonez (Standard) card.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -2052,7 +2052,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[Vice City]]<br/>A member found the Carl Kasey card here.",
+				"description": "Location: [[Vice City]]<br/>Can contain the Carl Kasey card.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -2084,7 +2084,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[Vice City]]<br/>In the cemetery. A member found the Granian Beach card (Los Santos Pounders) here.",
+				"description": "Location: [[Vice City]]<br/>In the cemetery. Can contain the Granian Beach card (Los Santos Pounders).",
 				"link": {
 					"url": "",
 					"label": ""
@@ -2116,7 +2116,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[Vice Beach]]<br/>On the roof of the hotel. A member found cash inside.",
+				"description": "Location: [[Vice Beach]]<br/>On the roof of the hotel. Can contain cash.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -2132,7 +2132,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>On top of the stairwell. A member found cash inside.",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On top of the stairwell. Can contain cash.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -2164,7 +2164,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[Vice City]]<br/>On the rooftop, in a yellow box on the wall. A member found the Katie K card here.",
+				"description": "Location: [[Vice City]]<br/>On the rooftop, in a yellow box on the wall. Can contain the Katie K card.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -2180,7 +2180,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>Right next to the caravans. A member found a Delights card here.",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Right next to the caravans. Can contain a Delights card.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -2212,7 +2212,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[Port Gellhorn]]<br/>A member found the Diego (America's Next Top Hooker) card here.",
+				"description": "Location: [[Port Gellhorn]]<br/>Can contain the Diego (America's Next Top Hooker) card.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -2228,7 +2228,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[Watson Bay]]<br/>A member found cash and a wallet inside.",
+				"description": "Location: [[Watson Bay]]<br/>Can contain cash and a wallet.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -2276,7 +2276,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[Vice City]]<br/>On the roof of the bigger building, in a yellow phone box on the wall near the door. A member found a Liberty City card here.",
+				"description": "Location: [[Vice City]]<br/>On the roof of the bigger building, in a yellow phone box on the wall near the door. Can contain a Liberty City card.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -2308,7 +2308,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[Port Gellhorn]]<br/>A member found jewelry inside.",
+				"description": "Location: [[Port Gellhorn]]<br/>Can contain jewelry.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -2324,7 +2324,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>On a piece of wood on a pile of rocks. A member found jewelry inside.",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On a piece of wood on a pile of rocks. Can contain jewelry.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -2340,7 +2340,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>Near the crocodile. A member found $250 inside.",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Near the crocodile. Can contain $250.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -2372,7 +2372,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[Port Gellhorn]]<br/>By the trash and the microwave. A member found $423 inside.",
+				"description": "Location: [[Port Gellhorn]]<br/>By the trash and the microwave. Can contain $423.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -2404,7 +2404,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>In the yellow phone box on the wall of the Hillcroft Pasture building. A member found the Skyla card here.",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In the yellow phone box on the wall of the Hillcroft Pasture building. Can contain the Skyla card.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -2516,7 +2516,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>In the phone box in front of the factory. A member found a basketball card here.",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In the phone box in front of the factory. Can contain a basketball card.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -2532,7 +2532,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>In the small shed. A member found the Cherry O'Glade card here.",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In the small shed. Can contain the Cherry O'Glade card.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -2564,7 +2564,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>A member found a collectible card inside.",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Can contain a collectible card.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -2628,7 +2628,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[Port Gellhorn]]<br/>In the container next to the trailer. A member found a flash grenade.",
+				"description": "Location: [[Port Gellhorn]]<br/>In the container next to the trailer. Can contain a flash grenade.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -2644,7 +2644,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[Port Gellhorn]]<br/>Inside an open container. A member found cash.",
+				"description": "Location: [[Port Gellhorn]]<br/>Inside an open container. Can contain cash.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -2676,7 +2676,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[Key Lento]]<br/>On the roof of the building: climb one of the ladders. A member found the Chrissy Deangelo card here.",
+				"description": "Location: [[Key Lento]]<br/>On the roof of the building: climb one of the ladders. Can contain the Chrissy Deangelo card.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -2692,7 +2692,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>A member found the Wenyen Deng card here.",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Can contain the Wenyen Deng card.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -2724,7 +2724,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>By the barrels. A member found Macizo cigars in it.",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>By the barrels. Can contain Macizo cigars.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -2948,7 +2948,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>On top of a generator. A member found the Lucky (Delights) card here.",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On top of a generator. Can contain the Lucky (Delights) card.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -2964,7 +2964,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>A member found adrenaline and medkits in it.",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Can contain adrenaline and medkits.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -3076,7 +3076,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>On the roof. A member found the Christoph Schulz (Narcos) card here.",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the roof. Can contain the Christoph Schulz (Narcos) card.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -3348,7 +3348,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[Port Gellhorn]]<br/>A yellow phone box. A member found a Vice City Manatees card here.",
+				"description": "Location: [[Port Gellhorn]]<br/>A yellow phone box. Can contain a Vice City Manatees card.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -3364,7 +3364,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>A member found the Lupin Juarez card here.",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Can contain the Lupin Juarez card.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -3428,7 +3428,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[Vice City]]<br/>Under the stairs by the water, in the yellow phone box. A member found the Cousant Marcus card here.",
+				"description": "Location: [[Vice City]]<br/>Under the stairs by the water, in the yellow phone box. Can contain the Cousant Marcus card.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -3492,7 +3492,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[Vice City]]<br/>In the side entrance of the house. A member found the Julian Hall card here.",
+				"description": "Location: [[Vice City]]<br/>In the side entrance of the house. Can contain the Julian Hall card.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -3540,7 +3540,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>A lockbox on the shore. A member found the Axel Hughes card here.",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A lockbox on the shore. Can contain the Axel Hughes card.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -3588,7 +3588,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[Vice Beach]]<br/>On top of the tower. A member found the Alvin Orlowski card here.",
+				"description": "Location: [[Vice Beach]]<br/>On top of the tower. Can contain the Alvin Orlowski card.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -3636,7 +3636,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[Hamlet]]<br/>In the shed. A member found sunglasses.",
+				"description": "Location: [[Hamlet]]<br/>In the shed. Can contain sunglasses.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -3668,7 +3668,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[Hamlet]]<br/>A member found the D'Angelus Miles card here.",
+				"description": "Location: [[Hamlet]]<br/>Can contain the D'Angelus Miles card.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -3700,7 +3700,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[Hamlet]]<br/>In the phone box next to the power box. A member found the Dimitri Petrov card here.",
+				"description": "Location: [[Hamlet]]<br/>In the phone box next to the power box. Can contain the Dimitri Petrov card.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -3956,7 +3956,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>A member found sunglasses.",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Can contain sunglasses.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -4004,7 +4004,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>A member found the Underdog (America's Next Top Hooker) card here.",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Can contain the Underdog (America's Next Top Hooker) card.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -4052,7 +4052,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>A member found jewelry ($50).",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Can contain jewelry ($50).",
 				"link": {
 					"url": "",
 					"label": ""
@@ -4084,7 +4084,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>At the top of the tower. A member found parachutes and cash.",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>At the top of the tower. Can contain parachutes and cash.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -4228,7 +4228,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box: Kelly County #54",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>At the top of the tower. A member found the Charlie Spears card here.",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>At the top of the tower. Can contain the Charlie Spears card.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -4372,7 +4372,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box: Port Gellhorn #41",
-				"description": "Location: [[Port Gellhorn]]<br/>In the phone booth behind the shed. A member found the Perla card here.",
+				"description": "Location: [[Port Gellhorn]]<br/>In the phone booth behind the shed. Can contain the Perla card.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -4388,7 +4388,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box: La Perle #10",
-				"description": "Location: [[Vice City]]<br/>On a picnic table. A member found the Andre Stevenson card here.",
+				"description": "Location: [[Vice City]]<br/>On a picnic table. Can contain the Andre Stevenson card.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -4404,7 +4404,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box: Kelly County #56",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>Random contents (a card, cash, jewelry...). On the beach by the pier. A member found the Blood Smith card (Backyard Wrestling) here.",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Random contents (a card, cash, jewelry...). On the beach by the pier. Can contain the Blood Smith card (Backyard Wrestling).",
 				"link": {
 					"url": "",
 					"label": ""
@@ -4500,7 +4500,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box: Mariana County #36",
-				"description": "Location: [[Key Lento]]<br/>Random contents (a card, cash, jewelry...). A member found sunglasses here.",
+				"description": "Location: [[Key Lento]]<br/>Random contents (a card, cash, jewelry...). Can contain sunglasses.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -4580,7 +4580,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box: Port Gellhorn #42",
-				"description": "Location: [[Port Gellhorn]]<br/>Random contents (a card, cash, jewelry...). A member found a Backyard Wrestling card here.",
+				"description": "Location: [[Port Gellhorn]]<br/>Random contents (a card, cash, jewelry...). Can contain a Backyard Wrestling card.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -4596,7 +4596,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box: Hamlet #12",
-				"description": "Location: [[Hamlet]]<br/>Random contents (a card, cash, jewelry...). On top of the Layin' Ink building. A member found drugs here.",
+				"description": "Location: [[Hamlet]]<br/>Random contents (a card, cash, jewelry...). On top of the Layin' Ink building. Can contain drugs.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -4676,7 +4676,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box: Gellhorn International Raceway #3",
-				"description": "Location: [[Port Gellhorn]]<br/>Random contents (a card, cash, jewelry...). A member found a wallet here.",
+				"description": "Location: [[Port Gellhorn]]<br/>Random contents (a card, cash, jewelry...). Can contain a wallet.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -4692,7 +4692,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box: Hamlet #13",
-				"description": "Location: [[Hamlet]]<br/>Random contents (a card, cash, jewelry...). A yellow phone box on the wall. A member found the Alvin Orlowski card (Liberty City Wrath) here.",
+				"description": "Location: [[Hamlet]]<br/>Random contents (a card, cash, jewelry...). A yellow phone box on the wall. Can contain the Alvin Orlowski card (Liberty City Wrath).",
 				"link": {
 					"url": "",
 					"label": ""
@@ -4724,7 +4724,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box: Ambrosia #12",
-				"description": "Location: [[Ambrosia]]<br/>Random contents (a card, cash, jewelry...). On top of the power station. A member found a wallet here.",
+				"description": "Location: [[Ambrosia]]<br/>Random contents (a card, cash, jewelry...). On top of the power station. Can contain a wallet.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -4740,7 +4740,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box (top of the tower)",
-				"description": "Location: [[Vice City]]<br/>In a yellow box at the top of the tower. A member found the Ali Zedan card (Vice City Manatees) here.",
+				"description": "Location: [[Vice City]]<br/>In a yellow box at the top of the tower. Can contain the Ali Zedan card (Vice City Manatees).",
 				"link": {
 					"url": "",
 					"label": ""
@@ -4788,7 +4788,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box (rooftop)",
-				"description": "Location: [[Vice City]]<br/>On the rooftop, near the north-west corner, south of the BASE jump cones. A member found the Carl Camp card (Los Santos Panic) here.",
+				"description": "Location: [[Vice City]]<br/>On the rooftop, near the north-west corner, south of the BASE jump cones. Can contain the Carl Camp card (Los Santos Panic).",
 				"link": {
 					"url": "",
 					"label": ""
@@ -4804,7 +4804,7 @@
 			],
 			"popup": {
 				"title": "Lockbox (trailer bathroom)",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>A black lockbox in the trailer bathroom. A member found the Taylor Blanc card (Liberty City Penetrators) in it.",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A black lockbox in the trailer bathroom. Can contain the Taylor Blanc card (Liberty City Penetrators).",
 				"link": {
 					"url": "",
 					"label": ""
@@ -4884,7 +4884,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box (rooftop phone box)",
-				"description": "Location: [[Vice City]]<br/>Take the elevator to the roof: in the yellow phone box. A member found a collectible card in it.",
+				"description": "Location: [[Vice City]]<br/>Take the elevator to the roof: in the yellow phone box. Can contain a collectible card.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -4980,7 +4980,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[Vice City]]<br/>A member found the Nicole card (Delights) here.",
+				"description": "Location: [[Vice City]]<br/>Can contain the Nicole card (Delights).",
 				"link": {
 					"url": "",
 					"label": ""
@@ -5012,7 +5012,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[Vice City]]<br/>Random contents (a card, cash, jewelry...). A member found the Mario card here.",
+				"description": "Location: [[Vice City]]<br/>Random contents (a card, cash, jewelry...). Can contain the Mario card.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -5044,7 +5044,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box (phone box)",
-				"description": "Location: [[Watson Bay]]<br/>In the yellow box on the wall, on the left side of the building (facing north). A member found cocaine in it.",
+				"description": "Location: [[Watson Bay]]<br/>In the yellow box on the wall, on the left side of the building (facing north). Can contain cocaine.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -5124,7 +5124,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box (roof)",
-				"description": "Location: [[Vice Beach]]<br/>Go round the back of the building to the ladder and climb onto the roof. A member found $180 inside.",
+				"description": "Location: [[Vice Beach]]<br/>Go round the back of the building to the ladder and climb onto the roof. Can contain $180.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -5172,7 +5172,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>A member found a vape inside.",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Can contain a vape.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -5268,7 +5268,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box (Kitty Litter garage)",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>A member found money inside.",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Can contain money.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -5316,7 +5316,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box (warehouse)",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>In the warehouse by the waste conveyor belt. A member found $1,328 inside.",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In the warehouse by the waste conveyor belt. Can contain $1,328.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -5380,7 +5380,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>A member found a trading card in it.",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Can contain a trading card.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -5428,7 +5428,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[Ambrosia]]<br/>A member found some cash inside.",
+				"description": "Location: [[Ambrosia]]<br/>Can contain some cash.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -5476,7 +5476,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box (stepladder)",
-				"description": "Location: [[Vice City]]<br/>In a yellow container next to a stepladder. A member found jewelry and cash inside.",
+				"description": "Location: [[Vice City]]<br/>In a yellow container next to a stepladder. Can contain jewelry and cash.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -5556,7 +5556,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[Capri]]<br/>A member found the Perla card (Delights) here.",
+				"description": "Location: [[Capri]]<br/>Can contain the Perla card (Delights).",
 				"link": {
 					"url": "",
 					"label": ""
@@ -5716,7 +5716,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[Key Lento]]<br/>Random contents (a card, cash, jewelry...). A member found the Christian Delgado card (Liberty City Swingers) here.",
+				"description": "Location: [[Key Lento]]<br/>Random contents (a card, cash, jewelry...). Can contain the Christian Delgado card (Liberty City Swingers).",
 				"link": {
 					"url": "",
 					"label": ""
@@ -5796,7 +5796,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>A member found some cash inside.",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Can contain some cash.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -5828,7 +5828,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box (back porch)",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>On the back porch. A member found shrooms in it.",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the back porch. Can contain shrooms.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -5844,7 +5844,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box (Jack of Hearts roof)",
-				"description": "Location: [[Vice City]]<br/>In the phone box on the roof of the club. A member found the Bill Norton card here.",
+				"description": "Location: [[Vice City]]<br/>In the phone box on the roof of the club. Can contain the Bill Norton card.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -5860,7 +5860,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box (closed store)",
-				"description": "Location: [[Vice City]]<br/>In an empty, closed store. A member found a wallet in it.",
+				"description": "Location: [[Vice City]]<br/>In an empty, closed store. Can contain a wallet.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -5876,7 +5876,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box (water tower)",
-				"description": "Location: [[Capri]]<br/>On top of the water tower. A member found the Chastity card here.",
+				"description": "Location: [[Capri]]<br/>On top of the water tower. Can contain the Chastity card.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -5924,7 +5924,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box (weed shack)",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>In the abandoned shack with the weed grow. A member found the Asher Rodriguez card here.",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In the abandoned shack with the weed grow. Can contain the Asher Rodriguez card.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -5972,7 +5972,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[Watson Bay]]<br/>A member found the Chico Bonez card (Backyard Wrestling) here.",
+				"description": "Location: [[Watson Bay]]<br/>Can contain the Chico Bonez card (Backyard Wrestling).",
 				"link": {
 					"url": "",
 					"label": ""
@@ -6036,7 +6036,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box (garage roof)",
-				"description": "Location: [[Port Gellhorn]]<br/>On the roof of the garage. A member found cash.",
+				"description": "Location: [[Port Gellhorn]]<br/>On the roof of the garage. Can contain cash.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -6052,7 +6052,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box (pier edge)",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>On the edge of the pier. A member found the Garth Buxton card (Liberty City Swingers) here.",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the edge of the pier. Can contain the Garth Buxton card (Liberty City Swingers).",
 				"link": {
 					"url": "",
 					"label": ""
@@ -6084,7 +6084,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box (ladder)",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>On a ladder. A member found a card in it.",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On a ladder. Can contain a card.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -6292,7 +6292,7 @@
 			],
 			"popup": {
 				"title": "Lockbox (batting cages)",
-				"description": "Location: [[Ambrosia]]<br/>A yellow lockbox in the batting cages. A member found crystal in it.",
+				"description": "Location: [[Ambrosia]]<br/>A yellow lockbox in the batting cages. Can contain crystal.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -6324,7 +6324,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box (table)",
-				"description": "Location: [[Vice City]]<br/>On the table beside the wall. A member found weed.",
+				"description": "Location: [[Vice City]]<br/>On the table beside the wall. Can contain weed.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -6340,7 +6340,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box (La Perle)",
-				"description": "Location: [[Vice City]]<br/>A member found cash in it.",
+				"description": "Location: [[Vice City]]<br/>Can contain cash.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -6404,7 +6404,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box (power control building)",
-				"description": "Location: [[Port Gellhorn]]<br/>On the ground by the door inside the power control building. A member found a card.",
+				"description": "Location: [[Port Gellhorn]]<br/>On the ground by the door inside the power control building. Can contain a card.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -6468,7 +6468,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box (gun store roof)",
-				"description": "Location: [[Vice City]]<br/>On the roof of the gun store, in the corner under the Globe Oil sign. A member found 3 wallets inside.",
+				"description": "Location: [[Vice City]]<br/>On the roof of the gun store, in the corner under the Globe Oil sign. Can contain 3 wallets.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -6484,7 +6484,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box (sunken boat)",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>Inside the sunken boat. A member found ecstasy in it.",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Inside the sunken boat. Can contain ecstasy.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -6500,7 +6500,7 @@
 			],
 			"popup": {
 				"title": "Lockbox (pool table)",
-				"description": "Location: [[Capri]]<br/>On a table near the pool, in a lockbox. A member found the Garth Buxton card here.",
+				"description": "Location: [[Capri]]<br/>On a table near the pool, in a lockbox. Can contain the Garth Buxton card.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -6628,7 +6628,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[Vice City]]<br/>A member found money in it.",
+				"description": "Location: [[Vice City]]<br/>Can contain money.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -6740,7 +6740,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box (phone box, upstairs)",
-				"description": "Location: [[Vice City]]<br/>Near the staircase upstairs. A member found a card inside.",
+				"description": "Location: [[Vice City]]<br/>Near the staircase upstairs. Can contain a card.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -6788,7 +6788,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box (roof)",
-				"description": "Location: [[Vice City]]<br/>On the roof. A member found the Cleo card (Delights) inside.",
+				"description": "Location: [[Vice City]]<br/>On the roof. Can contain the Cleo card (Delights).",
 				"link": {
 					"url": "",
 					"label": ""
@@ -6804,7 +6804,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[Vice City]]<br/>A member found money in it.",
+				"description": "Location: [[Vice City]]<br/>Can contain money.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -6852,7 +6852,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[Vice City]]<br/>A member found a wallet.",
+				"description": "Location: [[Vice City]]<br/>Can contain a wallet.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -6868,7 +6868,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[Vice Beach]]<br/>A member found cash.",
+				"description": "Location: [[Vice Beach]]<br/>Can contain cash.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -7172,7 +7172,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box (Paper Boys factory)",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>Behind the Paper Boys factory. A member found the Vice City Flamingos card Sammy Woodsworth here.",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Behind the Paper Boys factory. Can contain the Vice City Flamingos card Sammy Woodsworth.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -7220,7 +7220,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box (cave)",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>In the cave. A member found the Si-Woo Choo card here.",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In the cave. Can contain the Si-Woo Choo card.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -7284,7 +7284,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box (phone box)",
-				"description": "Location: [[Vice Beach]]<br/>Climb the ladder onto the roof: the yellow box is next to the door. A member found a Liberty City Swingers card.",
+				"description": "Location: [[Vice Beach]]<br/>Climb the ladder onto the roof: the yellow box is next to the door. Can contain a Liberty City Swingers card.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -9524,7 +9524,7 @@
 			],
 			"popup": {
 				"title": "Mailbox",
-				"description": "Location: [[Key Lento]]<br/>Kick it open. A member found cash inside.",
+				"description": "Location: [[Key Lento]]<br/>Kick it open. Can contain cash.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -9556,7 +9556,7 @@
 			],
 			"popup": {
 				"title": "Mailbox",
-				"description": "Location: [[Key Lento]]<br/>Kick it open. A member found a Liberty City Wrath card (Dartanyon Pearson) inside.",
+				"description": "Location: [[Key Lento]]<br/>Kick it open. Can contain a Liberty City Wrath card (Dartanyon Pearson).",
 				"link": {
 					"url": "",
 					"label": ""
@@ -9572,7 +9572,7 @@
 			],
 			"popup": {
 				"title": "Mailbox",
-				"description": "Location: [[Key Lento]]<br/>Kick it open. A member found cash inside.",
+				"description": "Location: [[Key Lento]]<br/>Kick it open. Can contain cash.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -9652,7 +9652,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box (shed)",
-				"description": "Location: [[Ambrosia]]<br/>On the shelves in the shed. A member found sticky bombs in it.",
+				"description": "Location: [[Ambrosia]]<br/>On the shelves in the shed. Can contain sticky bombs.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -9684,7 +9684,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box (top of the cell tower)",
-				"description": "Location: [[Vice City]]<br/>In the phone box on top of the cell tower. A member found a Vice City Flamingos card in it.",
+				"description": "Location: [[Vice City]]<br/>In the phone box on top of the cell tower. Can contain a Vice City Flamingos card.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -9700,7 +9700,7 @@
 			],
 			"popup": {
 				"title": "Mailbox",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>Kick it open. A member found a Backyard Wrestling card (The Shovel) in it.",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Kick it open. Can contain a Backyard Wrestling card (The Shovel).",
 				"link": {
 					"url": "",
 					"label": ""
@@ -9716,7 +9716,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box (motel, second floor)",
-				"description": "Location: [[Vice Beach]]<br/>On the second floor. A member found adrenaline in it.",
+				"description": "Location: [[Vice Beach]]<br/>On the second floor. Can contain adrenaline.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -9732,7 +9732,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box (alley)",
-				"description": "Location: [[Vice Beach]]<br/>A member found cigarettes in it.",
+				"description": "Location: [[Vice Beach]]<br/>Can contain cigarettes.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -9764,7 +9764,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box (courtyard)",
-				"description": "Location: [[Vice City]]<br/>A member found a Zombix drink in it.",
+				"description": "Location: [[Vice City]]<br/>Can contain a Zombix drink.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -9780,7 +9780,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box (portable toilet)",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>Inside the open portable toilet. A member found a collectible card in it.",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Inside the open portable toilet. Can contain a collectible card.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -9812,7 +9812,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box (antenna mast, phone box)",
-				"description": "Location: [[Hamlet]]<br/>Climb the antenna mast: a yellow phone box on one of the levels. A member found a Los Santos Panic card in it.",
+				"description": "Location: [[Hamlet]]<br/>Climb the antenna mast: a yellow phone box on one of the levels. Can contain a Los Santos Panic card.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -9844,7 +9844,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>A member found cigarettes in it.",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Can contain cigarettes.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -9876,7 +9876,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[Gloriana Key]]<br/>A member found a wallet in it.",
+				"description": "Location: [[Gloriana Key]]<br/>Can contain a wallet.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -9908,7 +9908,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>A member found a collectible card in it.",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Can contain a collectible card.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -10020,7 +10020,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box (back of the house, by the bar)",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>At the back of the house, by the bar. A member found a Backyard Wrestling card (Katie K) in it.",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>At the back of the house, by the bar. Can contain a Backyard Wrestling card (Katie K).",
 				"link": {
 					"url": "",
 					"label": ""
@@ -10100,7 +10100,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box (roof)",
-				"description": "Location: [[Vice City]]<br/>On the roof. A member found a Jack of Hearts card in it.",
+				"description": "Location: [[Vice City]]<br/>On the roof. Can contain a Jack of Hearts card.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -10132,7 +10132,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box (behind the shutters)",
-				"description": "Location: [[Hamlet]]<br/>Open the shutters: the box is inside. A member found the Julian Hall card in it.",
+				"description": "Location: [[Hamlet]]<br/>Open the shutters: the box is inside. Can contain the Julian Hall card.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -10212,7 +10212,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>A member found sunglasses and jewelry in it.",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Can contain sunglasses and jewelry.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -10308,7 +10308,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box (top of the tallest building)",
-				"description": "Location: [[Vice City]]<br/>On the top of the tallest building. A member found cash in it.",
+				"description": "Location: [[Vice City]]<br/>On the top of the tallest building. Can contain cash.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -10372,7 +10372,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>A member found $30 of jewelry and red sunglasses in it.",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Can contain $30 of jewelry and red sunglasses.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -10404,7 +10404,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box (phone box)",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>A member found a Backyard Wrestling card in it.",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Can contain a Backyard Wrestling card.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -10420,7 +10420,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box (high up in the garage)",
-				"description": "Location: [[Vice City]]<br/>The box sits high up in the garage: shoot it so it falls to the ground. A member found the Santiago Lopez card in it.",
+				"description": "Location: [[Vice City]]<br/>The box sits high up in the garage: shoot it so it falls to the ground. Can contain the Santiago Lopez card.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -10452,7 +10452,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box (roof)",
-				"description": "Location: [[Vice City]]<br/>On the roof of the building. A member found cash in it.",
+				"description": "Location: [[Vice City]]<br/>On the roof of the building. Can contain cash.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -10516,7 +10516,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[Vice City]]<br/>A member found a Liberty City Penetrators card (Asher Rodriguez) in it.",
+				"description": "Location: [[Vice City]]<br/>Can contain a Liberty City Penetrators card (Asher Rodriguez).",
 				"link": {
 					"url": "",
 					"label": ""
@@ -10532,7 +10532,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box (billboard)",
-				"description": "Location: [[Vice City]]<br/>At the top of the billboard. A member found money in it.",
+				"description": "Location: [[Vice City]]<br/>At the top of the billboard. Can contain money.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -10724,7 +10724,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box (roof)",
-				"description": "Location: [[Ambrosia]]<br/>On the roof. A member found cash in it.",
+				"description": "Location: [[Ambrosia]]<br/>On the roof. Can contain cash.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -10916,7 +10916,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box (garage)",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>Inside the garage. A member found cash in it.",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Inside the garage. Can contain cash.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -11060,7 +11060,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[Capri]]<br/>A member found $80 in it.",
+				"description": "Location: [[Capri]]<br/>Can contain $80.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -11156,7 +11156,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box (old mill tower)",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>At the top of the old mill tower. Contents are random (a member found a flare gun).",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>At the top of the old mill tower. Contents are random (for example a flare gun).",
 				"link": {
 					"url": "",
 					"label": ""
@@ -11188,7 +11188,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box (on the barrels)",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>On top of the barrels. Contents are random (a member found a collectible card).",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On top of the barrels. Contents are random (for example a collectible card).",
 				"link": {
 					"url": "",
 					"label": ""
@@ -11220,7 +11220,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box (blue barrels)",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>On the blue barrels under the shelter. A member found $400 in it.",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the blue barrels under the shelter. Can contain $400.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -11236,7 +11236,7 @@
 			],
 			"popup": {
 				"title": "Dolphin Mailbox",
-				"description": "Location: [[Key Lento]]<br/>A pink dolphin mailbox in front of the house. Contents are random (a member found the Nicole card from the Delights set).",
+				"description": "Location: [[Key Lento]]<br/>A pink dolphin mailbox in front of the house. Contents are random (for example the Nicole card from the Delights set).",
 				"link": {
 					"url": "",
 					"label": ""
@@ -11268,7 +11268,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box (large pier)",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>On the large pier. Contents are random (a member found the Katie K. card).",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the large pier. Contents are random (for example the Katie K. card).",
 				"link": {
 					"url": "",
 					"label": ""
@@ -11284,7 +11284,7 @@
 			],
 			"popup": {
 				"title": "Walrus Mailbox",
-				"description": "Location: [[Key Lento]]<br/>Punch the purple walrus mailbox to open it. Contents are random (a member found the Garth Baxton card).",
+				"description": "Location: [[Key Lento]]<br/>Punch the purple walrus mailbox to open it. Contents are random (for example the Garth Baxton card).",
 				"link": {
 					"url": "",
 					"label": ""
@@ -11300,7 +11300,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box (porch phone box)",
-				"description": "Location: [[Port Gellhorn]]<br/>A yellow phone box on the porch. A member found cash in it.",
+				"description": "Location: [[Port Gellhorn]]<br/>A yellow phone box on the porch. Can contain cash.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -11348,7 +11348,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box (top of the ladder)",
-				"description": "Location: [[Vice Beach]]<br/>Climb the ladder: the box is at the top. A member found cash in it.",
+				"description": "Location: [[Vice Beach]]<br/>Climb the ladder: the box is at the top. Can contain cash.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -11380,7 +11380,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box (phone box)",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>In the phone box. Contents are random (a member found the Robbie Stine (Bronze) card).",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In the phone box. Contents are random (for example the Robbie Stine (Bronze) card).",
 				"link": {
 					"url": "",
 					"label": ""
@@ -11828,7 +11828,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box (open container)",
-				"description": "Location: [[Vice City]]<br/>Inside an open container next to a garden shop. A member found a Driip Vape in it.",
+				"description": "Location: [[Vice City]]<br/>Inside an open container next to a garden shop. Can contain a Driip Vape.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -11860,7 +11860,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box (storage building shelf)",
-				"description": "Location: [[Vice City]]<br/>Inside the building, on a shelf: shoot it down. A member found a collectible card inside.",
+				"description": "Location: [[Vice City]]<br/>Inside the building, on a shelf: shoot it down. Can contain a collectible card.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -11892,7 +11892,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box (open container behind the shop)",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>Behind the shop, inside an open shipping container. A member found the Juan Carlos Garcia card (Liberty City Swingers) in it.",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Behind the shop, inside an open shipping container. Can contain the Juan Carlos Garcia card (Liberty City Swingers).",
 				"link": {
 					"url": "",
 					"label": ""
@@ -11940,7 +11940,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box (tower by the train car)",
-				"description": "Location: [[Ambrosia]]<br/>At the top of the tower next to the train car. A member found jewelry in it.",
+				"description": "Location: [[Ambrosia]]<br/>At the top of the tower next to the train car. Can contain jewelry.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -11956,7 +11956,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box (power station)",
-				"description": "Location: [[Capri]]<br/>A member found cigarettes in it.",
+				"description": "Location: [[Capri]]<br/>Can contain cigarettes.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -12068,7 +12068,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box (Capri rooftop)",
-				"description": "Location: [[Capri]]<br/>On the rooftop. A member found a collectible card in it.",
+				"description": "Location: [[Capri]]<br/>On the rooftop. Can contain a collectible card.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -12100,7 +12100,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box (by the yellow container)",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>By the yellow shipping container. A member found the Jackson Belton card (Los Santos Panic) in it.",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>By the yellow shipping container. Can contain the Jackson Belton card (Los Santos Panic).",
 				"link": {
 					"url": "",
 					"label": ""
@@ -12148,7 +12148,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box (top of the arch)",
-				"description": "Location: [[Vice Beach]]<br/>On top of the arch. A member found cash in it.",
+				"description": "Location: [[Vice Beach]]<br/>On top of the arch. Can contain cash.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -12180,7 +12180,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box (phone box, loading bay)",
-				"description": "Location: [[Vice City]]<br/>Yellow phone box by the loading bay under the overpass. A member found $190 in it.",
+				"description": "Location: [[Vice City]]<br/>Yellow phone box by the loading bay under the overpass. Can contain $190.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -12196,7 +12196,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box (corner by the water)",
-				"description": "Location: [[Vice City]]<br/>On the corner by the water. A member found an adrenaline shot in it.",
+				"description": "Location: [[Vice City]]<br/>On the corner by the water. Can contain an adrenaline shot.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -12212,7 +12212,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box (by the tires)",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>A member found an LC Penetrators card in it.",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Can contain an LC Penetrators card.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -12244,7 +12244,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box (dock corner)",
-				"description": "Location: [[Ambrosia]]<br/>In the corner of the dock. A member found an adrenaline shot in it.",
+				"description": "Location: [[Ambrosia]]<br/>In the corner of the dock. Can contain an adrenaline shot.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -12324,7 +12324,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box (house corner)",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>In the corner of the house, above the wall. A member found pills in it.",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In the corner of the house, above the wall. Can contain pills.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -12340,7 +12340,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box (barn loft)",
-				"description": "Location: [[Vice City]]<br/>In the barn, up the ladders on the south side. A member found $100 in it.",
+				"description": "Location: [[Vice City]]<br/>In the barn, up the ladders on the south side. Can contain $100.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -12372,7 +12372,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box (Millport, top of the stairs)",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>Go up the stairs by the marker: the box is in the middle. A member found 3 wallets in it.",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Go up the stairs by the marker: the box is in the middle. Can contain 3 wallets.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -12388,7 +12388,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box (phone box)",
-				"description": "Location: [[Hamlet]]<br/>A yellow phone box. A member found the Bill Norton card (Vice City Flamingos) in it.",
+				"description": "Location: [[Hamlet]]<br/>A yellow phone box. Can contain the Bill Norton card (Vice City Flamingos).",
 				"link": {
 					"url": "",
 					"label": ""
@@ -12484,7 +12484,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box (balcony)",
-				"description": "Location: [[Vice Beach]]<br/>On the balcony, reached through the garden. A member found a collectible card in it.",
+				"description": "Location: [[Vice Beach]]<br/>On the balcony, reached through the garden. Can contain a collectible card.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -12516,7 +12516,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box (balcony)",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>On a balcony. A member found the Si-Woo Choo card (Los Santos Corkers) in it.",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On a balcony. Can contain the Si-Woo Choo card (Los Santos Corkers).",
 				"link": {
 					"url": "",
 					"label": ""
@@ -12532,7 +12532,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>A member found the Jesus de Fuente card (Los Santos Corkers) in it.",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Can contain the Jesus de Fuente card (Los Santos Corkers).",
 				"link": {
 					"url": "",
 					"label": ""
@@ -12612,7 +12612,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box (on an AC unit)",
-				"description": "Location: [[Waning Sands]]<br/>On top of an AC unit. A member found the Kandi card (Delights) in it.",
+				"description": "Location: [[Waning Sands]]<br/>On top of an AC unit. Can contain the Kandi card (Delights).",
 				"link": {
 					"url": "",
 					"label": ""
@@ -12676,7 +12676,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box (rooftop phone box)",
-				"description": "Location: [[Vice Beach]]<br/>In the phone box on the roof. A member found the Gerry Northgate card (Vice City Club De Fútbol) in it.",
+				"description": "Location: [[Vice Beach]]<br/>In the phone box on the roof. Can contain the Gerry Northgate card (Vice City Club De Fútbol).",
 				"link": {
 					"url": "",
 					"label": ""
@@ -12708,7 +12708,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box (pool area table)",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>On a table in the outdoor area in front of the pool. A member found a collectible card inside; the content may vary.",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On a table in the outdoor area in front of the pool. Can contain a collectible card; the content may vary.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -12756,7 +12756,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box (wall)",
-				"description": "Location: [[Hamlet]]<br/>A yellow loot box on the wall. A member found a collectible card inside (Bill Norton).",
+				"description": "Location: [[Hamlet]]<br/>A yellow loot box on the wall. Can contain a collectible card (Bill Norton).",
 				"link": {
 					"url": "",
 					"label": ""
@@ -12772,7 +12772,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box (roof, up the stairs)",
-				"description": "Location: [[Vice Beach]]<br/>On the roof of the building: take the stairs up. A member found a card inside.",
+				"description": "Location: [[Vice Beach]]<br/>On the roof of the building: take the stairs up. Can contain a card.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -12868,7 +12868,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box (fallen log)",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>By a fallen tree trunk near the bridge. A member found a collectible card inside.",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>By a fallen tree trunk near the bridge. Can contain a collectible card.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -12884,7 +12884,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box (garage shelf)",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>On the shelf in the garage, next to the wrench. A member found a collectible card inside.",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the shelf in the garage, next to the wrench. Can contain a collectible card.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -12900,7 +12900,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box (rooftop first aid box)",
-				"description": "Location: [[Vice Beach]]<br/>In the first aid box on the rooftop. A member found a collectible card inside.",
+				"description": "Location: [[Vice Beach]]<br/>In the first aid box on the rooftop. Can contain a collectible card.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -13028,7 +13028,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box (behind the blue doors)",
-				"description": "Location: [[Vice Beach]]<br/>Go through the double blue doors in the alley. A member found a collectible card inside.",
+				"description": "Location: [[Vice Beach]]<br/>Go through the double blue doors in the alley. Can contain a collectible card.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -13060,7 +13060,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box (roof hole)",
-				"description": "Location: [[Vice Beach]]<br/>A yellow lockbox on the roof, next to the hole. A member found a collectible card inside.",
+				"description": "Location: [[Vice Beach]]<br/>A yellow lockbox on the roof, next to the hole. Can contain a collectible card.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -13124,7 +13124,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box (roof phone box by the helipad)",
-				"description": "Location: [[Vice City]]<br/>In a phone box on the roof, next to the helipad. A member found a collectible card inside.",
+				"description": "Location: [[Vice City]]<br/>In a phone box on the roof, next to the helipad. Can contain a collectible card.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -13140,7 +13140,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box (restaurant, second floor)",
-				"description": "Location: [[Gloriana Key]]<br/>On the second floor of the restaurant. A member found money inside.",
+				"description": "Location: [[Gloriana Key]]<br/>On the second floor of the restaurant. Can contain money.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -13172,7 +13172,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box (rocks)",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>On the rocks near the group of people. A member found weed inside.",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the rocks near the group of people. Can contain weed.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -13204,7 +13204,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box (behind the pool)",
-				"description": "Location: [[Vice Beach]]<br/>At the back of the pool. A member found sunglasses and jewelry inside.",
+				"description": "Location: [[Vice Beach]]<br/>At the back of the pool. Can contain sunglasses and jewelry.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -13300,7 +13300,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box (outdoors)",
-				"description": "Location: [[Hamlet]]<br/>On the ground. A member found weed inside.",
+				"description": "Location: [[Hamlet]]<br/>On the ground. Can contain weed.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -13316,7 +13316,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box (phone box, top of the ladder)",
-				"description": "Location: [[Vice Beach]]<br/>Climb the ladder to the top: the phone box is on the wall. A member found a collectible card inside.",
+				"description": "Location: [[Vice Beach]]<br/>Climb the ladder to the top: the phone box is on the wall. Can contain a collectible card.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -13332,7 +13332,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box (scaffolding)",
-				"description": "Location: [[Vice City]]<br/>On the scaffolding at the front corner of the building. A member found cash inside.",
+				"description": "Location: [[Vice City]]<br/>On the scaffolding at the front corner of the building. Can contain cash.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -13796,7 +13796,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box (phone box by the ladder)",
-				"description": "Location: [[Vice City]]<br/>In the yellow phone box by the ladder, at the storage units. A member found the Granian Beach Star Rookie card inside.",
+				"description": "Location: [[Vice City]]<br/>In the yellow phone box by the ladder, at the storage units. Can contain the Granian Beach Star Rookie card.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -13940,7 +13940,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box (wooden post)",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>On a wooden post. A member found the Chip (Delights) card inside.",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On a wooden post. Can contain the Chip (Delights) card.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -13988,7 +13988,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box (top of the stairs)",
-				"description": "Location: [[Vice City]]<br/>In the phone box at the top of the stairs. A member found the Thelma (Delights) card inside.",
+				"description": "Location: [[Vice City]]<br/>In the phone box at the top of the stairs. Can contain the Thelma (Delights) card.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -14132,7 +14132,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box (top of the parking garage)",
-				"description": "Location: [[Vice Beach]]<br/>On the table to your right, just before the ramp on the top level of the parking garage. A member found a collectible card inside.",
+				"description": "Location: [[Vice Beach]]<br/>On the table to your right, just before the ramp on the top level of the parking garage. Can contain a collectible card.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -14196,7 +14196,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box (on the ground)",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>On the ground. A member found the Judas Sterling (Backyard Wrestling) card inside.",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the ground. Can contain the Judas Sterling (Backyard Wrestling) card.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -14212,7 +14212,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box (Chomp Stop shoreline)",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>On the shoreline near The Chomp Stop. A member found $1,338 inside.",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the shoreline near The Chomp Stop. Can contain $1,338.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -14452,7 +14452,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box (phone box on the wall)",
-				"description": "Location: [[Vice Beach]]<br/>In the phone box on the building wall, at the top of the stairs. A member found cash inside.",
+				"description": "Location: [[Vice Beach]]<br/>In the phone box on the building wall, at the top of the stairs. Can contain cash.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -14468,7 +14468,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box (Vice City Flamingos card)",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>A member found a Vice City Flamingos card inside.",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Can contain a Vice City Flamingos card.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -14484,7 +14484,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box (water tower)",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>On top of the water tower: shoot the board holding it so it falls down, or reach it by air. A member found jewelry inside.",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On top of the water tower: shoot the board holding it so it falls down, or reach it by air. Can contain jewelry.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -14500,7 +14500,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box (next to two chairs)",
-				"description": "Location: [[Capri]]<br/>Random contents (a card, cash, jewelry...). A member found the Chrissy DeAngelo card here.",
+				"description": "Location: [[Capri]]<br/>Random contents (a card, cash, jewelry...). Can contain the Chrissy DeAngelo card.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -14516,7 +14516,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box (phone box)",
-				"description": "Location: [[Key Lento]]<br/>Random contents (a card, cash, jewelry...). A member found the Lionel Taber card here, inside a phone box.",
+				"description": "Location: [[Key Lento]]<br/>Random contents (a card, cash, jewelry...). Can contain the Lionel Taber card. Inside a phone box.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -14532,7 +14532,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box (blue shipping container)",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>Random contents (a card, cash, jewelry...). Inside the blue container, next to the tattoo magazine. A member found the Kalvyn card here.",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Random contents (a card, cash, jewelry...). Inside the blue container, next to the tattoo magazine. Can contain the Kalvyn card.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -14548,7 +14548,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box (roof)",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>Random contents (a card, cash, jewelry...). On the middle of the roof, near a vent: easiest by helicopter. A member found the Armando Ibarra Jr. card here.",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Random contents (a card, cash, jewelry...). On the middle of the roof, near a vent: easiest by helicopter. Can contain the Armando Ibarra Jr. card.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -14564,7 +14564,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>Random contents (a card, cash, jewelry...). A member found the Reggie Pierce card here.",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Random contents (a card, cash, jewelry...). Can contain the Reggie Pierce card.",
 				"link": {
 					"url": "",
 					"label": ""

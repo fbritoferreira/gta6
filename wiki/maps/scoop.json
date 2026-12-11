@@ -36,7 +36,7 @@
 			],
 			"popup": {
 				"title": "SCOOP Container (garage)",
-				"description": "Location: [[Key Lento]]<br/>Open it with the Cut-Off Tool. Inside the garage; the door has an alarm. A member found the Tyson Brooks card (Los Santos Pounders) inside.",
+				"description": "Location: [[Key Lento]]<br/>Open it with the Cut-Off Tool. Inside the garage; the door has an alarm. Can contain the Tyson Brooks card (Los Santos Pounders).",
 				"link": {
 					"url": "",
 					"label": ""
@@ -84,7 +84,7 @@
 			],
 			"popup": {
 				"title": "SCOOP Container (Wyman kit car)",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>Open it with the Cut-Off Tool. A member found a Wyman kit car inside.",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Open it with the Cut-Off Tool. Can contain a Wyman kit car.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -132,7 +132,7 @@
 			],
 			"popup": {
 				"title": "SCOOP Container (dock)",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>On the dock. Open it with the Cut-Off Tool; a member found sticky bombs inside.",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the dock. Open it with the Cut-Off Tool; it can contain sticky bombs.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -148,7 +148,7 @@
 			],
 			"popup": {
 				"title": "SCOOP Container (boat)",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>On the boat. Open it with the Cut-Off Tool; a member found cocaine inside.",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the boat. Open it with the Cut-Off Tool; it can contain cocaine.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -164,7 +164,7 @@
 			],
 			"popup": {
 				"title": "SCOOP Container",
-				"description": "Location: [[Hamlet]]<br/>Open it with the Cut-Off Tool; a member found Molotov cocktails inside.",
+				"description": "Location: [[Hamlet]]<br/>Open it with the Cut-Off Tool; it can contain Molotov cocktails.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -340,7 +340,7 @@
 			],
 			"popup": {
 				"title": "SCOOP Container (on the blue containers)",
-				"description": "Location: [[Port Gellhorn]]<br/>On top of some blue containers: you need a bigger vehicle to climb up. A member found a retro bike, drugs and a magazine inside.",
+				"description": "Location: [[Port Gellhorn]]<br/>On top of some blue containers: you need a bigger vehicle to climb up. Can contain a retro bike, drugs and a magazine.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -468,7 +468,7 @@
 			],
 			"popup": {
 				"title": "SCOOP Container",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>A member found some cash inside.",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Can contain some cash.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -644,7 +644,7 @@
 			],
 			"popup": {
 				"title": "SCOOP Container",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>Behind the building with the fireplace. A member found rocket ammo.",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Behind the building with the fireplace. Can contain rocket ammo.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -692,7 +692,7 @@
 			],
 			"popup": {
 				"title": "SCOOP Container",
-				"description": "Location: [[Port Gellhorn]]<br/>A member found a Monster Futo inside.",
+				"description": "Location: [[Port Gellhorn]]<br/>Can contain a Monster Futo.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1028,7 +1028,7 @@
 			],
 			"popup": {
 				"title": "SCOOP Container: Thrillbilly Mud Club #3",
-				"description": "Location: [[Ambrosia]]<br/>Open it with the Cut-Off Tool. Inside, in the brick shed (rightmost stall) on a server-farm shelf, a member found the Chico Bonez card (Backyard Wrestling).",
+				"description": "Location: [[Ambrosia]]<br/>Open it with the Cut-Off Tool. Inside, in the brick shed (rightmost stall) on a server-farm shelf. Can contain the Chico Bonez card (Backyard Wrestling).",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1044,7 +1044,7 @@
 			],
 			"popup": {
 				"title": "SCOOP Container (warehouse)",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>Inside the warehouse. A member found Molotov cocktails in it.",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Inside the warehouse. Can contain Molotov cocktails.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1076,7 +1076,7 @@
 			],
 			"popup": {
 				"title": "SCOOP Container (back of the ship)",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>At the back of the ship. A member found narcotics inside.",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>At the back of the ship. Can contain narcotics.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1108,7 +1108,7 @@
 			],
 			"popup": {
 				"title": "SCOOP Container",
-				"description": "Location: [[Vice City]]<br/>A member found drugs inside.",
+				"description": "Location: [[Vice City]]<br/>Can contain drugs.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1124,7 +1124,7 @@
 			],
 			"popup": {
 				"title": "SCOOP Container (scissor lift)",
-				"description": "Location: [[Vice Beach]]<br/>Use the scissor lift to reach it; it is on the other side. A member found a gun, body armor and explosives inside.",
+				"description": "Location: [[Vice Beach]]<br/>Use the scissor lift to reach it; it is on the other side. Can contain a gun, body armor and explosives.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1156,7 +1156,7 @@
 			],
 			"popup": {
 				"title": "Wooden Crate (cash)",
-				"description": "Location: [[Vice City]]<br/>A member found money in the crate.",
+				"description": "Location: [[Vice City]]<br/>Can contain money in the crate.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1268,7 +1268,7 @@
 			],
 			"popup": {
 				"title": "SCOOP Container (behind the gun shop)",
-				"description": "Location: [[Port Gellhorn]]<br/>Round the back of the gun shop. A member found a grenade launcher inside.",
+				"description": "Location: [[Port Gellhorn]]<br/>Round the back of the gun shop. Can contain a grenade launcher.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1316,7 +1316,7 @@
 			],
 			"popup": {
 				"title": "SCOOP Container ($332)",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>A member found $332 inside.",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Can contain $332.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1428,7 +1428,7 @@
 			],
 			"popup": {
 				"title": "SCOOP Container (acid)",
-				"description": "Location: [[Key Lento]]<br/>A member found acid inside.",
+				"description": "Location: [[Key Lento]]<br/>Can contain acid.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1476,7 +1476,7 @@
 			],
 			"popup": {
 				"title": "SCOOP Crate (frag grenades)",
-				"description": "Location: [[Capri]]<br/>Against the container across from the parking lot. A member found frag grenades inside.",
+				"description": "Location: [[Capri]]<br/>Against the container across from the parking lot. Can contain frag grenades.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1492,7 +1492,7 @@
 			],
 			"popup": {
 				"title": "SCOOP Container (lumber yard)",
-				"description": "Location: [[Port Gellhorn]]<br/>In the lumber yard. A member found sticky bombs inside.",
+				"description": "Location: [[Port Gellhorn]]<br/>In the lumber yard. Can contain sticky bombs.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1524,7 +1524,7 @@
 			],
 			"popup": {
 				"title": "SCOOP Crate (greenhouse)",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>In the greenhouse. A member found cash.",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In the greenhouse. Can contain cash.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1540,7 +1540,7 @@
 			],
 			"popup": {
 				"title": "SCOOP Crate (train wagon)",
-				"description": "Location: [[Vice City]]<br/>Inside the abandoned blue train wagon. A member found 3 Driip vapes.",
+				"description": "Location: [[Vice City]]<br/>Inside the abandoned blue train wagon. Can contain 3 Driip vapes.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1684,7 +1684,7 @@
 			],
 			"popup": {
 				"title": "SCOOP Crate (weed, warehouse)",
-				"description": "Location: [[Hamlet]]<br/>In a warehouse. A member found weed.",
+				"description": "Location: [[Hamlet]]<br/>In a warehouse. Can contain weed.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1748,7 +1748,7 @@
 			],
 			"popup": {
 				"title": "SCOOP Container (water treatment plant)",
-				"description": "Location: [[Gloriana Key]]<br/>Use a forklift or an excavator to move the objects out of the way. A member found rifles and ammo inside.",
+				"description": "Location: [[Gloriana Key]]<br/>Use a forklift or an excavator to move the objects out of the way. Can contain rifles and ammo.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1764,7 +1764,7 @@
 			],
 			"popup": {
 				"title": "SCOOP Container",
-				"description": "Location: [[Port Gellhorn]]<br/>A member found a Cypher with a flames livery here.",
+				"description": "Location: [[Port Gellhorn]]<br/>Can contain a Cypher with a flames livery.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -1876,7 +1876,7 @@
 			],
 			"popup": {
 				"title": "SCOOP Container (Smokescreen Carbon RS)",
-				"description": "Location: [[Port Gellhorn]]<br/>Use the bulldozer nearby to get to the container. A member found a Smokescreen Carbon RS inside.",
+				"description": "Location: [[Port Gellhorn]]<br/>Use the bulldozer nearby to get to the container. Can contain a Smokescreen Carbon RS.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -3092,7 +3092,7 @@
 			],
 			"popup": {
 				"title": "SCOOP Container (medkits)",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>A member found health items inside.",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Can contain health items.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -3220,7 +3220,7 @@
 			],
 			"popup": {
 				"title": "SCOOP Box (Marshland sign)",
-				"description": "Location: [[Hamlet]]<br/>By the Marshland sign. A member found a protein bar inside.",
+				"description": "Location: [[Hamlet]]<br/>By the Marshland sign. Can contain a protein bar.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -3252,7 +3252,7 @@
 			],
 			"popup": {
 				"title": "SCOOP Container (wallet)",
-				"description": "Location: [[Port Gellhorn]]<br/>A member found a wallet inside.",
+				"description": "Location: [[Port Gellhorn]]<br/>Can contain a wallet.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -3284,7 +3284,7 @@
 			],
 			"popup": {
 				"title": "SCOOP Container (island)",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>Near the spot where you get shot by the blow dart. A member found cigarettes inside.",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Near the spot where you get shot by the blow dart. Can contain cigarettes.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -3316,7 +3316,7 @@
 			],
 			"popup": {
 				"title": "SCOOP Crate (Molotovs)",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>A member found Molotov cocktails inside.",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Can contain Molotov cocktails.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -3364,7 +3364,7 @@
 			],
 			"popup": {
 				"title": "SCOOP Container",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>A member found sticky bombs inside.",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Can contain sticky bombs.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -5412,7 +5412,7 @@
 			],
 			"popup": {
 				"title": "SCOOP Container (6th floor)",
-				"description": "Location: [[Vice City]]<br/>On the 6th floor. A member found Macizo Cigars inside.",
+				"description": "Location: [[Vice City]]<br/>On the 6th floor. Can contain Macizo Cigars.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -5924,7 +5924,7 @@
 			],
 			"popup": {
 				"title": "SCOOP Container (sticky bombs)",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>A member found sticky bombs inside.",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Can contain sticky bombs.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -5940,7 +5940,7 @@
 			],
 			"popup": {
 				"title": "SCOOP Container (military base)",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>Open it with the Cut-Off Tool. Guarded by soldiers: sneak in on foot or land nearby by helicopter. A member found a Vice City Flamingos card inside.",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Open it with the Cut-Off Tool. Guarded by soldiers: sneak in on foot or land nearby by helicopter. Can contain a Vice City Flamingos card.",
 				"link": {
 					"url": "",
 					"label": ""
