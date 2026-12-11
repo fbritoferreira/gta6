@@ -99,6 +99,23 @@ describe("validateData", () => {
     expect(out).not.toContain("Café and takeout");
   });
 
+  it("reports an edition the map doesn't know", () => {
+    const root = fixture({
+      "data/locations.json": [
+        {
+          id: "bank-001",
+          kind: "bank",
+          name: "Bank",
+          edition: "deluxe",
+          x: 1,
+          y: 1,
+          screenshot: "screenshots/bank-001.webp",
+        },
+      ],
+    });
+    expect(validateData(root).join()).toContain('bank-001 ("deluxe")');
+  });
+
   it("reports a place whose same_as points nowhere", () => {
     const root = fixture({
       "data/places.json": [{ id: "L1", kind: "food", name: "Diner", x: 2, y: 2, same_as: "nope-001" }],

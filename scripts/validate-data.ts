@@ -13,6 +13,7 @@ type Entry = {
   x: number;
   y: number;
   screenshot?: string | null;
+  edition?: string;
 };
 
 /** Closer than this (map units, about 32 game units) counts as the same spot. */
@@ -160,6 +161,12 @@ export function validateData(root: string): string[] {
   report(
     "Types spelled two ways or filed in two categories",
     [...typeUses.values()].filter((s) => s.size > 1).map((s) => [...s].join(" / ")),
+  );
+
+  // The map only knows "ultimate"; anything else would show in both editions without a badge.
+  report(
+    'Editions other than "ultimate"',
+    locations.filter((l) => l.edition !== undefined && l.edition !== "ultimate").map((l) => `${l.id} ("${l.edition}")`),
   );
 
   // A place's same_as names the location it is (src/merge.ts folds them together).
