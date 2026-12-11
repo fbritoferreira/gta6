@@ -182,7 +182,6 @@
 |x:-3867, y:5320, title:Yellow Loot Box, description:Leonida
 |x:-5422, y:8502, title:Yellow Loot Box, description:Leonida
 |x:-6778, y:3870, title:Yellow Loot Box, description:Port Gellhorn
-|x:-5641, y:6311, title:Yellow Loot Box, description:Leonida
 |x:-3160, y:5516, title:Yellow Loot Box, description:Leonida
 |x:-3148, y:2670, title:Yellow Loot Box, description:Leonida
 |x:-6390, y:4222, title:Yellow Loot Boxes (2), description:Port Gellhorn
