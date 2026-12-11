@@ -99551,5 +99551,115 @@
         "type": "Vehicle request",
         "description": "In the second garage on the right at the mansion on Starfish Island. Also reported in a driveway on Casanova Island, two houses north of the central road.; Unlocked: Chapter 3 (Clonin' Keys, Makin' Gs)",
         "screenshot": null
+    },
+    {
+        "id": "yellow-loot-box-907",
+        "kind": "loot",
+        "x": 297.78125,
+        "y": 475.75,
+        "name": "Yellow Loot Box (next to two chairs)",
+        "type": "Yellow Loot Box",
+        "description": "Random contents (a card, cash, jewelry...). A member found the Chrissy DeAngelo card here.",
+        "screenshot": "screenshots/gta6-yellow-loot-box-907.webp"
+    },
+    {
+        "id": "hidden-package-388",
+        "kind": "package",
+        "x": 376.40625,
+        "y": 336.90625,
+        "name": "Lockbox (by the basketball hoop)",
+        "type": "Hidden package",
+        "description": "A small lockbox. Random contents: a member found the Lupin Juarez card here.",
+        "screenshot": "screenshots/gta6-hidden-package-388.webp"
+    },
+    {
+        "id": "hidden-package-389",
+        "kind": "package",
+        "x": 500.071875,
+        "y": 441.875,
+        "name": "Lockbox (office)",
+        "type": "Hidden package",
+        "description": "A black lockbox in the office, in the same room as the card pinned to the wall. Random contents: a member found the J.D. Wild card here.",
+        "screenshot": "screenshots/gta6-hidden-package-389.webp"
+    },
+    {
+        "id": "yellow-loot-box-908",
+        "kind": "loot",
+        "x": 432.28125,
+        "y": 698.8125,
+        "name": "Yellow Loot Box (phone box)",
+        "type": "Yellow Loot Box",
+        "description": "Random contents (a card, cash, jewelry...). A member found the Lionel Taber card here, inside a phone box.",
+        "screenshot": "screenshots/gta6-yellow-loot-box-908.webp"
+    },
+    {
+        "id": "yellow-loot-box-909",
+        "kind": "loot",
+        "x": 347.40625,
+        "y": 257.9375,
+        "name": "Yellow Loot Box (blue shipping container)",
+        "type": "Yellow Loot Box",
+        "description": "Random contents (a card, cash, jewelry...). Inside the blue container, next to the tattoo magazine. A member found the Kalvyn card here.",
+        "screenshot": "screenshots/gta6-yellow-loot-box-909.webp"
+    },
+    {
+        "id": "yellow-loot-box-910",
+        "kind": "loot",
+        "x": 512.84375,
+        "y": 474.46875,
+        "name": "Yellow Loot Box (roof)",
+        "type": "Yellow Loot Box",
+        "description": "Random contents (a card, cash, jewelry...). On the middle of the roof, near a vent: easiest by helicopter. A member found the Armando Ibarra Jr. card here.",
+        "screenshot": "screenshots/gta6-yellow-loot-box-910.webp"
+    },
+    {
+        "id": "yellow-loot-box-911",
+        "kind": "loot",
+        "x": 299.625,
+        "y": 458.28125,
+        "name": "Yellow Loot Box",
+        "type": "Yellow Loot Box",
+        "description": "Random contents (a card, cash, jewelry...). A member found the Reggie Pierce card here.",
+        "screenshot": "screenshots/gta6-yellow-loot-box-911.webp"
+    },
+    {
+        "id": "hidden-package-390",
+        "kind": "package",
+        "x": 311.28125,
+        "y": 426.6875,
+        "name": "Mailbox",
+        "type": "Hidden package",
+        "description": "Kick or shoot to open. Random contents: a card, cash, or nothing... Use focus to find mailboxes with loot. A member found the Bingo Johnson card here.",
+        "screenshot": "screenshots/gta6-hidden-package-390.webp"
+    },
+    {
+        "id": "hidden-package-391",
+        "kind": "package",
+        "x": 427.21875,
+        "y": 623.28125,
+        "name": "Mailbox",
+        "type": "Hidden package",
+        "description": "Kick or shoot to open. Random contents: a card, cash, or nothing... Use focus to find mailboxes with loot. A member found the Katie K card here.",
+        "screenshot": "screenshots/gta6-hidden-package-391.webp"
+    },
+    {
+        "id": "hidden-package-392",
+        "kind": "package",
+        "x": 304.25,
+        "y": 509.5,
+        "name": "Mailbox",
+        "type": "Hidden package",
+        "description": "Kick or shoot to open. Random contents: a card, cash, or nothing... Use focus to find mailboxes with loot. In front of the house with the luxury watch. A member found the Ricardo Zamudio card here.",
+        "screenshot": "screenshots/gta6-hidden-package-392.webp"
+    },
+    {
+        "id": "scoop-container-379",
+        "kind": "scoop",
+        "x": 295.84375,
+        "y": 692.375,
+        "name": "SCOOP Container (military base)",
+        "type": "Scoop Container",
+        "description": "Open it with the Cut-Off Tool. Guarded by soldiers: sneak in on foot or land nearby by helicopter. A member found a Vice City Flamingos card inside.",
+        "screenshot": "screenshots/gta6-scoop-container-379.webp"
     }
 ]
