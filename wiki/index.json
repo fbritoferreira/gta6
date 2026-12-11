@@ -9,7 +9,7 @@
     {
       "title": "Map:GTA VI: Collectible Cards",
       "path": "maps/card.json",
-      "markers": 601
+      "markers": 599
     },
     {
       "title": "Map:GTA VI: SCOOP Containers",
@@ -19,7 +19,7 @@
     {
       "title": "Map:GTA VI: WAiNK Scans",
       "path": "maps/waink.json",
-      "markers": 128
+      "markers": 127
     },
     {
       "title": "Map:GTA VI: Magazines, Books and Comics",
@@ -124,7 +124,7 @@
     {
       "title": "Map:GTA VI: Hidden Packages",
       "path": "maps/package.json",
-      "markers": 298
+      "markers": 297
     },
     {
       "title": "Map:GTA VI: Meteorites",
@@ -154,7 +154,7 @@
     {
       "title": "Map:GTA VI: Standout Vehicles",
       "path": "maps/vehicle.json",
-      "markers": 757
+      "markers": 754
     },
     {
       "title": "Map:GTA VI: Under the Bridge Flights",
@@ -209,7 +209,7 @@
     {
       "title": "Map:GTA VI: 100% Completion",
       "path": "maps/completion.json",
-      "markers": 2257
+      "markers": 2254
     }
   ],
   "articles": [

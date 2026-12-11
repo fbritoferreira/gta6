@@ -81,7 +81,6 @@
 |x:-1306, y:667, title:Ahol Street Art Armchair 487, description:Vice City
 |x:1547, y:2078, title:Ahol Street Art Geographies of Trash (TVs), description:Vice Beach
 |x:1379, y:1443, title:Ahol Street Art Geographies of Trash (pallets), description:Vice Beach
-|x:-814, y:-129, title:Ahol Street Art Pallet 353, description:Vice City
 |x:-1817, y:-2069, title:Ahol Street Art Traffic Barrel, description:Vice City
 |x:-799, y:476, title:Ahol Street Art Chair (The Vault), description:Vice City
 |x:-430, y:2140, title:Ahol Street Art Container 410, description:Vice City
@@ -515,11 +514,6 @@
 |[[Vice Beach]]
 |Leaning against a container.
 |{{LeonidaDayMap|x:1379, y:1443|width=300|height=200|zoom=3}}
-|-
-|Ahol Street Art: Pallet 353
-|[[Vice City]]
-|
-|{{LeonidaDayMap|x:-814, y:-129|width=300|height=200|zoom=3}}
 |-
 |Ahol Street Art: Traffic Barrel
 |[[Vice City]]

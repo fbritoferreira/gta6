@@ -1983,22 +1983,6 @@
 			"categoryId": "1",
 			"id": "123",
 			"position": [
-				-4437,
-				-6865
-			],
-			"popup": {
-				"title": "Thicc Herbie",
-				"description": "Location: [[State of Leonida|Leonida]]",
-				"link": {
-					"url": "",
-					"label": ""
-				}
-			}
-		},
-		{
-			"categoryId": "1",
-			"id": "124",
-			"position": [
 				-1869,
 				-5342
 			],
@@ -2013,7 +1997,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "125",
+			"id": "124",
 			"position": [
 				-6788,
 				-1042
@@ -2029,7 +2013,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "126",
+			"id": "125",
 			"position": [
 				-3814,
 				-2660
@@ -2045,7 +2029,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "127",
+			"id": "126",
 			"position": [
 				-777,
 				481
@@ -2061,7 +2045,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "128",
+			"id": "127",
 			"position": [
 				-6322,
 				4078
