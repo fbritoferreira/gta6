@@ -7539,5 +7539,17 @@
     "screenshots/weapon-spawn-024.webp",
     "screenshots/weapon-spawn-027.webp",
     "screenshots/weapon-spawn-029.webp"
-  ]
+  ],
+  "mobile": {
+    "styles": [
+      "mobile/style-day.json",
+      "mobile/style-night.json"
+    ],
+    "version": "mobile/version.json",
+    "geojson": "mobile/geojson/{kind}.geojson",
+    "pmtiles": [
+      "https://github.com/fbritoferreira/gta6/releases/download/tiles/leonida-day.pmtiles",
+      "https://github.com/fbritoferreira/gta6/releases/download/tiles/leonida-night.pmtiles"
+    ]
+  }
 }
