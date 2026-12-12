@@ -41,7 +41,7 @@
 |-
 |Tattoo Magazine: The Freedom Raft
 |[[State of Leonida|Leonida]]
-|
+|On the floor, up the ramp on the shack with the UV Bug zapper.
 |{{LeonidaDayMap|x:-5928, y:-6150|width=300|height=200|zoom=3}}
 |-
 |Tattoo Magazine: Backyard Wrestling Belt & Luchadora
