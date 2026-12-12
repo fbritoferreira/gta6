@@ -912,6 +912,7 @@
 |x:-5267, y:8130, title:Yellow Loot Box (blue shipping container), description:Leonida
 |x:27, y:1201, title:Yellow Loot Box (roof), description:Leonida
 |x:-6796, y:1719, title:Yellow Loot Box, description:Leonida
+|x:1453, y:1827, title:Yellow Loot Box (phone box by the roof ladder), description:Vice Beach
 }}
 
 <!-- Locations: end -->

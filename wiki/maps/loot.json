@@ -14570,6 +14570,22 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "910",
+			"position": [
+				1453,
+				1827
+			],
+			"popup": {
+				"title": "Yellow Loot Box (phone box by the roof ladder)",
+				"description": "Location: [[Vice Beach]]<br/>On the roof, next to the ladder by the red door at the back of the building. Random contents: can contain cash, a DRIIP vape, Zombix or a card.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

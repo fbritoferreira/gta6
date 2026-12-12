@@ -29,7 +29,7 @@
 |x:-1463, y:-1318, title:Ahol Street Art Geographies of Trash, description:Vice City
 |x:-651, y:-1244, title:Ahol Street Art Tires 44, description:Vice City
 |x:1388, y:676, title:Ahol Street Art Tires 188, description:Vice Beach
-|x:-1102, y:-108, title:Ahol Street Art Wheel 498, description:Vice City
+|x:-1172, y:-92, title:Ahol Street Art Wheel 498, description:Vice City
 |x:-1275, y:1005, title:Ahol Street Art Wheel 429, description:Vice City
 |x:-610, y:1499, title:Ahol Street Art Wheel 78, description:Vice City
 |x:-886, y:848, title:Ahol Street Art Wheel 114, description:Vice City
@@ -75,7 +75,6 @@
 |x:1353, y:636, title:Ahol Street Art TV 170, description:Vice Beach
 |x:1483, y:488, title:Ahol Street Art Palette 253, description:Vice Beach
 |x:1893, y:-236, title:Ahol Street Art Container 23, description:Vice Beach
-|x:-1172, y:-92, title:Ahol Street Art Rim, description:Vice City
 |x:-1301, y:-1481, title:Ahol Street Art (Peacock Bay, under the highway), description:Vice City
 |x:-585, y:648, title:Ahol Street Art Transversal 346, description:Vice City
 |x:-1306, y:667, title:Ahol Street Art Armchair 487, description:Vice City
@@ -258,7 +257,7 @@
 |Ahol Street Art: Wheel 498
 |[[Vice City]]
 |Behind the Euroform van, next to the silver shutters: a wheel painted with stripes.
-|{{LeonidaDayMap|x:-1102, y:-108|width=300|height=200|zoom=3}}
+|{{LeonidaDayMap|x:-1172, y:-92|width=300|height=200|zoom=3}}
 |-
 |Ahol Street Art: Wheel 429
 |[[Vice City]]
@@ -484,11 +483,6 @@
 |[[Vice Beach]]
 |
 |{{LeonidaDayMap|x:1893, y:-236|width=300|height=200|zoom=3}}
-|-
-|Ahol Street Art: Rim
-|[[Vice City]]
-|A painted rim against the wall, near the garage door.
-|{{LeonidaDayMap|x:-1172, y:-92|width=300|height=200|zoom=3}}
 |-
 |Ahol Street Art (Peacock Bay, under the highway)
 |[[Vice City]]

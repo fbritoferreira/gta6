@@ -4,7 +4,7 @@
     {
       "title": "Map:GTA VI: Cocaine Flamingos",
       "path": "maps/flamingo.json",
-      "markers": 125
+      "markers": 124
     },
     {
       "title": "Map:GTA VI: Collectible Cards",
@@ -99,7 +99,7 @@
     {
       "title": "Map:GTA VI: Yellow Loot Boxes",
       "path": "maps/loot.json",
-      "markers": 909
+      "markers": 910
     },
     {
       "title": "Map:GTA VI: Doubloons",
@@ -109,7 +109,7 @@
     {
       "title": "Map:GTA VI: Luxury Watches",
       "path": "maps/watch.json",
-      "markers": 43
+      "markers": 42
     },
     {
       "title": "Map:GTA VI: Clothing Pickups",
@@ -124,7 +124,7 @@
     {
       "title": "Map:GTA VI: Hidden Packages",
       "path": "maps/package.json",
-      "markers": 297
+      "markers": 295
     },
     {
       "title": "Map:GTA VI: Meteorites",
@@ -209,7 +209,7 @@
     {
       "title": "Map:GTA VI: 100% Completion",
       "path": "maps/completion.json",
-      "markers": 2254
+      "markers": 2253
     }
   ],
   "articles": [

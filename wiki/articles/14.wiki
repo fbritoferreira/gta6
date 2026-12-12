@@ -3,7 +3,6 @@
 {{LeonidaDayMap
 |width=100%
 |height=600
-|x:-5984, y:3392, title:Tattoo Magazine Home Street Home, description:Port Gellhorn
 |x:-6342, y:4368, title:Tattoo Magazine Circles of Hell Skull, description:Port Gellhorn
 |x:-9082, y:1818, title:Tattoo Magazine Hovercraft, description:Leonida
 |x:-5928, y:-6150, title:Tattoo Magazine The Freedom Raft, description:Leonida
@@ -30,11 +29,6 @@
 ! Details
 ! style="width:300px;" | Location
 |-
-|Tattoo Magazine: Home Street Home
-|[[Port Gellhorn]]
-|Scan it to unlock tattoo styles.
-|{{LeonidaDayMap|x:-5984, y:3392|width=300|height=200|zoom=3}}
-|-
 |Tattoo Magazine: Circles of Hell Skull
 |[[Port Gellhorn]]
 |Just behind the garage.
@@ -47,7 +41,7 @@
 |-
 |Tattoo Magazine: The Freedom Raft
 |[[State of Leonida|Leonida]]
-|
+|On the floor, up the ramp on the shack with the UV Bug zapper.
 |{{LeonidaDayMap|x:-5928, y:-6150|width=300|height=200|zoom=3}}
 |-
 |Tattoo Magazine: Backyard Wrestling Belt & Luchadora

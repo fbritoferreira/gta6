@@ -629,7 +629,7 @@
 |-
 |SCOOP Container (Hobo shotgun)
 |[[Port Gellhorn]]
-|Force it open. A Shrewsbury Hobo shotgun inside<br/>3 members found a Deever Tech GLR40 grenade launcher instead.
+|Force it open. Can contain a Shrewsbury Hobo shotgun or a Deever Tech GLR40 grenade launcher.
 |{{LeonidaDayMap|x:-6426, y:3697|width=300|height=200|zoom=3}}
 |-
 |SCOOP Container
@@ -1219,7 +1219,7 @@
 |-
 |SCOOP Container
 |[[State of Leonida|Leonida]]
-|Open it with the Cut-Off Tool. Random contents: members found a collectible card and some cash inside.
+|Open it with the Cut-Off Tool. Random contents: can contain a collectible card and some cash.
 |{{LeonidaDayMap|x:-3693, y:6946|width=300|height=200|zoom=3}}
 |-
 |SCOOP Box (Cigarettes)
