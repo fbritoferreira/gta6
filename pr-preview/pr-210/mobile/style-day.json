@@ -1,0 +1,148 @@
+{
+  "version": 8,
+  "name": "Open GTA 6 Map (day)",
+  "center": [
+    -23.203125,
+    23.241346
+  ],
+  "zoom": 4,
+  "sprite": "https://fbritoferreira.github.io/gta6/mobile/sprite",
+  "sources": {
+    "base": {
+      "type": "raster",
+      "url": "pmtiles://https://github.com/fbritoferreira/gta6/releases/download/tiles/leonida-day.pmtiles",
+      "tileSize": 512,
+      "attribution": "<a href=\"https://github.com/fbritoferreira/gta6\">Open GTA 6 Map</a> (CC BY 4.0)"
+    },
+    "districts": {
+      "type": "geojson",
+      "data": "https://fbritoferreira.github.io/gta6/mobile/geojson/districts.geojson"
+    },
+    "locations": {
+      "type": "geojson",
+      "data": "https://fbritoferreira.github.io/gta6/mobile/geojson/all.geojson"
+    }
+  },
+  "layers": [
+    {
+      "id": "background",
+      "type": "background",
+      "paint": {
+        "background-color": "#045990"
+      }
+    },
+    {
+      "id": "base",
+      "type": "raster",
+      "source": "base"
+    },
+    {
+      "id": "district-line",
+      "type": "line",
+      "source": "districts",
+      "paint": {
+        "line-color": "#F5EFE6",
+        "line-width": 1.5,
+        "line-dasharray": [
+          3,
+          4
+        ],
+        "line-opacity": 0.5
+      }
+    },
+    {
+      "id": "dots",
+      "type": "circle",
+      "source": "locations",
+      "filter": [
+        "all",
+        [
+          "!=",
+          [
+            "get",
+            "group"
+          ],
+          "Places"
+        ],
+        [
+          "any",
+          [
+            "<",
+            [
+              "zoom"
+            ],
+            7
+          ],
+          [
+            "!",
+            [
+              "to-boolean",
+              [
+                "get",
+                "pin"
+              ]
+            ]
+          ]
+        ]
+      ],
+      "paint": {
+        "circle-radius": [
+          "step",
+          [
+            "zoom"
+          ],
+          2.5,
+          7,
+          6
+        ],
+        "circle-color": [
+          "get",
+          "colour"
+        ],
+        "circle-stroke-color": "#0b1220",
+        "circle-stroke-width": [
+          "step",
+          [
+            "zoom"
+          ],
+          0.5,
+          7,
+          1.5
+        ]
+      }
+    },
+    {
+      "id": "pins",
+      "type": "symbol",
+      "source": "locations",
+      "minzoom": 7,
+      "filter": [
+        "all",
+        [
+          "!=",
+          [
+            "get",
+            "group"
+          ],
+          "Places"
+        ],
+        [
+          "to-boolean",
+          [
+            "get",
+            "pin"
+          ]
+        ]
+      ],
+      "layout": {
+        "icon-image": [
+          "get",
+          "pin"
+        ],
+        "icon-anchor": "bottom",
+        "icon-allow-overlap": true,
+        "icon-ignore-placement": true
+      }
+    }
+  ]
+}
