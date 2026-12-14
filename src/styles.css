@@ -407,6 +407,15 @@ details.group:not([open]) .chev,
   color: var(--gulf);
   border-color: var(--bone);
 }
+#side footer .lang {
+  padding: 7px 8px;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  background: var(--gulf);
+  color: inherit;
+  font: inherit;
+  font-size: 16px; /* under 16px iOS zooms the page when it opens */
+}
 #side footer .license {
   margin-left: auto;
   color: var(--haze);

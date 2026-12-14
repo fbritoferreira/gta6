@@ -2,6 +2,7 @@ import { createMemo, For, Show } from "solid-js";
 import type { Item } from "../data";
 import { useApp } from "../state";
 import { ChevronIcon } from "./icons";
+import { t } from "../i18n";
 
 const LIMIT = 40;
 
@@ -21,16 +22,14 @@ export function InView() {
     <details class="group in-view">
       <summary class="group-head">
         <h2>
-          In view <span class="count">({list().total})</span>
+          {t("inView")} <span class="count">({list().total})</span>
         </h2>
         <ChevronIcon />
       </summary>
       <Show when={list().total > LIMIT}>
-        <p class="hint">
-          The {LIMIT} nearest the centre of {list().total}. Zoom in to narrow it down.
-        </p>
+        <p class="hint">{t("inViewHint", { limit: LIMIT, total: list().total })}</p>
       </Show>
-      <ul aria-label="Locations on the map">
+      <ul aria-label={t("inViewList")}>
         <For each={list().items}>{(it) => <InViewRow item={it} />}</For>
       </ul>
     </details>
@@ -48,7 +47,7 @@ function InViewRow(props: { item: Item }) {
           {props.item.name}
           <small>
             {props.item.type || app.data.catBy[props.item.kind].name}
-            {done() ? ", found" : ""}
+            {done() ? t("foundSuffix") : ""}
           </small>
         </span>
       </button>
