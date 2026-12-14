@@ -16,9 +16,9 @@ export function Search() {
   const app = useApp();
   const [query, setQuery] = createSignal("");
   const [active, setActive] = createSignal(0);
-  const index = buildIndex(app.data.items, (kind) => app.data.catBy[kind].name);
+  const index = buildIndex(app.data.items, (kind) => `${app.data.catBy[kind].name} ${app.data.catBy[kind].orig}`);
   const districts = app.data.districts.map((d) => d.name);
-  const categories = app.data.shownKinds.map((k) => ({ kind: k.key, name: k.name }));
+  const categories = app.data.shownKinds.map((k) => ({ kind: k.key, name: k.name, alt: k.orig }));
   let input!: HTMLInputElement;
 
   onSettled(() => {
