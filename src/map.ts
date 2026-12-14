@@ -561,13 +561,14 @@ export async function createMap(o: MapOptions) {
   const openItem = (it: Item) => openPopup(at.get(it.id)!, popup(it), { minWidth: 280, offset: 22, ring: true });
 
   /** The description's prose, then its labelled facts (take value, security...) as rows. */
-  function describe(description?: string) {
-    if (!description) return "";
-    const { text, facts } = splitFacts(description);
+  function describe(it: Item) {
+    if (!it.description) return "";
+    const { text, facts } = splitFacts(it.description);
+    const prose = it.l10n?.description ?? text;
     return (
-      (text ? `<p>${esc(text)}</p>` : "") +
+      (prose ? `<p>${esc(prose)}</p>` : "") +
       (facts.length
-        ? `<dl class="pop-facts">${facts.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join("")}</dl>`
+        ? `<dl class="pop-facts">${facts.map(([k, v]) => `<dt>${esc(o.data.factLabel(k))}</dt><dd>${esc(v)}</dd>`).join("")}</dl>`
         : "")
     );
   }
@@ -579,10 +580,11 @@ export async function createMap(o: MapOptions) {
     el.innerHTML = `
       ${it.screenshot ? `<a class="pop-shot" href="${esc(it.screenshot)}" target="_blank" rel="noopener"><img src="${esc(it.screenshot)}" alt="${esc(t("screenshotOf", { name: it.name }))}" loading="lazy"></a>` : ""}
       <div class="pop-body">
-        <div class="pop-kind"><img src="${itemIcon(it)}" alt="">${esc(it.type || c.name)}</div>
-        <h3>${esc(it.name)}</h3>
+        <div class="pop-kind"><img src="${itemIcon(it)}" alt="">${esc(it.l10n?.type ?? (it.type || c.name))}</div>
+        <h3>${esc(it.label)}</h3>
+        ${it.label !== it.name ? `<p class="pop-orig" lang="en">${esc(it.name)}</p>` : ""}
         ${it.edition === "ultimate" ? `<p class="pop-edition">${esc(t("ultimateOnly"))}</p>` : ""}
-        ${describe(it.description)}
+        ${describe(it)}
         ${it.area || it.district ? `<p class="muted">${esc(it.area || it.district)}</p>` : ""}
         ${it.real_life ? `<p><span class="muted">${esc(t("realLife"))}</span> <a href="${esc(realWorldMapUrl(it.real_life, it.real_life_lat, it.real_life_lng))}" target="_blank" rel="noopener">${esc(it.real_life)}</a>${it.real_life_street_view_pano ? ` (<a href="${esc(streetViewUrl(it.real_life_street_view_pano))}" target="_blank" rel="noopener">${esc(t("streetView"))}</a>)` : ""}</p>` : ""}
         ${it.service ? `<p><span class="muted">${esc(t("service"))}</span> ${esc(it.service)}</p>` : ""}
@@ -669,7 +671,7 @@ export async function createMap(o: MapOptions) {
     setHoverDistrict(layer?.startsWith("district") ? String(f!.properties.name) : undefined);
     if (layer === "pins") {
       const it = byId.get(String(f!.properties.id))!;
-      tip.setOffset(28).setLngLat(at.get(it.id)!).setHTML(esc(it.name)).addTo(map);
+      tip.setOffset(28).setLngLat(at.get(it.id)!).setHTML(esc(it.label)).addTo(map);
     } else if (layer === "clusters") {
       tip
         .setOffset(18)

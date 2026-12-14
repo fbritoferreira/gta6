@@ -29,7 +29,7 @@ function CategoryGroup(props: { group: string }) {
             aria-controls={id()}
             onClick={() => setOpen((o) => !o)}
           >
-            {props.group}
+            {app.data.groupName(props.group)}
             <ChevronIcon />
           </button>
         </h2>
