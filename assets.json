@@ -6,9 +6,13 @@
   "data": {
     "categories": "data/categories.json",
     "districts": "data/districts.json",
+    "l10n-ar": "data/l10n-ar.json",
     "l10n-de": "data/l10n-de.json",
     "l10n-es": "data/l10n-es.json",
     "l10n-fr": "data/l10n-fr.json",
+    "l10n-pl": "data/l10n-pl.json",
+    "l10n-pt": "data/l10n-pt.json",
+    "l10n-pt-BR": "data/l10n-pt-BR.json",
     "l10n-ru": "data/l10n-ru.json",
     "labels": "data/labels.json",
     "land": "data/land.json",
