@@ -98,3 +98,12 @@ test("search works in Arabic and in English on the Arabic map", async ({ page })
   await q.fill("safes");
   await expect(firstCategory).toContainText("الخزنات");
 });
+
+test("an embed's ?lang= doesn't change the language the full map opens in", async ({ page }) => {
+  await page.goto("./?embed=1&lang=ar");
+  await mapReady(page);
+  await expect(page.locator("html")).toHaveAttribute("lang", "ar");
+  await page.goto("./");
+  await mapReady(page);
+  await expect(page.locator("html")).toHaveAttribute("lang", "en");
+});

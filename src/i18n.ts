@@ -52,8 +52,11 @@ function detect(): Lang {
   } catch {
     /* private mode */
   }
-  const param = new URLSearchParams(location.search).get("lang");
-  if (isLang(param) && param !== stored) remember(param);
+  const params = new URLSearchParams(location.search);
+  const param = params.get("lang");
+  // An embed's ?lang= is the embedding site's choice, not the viewer's: it must not change the
+  // language the map opens in when they visit it directly.
+  if (isLang(param) && param !== stored && !params.has("embed")) remember(param);
   return pickLang(param, stored, navigator.languages ?? [navigator.language]);
 }
 
