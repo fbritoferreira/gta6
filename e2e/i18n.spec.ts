@@ -14,6 +14,7 @@ for (const [lang, filters, name] of [
   ["de", "Filter", "Gelbe Beutekiste (Tankstellendach)"],
   ["es", "Filtros", "Caja de botín amarilla (tejado de la gasolinera)"],
   ["pt", "Filtros", "Caixa de saque amarela (telhado da bomba de gasolina)"],
+  ["pt-BR", "Filtros", "Caixa de saque amarela (telhado do posto de gasolina)"],
   ["pl", "Filtry", "Żółta skrzynka z łupem (dach stacji benzynowej)"],
   ["ar", "عوامل التصفية", "صندوق غنائم أصفر (سطح محطة الوقود)"],
 ] as const)
