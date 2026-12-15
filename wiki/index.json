@@ -9,12 +9,12 @@
     {
       "title": "Map:GTA VI: Collectible Cards",
       "path": "maps/card.json",
-      "markers": 599
+      "markers": 598
     },
     {
       "title": "Map:GTA VI: SCOOP Containers",
       "path": "maps/scoop.json",
-      "markers": 370
+      "markers": 368
     },
     {
       "title": "Map:GTA VI: WAiNK Scans",
@@ -154,7 +154,7 @@
     {
       "title": "Map:GTA VI: Standout Vehicles",
       "path": "maps/vehicle.json",
-      "markers": 754
+      "markers": 753
     },
     {
       "title": "Map:GTA VI: Under the Bridge Flights",
@@ -189,7 +189,7 @@
     {
       "title": "Map:GTA VI: Safes",
       "path": "maps/safe.json",
-      "markers": 326
+      "markers": 325
     },
     {
       "title": "Map:GTA VI: Towable ATMs",
@@ -209,7 +209,7 @@
     {
       "title": "Map:GTA VI: 100% Completion",
       "path": "maps/completion.json",
-      "markers": 2253
+      "markers": 2252
     }
   ],
   "articles": [

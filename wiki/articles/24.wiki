@@ -60,7 +60,6 @@
 |x:-2803, y:4512, title:Safe - Room 115, description:Ambrosia
 |x:-4083, y:2037, title:Safe (abandoned house), description:Leonida
 |x:-6527, y:-4410, title:Safe (shipwreck), description:Leonida
-|x:-676, y:1575, title:Safe (slum house), description:Vice City
 |x:-2196, y:7983, title:Safe (caravan), description:Leonida
 |x:-866, y:1583, title:Safe (gaming room), description:Vice City
 |x:-2461, y:-5982, title:Exotic Animals Front Hidden Stash, description:Key Lento

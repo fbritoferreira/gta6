@@ -21,7 +21,7 @@
 |x:-692, y:933, title:Kitty Litter Lab Central Crosstown Lockup, description:Vice City
 |x:-1221, y:996, title:Kitty Litter Lab Central Rockridge Lockup, description:Vice City
 |x:-1037, y:796, title:Kitty Litter Lab East Rockridge Condo, description:Vice City
-|x:-769, y:1178, title:Kitty Litter Lab North Crosstown Condo, description:Vice City
+|x:-768, y:1194, title:Kitty Litter Lab North Crosstown Condo, description:Vice City
 |x:-629, y:1060, title:Kitty Litter Lab North Crosstown Lockup, description:Vice City
 }}
 
@@ -125,7 +125,7 @@
 |Kitty Litter Lab: North Crosstown Condo
 |[[Vice City]]
 |Laundry van in front of the block. Take the stairs in the parking lot: the white door furthest right on the second floor.
-|{{LeonidaDayMap|x:-769, y:1178|width=300|height=200|zoom=3}}
+|{{LeonidaDayMap|x:-768, y:1194|width=300|height=200|zoom=3}}
 |-
 |Kitty Litter Lab: North Crosstown Lockup
 |[[Vice City]]

@@ -165,7 +165,6 @@
 |x:-6348, y:-328, title:Scoop container, description:Capri
 |x:-6261, y:-164, title:Scoop box, description:Capri
 |x:-1536, y:720, title:Scoop container, description:Vice City
-|x:-833, y:2241, title:Loop containers, description:Vice City
 |x:-6037, y:-269, title:Scoop box, description:Capri
 |x:-2351, y:1485, title:SCOOP Container, description:Leonida
 |x:-2305, y:510, title:SCOOP box, description:Vice City
@@ -192,7 +191,6 @@
 |x:-5493, y:-569, title:SCOOP Container (jewelry), description:Leonida
 |x:-1277, y:6399, title:SCOOP Crate (behind the citrus store), description:Leonida
 |x:-287, y:4084, title:SCOOP Container (shopping plaza), description:Waning Sands
-|x:-1617, y:8344, title:SCOOP Container (above the bunker), description:Leonida
 |x:-1939, y:6480, title:SCOOP Container (beers and a cash box), description:Leonida
 |x:-7329, y:-6200, title:SCOOP Container (medkits), description:Leonida
 |x:-1616, y:-966, title:SCOOP Container (wallet), description:Vice City
@@ -1192,11 +1190,6 @@
 |If you enter from the rear you will find this
 |{{LeonidaDayMap|x:-1536, y:720|width=300|height=200|zoom=3}}
 |-
-|Loop containers
-|[[Vice City]]
-|I dont have name and description idea. Im French
-|{{LeonidaDayMap|x:-833, y:2241|width=300|height=200|zoom=3}}
-|-
 |Scoop box
 |[[Capri]]
 |Close to the white car, between the two bulding
@@ -1259,7 +1252,7 @@
 |-
 |SCOOP Container
 |[[State of Leonida|Leonida]]
-|Destroy the gas cylinders to clear the door.
+|In the forest, above the bunker. Destroy the gas cylinders to clear the door.
 |{{LeonidaDayMap|x:-1685, y:8444|width=300|height=200|zoom=3}}
 |-
 |SCOOP Container (behind the motel)
@@ -1326,11 +1319,6 @@
 |[[Waning Sands]]
 |In the shopping plaza courtyard.
 |{{LeonidaDayMap|x:-287, y:4084|width=300|height=200|zoom=3}}
-|-
-|SCOOP Container (above the bunker)
-|[[State of Leonida|Leonida]]
-|In the forest, above the bunker.
-|{{LeonidaDayMap|x:-1617, y:8344|width=300|height=200|zoom=3}}
 |-
 |SCOOP Container (beers and a cash box)
 |[[State of Leonida|Leonida]]
