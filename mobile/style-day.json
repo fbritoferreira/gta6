@@ -6,7 +6,7 @@
     23.241346
   ],
   "zoom": 4,
-  "sprite": "https://fbritoferreira.github.io/gta6/mobile/sprite",
+  "sprite": "https://gta6.fbritoferreira.com/mobile/sprite",
   "sources": {
     "base": {
       "type": "raster",
@@ -16,11 +16,11 @@
     },
     "districts": {
       "type": "geojson",
-      "data": "https://fbritoferreira.github.io/gta6/mobile/geojson/districts.geojson"
+      "data": "https://gta6.fbritoferreira.com/mobile/geojson/districts.geojson"
     },
     "locations": {
       "type": "geojson",
-      "data": "https://fbritoferreira.github.io/gta6/mobile/geojson/all.geojson"
+      "data": "https://gta6.fbritoferreira.com/mobile/geojson/all.geojson"
     }
   },
   "layers": [
