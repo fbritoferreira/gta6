@@ -17,6 +17,7 @@
     "labels": "data/labels.json",
     "land": "data/land.json",
     "locations": "data/locations.json",
+    "not-duplicates": "data/not-duplicates.json",
     "places": "data/places.json",
     "rails": "data/rails.json",
     "removed": "data/removed.json",

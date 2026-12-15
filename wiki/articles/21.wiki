@@ -65,7 +65,6 @@
 |x:-1108, y:1325, title:Hobo Shotgun (for sale), description:Vice City
 |x:-2832, y:-6221, title:Wortham WCR-1, description:Key Lento
 |x:-89, y:2339, title:Molotov Cocktails & Hammer, description:Vice City
-|x:-6382, y:3226, title:Shotgun (Kingpin Bowling), description:Port Gellhorn
 |x:-6020, y:-2443, title:Flare Gun, description:Watson Bay
 |x:-4439, y:-4431, title:Fortune & Son Laird 350, description:Leonida
 |x:-241, y:2275, title:Sticky Bombs (crate), description:Vice City

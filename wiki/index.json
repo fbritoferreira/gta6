@@ -204,12 +204,12 @@
     {
       "title": "Map:GTA VI: Weapon Pickups",
       "path": "maps/weapon.json",
-      "markers": 363
+      "markers": 362
     },
     {
       "title": "Map:GTA VI: 100% Completion",
       "path": "maps/completion.json",
-      "markers": 2277
+      "markers": 2276
     }
   ],
   "articles": [
