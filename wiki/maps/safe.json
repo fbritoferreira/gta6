@@ -5226,6 +5226,150 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "326",
+			"position": [
+				-2763,
+				921
+			],
+			"popup": {
+				"title": "Cash Box (RON Stop'N'Snack - Balsero)",
+				"description": "Location: [[Vice City]]<br/>A small black box on the side of the office.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "327",
+			"position": [
+				-6393,
+				3865
+			],
+			"popup": {
+				"title": "Cash Box (Uncle Jack's Liquor)",
+				"description": "Location: [[Port Gellhorn]]<br/>In the back office of Uncle Jack's Liquor: the cash box is on a desk, right under the red Ragazza Liquore poster, opposite a laptop. No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "328",
+			"position": [
+				-6235,
+				3481
+			],
+			"popup": {
+				"title": "Cash Box (Powell's Construction & Lumber Supply)",
+				"description": "Location: [[Port Gellhorn]]<br/>In the small office on the left side of the hallway: the cash box is on the computer desk, right of the monitor, next to the white filing cabinets.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "329",
+			"position": [
+				-6420,
+				3745
+			],
+			"popup": {
+				"title": "Safe (white building north of Dunk's Trailer)",
+				"description": "Location: [[Port Gellhorn]]<br/>In the white building north of Dunk's Trailer.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "330",
+			"position": [
+				-6189,
+				4543
+			],
+			"popup": {
+				"title": "Cash Box (Hank's Waffles)",
+				"description": "Location: [[Port Gellhorn]]<br/>In the back office next to the storage room: on top of the grey filing cabinet next to a potted plant and shelves with cardboard boxes and binders.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "331",
+			"position": [
+				-1834,
+				366
+			],
+			"popup": {
+				"title": "Safe (Delgado & Sons back office)",
+				"description": "Location: [[Vice City]]<br/>In the back office of the convenience store.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "332",
+			"position": [
+				-5343,
+				3516
+			],
+			"popup": {
+				"title": "Rent Safebox (Starlet Motel)",
+				"description": "Location: [[Port Gellhorn]]<br/>Some time after chapter 2, go back to the motel: the safebox is behind the door where the ATM was. It holds the rent you paid Linda.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "333",
+			"position": [
+				-4981,
+				2406
+			],
+			"popup": {
+				"title": "Safe (garage)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In the garage.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "334",
+			"position": [
+				-773,
+				663
+			],
+			"popup": {
+				"title": "Safe (convenience store back office)",
+				"description": "Location: [[Vice City]]<br/>In the back office of the convenience store.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

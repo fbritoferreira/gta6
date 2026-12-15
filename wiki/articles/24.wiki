@@ -328,6 +328,15 @@
 |x:950, y:2912, title:Safe (convenience store back office), description:Vice Beach
 |x:1645, y:1739, title:Safe (convenience store back office), description:Vice Beach
 |x:-6357, y:2742, title:Safe (Eager Beaver, Port Gellhorn), description:Port Gellhorn
+|x:-2763, y:921, title:Cash Box (RON Stop'N'Snack - Balsero), description:Vice City
+|x:-6393, y:3865, title:Cash Box (Uncle Jack's Liquor), description:Port Gellhorn
+|x:-6235, y:3481, title:Cash Box (Powell's Construction & Lumber Supply), description:Port Gellhorn
+|x:-6420, y:3745, title:Safe (white building north of Dunk's Trailer), description:Port Gellhorn
+|x:-6189, y:4543, title:Cash Box (Hank's Waffles), description:Port Gellhorn
+|x:-1834, y:366, title:Safe (Delgado & Sons back office), description:Vice City
+|x:-5343, y:3516, title:Rent Safebox (Starlet Motel), description:Port Gellhorn
+|x:-4981, y:2406, title:Safe (garage), description:Leonida
+|x:-773, y:663, title:Safe (convenience store back office), description:Vice City
 }}
 
 <!-- Locations: end -->

@@ -1114,6 +1114,310 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "69",
+			"position": [
+				-6533,
+				-4409
+			],
+			"popup": {
+				"title": "Captain's Hat",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Inside the upper wheelhouse (bridge) of the shipwreck, the part sticking out of the water.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "70",
+			"position": [
+				-7439,
+				319
+			],
+			"popup": {
+				"title": "Scuba Gear",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the dock, next to a white cooler.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "71",
+			"position": [
+				-4112,
+				-2470
+			],
+			"popup": {
+				"title": "Cone Castle T-Shirt",
+				"description": "Location: [[Watson Bay]]<br/>In the back of the Cone Castle truck.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "72",
+			"position": [
+				-1327,
+				711
+			],
+			"popup": {
+				"title": "Lézard Bucket Hat",
+				"description": "Location: [[Vice City]]<br/>Inside the Parlor Apartments.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "73",
+			"position": [
+				-390,
+				1673
+			],
+			"popup": {
+				"title": "Vice Vinyl Shirts and Hats",
+				"description": "Location: [[Vice City]]<br/>Pick up Vice Vinyl company shirts and hats.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "74",
+			"position": [
+				-5583,
+				6928
+			],
+			"popup": {
+				"title": "Scuba Gear",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Next to the blue barrel on the shore, at the dock with two dogs.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "75",
+			"position": [
+				-5526,
+				-5994
+			],
+			"popup": {
+				"title": "Changing Bag (swimwear)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Blue floral bag where you can change into swimwear.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "76",
+			"position": [
+				-6809,
+				-1003
+			],
+			"popup": {
+				"title": "Changing Bag (swimwear)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A bag where you can change into swimwear.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "77",
+			"position": [
+				-1070,
+				961
+			],
+			"popup": {
+				"title": "Surgeon Mask",
+				"description": "Location: [[Vice City]]<br/>In the pharmaceuticals backroom of the Vice City Hospital, 1st floor, just past the café section.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "78",
+			"position": [
+				-1875,
+				-5441
+			],
+			"popup": {
+				"title": "Scuba Gear",
+				"description": "Location: [[Key Lento]]<br/>A blue bag on board the S23 boat, near the fence.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "79",
+			"position": [
+				-587,
+				-1127
+			],
+			"popup": {
+				"title": "Scuba Gear",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the dock.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "80",
+			"position": [
+				-603,
+				-1192
+			],
+			"popup": {
+				"title": "Scuba Gear",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the dock.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "81",
+			"position": [
+				395,
+				4894
+			],
+			"popup": {
+				"title": "Scuba Gear",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the rocks by the shore.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "82",
+			"position": [
+				1980,
+				2229
+			],
+			"popup": {
+				"title": "Scuba Gear",
+				"description": "Location: [[Vice Beach]]<br/>Inside the red and orange lifeguard post.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "83",
+			"position": [
+				-3997,
+				8615
+			],
+			"popup": {
+				"title": "Scuba Gear",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Behind the Mer-Can Blast ATV, at the foot of the lighthouse.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "84",
+			"position": [
+				365,
+				1723
+			],
+			"popup": {
+				"title": "Yellow Glasses (yacht)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Talk to everyone on the yacht to get some free glasses for Lucia.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "85",
+			"position": [
+				125,
+				-1643
+			],
+			"popup": {
+				"title": "Scuba Gear",
+				"description": "Location: [[Vice City]]<br/>On the opposite side of the small pool from the first aid box.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "86",
+			"position": [
+				-5172,
+				-3162
+			],
+			"popup": {
+				"title": "Scuba Gear",
+				"description": "Location: [[Watson Bay]]<br/>Inside the shop, at the back.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "87",
+			"position": [
+				-4065,
+				-2527
+			],
+			"popup": {
+				"title": "Cherry Popper Ice Cream Shirt",
+				"description": "Location: [[Watson Bay]]<br/>In the back of the Cherry Popper ice cream truck.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

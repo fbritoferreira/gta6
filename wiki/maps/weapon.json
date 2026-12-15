@@ -5562,6 +5562,278 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "347",
+			"position": [
+				-780,
+				-267
+			],
+			"popup": {
+				"title": "Pipe",
+				"description": "Location: [[Vice City]]<br/>Upstairs behind the cashier, next to the boxes.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "348",
+			"position": [
+				-777,
+				-240
+			],
+			"popup": {
+				"title": "Crowbar",
+				"description": "Location: [[Vice City]]<br/>Take the door next to the Shorefront bank, then down the hallway to the left, by the stairs.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "349",
+			"position": [
+				1866,
+				1683
+			],
+			"popup": {
+				"title": "Kozlov KZ-59",
+				"description": "Location: [[Vice Beach]]<br/>Go up the stairs to the roof, hit the employee and go to the back. There is ammo too.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "350",
+			"position": [
+				612,
+				3782
+			],
+			"popup": {
+				"title": "Football and Mini Football",
+				"description": "Location: [[Waning Sands]]<br/>Inside the garage.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "351",
+			"position": [
+				1103,
+				-48
+			],
+			"popup": {
+				"title": "Flashbang",
+				"description": "Location: [[Vice Beach]]<br/>A box full of flashbangs inside the coast guard garage.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "352",
+			"position": [
+				-2492,
+				-3377
+			],
+			"popup": {
+				"title": "Molotov Cocktails",
+				"description": "Location: [[Hamlet]]<br/>Inside the M7 hideout, in the building in the centre.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "353",
+			"position": [
+				-3525,
+				-4496
+			],
+			"popup": {
+				"title": "Sledgehammer",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In the shed: screwdrivers, a sledgehammer, a first-aid kit, gasoline, propane gas and money.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "354",
+			"position": [
+				-1162,
+				1319
+			],
+			"popup": {
+				"title": "Scorpio Nipper .38",
+				"description": "Location: [[Vice City]]<br/>In the toilet of the north-east bathroom of the abandoned house.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "355",
+			"position": [
+				-2206,
+				-5460
+			],
+			"popup": {
+				"title": "Shovel",
+				"description": "Location: [[Key Lento]]<br/>Next to the house.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "356",
+			"position": [
+				1950,
+				1733
+			],
+			"popup": {
+				"title": "Sledgehammer",
+				"description": "Location: [[Vice Beach]]<br/>On the 12th floor of the construction site, on the ground next to a red toolbox and a workbench. Use the construction hoist to get there.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "357",
+			"position": [
+				1934,
+				1715
+			],
+			"popup": {
+				"title": "Shovel",
+				"description": "Location: [[Vice Beach]]<br/>Inside the small site cabin at ground level of the construction site, leaning against the wall next to the door.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "358",
+			"position": [
+				1933,
+				1709
+			],
+			"popup": {
+				"title": "Scorpio Nipper .38",
+				"description": "Location: [[Vice Beach]]<br/>Inside the ground-level site cabin of the construction site, on the shelf next to the radio and a trophy.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "359",
+			"position": [
+				-486,
+				2300
+			],
+			"popup": {
+				"title": "Wortham WCR-1",
+				"description": "Location: [[Vice City]]<br/>Under the bridge, by the campfire.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "360",
+			"position": [
+				-4614,
+				-2897
+			],
+			"popup": {
+				"title": "FF-SR Sniper Rifle",
+				"description": "Location: [[Watson Bay]]<br/>Fairview FF-SR combat precision rifle, lying on the ground.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "361",
+			"position": [
+				-3069,
+				-6428
+			],
+			"popup": {
+				"title": "Golf Club",
+				"description": "Location: [[Key Lento]]<br/>In the garage.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "362",
+			"position": [
+				-5708,
+				-1620
+			],
+			"popup": {
+				"title": "Sticky Bombs & Frag Grenades (IAA Blacksite)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the crate right by the Cold War 556: frag grenades and a black box with sticky bombs.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "363",
+			"position": [
+				-1096,
+				-1427
+			],
+			"popup": {
+				"title": "Brass Knuckles",
+				"description": "Location: [[Vice City]]<br/>On a couch with a pizza box.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

@@ -4746,6 +4746,790 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "296",
+			"position": [
+				-1964,
+				183
+			],
+			"popup": {
+				"title": "Weed (toilet tank)",
+				"description": "Location: [[Vice City]]<br/>In the bathroom: open the toilet tank (on-screen prompt) to find packages of weed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "297",
+			"position": [
+				-1247,
+				3
+			],
+			"popup": {
+				"title": "Cocaine and Stash (master bedroom)",
+				"description": "Location: [[Vice City]]<br/>In the master bedroom of the house: cocaine and a stash.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "298",
+			"position": [
+				644,
+				3880
+			],
+			"popup": {
+				"title": "Purple Drank (house party)",
+				"description": "Location: [[Waning Sands]]<br/>At a house party with coloured lights outside: the purple drank is on the table.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "299",
+			"position": [
+				-5538,
+				6912
+			],
+			"popup": {
+				"title": "Mailbox",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Kick or shoot it open: random contents.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "300",
+			"position": [
+				1860,
+				1696
+			],
+			"popup": {
+				"title": "Ecstasy (rooftop tower)",
+				"description": "Location: [[Vice Beach]]<br/>In the small round tower on the roof.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "301",
+			"position": [
+				-2882,
+				-6536
+			],
+			"popup": {
+				"title": "Mailbox (manatee)",
+				"description": "Location: [[Key Lento]]<br/>The manatee-shaped mailbox next door to the cocaine flamingo house. Kick or shoot it open: it can hold cocaine.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "302",
+			"position": [
+				-838,
+				1139
+			],
+			"popup": {
+				"title": "Jewellery and Weed (garage)",
+				"description": "Location: [[Vice City]]<br/>In the garage, on the right.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "303",
+			"position": [
+				-1132,
+				397
+			],
+			"popup": {
+				"title": "Hidden Cash Stash (Casa Guardia)",
+				"description": "Location: [[Vice City]]<br/>Under a removable wooden floorboard on the upper floor, near the clock and the ladder.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "304",
+			"position": [
+				-5359,
+				-3130
+			],
+			"popup": {
+				"title": "Cocaine Bricks (Palmer Fishing Warehouse)",
+				"description": "Location: [[Watson Bay]]<br/>Several bricks of cocaine on this table.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "305",
+			"position": [
+				-6859,
+				619
+			],
+			"popup": {
+				"title": "Weed (dominoes table)",
+				"description": "Location: [[Capri]]<br/>Where the dominoes table is, at the same spot as the collectible card.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "306",
+			"position": [
+				-1273,
+				2691
+			],
+			"popup": {
+				"title": "Cocaine Brick (Cellerica bell tower)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Inside the bell tower. Use a car to climb onto the slanted roof on the left, then reach the bell tower.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "307",
+			"position": [
+				-1871,
+				-2068
+			],
+			"popup": {
+				"title": "Jewellery and Purple Drank (blue house)",
+				"description": "Location: [[Vice City]]<br/>In the enterable blue house: jewellery on the dining table, purple drank on the table next to the side door.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "308",
+			"position": [
+				-1142,
+				210
+			],
+			"popup": {
+				"title": "Lockbox",
+				"description": "Location: [[Vice City]]<br/>On the 1st floor, in a room.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "309",
+			"position": [
+				1224,
+				1439
+			],
+			"popup": {
+				"title": "Purple Drank and Cash (building by the bridge)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Purple drank and a little cash inside the building by the bridge.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "310",
+			"position": [
+				-7075,
+				447
+			],
+			"popup": {
+				"title": "Clutch Bag (bedroom)",
+				"description": "Location: [[Capri]]<br/>In the bedroom, next to the bed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "311",
+			"position": [
+				-1250,
+				-86
+			],
+			"popup": {
+				"title": "Cash and Purple Drank (bedroom)",
+				"description": "Location: [[Vice City]]<br/>Cash and purple drank in the bedroom of this house.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "312",
+			"position": [
+				-6327,
+				4426
+			],
+			"popup": {
+				"title": "Mailbox",
+				"description": "Location: [[Port Gellhorn]]<br/>This mailbox contains a little cash.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "313",
+			"position": [
+				760,
+				576
+			],
+			"popup": {
+				"title": "Money Case",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A small case of money.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "314",
+			"position": [
+				1042,
+				-1326
+			],
+			"popup": {
+				"title": "Cocaine Bundles (capsized boat)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>About $4,800 in cocaine bundles near a capsized boat, in shallow water.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "315",
+			"position": [
+				-1105,
+				-2772
+			],
+			"popup": {
+				"title": "Purple Drank and Cash (garage)",
+				"description": "Location: [[Vice City]]<br/>In the garage: cash on the couch, purple drank on the wooden crate.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "316",
+			"position": [
+				-1090,
+				942
+			],
+			"popup": {
+				"title": "Cocaine and Pills (pharmacy)",
+				"description": "Location: [[Vice City]]<br/>Half a brick of cocaine and pills in the pharmacy. With the registers it is about $6,000 in all. Best to enter through the back.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "317",
+			"position": [
+				-1891,
+				-349
+			],
+			"popup": {
+				"title": "Cash Case (airport office)",
+				"description": "Location: [[Vice City]]<br/>A case in the office, up the stairs.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "318",
+			"position": [
+				-1178,
+				1180
+			],
+			"popup": {
+				"title": "Black Loot Box (office)",
+				"description": "Location: [[Vice City]]<br/>Inside the office.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "319",
+			"position": [
+				-844,
+				1397
+			],
+			"popup": {
+				"title": "Jewellery Stash (5th floor)",
+				"description": "Location: [[Vice City]]<br/>About $300 of jewellery in the bedroom of one of the apartments you can break into, on the 5th floor (not counting the ground floor).",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "320",
+			"position": [
+				-4946,
+				4037
+			],
+			"popup": {
+				"title": "Cash (money truck, after Twist Wrist)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>After completing Twist Wrist, Smash and Grab, the money truck is still here surrounded by police, with about $800 on the ground outside the doors.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "321",
+			"position": [
+				-4550,
+				7531
+			],
+			"popup": {
+				"title": "Stash Bag (garage)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the left side at the back, next to the jeep. A blue stash bag, not a yellow box.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "322",
+			"position": [
+				-2340,
+				-5641
+			],
+			"popup": {
+				"title": "Cash under the Laundry Basket",
+				"description": "Location: [[Key Lento]]<br/>Under the laundry basket next to the steps where you pick up the card.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "323",
+			"position": [
+				-3774,
+				-5207
+			],
+			"popup": {
+				"title": "Dead Body (cocaine and cash)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Near the dog beach: a dead body with a baggie of cocaine and $1,200 in his wallet. His car is nearby.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "324",
+			"position": [
+				-732,
+				1806
+			],
+			"popup": {
+				"title": "Gray Loot Box (liquor store storage)",
+				"description": "Location: [[Vice City]]<br/>Go in through the storage door of the liquor store.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "325",
+			"position": [
+				-3264,
+				7995
+			],
+			"popup": {
+				"title": "Anabolics (bathroom)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the cart between the sink and the toilet. There is adrenaline by the rear entrance and the bathroom door: you can enter by the back door and reach both without alarming the owner.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "326",
+			"position": [
+				-1049,
+				-1328
+			],
+			"popup": {
+				"title": "Cash Box (Grand Majestic rooftop)",
+				"description": "Location: [[Vice City]]<br/>On a step stool inside the rooftop maintenance room.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "327",
+			"position": [
+				-1879,
+				-1926
+			],
+			"popup": {
+				"title": "Toilet Cash",
+				"description": "Location: [[Vice City]]<br/>In the bathroom: check the toilet for cash (about $700–1,000).",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "328",
+			"position": [
+				-2901,
+				-6383
+			],
+			"popup": {
+				"title": "Black Loot Box (Wonder Whale bar)",
+				"description": "Location: [[Key Lento]]<br/>In the bar counter at the Wonder Whale.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "329",
+			"position": [
+				-2739,
+				-6409
+			],
+			"popup": {
+				"title": "Black Loot Box (hotel pool bar)",
+				"description": "Location: [[Key Lento]]<br/>In the counter of the hotel's swimming pool bar.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "330",
+			"position": [
+				-4505,
+				-4430
+			],
+			"popup": {
+				"title": "Hidden Cash (floorboard)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Under a hidden floorboard near the window of the main building: use focus to find it.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "331",
+			"position": [
+				-1643,
+				-590
+			],
+			"popup": {
+				"title": "Narcotics (4th floor apartment)",
+				"description": "Location: [[Vice City]]<br/>On the fourth floor, behind the front door: a bag of narcotics, in the same apartment as the watch and the card.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "332",
+			"position": [
+				-1870,
+				-5331
+			],
+			"popup": {
+				"title": "Cocaine and Ecstasy (kitchen)",
+				"description": "Location: [[Key Lento]]<br/>In the kitchen: one on the counter and one in the sink, right as you walk in.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "333",
+			"position": [
+				-6326,
+				-6549
+			],
+			"popup": {
+				"title": "Mailbox (Chicky's Tiki Bar)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>The mailbox at Chicky's bar: shoot it open. A member found a wrestling card inside.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "334",
+			"position": [
+				-2184,
+				-5506
+			],
+			"popup": {
+				"title": "Mailbox",
+				"description": "Location: [[Key Lento]]<br/>A member found half a brick of cocaine inside, worth $200.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "335",
+			"position": [
+				-6454,
+				-4316
+			],
+			"popup": {
+				"title": "9 Cocaine Bricks (sunken ship container)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>After Kenton's final mission, go back to the sunken ship: inside an open shipping container there are 9 pieces of cocaine and an H-AT rocket launcher.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "336",
+			"position": [
+				-1401,
+				132
+			],
+			"popup": {
+				"title": "Cocaine (broken boat, dry dock)",
+				"description": "Location: [[Vice City]]<br/>Cocaine packages hidden at the back of the broken boat in the dry dock.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "337",
+			"position": [
+				-4073,
+				2032
+			],
+			"popup": {
+				"title": "Weed (abandoned house)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Inside the abandoned house: weed packages on the table under the broken window.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "338",
+			"position": [
+				-4656,
+				-3283
+			],
+			"popup": {
+				"title": "White Box (boat)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A white box on the boat. Random item.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "339",
+			"position": [
+				-6338,
+				3303
+			],
+			"popup": {
+				"title": "Cash Box (Dale's Shopwell)",
+				"description": "Location: [[Port Gellhorn]]<br/>In the staff-only storage room behind the checkout counter at Dale's Shopwell, Cavalry St, Port Gellhorn: a metal lockbox on a shelving unit.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "340",
+			"position": [
+				-5251,
+				3949
+			],
+			"popup": {
+				"title": "Black Loot Box (by the river)",
+				"description": "Location: [[Port Gellhorn]]<br/>Near a hot dog cart on the river bank. A member found $353 inside.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "341",
+			"position": [
+				528,
+				1463
+			],
+			"popup": {
+				"title": "Loose Cash (garage)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Inside the garage, on the left as you go through the doorway: loose cash on the table counter.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "342",
+			"position": [
+				133,
+				-1625
+			],
+			"popup": {
+				"title": "First Aid Box (small pool)",
+				"description": "Location: [[Vice City]]<br/>Behind the small pool (behind the big one with the orca): a first aid box with Adrenaline and Zombix.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "343",
+			"position": [
+				-4568,
+				-3131
+			],
+			"popup": {
+				"title": "Pills (outside)",
+				"description": "Location: [[Watson Bay]]<br/>On the table with balloons, at the back of the house.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "344",
+			"position": [
+				-4003,
+				5724
+			],
+			"popup": {
+				"title": "Black Loot Box (Bunch Farms Country Store)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Behind the shop counter, under a table.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

@@ -634,6 +634,22 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "39",
+			"position": [
+				-3193,
+				306
+			],
+			"popup": {
+				"title": "Hotspot - Largemouth Bass",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Plenty of Largemouth Bass in and around this spot.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

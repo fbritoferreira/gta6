@@ -371,6 +371,23 @@
 |x:-1099, y:-2422, title:SCOOP Crate (first floor), description:Leonida
 |x:-1478, y:-3420, title:SCOOP Container (sticky bombs), description:Leonida
 |x:-6917, y:-5772, title:SCOOP Container (military base), description:Leonida
+|x:783, y:-44, title:SCOOP Container (boat), description:Leonida
+|x:817, y:-55, title:SCOOP Container (boat, other side), description:Leonida
+|x:-5491, y:8079, title:SCOOP Container (beach), description:Leonida
+|x:-7478, y:1896, title:SCOOP Crate (dock), description:Leonida
+|x:-2239, y:998, title:SCOOP Container, description:Leonida
+|x:1282, y:-475, title:SCOOP Container, description:Vice Beach
+|x:-1752, y:9133, title:SCOOP Crate (by the water), description:Leonida
+|x:-2532, y:592, title:SCOOP Crate (warehouse), description:Vice City
+|x:2030, y:-1100, title:SCOOP Crate (cargo boat), description:Leonida
+|x:1916, y:-1010, title:SCOOP Container (behind the pallets), description:Leonida
+|x:1896, y:-1014, title:SCOOP Box (roof), description:Leonida
+|x:-8403, y:4830, title:SCOOP Crates (2), description:Port Gellhorn
+|x:-4020, y:6857, title:SCOOP Container (under the office), description:Leonida
+|x:-1079, y:1663, title:SCOOP Container (boat), description:Leonida
+|x:-3202, y:4711, title:SCOOP Container (cigars), description:Ambrosia
+|x:-4468, y:9389, title:SCOOP Box (beach), description:Leonida
+|x:986, y:2776, title:SCOOP Crate (sticky bombs), description:Vice Beach
 }}
 
 ==Locations==
@@ -2219,5 +2236,90 @@
 |[[State of Leonida|Leonida]]
 |Open it with the Cut-Off Tool. Guarded by soldiers: sneak in on foot or land nearby by helicopter. Can contain a Vice City Flamingos card.
 |{{LeonidaDayMap|x:-6917, y:-5772|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (boat)
+|[[State of Leonida|Leonida]]
+|On the boat.
+|{{LeonidaDayMap|x:783, y:-44|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (boat, other side)
+|[[State of Leonida|Leonida]]
+|On the other side of the boat.
+|{{LeonidaDayMap|x:817, y:-55|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (beach)
+|[[State of Leonida|Leonida]]
+|On the beach.
+|{{LeonidaDayMap|x:-5491, y:8079|width=300|height=200|zoom=3}}
+|-
+|SCOOP Crate (dock)
+|[[State of Leonida|Leonida]]
+|On the dock. Can contain cocaine.
+|{{LeonidaDayMap|x:-7478, y:1896|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[State of Leonida|Leonida]]
+|Can contain a bit of cocaine (contents are random).
+|{{LeonidaDayMap|x:-2239, y:998|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[Vice Beach]]
+|Can contain two bricks of cocaine (contents are random).
+|{{LeonidaDayMap|x:1282, y:-475|width=300|height=200|zoom=3}}
+|-
+|SCOOP Crate (by the water)
+|[[State of Leonida|Leonida]]
+|Near the water.
+|{{LeonidaDayMap|x:-1752, y:9133|width=300|height=200|zoom=3}}
+|-
+|SCOOP Crate (warehouse)
+|[[Vice City]]
+|In front of the warehouse.
+|{{LeonidaDayMap|x:-2532, y:592|width=300|height=200|zoom=3}}
+|-
+|SCOOP Crate (cargo boat)
+|[[State of Leonida|Leonida]]
+|A small SCOOP crate near a cargo boat, with a small amount of money in it.
+|{{LeonidaDayMap|x:2030, y:-1100|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (behind the pallets)
+|[[State of Leonida|Leonida]]
+|Move the pallets to reach it. Can contain pills, in a box inside.
+|{{LeonidaDayMap|x:1916, y:-1010|width=300|height=200|zoom=3}}
+|-
+|SCOOP Box (roof)
+|[[State of Leonida|Leonida]]
+|On the roof.
+|{{LeonidaDayMap|x:1896, y:-1014|width=300|height=200|zoom=3}}
+|-
+|SCOOP Crates (2)
+|[[Port Gellhorn]]
+|Two SCOOP crates inside the container.
+|{{LeonidaDayMap|x:-8403, y:4830|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (under the office)
+|[[State of Leonida|Leonida]]
+|Under the office.
+|{{LeonidaDayMap|x:-4020, y:6857|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (boat)
+|[[State of Leonida|Leonida]]
+|On the boat.
+|{{LeonidaDayMap|x:-1079, y:1663|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (cigars)
+|[[Ambrosia]]
+|Can contain cigars.
+|{{LeonidaDayMap|x:-3202, y:4711|width=300|height=200|zoom=3}}
+|-
+|SCOOP Box (beach)
+|[[State of Leonida|Leonida]]
+|On the shore. Can contain Molotov cocktails.
+|{{LeonidaDayMap|x:-4468, y:9389|width=300|height=200|zoom=3}}
+|-
+|SCOOP Crate (sticky bombs)
+|[[Vice Beach]]
+|Can contain sticky bombs.
+|{{LeonidaDayMap|x:986, y:2776|width=300|height=200|zoom=3}}
 |}
 <!-- Locations: end -->

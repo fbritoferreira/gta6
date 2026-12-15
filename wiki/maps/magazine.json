@@ -2330,6 +2330,54 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "145",
+			"position": [
+				-795,
+				2937
+			],
+			"popup": {
+				"title": "¡Bombazo!",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the magazine rack of the Alpha Convenience Store in Belville. DriveShaft is on the same rack.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "146",
+			"position": [
+				-1412,
+				2992
+			],
+			"popup": {
+				"title": "Book: Help Me, Help You, Help Me",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Inside the house next door to Andy's.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "147",
+			"position": [
+				-887,
+				887
+			],
+			"popup": {
+				"title": "The Johnsons",
+				"description": "Location: [[Vice City]]<br/>On the magazine stand in front of the counter.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

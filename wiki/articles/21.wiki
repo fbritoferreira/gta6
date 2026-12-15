@@ -234,6 +234,23 @@
 |x:-2954, y:-1699, title:Molotov Cocktails, description:Leonida
 |x:-689, y:1515, title:Wrench, description:Vice City
 |x:152, y:3555, title:Tennis Racket, description:Waning Sands
+|x:-780, y:-267, title:Pipe, description:Vice City
+|x:-777, y:-240, title:Crowbar, description:Vice City
+|x:1866, y:1683, title:Kozlov KZ-59, description:Vice Beach
+|x:612, y:3782, title:Football and Mini Football, description:Waning Sands
+|x:1103, y:-48, title:Flashbang, description:Vice Beach
+|x:-2492, y:-3377, title:Molotov Cocktails, description:Hamlet
+|x:-3525, y:-4496, title:Sledgehammer, description:Leonida
+|x:-1162, y:1319, title:Scorpio Nipper .38, description:Vice City
+|x:-2206, y:-5460, title:Shovel, description:Key Lento
+|x:1950, y:1733, title:Sledgehammer, description:Vice Beach
+|x:1934, y:1715, title:Shovel, description:Vice Beach
+|x:1933, y:1709, title:Scorpio Nipper .38, description:Vice Beach
+|x:-486, y:2300, title:Wortham WCR-1, description:Vice City
+|x:-4614, y:-2897, title:FF-SR Sniper Rifle, description:Watson Bay
+|x:-3069, y:-6428, title:Golf Club, description:Key Lento
+|x:-5708, y:-1620, title:Sticky Bombs & Frag Grenades (IAA Blacksite), description:Leonida
+|x:-1096, y:-1427, title:Brass Knuckles, description:Vice City
 }}
 
 <!-- Locations: end -->

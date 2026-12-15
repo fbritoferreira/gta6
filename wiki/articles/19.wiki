@@ -241,6 +241,46 @@
 |x:1959, y:1136, title:Scott Storch at the Piano, description:Vice Beach
 |x:-19, y:3522, title:Video Recording Setup (garage), description:Waning Sands
 |x:-19, y:3511, title:Usable Treadmill (garage), description:Waning Sands
+|x:-1231, y:6166, title:Musical Road, description:Leonida
+|x:-5725, y:-2680, title:Skunk Ape Graffiti, description:Watson Bay
+|x:1381, y:2179, title:Dexter's Boat (Slice of Life), description:Leonida
+|x:-6954, y:3517, title:Missing Tourist's Car (underwater), description:Port Gellhorn
+|x:-2237, y:-2537, title:Toad Infestation, description:Vice City
+|x:-6758, y:3805, title:Bud's Home, description:Port Gellhorn
+|x:-2886, y:-6527, title:Dog's House, description:Key Lento
+|x:300, y:4673, title:Garage Server Farm, description:Waning Sands
+|x:841, y:3513, title:Flamingo House, description:Leonida
+|x:-5616, y:1082, title:Cellphone Playing a Memories Video, description:Leonida
+|x:-7866, y:-495, title:Body on the Pier, description:Leonida
+|x:-6882, y:150, title:Writing in Blood, description:Capri
+|x:1706, y:951, title:Fish Roof, description:Vice Beach
+|x:-1359, y:6320, title:Protest in Chalk, description:Leonida
+|x:-996, y:1066, title:A Cheater's Apartment, description:Vice City
+|x:-4552, y:7512, title:Nancy Buchanan's House, description:Leonida
+|x:-2000, y:5498, title:Sex Toys by the Dumpsters, description:Leonida
+|x:-8002, y:-523, title:Bodies at the Green Screen, description:Leonida
+|x:-7918, y:-423, title:Beach Volleyball, description:Leonida
+|x:631, y:-1357, title:Wall of Death, description:Gloriana Key
+|x:-2448, y:-5652, title:Bigfoot Cartel, description:Key Lento
+|x:-1328, y:2986, title:"Jerk Off" Lawn Markings, description:Leonida
+|x:-5606, y:6621, title:Black Cat Ritual, description:Leonida
+|x:-8778, y:513, title:Tony Montana in the Window, description:Leonida
+|x:1675, y:-2465, title:"The Wizards Ruin" Arcade Machine, description:Leonida
+|x:1029, y:-2649, title:Kraken with a Boat, description:Leonida
+|x:-6941, y:3520, title:Serial Killer Victim #3, description:Port Gellhorn
+|x:-2828, y:-3355, title:Luchadora Picture, description:Hamlet
+|x:-1101, y:-4213, title:Flipped Boat with Scratch Marks, description:Leonida
+|x:-7896, y:-6685, title:Mystery Dead Deer, description:Leonida
+|x:2108, y:-1661, title:Shark Attack Victim, description:Leonida
+|x:-7756, y:-6548, title:"No Bird Noises" Sign, description:Leonida
+|x:-5113, y:-2997, title:Dodos Rising Camp, description:Watson Bay
+|x:-681, y:494, title:Dr. Merle Returns, description:Vice City
+|x:361, y:1716, title:Ledger on Mattia's Yacht, description:Leonida
+|x:-2689, y:4306, title:Crocodile Fan House, description:Ambrosia
+|x:-1204, y:-1726, title:"Content" Filming Room, description:Vice City
+|x:-4684, y:3001, title:Rotting Cow, description:Leonida
+|x:-4587, y:-1946, title:Party Porta Potty, description:Leonida
+|x:-1252, y:1, title:Strange Twerking Dancer, description:Vice City
 }}
 
 <!-- Locations: end -->

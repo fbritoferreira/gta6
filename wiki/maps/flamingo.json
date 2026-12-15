@@ -2010,6 +2010,22 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "125",
+			"position": [
+				-6534,
+				4001
+			],
+			"popup": {
+				"title": "Cocaine Flamingo (golf range)",
+				"description": "Location: [[Port Gellhorn]]<br/>At the golf driving range.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

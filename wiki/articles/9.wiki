@@ -45,6 +45,7 @@
 |x:-7450, y:359, title:Luxury Watch Novak Argonaut, description:Capri
 |x:531, y:4253, title:Luxury Watch (dog's stash), description:Waning Sands
 |x:577, y:1423, title:Luxury Watch Novak Laurent Haute Grandeur (Platinum & Lacquered Red), description:Leonida
+|x:-2634, y:4359, title:Luxury Watch B&G Ark Royal Quantum (VR gamer's safe), description:Ambrosia
 }}
 
 ==Locations==
@@ -263,5 +264,10 @@
 |[[State of Leonida|Leonida]]
 |Only after meeting Gene (the naked man asking for help at Ocean Beach). Jump on the car at the front, climb onto the roof and go round to the back balcony: it is on a round table.
 |{{LeonidaDayMap|x:577, y:1423|width=300|height=200|zoom=3}}
+|-
+|Luxury Watch: B&G Ark Royal Quantum (VR gamer's safe)
+|[[Ambrosia]]
+|In the safe of the house where the man plays VR. The house doesn't always have the same people in it.
+|{{LeonidaDayMap|x:-2634, y:4359|width=300|height=200|zoom=3}}
 |}
 <!-- Locations: end -->

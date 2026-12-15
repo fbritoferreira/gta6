@@ -698,6 +698,22 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "43",
+			"position": [
+				-2634,
+				4359
+			],
+			"popup": {
+				"title": "Luxury Watch: B&G Ark Royal Quantum (VR gamer's safe)",
+				"description": "Location: [[Ambrosia]]<br/>In the safe of the house where the man plays VR. The house doesn't always have the same people in it.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

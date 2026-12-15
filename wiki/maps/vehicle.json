@@ -12074,6 +12074,1542 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "754",
+			"position": [
+				-911,
+				890
+			],
+			"popup": {
+				"title": "Principe Alvino V1",
+				"description": "Location: [[Vice City]]<br/>Behind the gas station, under the overpass: inside the right Lock'N'Store unit, with a lot of shoe boxes.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "755",
+			"position": [
+				-4180,
+				968
+			],
+			"popup": {
+				"title": "Bravado Swamp Blaster",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "756",
+			"position": [
+				-1401,
+				-1224
+			],
+			"popup": {
+				"title": "Übermacht Cypher",
+				"description": "Location: [[Vice City]]<br/>Wreck, inside an open garage.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "757",
+			"position": [
+				845,
+				432
+			],
+			"popup": {
+				"title": "Buckingham Jubilee",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In the garage of the house.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "758",
+			"position": [
+				-1292,
+				-2257
+			],
+			"popup": {
+				"title": "Piccia Furia",
+				"description": "Location: [[Vice City]]<br/>Behind the gate of the mansion.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "759",
+			"position": [
+				-6196,
+				3961
+			],
+			"popup": {
+				"title": "Nagasaki Smokescreen Carbon RS",
+				"description": "Location: [[Port Gellhorn]]<br/>In a container at a construction site in Port Gellhorn: move the two concrete pipes with the bulldozer nearby to get to it.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "760",
+			"position": [
+				-5024,
+				-3034
+			],
+			"popup": {
+				"title": "Pfister Growler",
+				"description": "Location: [[Watson Bay]]<br/>In a small barn in Watson Bay. A member found it in flat black paint with green headlights.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "761",
+			"position": [
+				-3242,
+				4009
+			],
+			"popup": {
+				"title": "Walter Lombike",
+				"description": "Location: [[Ambrosia]]<br/>The bike is in front of the house.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "762",
+			"position": [
+				-8786,
+				495
+			],
+			"popup": {
+				"title": "Mer-Can Blast",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Spawns here every time, next to the house.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "763",
+			"position": [
+				-1401,
+				825
+			],
+			"popup": {
+				"title": "Albany Cavalcade XL",
+				"description": "Location: [[Vice City]]<br/>A blue and metallic grey Cavalcade XL can spawn here.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "764",
+			"position": [
+				-2934,
+				-6347
+			],
+			"popup": {
+				"title": "Annis Elegy '90",
+				"description": "Location: [[Key Lento]]<br/>Spawns behind the Wonder Whale area.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "765",
+			"position": [
+				-2489,
+				-5867
+			],
+			"popup": {
+				"title": "Pfister Comet S2",
+				"description": "Location: [[Key Lento]]<br/>Parked by the road outside Brian's marina. Key cloner needed (alarmed, advanced tracker).",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "766",
+			"position": [
+				-1827,
+				456
+			],
+			"popup": {
+				"title": "Tuff BMX",
+				"description": "Location: [[Vice City]]<br/>Lying on the roof, with a small trial track across the roofs around.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "767",
+			"position": [
+				-1908,
+				411
+			],
+			"popup": {
+				"title": "Tuff BMX",
+				"description": "Location: [[Vice City]]<br/>On the roof.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "768",
+			"position": [
+				758,
+				1375
+			],
+			"popup": {
+				"title": "Dinka Double-T",
+				"description": "Location: [[Vice Beach]]<br/>A gold Double-T, indoors.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "769",
+			"position": [
+				-6760,
+				3870
+			],
+			"popup": {
+				"title": "Bravado Bison 3800",
+				"description": "Location: [[Port Gellhorn]]<br/>A custom Bison 3800 with a special look.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "770",
+			"position": [
+				-2783,
+				7387
+			],
+			"popup": {
+				"title": "Karin Bret's Rebel",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>You get it from Bret after finishing all of his hunting sets.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "771",
+			"position": [
+				-6390,
+				2988
+			],
+			"popup": {
+				"title": "Übermacht Burning Cypher",
+				"description": "Location: [[Port Gellhorn]]<br/>In a shipping container in Port Gellhorn. Comes with custom track-racing mods and a distinctive livery.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "772",
+			"position": [
+				-4827,
+				1073
+			],
+			"popup": {
+				"title": "Vapid Reclaimer '70",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In an old carport next to an old building: it has a plaque in the back window and is already modified.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "773",
+			"position": [
+				-1546,
+				-1076
+			],
+			"popup": {
+				"title": "Übermacht Dogfight FCR",
+				"description": "Location: [[Vice City]]<br/>In a garage at a flight school by VCIA: an Übermacht FCR 1000 with a classic aviation look.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "774",
+			"position": [
+				-4039,
+				-1416
+			],
+			"popup": {
+				"title": "Western Sandblasted Cliffhanger",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In a shipping container in Breakwater Quarry: jump diagonally from the grey/blue container across to reach it.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "775",
+			"position": [
+				-5161,
+				8895
+			],
+			"popup": {
+				"title": "Lure Predator L35P",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A boat with a diving tank inside.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "776",
+			"position": [
+				-5989,
+				3354
+			],
+			"popup": {
+				"title": "Vapid Reclaimer '70",
+				"description": "Location: [[Port Gellhorn]]<br/>Always spawns at the hobo camp. No alarm, no tracker.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "777",
+			"position": [
+				-2693,
+				-3564
+			],
+			"popup": {
+				"title": "Annis Elegy '90",
+				"description": "Location: [[Hamlet]]<br/>Parked in the yard. Locked, alarmed, standard tracker.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "778",
+			"position": [
+				-2290,
+				-5234
+			],
+			"popup": {
+				"title": "Clarion",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A Clarion speed boat docked here. Locked.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "779",
+			"position": [
+				-3385,
+				1437
+			],
+			"popup": {
+				"title": "Hulls Seacab",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Moored at the pontoon.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "780",
+			"position": [
+				-3278,
+				1298
+			],
+			"popup": {
+				"title": "Seashark Azure",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Under the shelter by the shore.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "781",
+			"position": [
+				-4634,
+				-3071
+			],
+			"popup": {
+				"title": "Sirius Sungrazer '61",
+				"description": "Location: [[Watson Bay]]<br/>Parked in front of a house.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "782",
+			"position": [
+				1709,
+				233
+			],
+			"popup": {
+				"title": "Willard Transient",
+				"description": "Location: [[Vice Beach]]<br/>Inside the public garage.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "783",
+			"position": [
+				-2021,
+				2823
+			],
+			"popup": {
+				"title": "Bravado Bison",
+				"description": "Location: [[Ambrosia]]<br/>Parked at the side of the gun store in Beville, with a heart-pattern livery.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "784",
+			"position": [
+				-2003,
+				834
+			],
+			"popup": {
+				"title": "Annis Elegy '90",
+				"description": "Location: [[Vice City]]<br/>Parked by the fence.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "785",
+			"position": [
+				-2927,
+				-6347
+			],
+			"popup": {
+				"title": "Fathom FR36",
+				"description": "Location: [[Key Lento]]<br/>Found here.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "786",
+			"position": [
+				1110,
+				-367
+			],
+			"popup": {
+				"title": "HVY TH42 Telehandler",
+				"description": "Location: [[Vice Beach]]<br/>Parked next to the stacked shipping containers inside the port.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "787",
+			"position": [
+				-7409,
+				557
+			],
+			"popup": {
+				"title": "Ascot Paragon",
+				"description": "Location: [[Capri]]<br/>An Ascot Paragon with the number 9 on the hood, on the driveway next to the GILF Windsor.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "788",
+			"position": [
+				-6799,
+				-1015
+			],
+			"popup": {
+				"title": "Mer-Can Blast",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Parked next to the wooden house.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "789",
+			"position": [
+				-1865,
+				-2079
+			],
+			"popup": {
+				"title": "Maibatsu Sanchez",
+				"description": "Location: [[Vice City]]<br/>Parked by the blue house.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "790",
+			"position": [
+				-6257,
+				3178
+			],
+			"popup": {
+				"title": "Declasse Yosemite 1500",
+				"description": "Location: [[Port Gellhorn]]<br/>The Yosemite from Moses' mission in chapter 2: found here during chapter 3.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "791",
+			"position": [
+				128,
+				1236
+			],
+			"popup": {
+				"title": "Pfister Neon",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A modified Neon with a colour-shifting paint and custom bodywork (splitters, canards, spoiler).",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "792",
+			"position": [
+				-1115,
+				364
+			],
+			"popup": {
+				"title": "Albany DeVanity '59",
+				"description": "Location: [[Vice City]]<br/>Next to the hideout.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "793",
+			"position": [
+				-4397,
+				-248
+			],
+			"popup": {
+				"title": "Vapid Dominator",
+				"description": "Location: [[Vice City]]<br/>Inside the garage. Beware of the 2 guard dogs.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "794",
+			"position": [
+				-4979,
+				-2566
+			],
+			"popup": {
+				"title": "Mer-Can Blast (filled with alligators)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A Mer-Can Blast filled with strapped-down alligators.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "795",
+			"position": [
+				-5537,
+				2046
+			],
+			"popup": {
+				"title": "Bravado Dorado (stripped)",
+				"description": "Location: [[Port Gellhorn]]<br/>A stripped Dorado, parked here.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "796",
+			"position": [
+				-5779,
+				1201
+			],
+			"popup": {
+				"title": "Declasse Parkland '71",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A '71 Parkland on off-road tyres.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "797",
+			"position": [
+				-907,
+				924
+			],
+			"popup": {
+				"title": "Maibatsu Sanchez",
+				"description": "Location: [[Vice City]]<br/>Inside the east garage (there are 3 garages).",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "798",
+			"position": [
+				-2779,
+				-6214
+			],
+			"popup": {
+				"title": "Obey Animus",
+				"description": "Location: [[Key Lento]]<br/>Near the police impound.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "799",
+			"position": [
+				-4216,
+				7345
+			],
+			"popup": {
+				"title": "Willard Moocher '83",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>An RV parked here.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "800",
+			"position": [
+				-3222,
+				-6706
+			],
+			"popup": {
+				"title": "Invetero Coquette",
+				"description": "Location: [[Key Lento]]<br/>A woman parks this car here, on the right side of the building.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "801",
+			"position": [
+				-393,
+				1686
+			],
+			"popup": {
+				"title": "Sirius Sungrazer '61",
+				"description": "Location: [[Vice City]]<br/>A custom Sungrazer with a Vice Vinyl livery, inside the garage.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "802",
+			"position": [
+				1137,
+				3193
+			],
+			"popup": {
+				"title": "Mammoth Dodo",
+				"description": "Location: [[Vice Beach]]<br/>Three seaplanes here, plus a Maverick and a Sea Sparrow.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "803",
+			"position": [
+				-991,
+				1500
+			],
+			"popup": {
+				"title": "Schyster PMP 700",
+				"description": "Location: [[Vice City]]<br/>A custom PMP 700 parked in front of the apartments.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "804",
+			"position": [
+				-4589,
+				7559
+			],
+			"popup": {
+				"title": "Lure Predator L35P",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Spawns at the dock.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "805",
+			"position": [
+				-1116,
+				2893
+			],
+			"popup": {
+				"title": "Buckingham Jubilee",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Parked next to the house.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "806",
+			"position": [
+				-4331,
+				4050
+			],
+			"popup": {
+				"title": "Lapwing Mammatus",
+				"description": "Location: [[Ambrosia]]<br/>Between two buildings.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "807",
+			"position": [
+				1518,
+				1196
+			],
+			"popup": {
+				"title": "Walter Crusher",
+				"description": "Location: [[Vice Beach]]<br/>On the sidewalk.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "808",
+			"position": [
+				-1009,
+				5390
+			],
+			"popup": {
+				"title": "Piccia Furia",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Randy's requested vehicle: it can spawn in the country club parking lot.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "809",
+			"position": [
+				-951,
+				-1110
+			],
+			"popup": {
+				"title": "Truffade Thrax",
+				"description": "Location: [[Vice City]]<br/>A blue Thrax can be found parked here: you can steal it.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "810",
+			"position": [
+				-3319,
+				-4832
+			],
+			"popup": {
+				"title": "Airgator Airboat 09",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>At the dock.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "811",
+			"position": [
+				-1695,
+				-1838
+			],
+			"popup": {
+				"title": "Fathom FR36",
+				"description": "Location: [[Vice City]]<br/>With gang graffiti and a missing door.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "812",
+			"position": [
+				-1690,
+				-1832
+			],
+			"popup": {
+				"title": "Dinka Chavos XS",
+				"description": "Location: [[Vice City]]<br/>Tagged up, parked in the lot of the community center.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "813",
+			"position": [
+				-3826,
+				-4968
+			],
+			"popup": {
+				"title": "Bravado Bison 900 '95",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A lifted Bison parked here.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "814",
+			"position": [
+				-1688,
+				3234
+			],
+			"popup": {
+				"title": "Buckingham Windsor Drop",
+				"description": "Location: [[Ambrosia]]<br/>On Randy's wish list. Found parked here.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "815",
+			"position": [
+				-6385,
+				4202
+			],
+			"popup": {
+				"title": "Western Cliffhanger '72",
+				"description": "Location: [[Port Gellhorn]]<br/>Parked next to the house.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "816",
+			"position": [
+				-1351,
+				396
+			],
+			"popup": {
+				"title": "Übermacht FRC 100",
+				"description": "Location: [[Vice City]]<br/>Parked in the garage.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "817",
+			"position": [
+				-4996,
+				-2896
+			],
+			"popup": {
+				"title": "Benefactor Dubsta",
+				"description": "Location: [[Watson Bay]]<br/>Wanted by Randy. Parked here.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "818",
+			"position": [
+				-837,
+				1764
+			],
+			"popup": {
+				"title": "Imponte Phoenix '77",
+				"description": "Location: [[Vice City]]<br/>A green or dark red rusty Phoenix, driving south-west on Del Rio Blvd. You can respray it at mod shops without losing the firebird decal on the hood.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "819",
+			"position": [
+				-4739,
+				2373
+			],
+			"popup": {
+				"title": "Interstate Stockade '99",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>HQ of the cash transport company: at least 7 armored trucks parked in the lot.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "820",
+			"position": [
+				-6911,
+				-7065
+			],
+			"popup": {
+				"title": "Buckingham DH-7 Iron Mule",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A helicopter parked on the helipad.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "821",
+			"position": [
+				-664,
+				209
+			],
+			"popup": {
+				"title": "Bravado Aphid",
+				"description": "Location: [[Vice City]]<br/>Right in front of the Quickscope gun shop.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "822",
+			"position": [
+				-6442,
+				2838
+			],
+			"popup": {
+				"title": "Maibatsu Sanchez",
+				"description": "Location: [[Port Gellhorn]]<br/>Parked next to the house.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "823",
+			"position": [
+				-2543,
+				7511
+			],
+			"popup": {
+				"title": "Vapid Sandking XT",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>With woodland camo: Key Cloner needed, alarmed, with a standard tracker. Seen at 6:20 p.m. game time.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "824",
+			"position": [
+				-2043,
+				6807
+			],
+			"popup": {
+				"title": "Pegassi Toros (gold)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A golden Toros that comes from the Bear Attack event, east of here.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "825",
+			"position": [
+				-2605,
+				4284
+			],
+			"popup": {
+				"title": "Del Perro Scorcher",
+				"description": "Location: [[Ambrosia]]<br/>A bike inside the garage.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "826",
+			"position": [
+				-6270,
+				4218
+			],
+			"popup": {
+				"title": "Sirius Sungrazer '61",
+				"description": "Location: [[Port Gellhorn]]<br/>On a trailer, parked by the workshop.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "827",
+			"position": [
+				-6278,
+				4286
+			],
+			"popup": {
+				"title": "Maibatsu Highwayman Sanchez",
+				"description": "Location: [[Port Gellhorn]]<br/>Gifted by Billy after his first mission.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "828",
+			"position": [
+				-6611,
+				2712
+			],
+			"popup": {
+				"title": "Pfister Comet S2",
+				"description": "Location: [[Port Gellhorn]]<br/>In the covered parking at the Gellhorn raceway.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "829",
+			"position": [
+				-6608,
+				2732
+			],
+			"popup": {
+				"title": "Piccia Furia",
+				"description": "Location: [[Port Gellhorn]]<br/>In the covered parking at the Gellhorn raceway.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "830",
+			"position": [
+				-1206,
+				-48
+			],
+			"popup": {
+				"title": "Vapid Dominator '65",
+				"description": "Location: [[Vice City]]<br/>Inside the garage.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "831",
+			"position": [
+				-5265,
+				5491
+			],
+			"popup": {
+				"title": "Declasse Rancher '86",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Partially stripped, with missing body panels: a project vehicle, but you can get in and drive it. A Dinka Verus also spawns here.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "832",
+			"position": [
+				-4783,
+				-3336
+			],
+			"popup": {
+				"title": "Grotti Carbonizzare",
+				"description": "Location: [[Watson Bay]]<br/>Parked here. Key Cloner needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "833",
+			"position": [
+				-6567,
+				-125
+			],
+			"popup": {
+				"title": "Pfister Growler",
+				"description": "Location: [[Capri]]<br/>Parked here.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "834",
+			"position": [
+				-2062,
+				3301
+			],
+			"popup": {
+				"title": "JoBuilt Rubble",
+				"description": "Location: [[Ambrosia]]<br/>Beside the tower.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "835",
+			"position": [
+				-266,
+				1929
+			],
+			"popup": {
+				"title": "Albany Hermes '50",
+				"description": "Location: [[Vice City]]<br/>Parked in front of the mural.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "836",
+			"position": [
+				-1075,
+				-54
+			],
+			"popup": {
+				"title": "Grotti Carbonizzare",
+				"description": "Location: [[Vice City]]<br/>Red, in front of a house.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "837",
+			"position": [
+				-1057,
+				80
+			],
+			"popup": {
+				"title": "Ocelot Jugular",
+				"description": "Location: [[Vice City]]<br/>Navy, parked in front of the white apartment building.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "838",
+			"position": [
+				-1076,
+				252
+			],
+			"popup": {
+				"title": "Ocelot Jugular",
+				"description": "Location: [[Vice City]]<br/>Dark grey, in the parking lot behind the RON Gas station.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "839",
+			"position": [
+				-1292,
+				782
+			],
+			"popup": {
+				"title": "Ocelot Jugular",
+				"description": "Location: [[Vice City]]<br/>Grey, in the parking lot near Rico's Convenience Store.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "840",
+			"position": [
+				-1514,
+				781
+			],
+			"popup": {
+				"title": "Vapid Caracara 4x4",
+				"description": "Location: [[Vice City]]<br/>Dark grey, parked near the Cooper Scott Shipping building.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "841",
+			"position": [
+				-1196,
+				216
+			],
+			"popup": {
+				"title": "Invetero Coquette",
+				"description": "Location: [[Vice City]]<br/>Navy, parked next to the Fast Cash pawn shop.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "842",
+			"position": [
+				-1547,
+				-126
+			],
+			"popup": {
+				"title": "Ocelot Jugular",
+				"description": "Location: [[Vice City]]<br/>Silver, in the parking lot near the Xero Food Mart.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "843",
+			"position": [
+				-1344,
+				-391
+			],
+			"popup": {
+				"title": "Ocelot Jugular",
+				"description": "Location: [[Vice City]]<br/>Black, parked behind the Frank's Autocare building.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "844",
+			"position": [
+				-1356,
+				-409
+			],
+			"popup": {
+				"title": "Grotti Carbonizzare",
+				"description": "Location: [[Vice City]]<br/>Red, parked next to a house near the Hit 'N' Run VC.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "845",
+			"position": [
+				-1260,
+				-712
+			],
+			"popup": {
+				"title": "Ocelot Jugular",
+				"description": "Location: [[Vice City]]<br/>White, parked at the Vice City Megamart building.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "846",
+			"position": [
+				-5161,
+				2797
+			],
+			"popup": {
+				"title": "Canis Kamacho",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Parked off-road.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "847",
+			"position": [
+				-3296,
+				-5094
+			],
+			"popup": {
+				"title": "HVY Wastelander",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Parked among the trees.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "848",
+			"position": [
+				-905,
+				889
+			],
+			"popup": {
+				"title": "Western Nightblade",
+				"description": "Location: [[Vice City]]<br/>Parked in the warehouse, next to the barrels.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "849",
+			"position": [
+				-988,
+				-650
+			],
+			"popup": {
+				"title": "Karin Contender",
+				"description": "Location: [[Vice City]]<br/>In the garage.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

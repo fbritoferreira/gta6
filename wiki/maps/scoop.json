@@ -5914,6 +5914,278 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "369",
+			"position": [
+				783,
+				-44
+			],
+			"popup": {
+				"title": "SCOOP Container (boat)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the boat.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "370",
+			"position": [
+				817,
+				-55
+			],
+			"popup": {
+				"title": "SCOOP Container (boat, other side)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the other side of the boat.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "371",
+			"position": [
+				-5491,
+				8079
+			],
+			"popup": {
+				"title": "SCOOP Container (beach)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the beach.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "372",
+			"position": [
+				-7478,
+				1896
+			],
+			"popup": {
+				"title": "SCOOP Crate (dock)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the dock. Can contain cocaine.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "373",
+			"position": [
+				-2239,
+				998
+			],
+			"popup": {
+				"title": "SCOOP Container",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Can contain a bit of cocaine (contents are random).",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "374",
+			"position": [
+				1282,
+				-475
+			],
+			"popup": {
+				"title": "SCOOP Container",
+				"description": "Location: [[Vice Beach]]<br/>Can contain two bricks of cocaine (contents are random).",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "375",
+			"position": [
+				-1752,
+				9133
+			],
+			"popup": {
+				"title": "SCOOP Crate (by the water)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Near the water.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "376",
+			"position": [
+				-2532,
+				592
+			],
+			"popup": {
+				"title": "SCOOP Crate (warehouse)",
+				"description": "Location: [[Vice City]]<br/>In front of the warehouse.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "377",
+			"position": [
+				2030,
+				-1100
+			],
+			"popup": {
+				"title": "SCOOP Crate (cargo boat)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A small SCOOP crate near a cargo boat, with a small amount of money in it.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "378",
+			"position": [
+				1916,
+				-1010
+			],
+			"popup": {
+				"title": "SCOOP Container (behind the pallets)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Move the pallets to reach it. Can contain pills, in a box inside.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "379",
+			"position": [
+				1896,
+				-1014
+			],
+			"popup": {
+				"title": "SCOOP Box (roof)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the roof.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "380",
+			"position": [
+				-8403,
+				4830
+			],
+			"popup": {
+				"title": "SCOOP Crates (2)",
+				"description": "Location: [[Port Gellhorn]]<br/>Two SCOOP crates inside the container.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "381",
+			"position": [
+				-4020,
+				6857
+			],
+			"popup": {
+				"title": "SCOOP Container (under the office)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Under the office.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "382",
+			"position": [
+				-1079,
+				1663
+			],
+			"popup": {
+				"title": "SCOOP Container (boat)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the boat.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "383",
+			"position": [
+				-3202,
+				4711
+			],
+			"popup": {
+				"title": "SCOOP Container (cigars)",
+				"description": "Location: [[Ambrosia]]<br/>Can contain cigars.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "384",
+			"position": [
+				-4468,
+				9389
+			],
+			"popup": {
+				"title": "SCOOP Box (beach)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the shore. Can contain Molotov cocktails.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "385",
+			"position": [
+				986,
+				2776
+			],
+			"popup": {
+				"title": "SCOOP Crate (sticky bombs)",
+				"description": "Location: [[Vice Beach]]<br/>Can contain sticky bombs.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

@@ -3834,6 +3834,646 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "239",
+			"position": [
+				-1231,
+				6166
+			],
+			"popup": {
+				"title": "Musical Road",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Drive against the traffic on the inner lane: the rumble strips play the GTA III pager theme (the Rockstar North / Da Shootaz theme).",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "240",
+			"position": [
+				-5725,
+				-2680
+			],
+			"popup": {
+				"title": "Skunk Ape Graffiti",
+				"description": "Location: [[Watson Bay]]<br/>\"Skunk Ape is real\" written on the wall of this building.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "241",
+			"position": [
+				1381,
+				2179
+			],
+			"popup": {
+				"title": "Dexter's Boat (Slice of Life)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A replica of Dexter's boat Slice of Life from the TV series, here named Lure Predator L35P. Near Dexter's apartment.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "242",
+			"position": [
+				-6954,
+				3517
+			],
+			"popup": {
+				"title": "Missing Tourist's Car (underwater)",
+				"description": "Location: [[Port Gellhorn]]<br/>A car sunk in the water, linked to a missing tourist and a murder.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "243",
+			"position": [
+				-2237,
+				-2537
+			],
+			"popup": {
+				"title": "Toad Infestation",
+				"description": "Location: [[Vice City]]<br/>The only room you can enter in this building: when you open it, a bunch of toads burst out and hop away. A note on the board inside says \"the toad infestation problem is mostly resolved\".",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "244",
+			"position": [
+				-6758,
+				3805
+			],
+			"popup": {
+				"title": "Bud's Home",
+				"description": "Location: [[Port Gellhorn]]<br/>After finishing the mission, you can find Bud here.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "245",
+			"position": [
+				-2886,
+				-6527
+			],
+			"popup": {
+				"title": "Dog's House",
+				"description": "Location: [[Key Lento]]<br/>A house full of dogs: the doors are already open and there are no owners inside, only 5 dogs.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "246",
+			"position": [
+				300,
+				4673
+			],
+			"popup": {
+				"title": "Garage Server Farm",
+				"description": "Location: [[Waning Sands]]<br/>In the garage of this Waning Hills house there is a small private server farm, with fans trying to cool it down. Most likely a hacker's setup.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "247",
+			"position": [
+				841,
+				3513
+			],
+			"popup": {
+				"title": "Flamingo House",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A pink house with lots of flamingo statues, inflatable flamingos and a pink car.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "248",
+			"position": [
+				-5616,
+				1082
+			],
+			"popup": {
+				"title": "Cellphone Playing a Memories Video",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A cellphone in the hall, over a coffee table, plays a Memories video.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "249",
+			"position": [
+				-7866,
+				-495
+			],
+			"popup": {
+				"title": "Body on the Pier",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the wooden pier near the lighthouse: a man's body lies face down near the black banner that reads \"hard\".",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "250",
+			"position": [
+				-6882,
+				150
+			],
+			"popup": {
+				"title": "Writing in Blood",
+				"description": "Location: [[Capri]]<br/>\"Don't go in the massage room\" written in blood next to the ladder.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "251",
+			"position": [
+				1706,
+				951
+			],
+			"popup": {
+				"title": "Fish Roof",
+				"description": "Location: [[Vice Beach]]<br/>An apartment rooftop covered with dead fish, with a table with knives and a cleaver, and a cooler of eCola soda.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "252",
+			"position": [
+				-1359,
+				6320
+			],
+			"popup": {
+				"title": "Protest in Chalk",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Protest phrases written in chalk in the middle of the road.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "253",
+			"position": [
+				-996,
+				1066
+			],
+			"popup": {
+				"title": "A Cheater's Apartment",
+				"description": "Location: [[Vice City]]<br/>On the 3rd floor, a \"cheater\" has abandoned his apartment, with insults sprayed all over the walls.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "254",
+			"position": [
+				-4552,
+				7512
+			],
+			"popup": {
+				"title": "Nancy Buchanan's House",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Nancy Buchanan's house: she was assaulted by a government agency.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "255",
+			"position": [
+				-2000,
+				5498
+			],
+			"popup": {
+				"title": "Sex Toys by the Dumpsters",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Sex toys lying next to the dumpsters.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "256",
+			"position": [
+				-8002,
+				-523
+			],
+			"popup": {
+				"title": "Bodies at the Green Screen",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Look for a camera facing a green screen: two bodies lie in front of it, and one of them has been decapitated.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "257",
+			"position": [
+				-7918,
+				-423
+			],
+			"popup": {
+				"title": "Beach Volleyball",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>By the volleyball net on the beach, near the tents by the lighthouse, there is a blue-and-yellow volleyball beside a backpack. Pick it up and hit it over the net.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "258",
+			"position": [
+				631,
+				-1357
+			],
+			"popup": {
+				"title": "Wall of Death",
+				"description": "Location: [[Gloriana Key]]<br/>Inside this tank there is a Sanchez and ramps: try the wall of death by riding around the inside wall.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "259",
+			"position": [
+				-2448,
+				-5652
+			],
+			"popup": {
+				"title": "Bigfoot Cartel",
+				"description": "Location: [[Key Lento]]<br/>Next to the stairs, a cartel member talks about his bigfoot cousin and asks if you have seen it. Jason can interact with him.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "260",
+			"position": [
+				-1328,
+				2986
+			],
+			"popup": {
+				"title": "\"Jerk Off\" Lawn Markings",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Markings on the ground that read \"Jerk Off\".",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "261",
+			"position": [
+				-5606,
+				6621
+			],
+			"popup": {
+				"title": "Black Cat Ritual",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>After you enter the zombie deer tattoo workshop and read the note on the table, follow the black cat to the pet cemetery and light the candle.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "262",
+			"position": [
+				-8778,
+				513
+			],
+			"popup": {
+				"title": "Tony Montana in the Window",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A Tony Montana look-alike (Scarface) at the window, talking about \"yeyo\".",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "263",
+			"position": [
+				1675,
+				-2465
+			],
+			"popup": {
+				"title": "\"The Wizards Ruin\" Arcade Machine",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Deep underwater, behind the kraken holding a plane: a sunken \"The Wizards Ruin\" arcade machine, a reference to a playable arcade game in GTA Online.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "264",
+			"position": [
+				1029,
+				-2649
+			],
+			"popup": {
+				"title": "Kraken with a Boat",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A giant kraken holding a boat, underwater.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "265",
+			"position": [
+				-6941,
+				3520
+			],
+			"popup": {
+				"title": "Serial Killer Victim #3",
+				"description": "Location: [[Port Gellhorn]]<br/>The body is in the car.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "266",
+			"position": [
+				-2828,
+				-3355
+			],
+			"popup": {
+				"title": "Luchadora Picture",
+				"description": "Location: [[Hamlet]]<br/>Inside the trailer, a picture of a luchadora, a character from GTA Online.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "267",
+			"position": [
+				-1101,
+				-4213
+			],
+			"popup": {
+				"title": "Flipped Boat with Scratch Marks",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In Corsair Key, a boat almost fully buried in the shore, with large scratch marks as if something attacked it.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "268",
+			"position": [
+				-7896,
+				-6685
+			],
+			"popup": {
+				"title": "Mystery Dead Deer",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A dead deer at the crossroads on the main island of Riquezas Key. No sign of how it died and no animal tracks. Possibly linked to the bird mystery.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "269",
+			"position": [
+				2108,
+				-1661
+			],
+			"popup": {
+				"title": "Shark Attack Victim",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A tiger shark swims where you find a man with his legs cut off.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "270",
+			"position": [
+				-7756,
+				-6548
+			],
+			"popup": {
+				"title": "\"No Bird Noises\" Sign",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A small road sign showing \"no bird noises\", on a decayed concrete pillar behind the SCOOP container.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "271",
+			"position": [
+				-5113,
+				-2997
+			],
+			"popup": {
+				"title": "Dodos Rising Camp",
+				"description": "Location: [[Watson Bay]]<br/>A small camp of the Dodos Rising movement in Watson Bay.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "272",
+			"position": [
+				-681,
+				494
+			],
+			"popup": {
+				"title": "Dr. Merle Returns",
+				"description": "Location: [[Vice City]]<br/>Come back to the Nine1Nine club bathroom after the No Flush mission and you will find Dr. Merle again, though he doesn't remember getting flushed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "273",
+			"position": [
+				361,
+				1716
+			],
+			"popup": {
+				"title": "Ledger on Mattia's Yacht",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A ledger on the yacht: Jason takes a photo of it to send to Cal. Maybe it matters later.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "274",
+			"position": [
+				-2689,
+				4306
+			],
+			"popup": {
+				"title": "Crocodile Fan House",
+				"description": "Location: [[Ambrosia]]<br/>A house of a crocodile fan, with crocodile pictures on the walls.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "275",
+			"position": [
+				-1204,
+				-1726
+			],
+			"popup": {
+				"title": "\"Content\" Filming Room",
+				"description": "Location: [[Vice City]]<br/>A small room next to the back entrance of the jewellery store next door. It seems to have been used to film content.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "276",
+			"position": [
+				-4684,
+				3001
+			],
+			"popup": {
+				"title": "Rotting Cow",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A cow lies dead on the ground, apparently for several days.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "277",
+			"position": [
+				-4587,
+				-1946
+			],
+			"popup": {
+				"title": "Party Porta Potty",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A porta potty with drinks, music, a disco ball and a \"death on the beach\" poster.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "278",
+			"position": [
+				-1252,
+				1
+			],
+			"popup": {
+				"title": "Strange Twerking Dancer",
+				"description": "Location: [[Vice City]]<br/>In the bedroom, a woman twerks in front of a man while repeating \"you should probably go\" on a loop. In the morning she says \"Wait, who are you?\" on a loop instead.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

@@ -913,6 +913,78 @@
 |x:27, y:1201, title:Yellow Loot Box (roof), description:Leonida
 |x:-6796, y:1719, title:Yellow Loot Box, description:Leonida
 |x:1453, y:1827, title:Yellow Loot Box (phone box by the roof ladder), description:Vice Beach
+|x:-5529, y:6949, title:Yellow Loot Box (Ledford Motorcycle Workshop), description:Leonida
+|x:-1949, y:5679, title:Yellow Loot Box (top of the containers), description:Leonida
+|x:-1071, y:-875, title:Yellow Loot Box (gas station roof), description:Vice City
+|x:-7307, y:388, title:Yellow Loot Box (roof), description:Capri
+|x:-1656, y:590, title:Yellow Loot Box, description:Vice City
+|x:-1884, y:494, title:Yellow Loot Box, description:Vice City
+|x:-4043, y:-3127, title:Yellow Loot Box (RV Park office porch), description:Watson Bay
+|x:-2276, y:-2160, title:Yellow Loot Box (Deep Roots Memorial Sanctuary roof), description:Vice City
+|x:-7455, y:2183, title:Yellow Loot Box (beach), description:Leonida
+|x:921, y:1402, title:Yellow Loot Box (armchair by the white gates), description:Leonida
+|x:-427, y:-2873, title:Yellow Loot Box (under the bridge), description:Leonida
+|x:-3762, y:-1698, title:Yellow Loot Box (LPL Substation), description:Leonida
+|x:-7851, y:4303, title:Yellow Loot Box (shipping container by the portable toilets), description:Port Gellhorn
+|x:-563, y:-568, title:Yellow Loot Box (Rico Huxley roof), description:Vice City
+|x:-1272, y:-573, title:Yellow Loot Box (roof, ladder at the back), description:Vice City
+|x:-1276, y:-577, title:Yellow Loot Box (inside the garage doors), description:Vice City
+|x:130, y:-1574, title:Yellow Loot Box (phone box behind a fence), description:Vice City
+|x:528, y:-1195, title:Yellow Loot Box (water treatment platform), description:Gloriana Key
+|x:1654, y:917, title:Yellow Loot Box (roof), description:Vice Beach
+|x:-5328, y:1072, title:Yellow Loot Box (gas station roof), description:Leonida
+|x:1697, y:880, title:Yellow Loot Box (roof), description:Vice Beach
+|x:325, y:4148, title:Yellow Loot Box (strip mall roof), description:Waning Sands
+|x:-6400, y:4394, title:Yellow Loot Box (Riverside Garage, outside), description:Port Gellhorn
+|x:-3424, y:7292, title:Yellow Loot Box (metal and planks), description:Leonida
+|x:-395, y:2258, title:Yellow Loot Box (model boat), description:Vice City
+|x:-1892, y:5657, title:Yellow Loot Box (One-Eyed Willie's), description:Leonida
+|x:-198, y:2193, title:Yellow Loot Box (street performer), description:Vice City
+|x:-4470, y:-6954, title:Yellow Loot Box (tower, next to the sniper rifle), description:Leonida
+|x:-3045, y:2466, title:Yellow Loot Box (roof corner), description:Leonida
+|x:-229, y:416, title:Yellow Loot Box (hallway), description:Vice City
+|x:1763, y:-193, title:Yellow Loot Box (rooftop, wooden path), description:Vice Beach
+|x:-1429, y:6357, title:Yellow Loot Box (gas station store roof), description:Leonida
+|x:-6920, y:1031, title:Yellow Loot Box (railway bridge support), description:Capri
+|x:-105, y:5858, title:Yellow Loot Box (coastal cave), description:Leonida
+|x:-945, y:-2491, title:Yellow Loot Box (end of the dock, fuel pumps), description:Leonida
+|x:-800, y:-2444, title:Yellow Loot Box (white trash can), description:Leonida
+|x:-1834, y:-2038, title:Yellow Loot Box (Southside), description:Vice City
+|x:1058, y:98, title:Yellow Loot Box (coast guard roof), description:Vice Beach
+|x:-143, y:-904, title:Yellow Loot Box (helipad), description:Vice City
+|x:-1652, y:391, title:Yellow Loot Box (rooftop), description:Vice City
+|x:-6147, y:177, title:Yellow Loot Box (caladium field), description:Capri
+|x:-2346, y:604, title:Yellow Loot Box (warehouse ceiling), description:Vice City
+|x:-887, y:1673, title:Yellow Loot Box (La Perle workshop), description:Vice City
+|x:1673, y:1142, title:Yellow Loot Box (phone box on the Blue Hamlet roof), description:Vice Beach
+|x:-843, y:-885, title:Yellow Loot Box (rooftop), description:Vice City
+|x:-3301, y:4246, title:Yellow Loot Box (guns supply), description:Ambrosia
+|x:-3563, y:5797, title:Yellow Loot Box (North Kelly County), description:Leonida
+|x:-1008, y:-1143, title:Yellow Loot Box (Cazzotto restaurant roof), description:Vice City
+|x:-1059, y:-1262, title:Yellow Loot Box (Grand Majestic roof), description:Vice City
+|x:-2794, y:-1390, title:Yellow Loot Box (roof), description:Leonida
+|x:-7106, y:5514, title:Yellow Loot Box (Draper Island dock), description:Leonida
+|x:-757, y:6134, title:Yellow Loot Box (on the BBQ), description:Leonida
+|x:-1162, y:-584, title:Yellow Loot Box (Salton boat), description:Vice City
+|x:-4520, y:-3088, title:Lockbox (bedroom), description:Watson Bay
+|x:-1537, y:-1079, title:Yellow Loot Box (VCIA garage), description:Vice City
+|x:-1636, y:4318, title:Yellow Loot Box (boat dock), description:Leonida
+|x:647, y:3721, title:Yellow Loot Box (tennis court), description:Waning Sands
+|x:179, y:533, title:Yellow Loot Box (crocodile enclosure), description:Vice City
+|x:-6236, y:3463, title:Yellow Loot Box (warehouse staircase), description:Port Gellhorn
+|x:136, y:4884, title:Yellow Loot Box (pier), description:Leonida
+|x:-3152, y:4088, title:Yellow Loot Box (in front of the house), description:Ambrosia
+|x:-4658, y:-3305, title:Yellow Loot Box (dock), description:Leonida
+|x:-1551, y:40, title:Yellow Loot Box (roof near the fire trucks), description:Vice City
+|x:-5893, y:-69, title:Yellow Loot Box (watchtower), description:Capri
+|x:1590, y:1487, title:Yellow Loot Box (roof, ladder), description:Vice Beach
+|x:-1018, y:3938, title:Yellow Loot Box (shack), description:Waning Sands
+|x:-1190, y:311, title:Yellow Loot Box (NW 4th Ave roof), description:Vice City
+|x:-189, y:4267, title:Yellow Loot Box (4th floor), description:Waning Sands
+|x:-2700, y:967, title:Yellow Loot Box (phone box, roof), description:Vice City
+|x:1329, y:976, title:Yellow Loot Box (rooftop, helicopter), description:Vice Beach
+|x:-721, y:6528, title:Yellow Loot Box (mill, mid-stage), description:Leonida
+|x:-476, y:-169, title:Yellow Loot Box (office), description:Vice City
 }}
 
 <!-- Locations: end -->

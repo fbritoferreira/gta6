@@ -986,6 +986,70 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "61",
+			"position": [
+				-578,
+				1164
+			],
+			"popup": {
+				"title": "Parachute (rooftop)",
+				"description": "Location: [[Vice City]]<br/>South-east corner of the building's roof.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "62",
+			"position": [
+				-6162,
+				347
+			],
+			"popup": {
+				"title": "Parachute (Emerald Bridge)",
+				"description": "Location: [[Capri]]<br/>On top of the stairs of the bridge structure.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "63",
+			"position": [
+				1323,
+				978
+			],
+			"popup": {
+				"title": "Parachutes (rooftop, helicopter)",
+				"description": "Location: [[Vice Beach]]<br/>On the roof of the building, next to the yellow box: you need a helicopter to get there.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "64",
+			"position": [
+				-3216,
+				-2486
+			],
+			"popup": {
+				"title": "Parachute (radio tower)",
+				"description": "Location: [[Hamlet]]<br/>A parachute at the top of the radio/cell tower: you may be able to glide into the prison.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

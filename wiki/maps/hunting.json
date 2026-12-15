@@ -986,6 +986,438 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "61",
+			"position": [
+				-3686,
+				1735
+			],
+			"popup": {
+				"title": "Albino American Alligator",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Just outside one of the hunting zones.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "62",
+			"position": [
+				-1564,
+				3698
+			],
+			"popup": {
+				"title": "Unique Coyote (Bret's request)",
+				"description": "Location: [[Ambrosia]]<br/>After enough of his hunting missions, Bret texts you to hunt this coyote. Use a Hawk & Little rifle for a pristine kill.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "63",
+			"position": [
+				-4772,
+				2733
+			],
+			"popup": {
+				"title": "Unique White Fox (Bret's request)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Bret texts you to hunt this fox for his organization. Use a Hawk & Little rifle for a pristine kill; it is around the small patch of water.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "64",
+			"position": [
+				70,
+				-1680
+			],
+			"popup": {
+				"title": "Blue Axanthic Iguana",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Spotted on a median strip, among some bushes.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "65",
+			"position": [
+				-3654,
+				-5213
+			],
+			"popup": {
+				"title": "Blue Axanthic Iguana",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the sand, among the low-growing grasses.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "66",
+			"position": [
+				-6124,
+				-2561
+			],
+			"popup": {
+				"title": "Super Red Iguana",
+				"description": "Location: [[Watson Bay]]<br/>Sitting next to the road, near a metal trash can.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "67",
+			"position": [
+				-5751,
+				-2393
+			],
+			"popup": {
+				"title": "Super Red Iguana",
+				"description": "Location: [[Watson Bay]]<br/>Spotted here.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "68",
+			"position": [
+				-6200,
+				-2249
+			],
+			"popup": {
+				"title": "Blue Axanthic and Super Red Iguanas",
+				"description": "Location: [[Watson Bay]]<br/>Both iguanas spotted here, in the shallow water.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "69",
+			"position": [
+				-4607,
+				3685
+			],
+			"popup": {
+				"title": "Mosaic Mottled Duck",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Spotted here, in the river.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "70",
+			"position": [
+				-3738,
+				1543
+			],
+			"popup": {
+				"title": "Unique Swamp Alligator (Bret's request)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>The unique swamp alligator for Bret Vogel.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "71",
+			"position": [
+				-2457,
+				-4191
+			],
+			"popup": {
+				"title": "Super Red Iguana",
+				"description": "Location: [[Hamlet]]<br/>Seems to spawn around here.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "72",
+			"position": [
+				-8584,
+				-91
+			],
+			"popup": {
+				"title": "Leonida Black Panther",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Spotted on Bellpoint Island.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "73",
+			"position": [
+				-4570,
+				689
+			],
+			"popup": {
+				"title": "Unique Rabbit (soot-spotted cottontail)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Spawns around here.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "74",
+			"position": [
+				-2242,
+				-5419
+			],
+			"popup": {
+				"title": "Manatees",
+				"description": "Location: [[Key Lento]]<br/>Two manatees swimming here, seen at 11:30.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "75",
+			"position": [
+				1534,
+				54
+			],
+			"popup": {
+				"title": "Bob-Cut Maltese",
+				"description": "Location: [[Vice Beach]]<br/>Look for this lady walking her dog in this area.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "76",
+			"position": [
+				-2767,
+				-6144
+			],
+			"popup": {
+				"title": "Festive Poodle",
+				"description": "Location: [[Key Lento]]<br/>Runs out of the driveway of the Christmas House. Scannable animal (Other category).",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "77",
+			"position": [
+				-6459,
+				-1559
+			],
+			"popup": {
+				"title": "Leonida Black Bobcat",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Seen here.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "78",
+			"position": [
+				-8590,
+				-339
+			],
+			"popup": {
+				"title": "Leonida Black Panther",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Between the road and the beach.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "79",
+			"position": [
+				-293,
+				2211
+			],
+			"popup": {
+				"title": "Blotched Tabby",
+				"description": "Location: [[Vice City]]<br/>A blotched tabby cat found here.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "80",
+			"position": [
+				-7273,
+				3604
+			],
+			"popup": {
+				"title": "Albino American Alligator",
+				"description": "Location: [[Port Gellhorn]]<br/>In the shallow water below Port Gellhorn.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "81",
+			"position": [
+				-1147,
+				3127
+			],
+			"popup": {
+				"title": "Mosaic Mottled Duck",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Search this pond and the ponds next to it to find the elusive Mosaic Mottled Duck.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "82",
+			"position": [
+				598,
+				6841
+			],
+			"popup": {
+				"title": "Humpback Whale",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>You need diving gear and must swim around here for it to appear.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "83",
+			"position": [
+				-2833,
+				-3733
+			],
+			"popup": {
+				"title": "Spotted Wild Boar",
+				"description": "Location: [[Hamlet]]<br/>A spawn spot for the spotted wild boar.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "84",
+			"position": [
+				-3781,
+				1206
+			],
+			"popup": {
+				"title": "Spotted Wild Boar",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A spotted wild boar found here.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "85",
+			"position": [
+				-6540,
+				-1563
+			],
+			"popup": {
+				"title": "Super Red Iguana",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Spotted here, in the bushes.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "86",
+			"position": [
+				-3180,
+				-2517
+			],
+			"popup": {
+				"title": "Leonida Wild White Tom",
+				"description": "Location: [[Hamlet]]<br/>Wild white tom turkey, by the spillway.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "87",
+			"position": [
+				-6419,
+				-2548
+			],
+			"popup": {
+				"title": "Blue Axanthic Iguana",
+				"description": "Location: [[Watson Bay]]<br/>Spotted here, in the bushes.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

@@ -41,6 +41,7 @@
 |x:-2238, y:-8320, title:Hotspot - Atlantic Spadefish, description:Leonida
 |x:-2120, y:8912, title:Hotspot - Striped Bass, description:Leonida
 |x:-2589, y:-8398, title:Hotspot - Northern Red Snapper, description:Leonida
+|x:-3193, y:306, title:Hotspot - Largemouth Bass, description:Leonida
 }}
 
 ==Locations==
@@ -239,5 +240,10 @@
 |[[State of Leonida|Leonida]]
 |Fishing spot for Northern Red Snapper.
 |{{LeonidaDayMap|x:-2589, y:-8398|width=300|height=200|zoom=3}}
+|-
+|Hotspot - Largemouth Bass
+|[[State of Leonida|Leonida]]
+|Plenty of Largemouth Bass in and around this spot.
+|{{LeonidaDayMap|x:-3193, y:306|width=300|height=200|zoom=3}}
 |}
 <!-- Locations: end -->
