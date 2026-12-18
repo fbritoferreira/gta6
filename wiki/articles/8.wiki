@@ -388,6 +388,13 @@
 |x:-3202, y:4711, title:SCOOP Container (cigars), description:Ambrosia
 |x:-4468, y:9389, title:SCOOP Box (beach), description:Leonida
 |x:986, y:2776, title:SCOOP Crate (sticky bombs), description:Vice Beach
+|x:-1554, y:742, title:SCOOP Crate, description:Vice City
+|x:-5098, y:1621, title:SCOOP Crate, description:Leonida
+|x:-2038, y:-2049, title:SCOOP Crate, description:Vice City
+|x:-6615, y:-6841, title:SCOOP Crate (by the hand truck), description:Leonida
+|x:986, y:2142, title:SCOOP Crate (hospital warehouse, by the red bins), description:Vice Beach
+|x:1048, y:2165, title:SCOOP Crate (hospital storage, by the drums), description:Vice Beach
+|x:-2886, y:3215, title:SCOOP Container (warehouse entrance), description:Ambrosia
 }}
 
 ==Locations==
@@ -2321,5 +2328,40 @@
 |[[Vice Beach]]
 |Can contain sticky bombs.
 |{{LeonidaDayMap|x:986, y:2776|width=300|height=200|zoom=3}}
+|-
+|SCOOP Crate
+|[[Vice City]]
+|'''A wooden SCOOP crate:''' break it open, no Cut-Off Tool needed. Random contents.
+|{{LeonidaDayMap|x:-1554, y:742|width=300|height=200|zoom=3}}
+|-
+|SCOOP Crate
+|[[State of Leonida|Leonida]]
+|'''A wooden SCOOP crate:''' break it open, no Cut-Off Tool needed. Random contents.
+|{{LeonidaDayMap|x:-5098, y:1621|width=300|height=200|zoom=3}}
+|-
+|SCOOP Crate
+|[[Vice City]]
+|'''A wooden SCOOP crate:''' break it open, no Cut-Off Tool needed. Random contents: can contain sticky bombs and Molotov cocktails.
+|{{LeonidaDayMap|x:-2038, y:-2049|width=300|height=200|zoom=3}}
+|-
+|SCOOP Crate (by the hand truck)
+|[[State of Leonida|Leonida]]
+|A wooden SCOOP crate outside the building, next to a hand truck: break it open, no Cut-Off Tool needed. Random contents.
+|{{LeonidaDayMap|x:-6615, y:-6841|width=300|height=200|zoom=3}}
+|-
+|SCOOP Crate (hospital warehouse, by the red bins)
+|[[Vice Beach]]
+|In the hospital warehouse, behind the red rubbish bins. A wooden SCOOP crate: break it open, no Cut-Off Tool needed. Random contents.
+|{{LeonidaDayMap|x:986, y:2142|width=300|height=200|zoom=3}}
+|-
+|SCOOP Crate (hospital storage, by the drums)
+|[[Vice Beach]]
+|Inside the hospital storage, behind the yellow waste drums. A wooden SCOOP crate: break it open, no Cut-Off Tool needed. Random contents.
+|{{LeonidaDayMap|x:1048, y:2165|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (warehouse entrance)
+|[[Ambrosia]]
+|At the entrance of the warehouse. Open it with the Cut-Off Tool. Random contents.
+|{{LeonidaDayMap|x:-2886, y:3215|width=300|height=200|zoom=3}}
 |}
 <!-- Locations: end -->

@@ -2026,6 +2026,134 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "126",
+			"position": [
+				-5354,
+				8101
+			],
+			"popup": {
+				"title": "Cocaine Flamingo (sandbar by the shipwreck)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Standing on the small sandbar in front of the shipwreck.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "127",
+			"position": [
+				-45,
+				5768
+			],
+			"popup": {
+				"title": "Cocaine Flamingo (outside the shipwreck)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the ground outside the ruins of the ship. Use Focus to find the right one.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "128",
+			"position": [
+				24,
+				-1648
+			],
+			"popup": {
+				"title": "Cocaine Flamingo (souvenir cart #2)",
+				"description": "Location: [[Vice City]]<br/>Next to the green Makenzi Souvenirs cart. There is one on each side.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "129",
+			"position": [
+				-3043,
+				8376
+			],
+			"popup": {
+				"title": "Cocaine Flamingo (inside the cave)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Inside the cave full of flamingos. Use Focus to find the right one.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "130",
+			"position": [
+				640,
+				6115
+			],
+			"popup": {
+				"title": "Cocaine Flamingo (Little Hardin Island #2)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In the gap between the rocks on the shore, just south of the other one.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "131",
+			"position": [
+				-8754,
+				499
+			],
+			"popup": {
+				"title": "Cocaine Flamingo (pier #2)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In the shallow water by the dock, a few steps from the other one.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "132",
+			"position": [
+				-8641,
+				-332
+			],
+			"popup": {
+				"title": "Cocaine Flamingo (next to the dead body)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the beach near the fire, next to a dead body.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "133",
+			"position": [
+				-8670,
+				-370
+			],
+			"popup": {
+				"title": "Cocaine Flamingo (half-submerged container)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On top of the yellow shipping container half-submerged in the water.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

@@ -3887,22 +3887,6 @@
 			"categoryId": "1",
 			"id": "242",
 			"position": [
-				-6954,
-				3517
-			],
-			"popup": {
-				"title": "Missing Tourist's Car (underwater)",
-				"description": "Location: [[Port Gellhorn]]<br/>A car sunk in the water, linked to a missing tourist and a murder.",
-				"link": {
-					"url": "",
-					"label": ""
-				}
-			}
-		},
-		{
-			"categoryId": "1",
-			"id": "243",
-			"position": [
 				-2237,
 				-2537
 			],
@@ -3917,7 +3901,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "244",
+			"id": "243",
 			"position": [
 				-6758,
 				3805
@@ -3933,7 +3917,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "245",
+			"id": "244",
 			"position": [
 				-2886,
 				-6527
@@ -3949,7 +3933,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "246",
+			"id": "245",
 			"position": [
 				300,
 				4673
@@ -3965,7 +3949,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "247",
+			"id": "246",
 			"position": [
 				841,
 				3513
@@ -3981,7 +3965,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "248",
+			"id": "247",
 			"position": [
 				-5616,
 				1082
@@ -3997,7 +3981,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "249",
+			"id": "248",
 			"position": [
 				-7866,
 				-495
@@ -4013,7 +3997,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "250",
+			"id": "249",
 			"position": [
 				-6882,
 				150
@@ -4029,7 +4013,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "251",
+			"id": "250",
 			"position": [
 				1706,
 				951
@@ -4045,7 +4029,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "252",
+			"id": "251",
 			"position": [
 				-1359,
 				6320
@@ -4061,7 +4045,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "253",
+			"id": "252",
 			"position": [
 				-996,
 				1066
@@ -4077,7 +4061,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "254",
+			"id": "253",
 			"position": [
 				-4552,
 				7512
@@ -4093,7 +4077,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "255",
+			"id": "254",
 			"position": [
 				-2000,
 				5498
@@ -4109,7 +4093,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "256",
+			"id": "255",
 			"position": [
 				-8002,
 				-523
@@ -4125,7 +4109,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "257",
+			"id": "256",
 			"position": [
 				-7918,
 				-423
@@ -4141,7 +4125,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "258",
+			"id": "257",
 			"position": [
 				631,
 				-1357
@@ -4157,7 +4141,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "259",
+			"id": "258",
 			"position": [
 				-2448,
 				-5652
@@ -4173,7 +4157,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "260",
+			"id": "259",
 			"position": [
 				-1328,
 				2986
@@ -4189,7 +4173,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "261",
+			"id": "260",
 			"position": [
 				-5606,
 				6621
@@ -4205,7 +4189,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "262",
+			"id": "261",
 			"position": [
 				-8778,
 				513
@@ -4221,7 +4205,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "263",
+			"id": "262",
 			"position": [
 				1675,
 				-2465
@@ -4237,7 +4221,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "264",
+			"id": "263",
 			"position": [
 				1029,
 				-2649
@@ -4253,7 +4237,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "265",
+			"id": "264",
 			"position": [
 				-6941,
 				3520
@@ -4269,7 +4253,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "266",
+			"id": "265",
 			"position": [
 				-2828,
 				-3355
@@ -4285,7 +4269,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "267",
+			"id": "266",
 			"position": [
 				-1101,
 				-4213
@@ -4301,7 +4285,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "268",
+			"id": "267",
 			"position": [
 				-7896,
 				-6685
@@ -4317,7 +4301,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "269",
+			"id": "268",
 			"position": [
 				2108,
 				-1661
@@ -4333,7 +4317,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "270",
+			"id": "269",
 			"position": [
 				-7756,
 				-6548
@@ -4349,7 +4333,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "271",
+			"id": "270",
 			"position": [
 				-5113,
 				-2997
@@ -4365,7 +4349,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "272",
+			"id": "271",
 			"position": [
 				-681,
 				494
@@ -4381,7 +4365,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "273",
+			"id": "272",
 			"position": [
 				361,
 				1716
@@ -4397,7 +4381,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "274",
+			"id": "273",
 			"position": [
 				-2689,
 				4306
@@ -4413,7 +4397,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "275",
+			"id": "274",
 			"position": [
 				-1204,
 				-1726
@@ -4429,7 +4413,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "276",
+			"id": "275",
 			"position": [
 				-4684,
 				3001
@@ -4445,7 +4429,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "277",
+			"id": "276",
 			"position": [
 				-4587,
 				-1946
@@ -4461,7 +4445,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "278",
+			"id": "277",
 			"position": [
 				-1252,
 				1
@@ -4469,6 +4453,22 @@
 			"popup": {
 				"title": "Strange Twerking Dancer",
 				"description": "Location: [[Vice City]]<br/>In the bedroom, a woman twerks in front of a man while repeating \"you should probably go\" on a loop. In the morning she says \"Wait, who are you?\" on a loop instead.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "278",
+			"position": [
+				528,
+				1453
+			],
+			"popup": {
+				"title": "Red Dead Redemption: Undead Nightmare Paintings",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Paintings in the garage art studio show the jade mask from Red Dead Redemption: Undead Nightmare.",
 				"link": {
 					"url": "",
 					"label": ""

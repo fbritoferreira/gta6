@@ -5370,6 +5370,22 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "335",
+			"position": [
+				-8775,
+				-6752
+			],
+			"popup": {
+				"title": "Safe (Burg Facility 1)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Inside Burg Facility 1, the underwater base below the yellow buoy. Code: 80085. It holds a meteorite fragment.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

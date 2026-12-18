@@ -4,17 +4,17 @@
     {
       "title": "Map:GTA VI: Cocaine Flamingos",
       "path": "maps/flamingo.json",
-      "markers": 125
+      "markers": 133
     },
     {
       "title": "Map:GTA VI: Collectible Cards",
       "path": "maps/card.json",
-      "markers": 598
+      "markers": 596
     },
     {
       "title": "Map:GTA VI: SCOOP Containers",
       "path": "maps/scoop.json",
-      "markers": 385
+      "markers": 392
     },
     {
       "title": "Map:GTA VI: WAiNK Scans",
@@ -24,7 +24,7 @@
     {
       "title": "Map:GTA VI: Magazines, Books and Comics",
       "path": "maps/magazine.json",
-      "markers": 147
+      "markers": 150
     },
     {
       "title": "Map:GTA VI: Underwater Discoveries",
@@ -69,7 +69,7 @@
     {
       "title": "Map:GTA VI: Gang Operations",
       "path": "maps/gang.json",
-      "markers": 44
+      "markers": 42
     },
     {
       "title": "Map:GTA VI: Banks and Vaults",
@@ -99,7 +99,7 @@
     {
       "title": "Map:GTA VI: Yellow Loot Boxes",
       "path": "maps/loot.json",
-      "markers": 982
+      "markers": 997
     },
     {
       "title": "Map:GTA VI: Doubloons",
@@ -109,7 +109,7 @@
     {
       "title": "Map:GTA VI: Luxury Watches",
       "path": "maps/watch.json",
-      "markers": 43
+      "markers": 44
     },
     {
       "title": "Map:GTA VI: Clothing Pickups",
@@ -124,12 +124,12 @@
     {
       "title": "Map:GTA VI: Hidden Packages",
       "path": "maps/package.json",
-      "markers": 344
+      "markers": 346
     },
     {
       "title": "Map:GTA VI: Meteorites",
       "path": "maps/meteorite.json",
-      "markers": 327
+      "markers": 328
     },
     {
       "title": "Map:GTA VI: Treasures",
@@ -154,7 +154,7 @@
     {
       "title": "Map:GTA VI: Standout Vehicles",
       "path": "maps/vehicle.json",
-      "markers": 849
+      "markers": 857
     },
     {
       "title": "Map:GTA VI: Under the Bridge Flights",
@@ -179,17 +179,17 @@
     {
       "title": "Map:GTA VI: Hunting Locations",
       "path": "maps/hunting.json",
-      "markers": 87
+      "markers": 101
     },
     {
       "title": "Map:GTA VI: Random Events",
       "path": "maps/event.json",
-      "markers": 1028
+      "markers": 1030
     },
     {
       "title": "Map:GTA VI: Safes",
       "path": "maps/safe.json",
-      "markers": 334
+      "markers": 335
     },
     {
       "title": "Map:GTA VI: Towable ATMs",
@@ -204,12 +204,12 @@
     {
       "title": "Map:GTA VI: Weapon Pickups",
       "path": "maps/weapon.json",
-      "markers": 362
+      "markers": 360
     },
     {
       "title": "Map:GTA VI: 100% Completion",
       "path": "maps/completion.json",
-      "markers": 2276
+      "markers": 2281
     }
   ],
   "articles": [

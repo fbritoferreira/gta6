@@ -244,7 +244,6 @@
 |x:-1231, y:6166, title:Musical Road, description:Leonida
 |x:-5725, y:-2680, title:Skunk Ape Graffiti, description:Watson Bay
 |x:1381, y:2179, title:Dexter's Boat (Slice of Life), description:Leonida
-|x:-6954, y:3517, title:Missing Tourist's Car (underwater), description:Port Gellhorn
 |x:-2237, y:-2537, title:Toad Infestation, description:Vice City
 |x:-6758, y:3805, title:Bud's Home, description:Port Gellhorn
 |x:-2886, y:-6527, title:Dog's House, description:Key Lento
@@ -281,6 +280,7 @@
 |x:-4684, y:3001, title:Rotting Cow, description:Leonida
 |x:-4587, y:-1946, title:Party Porta Potty, description:Leonida
 |x:-1252, y:1, title:Strange Twerking Dancer, description:Vice City
+|x:528, y:1453, title:Red Dead Redemption Undead Nightmare Paintings, description:Leonida
 }}
 
 <!-- Locations: end -->

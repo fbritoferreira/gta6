@@ -1418,6 +1418,230 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "88",
+			"position": [
+				-7588,
+				3383
+			],
+			"popup": {
+				"title": "Spotted Wild Boar",
+				"description": "Location: [[Port Gellhorn]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "89",
+			"position": [
+				-6699,
+				3364
+			],
+			"popup": {
+				"title": "Soot-Spotted Cottontail Rabbit",
+				"description": "Location: [[Port Gellhorn]]<br/>A spawn area: search the grass here for the rabbit.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "90",
+			"position": [
+				-4525,
+				-4407
+			],
+			"popup": {
+				"title": "Unique Crocodile (Bret's request)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Hides underwater here: take its picture with Snapmatic and send it to Bret.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "91",
+			"position": [
+				-8446,
+				-532
+			],
+			"popup": {
+				"title": "Unique Panther (Bret's request)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Bret's Snapmatic panther, with purple fur. It roams the middle of Belpoint Island; found here under a tree.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "92",
+			"position": [
+				-6075,
+				5683
+			],
+			"popup": {
+				"title": "Leonida Black Bobcat",
+				"description": "Location: [[Port Gellhorn]]<br/>Two were found around here.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "93",
+			"position": [
+				-5181,
+				6515
+			],
+			"popup": {
+				"title": "Spotted Wild Boar",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "94",
+			"position": [
+				-4402,
+				2141
+			],
+			"popup": {
+				"title": "Mosaic Mottled Duck",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In these river channels, in the darker, deeper water.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "95",
+			"position": [
+				-5311,
+				-1301
+			],
+			"popup": {
+				"title": "Soot-Spotted Cottontail Rabbit",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Found here during the day (around 3:30 PM, light clouds).",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "96",
+			"position": [
+				-6252,
+				4914
+			],
+			"popup": {
+				"title": "Albino American Alligator",
+				"description": "Location: [[Port Gellhorn]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "97",
+			"position": [
+				-2878,
+				-6371
+			],
+			"popup": {
+				"title": "Super Red Iguana",
+				"description": "Location: [[Key Lento]]<br/>A spawn point in Key Lento.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "98",
+			"position": [
+				-6581,
+				-1764
+			],
+			"popup": {
+				"title": "Blue Axanthic Iguana",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Found fighting a Super Red Iguana on the path at the crossroads.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "99",
+			"position": [
+				-3276,
+				7319
+			],
+			"popup": {
+				"title": "Albino American Alligator",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Found right after the Mount Kalaga BASE jump.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "100",
+			"position": [
+				-6266,
+				-690
+			],
+			"popup": {
+				"title": "Northern Albino Raccoon",
+				"description": "Location: [[Capri]]<br/>Spawned behind the clothing shop.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "101",
+			"position": [
+				-5398,
+				-7264
+			],
+			"popup": {
+				"title": "Northern Albino Raccoon",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the shore by a house with a weed stash.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

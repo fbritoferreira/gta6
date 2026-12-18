@@ -62,7 +62,6 @@
 |x:-6543, y:4334, title:Rocket Launcher, description:Port Gellhorn
 |x:-4311, y:4046, title:Flare Gun, description:Ambrosia
 |x:-6371, y:3202, title:ADB M350 Longarm, description:Port Gellhorn
-|x:-1108, y:1325, title:Hobo Shotgun (for sale), description:Vice City
 |x:-2832, y:-6221, title:Wortham WCR-1, description:Key Lento
 |x:-89, y:2339, title:Molotov Cocktails & Hammer, description:Vice City
 |x:-6020, y:-2443, title:Flare Gun, description:Watson Bay
@@ -109,7 +108,6 @@
 |x:-6516, y:4033, title:Small Hunting Rifle (rooftop), description:Port Gellhorn
 |x:-4201, y:1918, title:ADB M350, description:Leonida
 |x:-2420, y:1185, title:Rocket Launcher (bunker), description:Vice City
-|x:-1260, y:1213, title:San4San KZ-59 Assault Rifle, description:Vice City
 |x:-6770, y:3895, title:SM-69 Sniper Rifle, description:Port Gellhorn
 |x:-829, y:1089, title:ES9 (Quarter Mile), description:Vice City
 |x:-5449, y:-3082, title:FF-SR Sniper Rifle, description:Watson Bay

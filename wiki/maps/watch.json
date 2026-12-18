@@ -714,6 +714,22 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "44",
+			"position": [
+				1477,
+				2799
+			],
+			"popup": {
+				"title": "Luxury Watch: B&G Ark Royal Ashore 'Charlie' (dog on the beach)",
+				"description": "Location: [[Vice Beach]]<br/>On the sand behind the low wall, among the bushes. A dog on the beach to the south can lead you here.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

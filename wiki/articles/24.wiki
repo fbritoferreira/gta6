@@ -337,6 +337,7 @@
 |x:-5343, y:3516, title:Rent Safebox (Starlet Motel), description:Port Gellhorn
 |x:-4981, y:2406, title:Safe (garage), description:Leonida
 |x:-773, y:663, title:Safe (convenience store back office), description:Vice City
+|x:-8775, y:-6752, title:Safe (Burg Facility 1), description:Leonida
 }}
 
 <!-- Locations: end -->

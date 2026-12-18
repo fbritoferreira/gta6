@@ -5530,6 +5530,38 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "345",
+			"position": [
+				-595,
+				1092
+			],
+			"popup": {
+				"title": "Weed and Crystal (crime scene apartment)",
+				"description": "Location: [[Vice City]]<br/>3rd-floor apartment at the end, with crime scene tape across the door. A bag of weed is on the table and crystal is on the floor at the back of the room.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "346",
+			"position": [
+				1609,
+				114
+			],
+			"popup": {
+				"title": "Cash Box (LTD Food Mart office)",
+				"description": "Location: [[Vice Beach]]<br/>In the office of the LTD Food Mart, where the security cameras are. Enter through the garage door to avoid the alarm.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

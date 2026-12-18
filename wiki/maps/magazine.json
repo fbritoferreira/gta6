@@ -2378,6 +2378,54 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "148",
+			"position": [
+				-2218,
+				-3187
+			],
+			"popup": {
+				"title": "Body Copy",
+				"description": "Location: [[Hamlet]]<br/>On the shelf next to the cashier.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "149",
+			"position": [
+				-3374,
+				2811
+			],
+			"popup": {
+				"title": "Foiled",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the magazine rack inside the 24/7.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "150",
+			"position": [
+				-631,
+				1926
+			],
+			"popup": {
+				"title": "Legends of Ratface: Vermin Vigilante",
+				"description": "Location: [[Vice City]]<br/>On the magazine racks in the gas station shop.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

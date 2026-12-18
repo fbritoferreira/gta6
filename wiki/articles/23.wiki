@@ -330,6 +330,7 @@
 |x:-7264, y:-5277, title:Meteorite Fragment (underwater cliff), description:Leonida
 |x:-2807, y:6896, title:Meteorite Fragment (Dawson Dam reservoir exit), description:Leonida
 |x:-1398, y:-5707, title:Meteorite Fragment (underwater cave), description:Leonida
+|x:-2442, y:6454, title:Meteorite Fragment (water mill 2), description:Leonida
 }}
 
 <!-- Locations: end -->

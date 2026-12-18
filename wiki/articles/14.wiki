@@ -7,7 +7,6 @@
 |x:-9082, y:1818, title:Tattoo Magazine Hovercraft, description:Leonida
 |x:-5928, y:-6150, title:Tattoo Magazine The Freedom Raft, description:Leonida
 |x:-2820, y:-3350, title:Tattoo Magazine Backyard Wrestling Belt & Luchadora, description:Hamlet
-|x:-5114, y:3876, title:Tattoo Magazine (under the bridge), description:Port Gellhorn
 |x:-4251, y:6545, title:Waink Tattoo Style (tower), description:Leonida
 |x:187, y:-1650, title:Mermaid Tattoo Book, description:Gloriana Key
 |x:-2666, y:6555, title:Tattoo Magazine (lovers' camp), description:Leonida
@@ -48,11 +47,6 @@
 |[[Hamlet]]
 |On the sofa by the B.A.M. flag.
 |{{LeonidaDayMap|x:-2820, y:-3350|width=300|height=200|zoom=3}}
-|-
-|Tattoo Magazine (under the bridge)
-|[[Port Gellhorn]]
-|Under the bridge.
-|{{LeonidaDayMap|x:-5114, y:3876|width=300|height=200|zoom=3}}
 |-
 |Waink Tattoo Style (tower)
 |[[State of Leonida|Leonida]]

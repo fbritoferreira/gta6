@@ -145,13 +145,11 @@
 |x:-425, y:1528, title:Yellow Loot Box, description:Vice City
 |x:-449, y:2305, title:Yellow Loot Box, description:Vice City
 |x:-772, y:1200, title:Yellow Loot Box, description:Vice City
-|x:-5851, y:3252, title:Yellow Loot Box, description:Port Gellhorn
 |x:-7397, y:-5858, title:Yellow Loot Box, description:Leonida
 |x:-5785, y:-6603, title:Yellow Loot Box, description:Leonida
 |x:-5170, y:4094, title:Yellow Loot Box, description:Leonida
 |x:-5833, y:3236, title:Yellow Loot Box, description:Port Gellhorn
 |x:-5428, y:3694, title:Yellow Loot Box, description:Port Gellhorn
-|x:-5374, y:6906, title:Yellow Loot Box, description:Leonida
 |x:-6211, y:4443, title:Yellow Loot Box, description:Port Gellhorn
 |x:-801, y:-440, title:Yellow Loot Box, description:Vice City
 |x:-842, y:1518, title:Yellow Loot Box, description:Vice City
@@ -985,6 +983,23 @@
 |x:1329, y:976, title:Yellow Loot Box (rooftop, helicopter), description:Vice Beach
 |x:-721, y:6528, title:Yellow Loot Box (mill, mid-stage), description:Leonida
 |x:-476, y:-169, title:Yellow Loot Box (office), description:Vice City
+|x:-2819, y:-2880, title:Yellow Loot Box (prison roof), description:Hamlet
+|x:488, y:-403, title:Yellow Loot Box (rooftop vents), description:Leonida
+|x:1417, y:2059, title:Yellow Loot Box (billboard), description:Vice Beach
+|x:-879, y:-854, title:Yellow Loot Box (roof, by the A/C unit), description:Vice City
+|x:-599, y:662, title:Yellow Loot Box (rooftop phone box), description:Vice City
+|x:-919, y:1766, title:Yellow Loot Box (under the bridge), description:Leonida
+|x:-776, y:891, title:Yellow Loot Box (intake vent), description:Vice City
+|x:-487, y:1528, title:Yellow Loot Box (hotel office), description:Vice City
+|x:-1624, y:956, title:Yellow Loot Box (Fleeca Stadium ledge), description:Vice City
+|x:-5568, y:246, title:Yellow Loot Box (beach picnic), description:Leonida
+|x:-1800, y:-88, title:Yellow Loot Box (car wash phone box), description:Vice City
+|x:-684, y:801, title:Yellow Loot Box (courthouse roof, phone box), description:Vice City
+|x:-472, y:334, title:Yellow Loot Box (rooftop corner), description:Vice City
+|x:-786, y:405, title:Yellow Loot Box (roof by the big dome), description:Vice City
+|x:-1991, y:-3431, title:Yellow Loot Box (behind the building, by the generators), description:Hamlet
+|x:-6675, y:185, title:Yellow Loot Box (by the ladder, pool side), description:Capri
+|x:-1426, y:584, title:Yellow Loot Box (rooftop), description:Vice City
 }}
 
 <!-- Locations: end -->
