@@ -157,6 +157,21 @@ describe("article blocks", () => {
     expect(section).not.toContain("Buzzard");
   });
 
+  it("puts only the Peewees easter eggs on the scavenger hunt page", () => {
+    const at = { kind: "easteregg", type: "Easter Egg", x: 510, y: 510 };
+    const article = ARTICLES.find((a) => a.title === "Peewees Scavenger Hunt")!;
+    const section = buildSection(
+      article,
+      [
+        { id: "e1", name: "Peewees Letters Reward", description: "Go to the Peewees in Belville.", ...at },
+        { id: "e2", name: "Martha's Letter", description: "A hidden story.", ...at },
+      ],
+      [square],
+    );
+    expect(section).toContain("title:Peewees Letters Reward");
+    expect(section).not.toContain("Martha");
+  });
+
   it("replaces only the block, and leaves a page without markers alone", () => {
     const page = `Intro text.\n${SECTION_START}\nold table\n${SECTION_END}\n[[Category:GTA VI]]`;
     expect(replaceSection(page, `${SECTION_START}\nnew\n${SECTION_END}`)).toBe(

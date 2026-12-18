@@ -246,6 +246,8 @@ export const ARTICLES: { title: string; kind: string; type?: RegExp; description
   { title: "Take Out Kitty Litter", kind: "kittylab" },
   // Ordinary spawns share the type; only the catalogued vehicles name their in-game set. Editors keep the tables.
   { title: "Standout Vehicles", kind: "vehicle", description: /^Set:/, mapOnly: true },
+  // The hunt is an easter egg; the type is shared with every other one, so match on the restaurant it ends at.
+  { title: "Peewees Scavenger Hunt", kind: "easteregg", description: /\bPeewees\b/ },
 ];
 
 // The block carries no credit or link: gta.wiki treats those as self-promotion.
