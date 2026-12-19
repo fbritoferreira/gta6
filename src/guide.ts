@@ -26,10 +26,14 @@ const str = (v: unknown, max: number) => {
   return t.length <= max ? t : undefined;
 };
 
+/** A location id, and a short BCP 47 style language tag. */
+const ID = /^[a-z0-9-]{1,64}$/i;
+const LANG = /^(?=.{2,16}$)[a-z]{2,3}(-[a-z0-9]{2,8})*$/i;
+
 function parseStep(raw: unknown): Step | undefined {
   if (!isObj(raw)) return undefined;
   if (typeof raw.id === "string") {
-    if (!raw.id) return undefined;
+    if (!ID.test(raw.id)) return undefined;
     if (raw.tip === undefined) return { id: raw.id };
     const tip = str(raw.tip, LIMITS.text);
     if (tip === undefined) return undefined;
@@ -48,7 +52,7 @@ export function parseGuide(raw: unknown): Guide | undefined {
   if (!isObj(raw) || raw.v !== 1 || !Array.isArray(raw.steps) || raw.steps.length > LIMITS.steps) return undefined;
   const title = str(raw.title, LIMITS.title);
   const author = str(raw.author, LIMITS.author);
-  if (!title || author === undefined || typeof raw.lang !== "string") return undefined;
+  if (!title || author === undefined || typeof raw.lang !== "string" || !LANG.test(raw.lang)) return undefined;
   const g: Guide = { v: 1, title, author, lang: raw.lang, steps: [] };
   if (raw.intro !== undefined) {
     const intro = str(raw.intro, LIMITS.intro);

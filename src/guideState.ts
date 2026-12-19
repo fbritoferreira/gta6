@@ -15,6 +15,8 @@ export type GuideDeps = {
   trackable: (id: string) => boolean;
   focus: (id: string) => void;
   flyTo: (x: number, y: number) => void;
+  /** Opens the panel on the Guides tab, for a step with no spot on the map. */
+  showPanel: () => void;
 };
 
 /** inline is the #guide= code a link's own guide came in, kept so the address bar can keep it. */
@@ -24,6 +26,8 @@ const TICKS = "guide-ticks";
 export function createGuideStore(deps: GuideDeps) {
   const [followed, setFollowed] = createSignal<Followed>();
   const [error, setError] = createSignal<"broken" | "missing">();
+  // The step the Guides tab scrolls to and highlights. A fresh object each time, so the same step scrolls again.
+  const [shown, setShown] = createSignal<{ i: number }>();
   // Corrupt storage (not a plain object of number arrays) counts as no ticks.
   const stored = deps.storage.get<unknown>(TICKS, {});
   let latest: Record<string, number[]> =
@@ -57,6 +61,7 @@ export function createGuideStore(deps: GuideDeps) {
 
   function follow(guide: Guide, slug?: string, inline?: string) {
     setError(undefined);
+    setShown(undefined);
     setFollowed({ guide, slug, inline });
   }
 
@@ -65,11 +70,16 @@ export function createGuideStore(deps: GuideDeps) {
     if (!step || untrack(statuses)[i] === "removed") return;
     if ("id" in step) deps.focus(step.id);
     else if (step.x !== undefined && step.y !== undefined) deps.flyTo(step.x, step.y);
+    else {
+      setShown({ i });
+      deps.showPanel();
+    }
   }
 
   return {
     followed,
     error,
+    shown,
     statuses,
     current,
     follow,
@@ -115,7 +125,7 @@ export function createGuideStore(deps: GuideDeps) {
       const now = deps.resolve(id);
       return !!untrack(followed)?.guide.steps.some((s) => "id" in s && deps.resolve(s.id) === now);
     },
-    /** Goes to one step: its location's popup, or a note's spot on the map. */
+    /** Goes to one step: its location's popup, a note's spot on the map, or a note without one in the Guides tab. */
     go,
     /**
      * Goes to the first step still to do. From a location's popup (fromId): when that location is the

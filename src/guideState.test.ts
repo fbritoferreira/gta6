@@ -29,6 +29,7 @@ function setup(over: Partial<GuideDeps> = {}, disk: Record<string, unknown> = {}
     trackable: (id) => id === "a",
     focus: (id) => void calls.push(`focus ${id}`),
     flyTo: (x, y) => void calls.push(`fly ${x},${y}`),
+    showPanel: () => void calls.push("panel"),
     ...over,
   };
   return { store: createRoot(() => createGuideStore(deps)), disk, calls, found };
@@ -149,5 +150,22 @@ describe("guide store", () => {
     a.store.next("b");
     a.store.next();
     expect(a.calls).toEqual(["focus b", "focus a", "focus a"]);
+  });
+
+  it("next() and go() on a note with no spot open the Guides tab on that step and leave the map", () => {
+    const a = setup();
+    a.store.follow({ ...guide, steps: [{ note: "first" }, { id: "a" }, { note: "last" }] });
+    flush();
+    a.store.next();
+    flush();
+    expect(a.calls).toEqual(["panel"]);
+    const first = a.store.shown();
+    expect(first?.i).toBe(0);
+    a.store.go(2);
+    a.store.go(2);
+    flush();
+    expect(a.calls).toEqual(["panel", "panel", "panel"]);
+    expect(a.store.shown()?.i).toBe(2);
+    expect(a.store.shown()).not.toBe(first);
   });
 });

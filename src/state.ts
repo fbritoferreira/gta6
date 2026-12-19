@@ -37,9 +37,7 @@ export function createAppState(data: Data) {
     data.defaultKinds,
   );
   // Looking at someone's link or an embed must not replace the last visit. Reloading our own URL may.
-  // The guide param is ours, added to the address bar while a gallery guide is followed; session.query has none.
-  const ownSearch = location.search.replace(/([?&])guide=[^&]*&?/, "$1").replace(/[?&]$/, "");
-  const keepSession = !init.embed && (!location.search || ownSearch === `?${session.query}`);
+  const keepSession = !init.embed && (!location.search || location.search === `?${session.query}`);
   const itemById = new Map(data.items.map((it) => [it.id, it]));
   // Progress links: the trackable ids in the order the link's bits follow.
   const progressIds = trackableIds(data.items, (kind) => !!data.catBy[kind]?.pinnable);
@@ -148,6 +146,11 @@ export function createAppState(data: Data) {
     trackable: (id) => !!data.catBy[itemById.get(id)?.kind ?? ""]?.pinnable,
     focus: (id) => focus(id),
     flyTo: (x, y) => untrack(map)?.flyTo(x, y),
+    showPanel: () =>
+      setState((s) => {
+        s.panel.open = true;
+        s.panel.tab = GUIDES_TAB;
+      }),
   });
 
   /** The followed guide's steps as the map draws them. Notes without a spot have no mark. */

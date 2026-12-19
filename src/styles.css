@@ -1397,6 +1397,10 @@ body.closed .side-toggle {
 .guide-step[data-status="current"] {
   background: rgba(242, 215, 166, 0.12);
 }
+.guide-step[data-shown] {
+  outline: 2px solid var(--sand);
+  outline-offset: -2px;
+}
 .guide-step[data-status="done"] .guide-text,
 .guide-step[data-status="removed"] .guide-text {
   color: var(--haze);

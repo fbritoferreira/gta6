@@ -1,4 +1,4 @@
-import { For, Show } from "solid-js";
+import { createEffect, For, Show } from "solid-js";
 import type { Step } from "../guide.ts";
 import { useApp } from "../state";
 import { t } from "../i18n";
@@ -10,6 +10,14 @@ export function GuidePanel() {
   const app = useApp();
   const guides = app.guides;
   const guide = () => guides.followed()!.guide;
+  // A note with no spot on the map is shown here instead: scrolled to and highlighted.
+  let list: HTMLOListElement | undefined;
+  createEffect(
+    () => guides.shown(),
+    (shown) => {
+      if (shown) list?.children[shown.i]?.scrollIntoView({ block: "nearest" });
+    },
+  );
   const status = (i: number) => {
     const s = guides.statuses()[i];
     return s === "todo" && i === guides.current() ? "current" : s;
@@ -46,10 +54,10 @@ export function GuidePanel() {
             {t("guideStop")}
           </button>
         </div>
-        <ol class="guide-steps">
+        <ol class="guide-steps" ref={list}>
           <For each={guide().steps}>
             {(step, i) => (
-              <li class="guide-step" data-status={status(i())}>
+              <li class="guide-step" data-status={status(i())} data-shown={guides.shown()?.i === i() ? "" : undefined}>
                 <span class="guide-mark" aria-hidden="true">
                   {MARK[status(i())] || i() + 1}
                 </span>

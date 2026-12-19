@@ -1,6 +1,15 @@
 import { toBase64Url } from "./progress";
 import { describe, expect, it } from "vitest";
-import { currentStep, decodeGuide, encodeGuide, guideKey, parseGuide, stepStatus, type Guide, type StepCtx } from "./guide";
+import {
+  currentStep,
+  decodeGuide,
+  encodeGuide,
+  guideKey,
+  parseGuide,
+  stepStatus,
+  type Guide,
+  type StepCtx,
+} from "./guide";
 
 const guide: Guide = {
   v: 1,
@@ -67,6 +76,19 @@ describe("parseGuide", () => {
     bad({ ...guide, steps: Array.from({ length: 1001 }, () => ({ note: "n" })) });
     bad({ ...guide, steps: [{ note: "n", x: NaN, y: 1 }] });
     bad({ ...guide, steps: [{ note: "n", x: 1 }] });
+  });
+
+  it("pins the language tag and location ids", () => {
+    const bad = (g: unknown) => expect(parseGuide(g)).toBeUndefined();
+    expect(parseGuide({ ...guide, lang: "pt-BR" })?.lang).toBe("pt-BR");
+    expect(parseGuide({ ...guide, steps: [{ id: "a".repeat(64) }] })).toBeDefined();
+    bad({ ...guide, lang: "" });
+    bad({ ...guide, lang: "english" });
+    bad({ ...guide, lang: "en-" + "a".repeat(8) + "-bb-cc" });
+    bad({ ...guide, lang: "<b>" });
+    bad({ ...guide, steps: [{ id: "a".repeat(65) }] });
+    bad({ ...guide, steps: [{ id: "a b" }] });
+    bad({ ...guide, steps: [{ id: "" }] });
   });
 });
 
