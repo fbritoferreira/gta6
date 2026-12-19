@@ -24,14 +24,15 @@ export function GuideEditor() {
     closeNote();
   };
 
-  // Escape gives up placing a note, or failing that closes the note field.
+  // Escape closes the note field (App cancels placing a note).
   const onKey = (e: KeyboardEvent) => {
-    if (e.key !== "Escape") return;
-    if (guides.pending() !== undefined) guides.cancelPlace();
-    else closeNote();
+    if (e.key === "Escape") closeNote();
   };
   window.addEventListener("keydown", onKey);
-  onCleanup(() => window.removeEventListener("keydown", onKey));
+  onCleanup(() => {
+    window.removeEventListener("keydown", onKey);
+    guides.cancelPlace(); // leaving the tab must not leave the map waiting for a click
+  });
 
   return (
     <div class="guide guide-editor">

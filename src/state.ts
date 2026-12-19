@@ -135,6 +135,9 @@ export function createAppState(data: Data) {
     storage,
     location,
     base: BASE,
+    onGuidesTab: () => state.panel.tab === GUIDES_TAB,
+    panelOpen: () => state.panel.open,
+    phone: isPhone,
     lang,
     fetchJson: async (path) => {
       const r = await fetch(path);

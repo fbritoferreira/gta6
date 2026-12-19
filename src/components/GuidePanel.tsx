@@ -1,4 +1,4 @@
-import { createEffect, For, Show } from "solid-js";
+import { createEffect, createSignal, For, Show } from "solid-js";
 import type { Step } from "../guide.ts";
 import { useApp } from "../state";
 import { GuideEditor } from "./GuideEditor";
@@ -10,6 +10,13 @@ const MARK = { done: "✓", current: "▶", todo: "", removed: "" };
 export function GuidePanel() {
   const app = useApp();
   const guides = app.guides;
+  // Copy and edit would replace a draft that has something in it, so it asks first.
+  const [asking, setAsking] = createSignal(false);
+  const hasDraft = () => !!guides.draft()?.title || !!guides.draft()?.steps.length;
+  const copyEdit = () => {
+    setAsking(false);
+    guides.edit(guide());
+  };
   const guide = () => guides.followed()!.guide;
   // A note with no spot on the map is shown here instead: scrolled to and highlighted.
   let list: HTMLOListElement | undefined;
@@ -55,9 +62,24 @@ export function GuidePanel() {
             <button type="button" class="btn" onClick={() => guides.stop()}>
               {t("guideStop")}
             </button>
-            <button type="button" class="btn" onClick={() => guides.edit(guide())}>
-              {t("guideCopyEdit")}
-            </button>
+            <Show
+              when={asking()}
+              fallback={
+                <button type="button" class="btn" onClick={() => (hasDraft() ? setAsking(true) : copyEdit())}>
+                  {t("guideCopyEdit")}
+                </button>
+              }
+            >
+              <span role="group" aria-label={t("guideReplaceAsk")} class="guide-ask">
+                <span>{t("guideReplaceAsk")}</span>
+                <button type="button" class="btn" onClick={copyEdit}>
+                  {t("guideReplace")}
+                </button>
+                <button type="button" class="btn" onClick={() => setAsking(false)}>
+                  {t("guideKeep")}
+                </button>
+              </span>
+            </Show>
           </div>
           <ol class="guide-steps" ref={list}>
             <For each={guide().steps}>

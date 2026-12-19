@@ -231,3 +231,47 @@ test("Copy and edit turns a followed guide into a draft", async ({ page }) => {
   await page.getByRole("button", { name: "Done editing" }).click();
   await expect(page.locator(".guide-title")).toHaveText("Theirs");
 });
+
+test("leaving the Guides tab while editing turns picking off: a pin click opens its popup and adds nothing", async ({
+  page,
+}) => {
+  await page.goto("./");
+  await mapReady(page);
+  await openPanel(page);
+  await page.getByRole("tab", { name: "Guides" }).click();
+  await page.getByRole("button", { name: "New guide" }).click();
+  await page.getByRole("tab", { name: /^Crime/ }).click();
+  await page.getByRole("combobox", { name: /search/i }).fill("Cocaine Flamingo");
+  await page.keyboard.press("Enter");
+  await expect(popup(page).locator("h3")).toContainText("Cocaine Flamingo");
+  await still(page);
+  const box = (await page.locator(".maplibregl-popup:not(.tip)").boundingBox())!;
+  await page.locator(".maplibregl-popup-close-button").click();
+  await expect(popup(page)).toHaveCount(0);
+  await page.mouse.click(box.x + box.width / 2, box.y + box.height + 12);
+  await expect(popup(page).locator("h3")).toContainText("Cocaine Flamingo");
+  await openPanel(page);
+  await page.getByRole("tab", { name: "Guides" }).click();
+  await expect(page.getByLabel("Title")).toBeVisible(); // still editing, with nothing added
+  await expect(steps(page)).toHaveCount(0);
+});
+
+test("Copy and edit asks before replacing a draft that has something in it", async ({ page }) => {
+  await open(page, { ...base, title: "Theirs", steps: [{ id: FLAMINGO }] });
+  await page.getByRole("button", { name: "Copy and edit" }).click(); // no draft yet: no question
+  await page.getByLabel("Title").fill("Mine");
+  await page.getByRole("button", { name: "Done editing" }).click();
+
+  await page.getByRole("button", { name: "Copy and edit" }).click();
+  await expect(page.getByText("Replace your draft?").first()).toBeVisible();
+  await expect(page.getByLabel("Title")).toHaveCount(0); // not replaced yet
+  await page.getByRole("button", { name: "Keep draft" }).click();
+  await expect(page.getByRole("button", { name: "Copy and edit" })).toBeVisible();
+  await page.getByRole("button", { name: "Edit your draft" }).click();
+  await expect(page.getByLabel("Title")).toHaveValue("Mine");
+  await page.getByRole("button", { name: "Done editing" }).click();
+
+  await page.getByRole("button", { name: "Copy and edit" }).click();
+  await page.getByRole("button", { name: "Replace", exact: true }).click();
+  await expect(page.getByLabel("Title")).toHaveValue("Theirs");
+});

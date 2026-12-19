@@ -1476,3 +1476,9 @@ body.closed .side-toggle {
 .guide-new {
   margin-block-start: 12px;
 }
+.guide-ask {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}

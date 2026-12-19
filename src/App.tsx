@@ -11,6 +11,11 @@ export function App(props: { data: Data }) {
 
   void app.guides.load();
 
+  // Escape gives up placing a note, wherever focus is.
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") app.guides.cancelPlace();
+  });
+
   document.body.classList.toggle("embed", app.init.embed);
   // The address bar always holds the current filters and view, so any view can be shared. While a guide
   // is followed it keeps the guide too (#guide= for a link's own, ?guide= for a gallery one), so a reload

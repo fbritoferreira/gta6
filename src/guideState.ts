@@ -19,6 +19,11 @@ export type GuideDeps = {
   location: { hash: string; search: string };
   /** The page address without query or fragment, which a share link is built on. */
   base: string;
+  /** Whether the Guides tab is showing, the only place the draft is edited. */
+  onGuidesTab: () => boolean;
+  panelOpen: () => boolean;
+  /** A phone's panel covers the map, so it is closed while pins are picked. */
+  phone: () => boolean;
   /** The interface language, which a new draft is written in. */
   lang: string;
   fetchJson: (path: string) => Promise<unknown>;
@@ -90,8 +95,12 @@ export function createGuideStore(deps: GuideDeps) {
   const [editing, setEditing] = createSignal(false);
   // The note typed in the panel while its spot is picked on the map.
   const [pending, setPending] = createSignal<string>();
-  const picking = (): "pin" | "point" | undefined =>
-    pending() !== undefined ? "point" : editing() ? "pin" : undefined;
+  // Map clicks only build the draft while its editor is in view: on the Guides tab, with the panel open
+  // (a phone's panel is closed to show the map).
+  const picking = (): "pin" | "point" | undefined => {
+    if (!editing() || !deps.onGuidesTab() || !(deps.panelOpen() || deps.phone())) return undefined;
+    return pending() !== undefined ? "point" : "pin";
+  };
   const save = (g: Guide) => {
     latestDraft = g;
     setDraft(g);

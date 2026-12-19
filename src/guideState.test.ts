@@ -18,6 +18,9 @@ function setup(over: Partial<GuideDeps> = {}, disk: Record<string, unknown> = {}
     storage: { get: (k, f) => (disk[k] as never) ?? f, set: (k, v) => void (disk[k] = v) },
     location: { hash: "", search: "" },
     base: "https://x.test/map/",
+    onGuidesTab: () => true,
+    panelOpen: () => true,
+    phone: () => false,
     lang: "pt",
     fetchJson: () => Promise.resolve(undefined),
     isFound: (id) => found().has(id),
@@ -244,6 +247,27 @@ describe("guide store", () => {
       expect(b.store.draft()).toMatchObject({ title: "Mine", steps: [{ id: "a" }] });
       expect(b.store.editing()).toBe(false);
       expect(setup({}, { "guide-draft": { v: 2 } }).store.draft()).toBeUndefined();
+    });
+
+    it("picking is off when the Guides tab is not showing, or the panel is closed on a wide screen", () => {
+      const [tab, setTab] = createSignal(true);
+      const [open, setOpen] = createSignal(true);
+      const [phone, setPhone] = createSignal(false);
+      const a = setup({ onGuidesTab: tab, panelOpen: open, phone });
+      a.store.startNew();
+      a.store.place("x");
+      flush();
+      expect(a.store.picking()).toBe("point");
+      setTab(false);
+      flush();
+      expect(a.store.picking()).toBeUndefined();
+      setTab(true);
+      setOpen(false);
+      flush();
+      expect(a.store.picking()).toBeUndefined();
+      setPhone(true); // a phone closes its panel to show the map
+      flush();
+      expect(a.store.picking()).toBe("point");
     });
 
     it("edit() of a gallery guide drops license and copies the steps", () => {
