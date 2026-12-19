@@ -10,9 +10,7 @@ const popup = (page: Page) => page.locator(".maplibregl-popup:not(.tip) .maplibr
 const steps = (page: Page) => page.locator("#categories .guide-step");
 
 async function open(page: Page, guide: unknown) {
-  await page.goto("./");
-  const code = await guideCode(page, guide);
-  await page.goto(`./#guide=${code}`);
+  await page.goto(`./#guide=${guideCode(guide)}`);
   await mapReady(page);
   await openPanel(page);
 }

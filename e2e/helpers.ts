@@ -1,3 +1,4 @@
+import { deflateRawSync } from "node:zlib";
 import type { Page } from "@playwright/test";
 
 /** Waits until the map has loaded its icons, pins and handlers. */
@@ -21,13 +22,8 @@ export async function openPanel(page: Page) {
     await page.locator(".ctl-filters").click();
 }
 
-/** A #guide= code, built the way src/guide.ts does: raw deflate, then base64url. */
-export const guideCode = (page: Page, guide: unknown) =>
-  page.evaluate(async (g) => {
-    const stream = new Blob([JSON.stringify(g)]).stream().pipeThrough(new CompressionStream("deflate-raw"));
-    const bytes = new Uint8Array(await new Response(stream).arrayBuffer());
-    return btoa(String.fromCharCode(...bytes))
-      .replace(/\+/g, "-")
-      .replace(/\//g, "_")
-      .replace(/=+$/, "");
-  }, guide);
+/**
+ * A #guide= code, built the way src/guide.ts does: raw deflate, then base64url. Built in Node, so a test can
+ * open the link as a fresh page load: from an open page at "/", a "#guide=" goto only changes the fragment.
+ */
+export const guideCode = (guide: unknown) => deflateRawSync(JSON.stringify(guide)).toString("base64url");
