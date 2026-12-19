@@ -23,12 +23,12 @@ export function checksum(ids: string[]): string {
   return h.toString(36).padStart(7, "0").slice(-6);
 }
 
-const toBase64Url = (bytes: Uint8Array) =>
+export const toBase64Url = (bytes: Uint8Array) =>
   btoa(String.fromCharCode(...bytes))
     .replace(/\+/g, "-")
     .replace(/\//g, "_")
     .replace(/=+$/, "");
-const fromBase64Url = (s: string) =>
+export const fromBase64Url = (s: string) =>
   Uint8Array.from(atob(s.replace(/-/g, "+").replace(/_/g, "/")), (c) => c.charCodeAt(0));
 
 const pack = (found: Set<string>, ids: string[]) => {
