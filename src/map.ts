@@ -935,6 +935,14 @@ export async function createMap(o: MapOptions) {
       const b = districtBounds.get(name);
       if (b) map.fitBounds(b, { padding: fitPadding(40), duration: REDUCED_MOTION ? 0 : 800 });
     },
+    /** Flies to a point on the map, given in map units. */
+    flyTo(x: number, y: number) {
+      map.flyTo({
+        center: lngLat(x, y),
+        zoom: Math.max(map.getZoom(), toMapZoom(4)),
+        duration: REDUCED_MOTION ? 0 : 800,
+      });
+    },
     /** Fits the view to every location of one category, after search narrows the map to it. */
     showKind(kind: string) {
       const its = items.filter((it) => it.kind === kind);

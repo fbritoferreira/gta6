@@ -2,28 +2,13 @@ import { createContext, createEffect, createMemo, createSignal, createStore, unt
 import type { Data } from "./data";
 import type { MapController } from "./map";
 import { readUrl, writeUrl, type Filters } from "./url";
+import { storage } from "./storage";
+import { createGuideStore } from "./guideState";
 import { decodeProgress, encodeProgress, trackableIds, type Decoded } from "./progress";
 
 export const BASE = location.origin + location.pathname;
 /** The overview tab, next to one tab per category group. */
 export const ALL_TAB = "all";
-
-const storage = {
-  get<T>(key: string, fallback: T): T {
-    try {
-      return (JSON.parse(localStorage.getItem(key) ?? "null") as T) ?? fallback;
-    } catch {
-      return fallback;
-    }
-  },
-  set(key: string, value: unknown) {
-    try {
-      localStorage.setItem(key, JSON.stringify(value));
-    } catch {
-      /* private mode: keep it in memory only */
-    }
-  },
-};
 
 type PanelState = { open: boolean; tab: string; openGroups: string[] };
 /** The last visit: filters and view as the query string a link would carry, and how the panel was left. */
@@ -119,6 +104,48 @@ export function createAppState(data: Data) {
     return tally;
   });
 
+  /** Zooms to a location. Before the map has loaded, it is remembered and shown once the map is ready. */
+  function focus(id: string, readyMap?: MapController) {
+    const it = itemById.get(data.merged.get(id) ?? id);
+    if (!it) return;
+    showKinds([it.kind], true);
+    setState((s) => {
+      if (it.district !== s.filters.district) s.filters.district = undefined;
+      if (it.edition === "ultimate") s.filters.hideUltimate = false;
+      if (isPhone()) s.panel.open = false;
+    });
+    // readyMap: the caller just set the map; Solid 2 batches writes, so map() would still be stale.
+    const ready = readyMap ?? untrack(map);
+    if (ready) ready.focus(it.id);
+    else pendingFocus = it.id;
+  }
+
+  const isFound = (id: string) => untrack(() => state.found).has(id);
+  const toggleFound = (id: string): boolean => {
+    const next = new Set(untrack(() => state.found));
+    const on = !next.delete(id);
+    if (on) next.add(id);
+    saveFound(next);
+    return on;
+  };
+  const guides = createGuideStore({
+    storage,
+    location,
+    fetchJson: async (path) => {
+      const r = await fetch(path);
+      return r.ok ? ((await r.json()) as unknown) : undefined;
+    },
+    isFound: (id) => state.found.has(id),
+    toggleFound,
+    resolve: (id) => {
+      const now = data.merged.get(id) ?? id;
+      return itemById.has(now) ? now : undefined;
+    },
+    trackable: (id) => !!data.catBy[itemById.get(id)?.kind ?? ""]?.pinnable,
+    focus: (id) => focus(id),
+    flyTo: (x, y) => untrack(map)?.flyTo(x, y),
+  });
+
   return {
     data,
     init,
@@ -156,15 +183,10 @@ export function createAppState(data: Data) {
       dismissProgress();
     },
     dismissProgress,
-    isFound: (id: string) => untrack(() => state.found).has(id),
+    isFound,
     /** Returns the new state: Solid 2 batches writes, so reading state.found straight after would be stale. */
-    toggleFound(id: string): boolean {
-      const next = new Set(untrack(() => state.found));
-      const on = !next.delete(id);
-      if (on) next.add(id);
-      saveFound(next);
-      return on;
-    },
+    toggleFound,
+    guides,
     setPanelOpen: (open: boolean) =>
       setState((s) => {
         s.panel.open = open;
@@ -186,21 +208,7 @@ export function createAppState(data: Data) {
       });
       untrack(map)?.showDistrict(name);
     },
-    /** Zooms to a location. Before the map has loaded, it is remembered and shown once the map is ready. */
-    focus(id: string, readyMap?: MapController) {
-      const it = itemById.get(data.merged.get(id) ?? id);
-      if (!it) return;
-      showKinds([it.kind], true);
-      setState((s) => {
-        if (it.district !== s.filters.district) s.filters.district = undefined;
-        if (it.edition === "ultimate") s.filters.hideUltimate = false;
-        if (isPhone()) s.panel.open = false;
-      });
-      // readyMap: the caller just set the map; Solid 2 batches writes, so map() would still be stale.
-      const ready = readyMap ?? untrack(map);
-      if (ready) ready.focus(it.id);
-      else pendingFocus = it.id;
-    },
+    focus,
     /** Called once by MapView when the map is ready: shows the location picked while it loaded. */
     takePendingFocus() {
       const id = pendingFocus;

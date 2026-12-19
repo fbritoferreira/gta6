@@ -9,6 +9,8 @@ import { ProgressDialog } from "./components/ProgressDialog";
 export function App(props: { data: Data }) {
   const app = createAppState(untrack(() => props.data)); // loaded once before render; never changes
 
+  void app.guides.load();
+
   document.body.classList.toggle("embed", app.init.embed);
   // The address bar always holds the current filters and view, so any view can be shared.
   createEffect(
