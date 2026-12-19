@@ -76,10 +76,11 @@ previews, local builds and forks do not load it.
 
 A guide is an ordered list of steps on the map: a title, an author, a short intro and steps that are either a location
 or a note (a note can point at a spot on the map). Guides live in the link, so there is no server: a guide link carries
-its steps after `#guide=` (compressed with the browser's `CompressionStream`, `src/guide.ts`).
-Opening one selects the **Guides** tab in the panel and draws the steps on the
-map as numbered markers joined by a line, above the pins and whatever the category and district filters show. The
-address bar keeps the guide while you follow it, so a reload carries on; **Stop following** drops it.
+its steps after `#guide=` (compressed with the browser's `CompressionStream`, `src/guide.ts`), and a guide in the
+repository gallery (`public/guides/`, see below) opens as `?guide=<slug>`. Opening one selects the **Guides** tab in the
+panel and draws the steps on the map as numbered markers joined by a line, above the pins and whatever the category and
+district filters show. The address bar keeps the guide while you follow it, so a reload carries on; **Stop following**
+drops it.
 
 In the tab, **Next step** (also in a location's popup) goes to the first step still to do. **Tick** marks a step done
 and **Go** shows it again. A step on a collectible or activity is done when that location is marked found, so ticking
@@ -225,7 +226,7 @@ yourself:
 | `hidefound` | `hidefound=1`           | Hide collectibles the viewer has marked as found                                                                                                                     |
 | `edition`   | `edition=standard`      | Hide what only the Ultimate Edition has (its shops, garages, gang and vehicles)                                                                                      |
 | `lang`      | `lang=pt-BR`            | Language: `en`, `ru`, `fr`, `de`, `es`, `pt`, `pt-BR`, `pl` or `ar` (right to left). Defaults to the viewer's language                                               |
-| `guide`     | `guide=night-run`       | Follow the guide published at `guides/night-run.json`. A shared guide link carries its guide after `#guide=` instead, not in the query                               |
+| `guide`     | `guide=night-run`       | Follow the gallery guide `public/guides/night-run.json`. A shared guide link carries its guide after `#guide=` instead, not in the query                             |
 
 Keep the credit in the corner of the map visible; CC BY 4.0 requires it.
 
