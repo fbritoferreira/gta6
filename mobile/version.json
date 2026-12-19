@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T09:53:09.433Z",
+  "generated": "2026-12-19T10:02:11.652Z",
   "tiles": {
     "day": {
       "url": "https://github.com/fbritoferreira/gta6/releases/download/tiles/leonida-day.pmtiles",
@@ -23,7 +23,7 @@
     "data/l10n-ru.json": "21bfa2ecb1bae858",
     "data/labels.json": "9e2ee3295d7c901e",
     "data/land.json": "d3dd45d38e220b12",
-    "data/locations.json": "3c13c85096ee4508",
+    "data/locations.json": "d079ddcf762b94bf",
     "data/not-duplicates.json": "78b2947281aae66d",
     "data/places.json": "70e5565ec7c271d5",
     "data/rails.json": "b6581b5ecf900727",
@@ -31,13 +31,13 @@
     "data/roads.json": "40be19f585e52d21",
     "data/routes.json": "f3176b49ad5719d4",
     "data/surface.json": "a714611448bd6ea8",
-    "mobile/geojson/all.geojson": "2c991161f9971ae3",
+    "mobile/geojson/all.geojson": "9698ccd34c0364dc",
     "mobile/geojson/arcade.geojson": "2b52fce18e5995c0",
     "mobile/geojson/bank.geojson": "600b129a096feeee",
     "mobile/geojson/basejump.geojson": "ed4a1f222df2876c",
     "mobile/geojson/bookswap.geojson": "41585abcdb1169d5",
     "mobile/geojson/bottle.geojson": "c8c3150c3a1d2539",
-    "mobile/geojson/bret.geojson": "8cb6c07ae2d3ca49",
+    "mobile/geojson/bret.geojson": "d56404aabf2a737e",
     "mobile/geojson/bridge.geojson": "416abbd2a414cae7",
     "mobile/geojson/building.geojson": "7f643e5d38a6ef9d",
     "mobile/geojson/card.geojson": "ee2b1cc42b0405f5",
