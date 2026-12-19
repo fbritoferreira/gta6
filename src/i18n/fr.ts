@@ -171,4 +171,10 @@ export const fr: Dict = {
   hubBrowseH1: "Parcourir la carte de GTA 6",
   hubBrowseIntro: "Les {n} emplacements de la carte de Leonida, par catégorie et par quartier.",
   hubFooter: "Projet de fans, sans lien avec Rockstar Games. Données {link}, CC BY 4.0.",
+  hubGuides: "Guides",
+  hubGuidesIntro: "Des guides pas à pas sur la carte de GTA 6, partagés par les joueurs.",
+  pageGuideBy: "Guide de {author}, CC BY 4.0",
+  pageGuideSteps: "Étapes",
+  pageGuideOpen: "Ouvrir sur la carte",
+  guideGallery: "Parcourir la galerie de guides",
 };

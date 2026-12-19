@@ -13,6 +13,8 @@ import { districtAt, realWorldMapUrl, toGame, type Outline } from "../src/geo.ts
 import { mergePlaces } from "../src/merge.ts";
 import { splitChallenge, splitFacts } from "../src/facts.ts";
 import { breadcrumbLd, buildHubs, slug } from "./export-hubs.ts";
+import { buildGuideIndex, buildGuidePage } from "./export-guides.ts";
+import type { Guide } from "../src/guide.ts";
 import { SITE_URL } from "./site.ts";
 import { LANGS, type Lang } from "../src/i18n.ts";
 import type { L10n } from "../src/l10n.ts";
@@ -289,6 +291,12 @@ if (import.meta.main) {
     });
   }
 
+  // Gallery guides: none, no pages.
+  const guides = read<{ slug: string }[]>("public/guides/index.json").map(({ slug }) => ({
+    slug,
+    guide: read<Guide>(`public/guides/${slug}.json`),
+  }));
+
   const sitemaps: string[] = [];
   let hubCount = 0;
   for (const lang of Object.keys(LANGS) as Lang[]) {
@@ -345,6 +353,21 @@ if (import.meta.main) {
       siteUrl,
       loc,
     );
+    if (guides.length) {
+      const names = new Map(
+        all.map((it) => [it.id, { name: localized(loc, it).name, hasPage: paged.has(it.id) }] as const),
+      );
+      const pick = (g: Guide) =>
+        new Map(
+          g.steps.flatMap((s) => {
+            const n = "id" in s ? names.get(merged.get(s.id) ?? s.id) : undefined;
+            return n ? [[(s as { id: string }).id, n] as const] : [];
+          }),
+        );
+      hubs.push(["guides/", buildGuideIndex(guides, siteUrl, loc)]);
+      for (const { slug: s, guide } of guides)
+        hubs.push([`g/${s}/`, buildGuidePage(s, guide, pick(guide), siteUrl, loc)]);
+    }
     for (const [path, html] of hubs) {
       mkdirSync(`${dir}${path}`, { recursive: true });
       writeFileSync(`${dir}${path}index.html`, html);

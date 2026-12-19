@@ -174,4 +174,10 @@ export const ru: Dict = {
   hubBrowseH1: "Карта GTA 6: весь список",
   hubBrowseIntro: "Все точки на карте Леониды (всего {n}), по категориям и районам.",
   hubFooter: "Фанатский проект, не связан с Rockstar Games. Данные: {link}, CC BY 4.0.",
+  hubGuides: "Руководства",
+  hubGuidesIntro: "Пошаговые руководства по карте GTA 6 от игроков.",
+  pageGuideBy: "Автор руководства: {author}, CC BY 4.0",
+  pageGuideSteps: "Шаги",
+  pageGuideOpen: "Открыть на карте",
+  guideGallery: "Галерея руководств",
 };

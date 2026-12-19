@@ -115,6 +115,15 @@ the data, then writes the guide and the index and prints the slug (`-2`, `-3` on
 the files and open a PR. `pnpm validate` (part of the build) fails on a gallery guide with an unknown pin id, no licence,
 or a missing `index.json` entry, so fix a guide whose pin was removed before merging.
 
+### Gallery pages
+
+The build writes a plain HTML page for every gallery guide, in every language (`scripts/export-guides.ts`): `/guides/` lists
+them by title and `/g/<slug>/` shows one (title, author, intro, ordered steps, each location linking to its `/l/<id>/` page
+when it has one, and an **Open on the map** link to `/?guide=<slug>`). Other languages sit under their prefix, like
+`/pt-pt/guides/` and `/ar/g/<slug>/`, with `hreflang` links between them, and both are in the sitemaps. With no guides in
+the gallery none of these pages is written, and the Guides tab shows its **Browse the guide gallery** link only once
+`public/guides/index.json` lists one.
+
 ## Use the data
 
 Every file in [`public/`](public) is published at the same path on the site, so the URL for any file is the site

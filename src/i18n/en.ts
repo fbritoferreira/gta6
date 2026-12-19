@@ -177,6 +177,12 @@ export const en = {
   hubBrowseH1: "Browse the GTA 6 map",
   hubBrowseIntro: "All {n} locations on the map of Leonida, by category and by district.",
   hubFooter: "Fan-made, not affiliated with Rockstar Games. Data {link}, CC BY 4.0.",
+  hubGuides: "Guides",
+  hubGuidesIntro: "Step-by-step guides on the GTA 6 map, shared by players.",
+  pageGuideBy: "Guide by {author}, CC BY 4.0",
+  pageGuideSteps: "Steps",
+  pageGuideOpen: "Open on the map",
+  guideGallery: "Browse the guide gallery",
 } as const;
 
 export type Key = keyof typeof en;

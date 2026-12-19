@@ -2,7 +2,10 @@ import { createEffect, createSignal, For, Show } from "solid-js";
 import type { Step } from "../guide.ts";
 import { useApp } from "../state";
 import { GuideEditor } from "./GuideEditor";
-import { t } from "../i18n";
+import { lang, t } from "../i18n";
+
+/** The page-language prefix of the static pages (scripts/page-lang.ts): "", "pt-pt/", "ar/". */
+const PAGE_PREFIX = lang === "en" ? "" : lang === "pt" ? "pt-pt/" : `${lang.toLowerCase()}/`;
 
 const MARK = { done: "✓", current: "▶", todo: "", removed: "" };
 
@@ -10,6 +13,12 @@ const MARK = { done: "✓", current: "▶", todo: "", removed: "" };
 export function GuidePanel() {
   const app = useApp();
   const guides = app.guides;
+  // Fetched once, when the tab first opens (tiny). The gallery link shows only when there is a guide.
+  const [gallery, setGallery] = createSignal(false);
+  fetch("guides/index.json")
+    .then((r) => (r.ok ? r.json() : []))
+    .then((list: unknown) => setGallery(Array.isArray(list) && list.length > 0))
+    .catch(() => {});
   // Copy and edit would replace a draft that has something in it, so it asks first.
   const [asking, setAsking] = createSignal(false);
   const hasDraft = () => !!guides.draft()?.title || !!guides.draft()?.steps.length;
@@ -121,6 +130,11 @@ export function GuidePanel() {
               )}
             </For>
           </ol>
+        </Show>
+        <Show when={gallery()}>
+          <a class="guide-gallery" href={`${PAGE_PREFIX}guides/`}>
+            {t("guideGallery")}
+          </a>
         </Show>
         <button type="button" class="btn guide-new" onClick={() => guides.startNew()}>
           {t(guides.draft() ? "guideEdit" : "guideNew")}

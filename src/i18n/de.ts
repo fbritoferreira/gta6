@@ -171,4 +171,10 @@ export const de: Dict = {
   hubBrowseH1: "Die GTA-6-Karte durchstöbern",
   hubBrowseIntro: "Alle {n} Fundorte auf der Karte von Leonida, nach Kategorie und Bezirk.",
   hubFooter: "Fanprojekt, nicht verbunden mit Rockstar Games. Daten {link}, CC BY 4.0.",
+  hubGuides: "Anleitungen",
+  hubGuidesIntro: "Schritt-für-Schritt-Anleitungen auf der GTA-6-Karte, von Spielern geteilt.",
+  pageGuideBy: "Anleitung von {author}, CC BY 4.0",
+  pageGuideSteps: "Schritte",
+  pageGuideOpen: "Auf der Karte öffnen",
+  guideGallery: "Anleitungen durchstöbern",
 };

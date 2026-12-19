@@ -172,4 +172,10 @@ export const ar: Dict = {
   hubBrowseH1: "تصفّح خريطة GTA 6",
   hubBrowseIntro: "كل المواقع على خريطة Leonida (العدد: {n})، حسب الفئة والمنطقة.",
   hubFooter: "مشروع من إعداد المعجبين، لا علاقة له بـ Rockstar Games. البيانات {link}، CC BY 4.0.",
+  hubGuides: "الأدلة",
+  hubGuidesIntro: "أدلة خطوة بخطوة على خريطة GTA 6 يشاركها اللاعبون.",
+  pageGuideBy: "دليل من {author}، CC BY 4.0",
+  pageGuideSteps: "الخطوات",
+  pageGuideOpen: "فتح على الخريطة",
+  guideGallery: "تصفّح معرض الأدلة",
 };

@@ -114,6 +114,6 @@ h1{font-size:30px;line-height:1.2;margin:10px 0 4px}.hub h1{margin-bottom:8px}.k
 img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--line);margin:0 0 18px;background:var(--gulf)}
 .cta{display:inline-block;margin:6px 0 24px;padding:12px 20px;border-radius:999px;background:var(--bone);color:var(--gulf);font-weight:600;text-decoration:none}.hub .cta{margin-bottom:8px}
 dl{display:grid;grid-template-columns:max-content 1fr;gap:6px 16px;margin:0 0 24px}dt{color:var(--haze)}dd{margin:0}
-h2{font-size:18px;margin:28px 0 8px;color:var(--sand)}ul{padding-inline-start:20px}li{margin:2px 0}.muted{color:var(--haze);font-size:14px}
+h2{font-size:18px;margin:28px 0 8px;color:var(--sand)}ul,ol{padding-inline-start:20px}li{margin:2px 0}.muted{color:var(--haze);font-size:14px}
 footer{margin-top:36px;font-size:13px;color:var(--haze)}.langs{margin-top:10px;line-height:1.9}
 `;

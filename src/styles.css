@@ -1480,6 +1480,10 @@ body.closed .side-toggle {
 .guide-new {
   margin-block-start: 12px;
 }
+.guide-gallery {
+  display: block;
+  margin-block-start: 12px;
+}
 .guide-ask {
   display: inline-flex;
   flex-wrap: wrap;
