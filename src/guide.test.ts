@@ -1,5 +1,6 @@
+import { toBase64Url } from "./progress";
 import { describe, expect, it } from "vitest";
-import { currentStep, decodeGuide, encodeGuide, parseGuide, stepStatus, type Guide, type StepCtx } from "./guide";
+import { currentStep, decodeGuide, encodeGuide, guideKey, parseGuide, stepStatus, type Guide, type StepCtx } from "./guide";
 
 const guide: Guide = {
   v: 1,
@@ -33,7 +34,20 @@ describe("guide links", () => {
     const code = await encodeGuide(guide);
     expect(await decodeGuide("!!!")).toBeUndefined();
     expect(await decodeGuide(code.slice(0, code.length / 2))).toBeUndefined();
+    expect(await decodeGuide(toBase64Url(new TextEncoder().encode("not deflate data")))).toBeUndefined();
     expect(await decodeGuide(await encodeGuide({ ...guide, v: 2 } as unknown as Guide))).toBeUndefined();
+  });
+});
+
+describe("decompression cap", () => {
+  it("returns undefined for a deflate stream over 1,000,000 bytes", async () => {
+    const zeros = new Blob([new Uint8Array(1_000_001)]).stream().pipeThrough(new CompressionStream("deflate-raw"));
+    const code = toBase64Url(new Uint8Array(await new Response(zeros).arrayBuffer()));
+    expect(await decodeGuide(code)).toBeUndefined();
+  });
+
+  it("guideKey changes when the guide changes", () => {
+    expect(guideKey(guide)).not.toBe(guideKey({ ...guide, title: "Other" }));
   });
 });
 
@@ -52,6 +66,7 @@ describe("parseGuide", () => {
     bad({ ...guide, steps: [{ note: "a".repeat(201) }] });
     bad({ ...guide, steps: Array.from({ length: 1001 }, () => ({ note: "n" })) });
     bad({ ...guide, steps: [{ note: "n", x: NaN, y: 1 }] });
+    bad({ ...guide, steps: [{ note: "n", x: 1 }] });
   });
 });
 

@@ -67,9 +67,30 @@ export function parseGuide(raw: unknown): Guide | undefined {
   return g;
 }
 
-async function pipe(bytes: Uint8Array, stream: CompressionStream | DecompressionStream) {
-  const out = new Blob([bytes as BlobPart]).stream().pipeThrough(stream);
-  return new Uint8Array(await new Response(out).arrayBuffer());
+const MAX_BYTES = 1_000_000;
+
+/** Runs bytes through a stream; throws once the output passes max, so a deflate bomb cannot freeze the tab. */
+async function pipe(bytes: Uint8Array, stream: CompressionStream | DecompressionStream, max = Infinity) {
+  const reader = new Blob([bytes as BlobPart]).stream().pipeThrough(stream).getReader();
+  const chunks: Uint8Array[] = [];
+  let size = 0;
+  for (;;) {
+    const { done, value } = await reader.read();
+    if (done) break;
+    size += value.length;
+    if (size > max) {
+      await reader.cancel();
+      throw new Error("too large");
+    }
+    chunks.push(value);
+  }
+  const out = new Uint8Array(size);
+  let at = 0;
+  for (const c of chunks) {
+    out.set(c, at);
+    at += c.length;
+  }
+  return out;
 }
 
 export async function encodeGuide(g: Guide): Promise<string> {
@@ -79,7 +100,7 @@ export async function encodeGuide(g: Guide): Promise<string> {
 
 export async function decodeGuide(s: string): Promise<Guide | undefined> {
   try {
-    const json = await pipe(fromBase64Url(s), new DecompressionStream("deflate-raw"));
+    const json = await pipe(fromBase64Url(s), new DecompressionStream("deflate-raw"), MAX_BYTES);
     return parseGuide(JSON.parse(new TextDecoder().decode(json)));
   } catch {
     return undefined;
