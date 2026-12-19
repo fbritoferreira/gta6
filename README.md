@@ -105,6 +105,15 @@ same steps. Limits: title 80 characters, author 40, intro 500, a tip or note 200
 share link, for a guide you want in the repository gallery; submitting means agreeing to publish it under CC BY 4.0. If
 the link is too long for a pre-filled URL (6,000 characters), it is copied and the form opens without it, to paste.
 
+### Adding a guide to the gallery (maintainers)
+
+Gallery guides live in `public/guides/<slug>.json` (with `"license": "CC-BY-4.0"`), listed in `public/guides/index.json`.
+For a submitted issue, run `pnpm guide:import <issue-number>` (needs the GitHub CLI). It reads the issue's share link,
+refuses an unticked licence box, a link without `#guide=`, a guide that fails validation, or a pin id that is not in
+the data, then writes the guide and the index and prints the slug (`-2`, `-3` on a clash). It does not commit: review
+the files and open a PR. `pnpm validate` (part of the build) fails on a gallery guide with an unknown pin id, no licence,
+or a missing `index.json` entry, so fix a guide whose pin was removed before merging.
+
 ## Use the data
 
 Every file in [`public/`](public) is published at the same path on the site, so the URL for any file is the site

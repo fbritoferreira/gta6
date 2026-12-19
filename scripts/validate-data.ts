@@ -4,6 +4,7 @@
  */
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
+import { parseGuide } from "../src/guide.ts";
 
 type Entry = {
   id: string;
@@ -275,6 +276,28 @@ export function validateData(root: string): string[] {
     "Categories without an icons/<kind>.svg badge icon (a Lucide icon, see icons/LICENSE)",
     categories.kinds.map((k) => k.key).filter((k) => !existsSync(join(root, `icons/${k}.svg`))),
   );
+
+  // Gallery guides (public/guides): each parses, is licensed, points at pins that exist, and is listed in index.json.
+  const guidesDir = join(root, "guides");
+  if (existsSync(guidesDir)) {
+    const pinIds = new Set(entries.map((e) => e.id));
+    const bad: string[] = [];
+    const index: { slug: string; title: string; author: string; lang: string; steps: number }[] = [];
+    for (const f of readdirSync(guidesDir).filter((f) => f.endsWith(".json") && f !== "index.json")) {
+      const g = parseGuide(JSON.parse(readFileSync(join(guidesDir, f), "utf8")));
+      if (!g) bad.push(`${f} is not a valid guide`);
+      else {
+        if (g.license !== "CC-BY-4.0") bad.push(`${f} has no CC-BY-4.0 license`);
+        for (const s of g.steps) if ("id" in s && !pinIds.has(s.id)) bad.push(`${f} uses unknown id ${s.id}`);
+        index.push({ slug: f.slice(0, -5), title: g.title, author: g.author, lang: g.lang, steps: g.steps.length });
+      }
+    }
+    report("Gallery guides (public/guides)", bad);
+    index.sort((a, b) => a.title.localeCompare(b.title));
+    const indexPath = join(guidesDir, "index.json");
+    const listed = existsSync(indexPath) ? JSON.stringify(JSON.parse(readFileSync(indexPath, "utf8"))) : "missing";
+    report("public/guides/index.json does not match the guide files", listed === JSON.stringify(index) ? [] : [listed]);
+  }
 
   return problems;
 }
