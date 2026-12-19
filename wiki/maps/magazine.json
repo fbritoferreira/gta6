@@ -2426,6 +2426,150 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "151",
+			"position": [
+				-6,
+				-939
+			],
+			"popup": {
+				"title": "Lights, Camera, Affirmative Action",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "152",
+			"position": [
+				-893,
+				314
+			],
+			"popup": {
+				"title": "Lethal by Design",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "153",
+			"position": [
+				-888,
+				-134
+			],
+			"popup": {
+				"title": "Orca: A Whole Different Animal",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "154",
+			"position": [
+				-677,
+				1202
+			],
+			"popup": {
+				"title": "Lights, Camera, Affirmative Action",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "155",
+			"position": [
+				1840,
+				1878
+			],
+			"popup": {
+				"title": "Law & Litigation in Leonida",
+				"description": "Location: [[Vice Beach]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "156",
+			"position": [
+				1669,
+				1864
+			],
+			"popup": {
+				"title": "Help Me, Help You, Help Me",
+				"description": "Location: [[Vice Beach]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "157",
+			"position": [
+				-1300,
+				-767
+			],
+			"popup": {
+				"title": "Children of Wizard Wang",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "158",
+			"position": [
+				-1394,
+				2793
+			],
+			"popup": {
+				"title": "Help Me, Help You, Help Me",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "159",
+			"position": [
+				-5126,
+				-3075
+			],
+			"popup": {
+				"title": "Help Me, Help You, Help Me",
+				"description": "Location: [[Watson Bay]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true
