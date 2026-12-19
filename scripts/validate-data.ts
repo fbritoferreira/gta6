@@ -15,6 +15,7 @@ type Entry = {
   screenshot?: string | null;
   edition?: string;
   description?: string;
+  areas?: unknown;
 };
 
 /** Closer than this (map units, about 32 game units) counts as the same spot. */
@@ -232,6 +233,17 @@ export function validateData(root: string): string[] {
   const dupes = new Set<string>();
   for (const { id } of entries) (seen.has(id) ? dupes : seen).add(id);
   report("Duplicate ids", [...dupes]);
+  report(
+    "Search areas that aren't a list of [x, y, radius] with a radius above 0",
+    entries.flatMap((e) =>
+      e.areas === undefined ||
+      (Array.isArray(e.areas) &&
+        e.areas.length > 0 &&
+        e.areas.every((a) => Array.isArray(a) && a.length === 3 && a.every(Number.isFinite) && a[2] > 0))
+        ? []
+        : [e.id],
+    ),
+  );
   report(
     "Entries missing a field (id, kind, name, x, y)",
     entries.flatMap((e, i) =>

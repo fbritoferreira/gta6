@@ -105133,5 +105133,182 @@
         "type": "Random event",
         "description": "Ole' Beefslap asks you for a ride. Reported in Waning Sands, near Evergreen Shopping Mall.",
         "screenshot": null
+    },
+    {
+        "id": "target-deck-001",
+        "kind": "bret",
+        "x": 405,
+        "y": 313,
+        "name": "Target Deck 1: Adrenal Glands and Venison",
+        "type": "Target deck",
+        "description": "Target deck 1 of 15. Targets: Whitetail Buck, Whitetail Doe. The circles are approximate: Bret marks the exact search areas on the map once he sends the deck.",
+        "screenshot": null,
+        "areas": [
+            [405, 313, 12],
+            [427, 330, 12]
+        ]
+    },
+    {
+        "id": "target-deck-002",
+        "kind": "bret",
+        "x": 402,
+        "y": 276,
+        "name": "Target Deck 2: Hog Endocrine Glands",
+        "type": "Target deck",
+        "description": "Target deck 2 of 15. Targets: Leonida Wild White Tom, Spotted Skunk (at night), Wild Boar. The circles are approximate: Bret marks the exact search areas on the map once he sends the deck.",
+        "screenshot": null,
+        "areas": [
+            [402, 276, 12],
+            [386, 255, 12],
+            [405, 313, 12]
+        ]
+    },
+    {
+        "id": "target-deck-003",
+        "kind": "bret",
+        "x": 393,
+        "y": 461,
+        "name": "Target Deck 3: Cane Toad Venom Glands",
+        "type": "Target deck",
+        "description": "Target deck 3 of 15. Targets: Cane Toad, Nutria, Nile Monitor. The circles are approximate: Bret marks the exact search areas on the map once he sends the deck.",
+        "screenshot": null,
+        "areas": [
+            [393, 461, 12],
+            [373, 459, 12],
+            [409, 670, 12]
+        ]
+    },
+    {
+        "id": "target-deck-004",
+        "kind": "bret",
+        "x": 402,
+        "y": 413,
+        "name": "Target Deck 4",
+        "type": "Target deck",
+        "description": "Target deck 4 of 15. Targets: Golden Fox, Rattlesnake, Armadillo. The circles are approximate: Bret marks the exact search areas on the map once he sends the deck.",
+        "screenshot": null,
+        "areas": [
+            [402, 413, 12],
+            [371, 397, 12]
+        ]
+    },
+    {
+        "id": "target-deck-005",
+        "kind": "bret",
+        "x": 356,
+        "y": 567,
+        "name": "Target Deck 5",
+        "type": "Target deck",
+        "description": "Target deck 5 of 15. Targets: Black Coyote, Black Fox, Leonida Black Panther. The circles are approximate: Bret marks the exact search areas on the map once he sends the deck.",
+        "screenshot": null,
+        "areas": [
+            [356, 567, 12],
+            [395, 345, 12],
+            [397, 625, 12]
+        ]
+    },
+    {
+        "id": "target-deck-006",
+        "kind": "bret",
+        "x": 409,
+        "y": 670,
+        "name": "Target Deck 6",
+        "type": "Target deck",
+        "description": "Target deck 6 of 15. Targets: American Crocodile, Marsh Rabbit, Cottonmouth. The circles are approximate: Bret marks the exact search areas on the map once he sends the deck.",
+        "screenshot": null,
+        "areas": [
+            [409, 670, 12],
+            [372, 745, 12]
+        ]
+    },
+    {
+        "id": "target-deck-007",
+        "kind": "bret",
+        "x": 395,
+        "y": 345,
+        "name": "Target Deck 7",
+        "type": "Target deck",
+        "description": "Target deck 7 of 15. Targets: Northern Albino Raccoon (at night), Canada Goose, North American White River Otter. The circles are approximate: Bret marks the exact search areas on the map once he sends the deck.",
+        "screenshot": null,
+        "areas": [
+            [395, 345, 12],
+            [371, 397, 12],
+            [402, 413, 12]
+        ]
+    },
+    {
+        "id": "target-deck-008",
+        "kind": "bret",
+        "x": 475,
+        "y": 312,
+        "name": "Target Deck 8",
+        "type": "Target deck",
+        "description": "Target deck 8 of 15. Targets: Gloriana Opossum (at night), Spotted Wild Boar, American Black Bear. The circles are approximate: Bret marks the exact search areas on the map once he sends the deck.",
+        "screenshot": null,
+        "areas": [
+            [475, 312, 12],
+            [333, 461, 12],
+            [345, 313, 12]
+        ]
+    },
+    {
+        "id": "target-deck-009",
+        "kind": "bret",
+        "x": 316,
+        "y": 551,
+        "name": "Target Deck 9",
+        "type": "Target deck",
+        "description": "Target deck 9 of 15. Targets: Leonida Black Bobcat, Blue Axanthic Iguana, Gulf Coast Box Turtle. The circles are approximate: Bret marks the exact search areas on the map once he sends the deck.",
+        "screenshot": null,
+        "areas": [
+            [316, 551, 12],
+            [311, 538, 12],
+            [318, 579, 12]
+        ]
+    },
+    {
+        "id": "target-deck-010",
+        "kind": "bret",
+        "x": 450,
+        "y": 364,
+        "name": "Target Deck 10: Musk Glands and Gator Skin",
+        "type": "Target deck",
+        "description": "Target deck 10 of 15. Targets: Mosaic Mottled Duck, Albino American Alligator, Round-tailed Muskrat. The circles are approximate: Bret marks the exact search areas on the map once he sends the deck.",
+        "screenshot": null,
+        "areas": [
+            [450, 364, 12],
+            [393, 461, 12],
+            [402, 413, 12]
+        ]
+    },
+    {
+        "id": "target-deck-011",
+        "kind": "bret",
+        "x": 421,
+        "y": 611,
+        "name": "Target Deck 11: Iguana Glands and Turtle Meat",
+        "type": "Target deck",
+        "description": "Target deck 11 of 15. Targets: Super Red Iguana, Softshell Turtle, Piebald Whitetail Buck. The circles are approximate: Bret marks the exact search areas on the map once he sends the deck.",
+        "screenshot": null,
+        "areas": [
+            [421, 611, 12],
+            [473, 654, 12],
+            [372, 745, 12]
+        ]
+    },
+    {
+        "id": "target-deck-012",
+        "kind": "bret",
+        "x": 378,
+        "y": 448,
+        "name": "Target Deck 12: Rare Pelts and Rarer Glands",
+        "type": "Target deck",
+        "description": "Target deck 12 of 15. Targets: Northern Silver Coyote, Soot-Spotted Cottontail Rabbit, Albino Spectacled Caiman. The circles are approximate: Bret marks the exact search areas on the map once he sends the deck.",
+        "screenshot": null,
+        "areas": [
+            [378, 448, 12],
+            [396, 608, 12],
+            [397, 625, 12]
+        ]
     }
 ]

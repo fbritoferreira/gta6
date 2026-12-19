@@ -27,6 +27,7 @@ import { copy } from "./copy";
 import { LICENSE_URL, REPO_URL } from "./repo";
 import { splitFacts } from "./facts";
 import { dir, t } from "./i18n";
+import { circle } from "./geo";
 import { lngLatToUnits, TILES, tilePath, toLeafletZoom, toMapZoom, unitsToLngLat } from "./coords";
 import {
   districtAt,
@@ -354,6 +355,20 @@ export async function createMap(o: MapOptions) {
       };
     }),
   });
+  // Search areas: a translucent disc in the category colour under the pin, for what roams instead of sitting
+  // at one spot (a deck's animals). Found ones go when found ones are hidden, like their pins.
+  const areaData = (): GeoJSON.FeatureCollection<GeoJSON.Polygon> => ({
+    type: "FeatureCollection",
+    features: items
+      .filter((it) => it.areas && visible(it))
+      .flatMap((it) =>
+        it.areas!.map(([x, y, r]) => ({
+          type: "Feature" as const,
+          geometry: { type: "Polygon" as const, coordinates: [circle(x, y, r).map(([cx, cy]) => lngLat(cx, cy))] },
+          properties: { colour: catBy[it.kind].colour, done: o.isFound(it.id) ? 1 : 0 },
+        })),
+      ),
+  });
   const districtData: GeoJSON.FeatureCollection<GeoJSON.MultiPolygon> = {
     type: "FeatureCollection",
     features: districts.map((d) => ({
@@ -384,6 +399,7 @@ export async function createMap(o: MapOptions) {
         attribution,
       },
       districts: { type: "geojson", data: districtData, promoteId: "name" },
+      areas: { type: "geojson", data: areaData() },
       pins: {
         type: "geojson",
         data: pinData(),
@@ -414,6 +430,18 @@ export async function createMap(o: MapOptions) {
           "line-dasharray": [5 / 1.5, 6 / 1.5],
           "line-opacity": hovered(0.95, 0.5),
         },
+      },
+      {
+        id: "area-fill",
+        type: "fill",
+        source: "areas",
+        paint: { "fill-color": ["get", "colour"], "fill-opacity": ["case", ["==", ["get", "done"], 1], 0.08, 0.22] },
+      },
+      {
+        id: "area-line",
+        type: "line",
+        source: "areas",
+        paint: { "line-color": ["get", "colour"], "line-width": 2, "line-opacity": 0.8 },
       },
       {
         id: "clusters",
@@ -790,6 +818,7 @@ export async function createMap(o: MapOptions) {
 
   function render() {
     void map.getSource<GeoJSONSource>("pins")!.setData(pinData());
+    void map.getSource<GeoJSONSource>("areas")!.setData(areaData());
     const show = filters.labels ? "visible" : "none";
     map.setLayoutProperty("district-fill", "visibility", show);
     map.setLayoutProperty("district-line", "visibility", show);

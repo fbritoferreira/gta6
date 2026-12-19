@@ -209,6 +209,9 @@ Everything here lives in `public/` and is served as is.
   it as found, and `completion: true` on the categories the in-game 100% Completion checklist counts. Kenton's seven
   treasure sets are the `treasure` category (loose gold doubloons go in `doubloon`), and `bret` holds the three
   target decks with a fixed spot (13 to 15); decks 1 to 12 are search areas Bret marks in the game.
+- `areas` (optional, on a location): search areas for something that roams instead of sitting at the pin, as
+  `[x, y, radius]` in map units. The map draws each as a see-through circle in the category colour under the pin;
+  Bret's target decks 1 to 12 use it, with approximate circles on the named areas.
 - `pnpm validate` also lists possible duplicates to check by hand (same name close together, or two entries at the
   same coordinates); they are notes, not errors, since some are real pairs. A pair checked and kept goes in
   `data/not-duplicates.json` (its ids and a reason) so it isn't listed again.
