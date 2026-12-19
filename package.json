@@ -32,7 +32,7 @@
   },
   "dependencies": {
     "@solidjs/web": "2.0.5",
-    "maplibre-gl": "6.21.0",
+    "maplibre-gl": "6.22.0",
     "solid-js": "2.0.5"
   },
   "devDependencies": {
