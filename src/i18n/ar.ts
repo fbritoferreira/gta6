@@ -27,6 +27,7 @@ export const ar: Dict = {
   onlyDistrict: "{name} فقط، {progress}",
   districts: "المناطق",
   hideFound: "إخفاء ما تم العثور عليه",
+  completionChecklist: "قائمة إكمال 100%",
   standardEdition: "الإصدار العادي",
   shareProgressTitle: "انسخ رابطًا ينقل قائمة ما عثرت عليه إلى جهاز آخر",
   shareProgress: "مشاركة التقدم",

@@ -60,7 +60,7 @@ The side panel files categories under tabs (All, Collectibles, Activities, Crime
 switch that shows or hides all of it, and its tab a bar for how much is found; **Show all** and **Hide all** cover every
 group, and **Only** on a row leaves just that category. A first visit starts with every category off; after that the
 map reopens as you left it (filters, view and panel, kept in the browser). Opening someone's link doesn't change that. **Options** holds District
-names, Hide found and Standard edition; **⋯** holds Embed map, Copy link and the language menu.
+names, Hide found, 100% checklist (only the categories the in-game 100% Completion list counts, found ones hidden) and Standard edition; **⋯** holds Embed map, Copy link and the language menu.
 
 "Found" progress is kept in the browser. **Share progress** (in **Options**) copies a link (`?progress=...`, one character per 6 trackable locations, about 300 today) that
 carries it to another device: opening the link asks whether to replace that device's progress or add to it. The link
@@ -205,8 +205,8 @@ Everything here lives in `public/` and is served as is.
   same category within 0.5 units and sharing a word, like "Marina" by "Peacock Bay Marina") is shown once. When the
   names don't show it, give the place `"same_as": "<location id>"` ("Watkins Auto Parts" is Moses's shop). The map
   merges these when it loads (`src/merge.ts`), and the place's old `?id=` and `/l/<id>/` links lead to the location.
-- `data/categories.json`: every `kind` with its name, colour, icon (an emoji glyph), group, and whether players can mark
-  it as found.
+- `data/categories.json`: every `kind` with its name, colour, icon (an emoji glyph), group, whether players can mark
+  it as found, and `completion: true` on the categories the in-game 100% Completion checklist counts.
 - `pnpm validate` also lists possible duplicates to check by hand (same name close together, or two entries at the
   same coordinates); they are notes, not errors, since some are real pairs. A pair checked and kept goes in
   `data/not-duplicates.json` (its ids and a reason) so it isn't listed again.

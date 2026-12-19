@@ -11,6 +11,8 @@ export type Kind = {
   icon: string;
   group: string;
   pinnable: boolean;
+  /** Counts toward the in-game 100% Completion checklist. */
+  completion?: boolean;
 };
 export type Item = {
   id: string;
@@ -158,6 +160,8 @@ export async function loadData() {
     shownKinds,
     districts,
     defaultKinds: shownKinds.filter((k) => k.group !== "Places").map((k) => k.key),
+    /** What the 100% checklist filter shows. */
+    completionKinds: shownKinds.filter((k) => k.completion).map((k) => k.key),
     /** Place ids folded into a location (src/merge.ts), so old ?id= links still open it. */
     merged,
     /** A category group's name in the current language; the English key stays for logic. */

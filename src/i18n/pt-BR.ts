@@ -25,6 +25,7 @@ export const ptBR: Dict = {
   onlyDistrict: "Só {name}, {progress}",
   districts: "Bairros",
   hideFound: "Ocultar encontrados",
+  completionChecklist: "Checklist de 100%",
   standardEdition: "Edição padrão",
   shareProgressTitle: "Copiar um link que leva sua lista de encontrados para outro dispositivo",
   shareProgress: "Compartilhar progresso",

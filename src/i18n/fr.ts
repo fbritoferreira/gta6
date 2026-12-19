@@ -24,6 +24,7 @@ export const fr: Dict = {
   onlyDistrict: "Seulement {name}, {progress}",
   districts: "Quartiers",
   hideFound: "Masquer les trouvés",
+  completionChecklist: "Liste des 100 %",
   standardEdition: "Édition standard",
   shareProgressTitle: "Copier un lien contenant votre progression pour un autre appareil",
   shareProgress: "Partager la progression",

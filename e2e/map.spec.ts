@@ -354,3 +354,13 @@ test("an old ?view= link opens centred on the same spot", async ({ page }) => {
     expect(Math.abs(y - gy)).toBeLessThan(40);
   }
 });
+
+test("100% checklist shows only the categories that count, with found ones hidden", async ({ page, isMobile }) => {
+  test.skip(isMobile, "the panel starts closed on phones");
+  await page.goto("./");
+  await page.getByRole("button", { name: "Options" }).click();
+  await page.getByRole("checkbox", { name: "100% checklist" }).check();
+  await expect(page).toHaveURL(/hidefound=1/);
+  await expect(page.locator(".kind", { hasText: "Cocaine flamingos" }).locator("input")).toBeChecked();
+  await expect(page.locator(".kind", { hasText: "Hidden packages" }).locator("input")).not.toBeChecked();
+});

@@ -26,6 +26,7 @@ export const pl: Dict = {
   onlyDistrict: "Tylko {name}, {progress}",
   districts: "Dzielnice",
   hideFound: "Ukryj znalezione",
+  completionChecklist: "Lista na 100%",
   standardEdition: "Edycja standardowa",
   shareProgressTitle: "Skopiuj link z listą znalezionych, aby przenieść ją na inne urządzenie",
   shareProgress: "Przenieś postęp",

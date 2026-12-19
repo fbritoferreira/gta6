@@ -26,6 +26,7 @@ export const ru: Dict = {
   onlyDistrict: "Только {name}, {progress}",
   districts: "Районы",
   hideFound: "Скрыть найденное",
+  completionChecklist: "Чек-лист 100%",
   standardEdition: "Стандартное издание",
   shareProgressTitle: "Скопировать ссылку с вашим списком найденного для другого устройства",
   shareProgress: "Перенести прогресс",

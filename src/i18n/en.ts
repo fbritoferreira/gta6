@@ -25,6 +25,7 @@ export const en = {
   onlyDistrict: "Only {name}, {progress}",
   districts: "Districts",
   hideFound: "Hide found",
+  completionChecklist: "100% checklist",
   standardEdition: "Standard edition",
   shareProgressTitle: "Copy a link that carries your found list to another device",
   shareProgress: "Share progress",
