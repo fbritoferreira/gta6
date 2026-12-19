@@ -47,3 +47,12 @@ export function realWorldUrl(it: Pick<Item, "id" | "name" | "real_life">) {
     current: it.real_life,
   });
 }
+
+// A conservative cap: a longer pre-filled URL risks being rejected, so the link is pasted instead.
+const MAX_URL = 8000;
+
+/** Opens the guide-submission form with the share link filled in; undefined when the URL would be too long. */
+export function guideSubmitUrl(title: string, link: string) {
+  const url = issueUrl({ template: "guide.yml", title: `Guide: ${title}`, link });
+  return url.length > MAX_URL ? undefined : url;
+}

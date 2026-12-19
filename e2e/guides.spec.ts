@@ -288,6 +288,31 @@ test("Copy and edit asks before replacing a draft that has something in it", asy
   await expect(page.getByLabel("Title")).toHaveValue("Theirs");
 });
 
+test("Submit to gallery opens the guide form in a new tab with the title and share link", async ({ page, context }) => {
+  await page.goto("./");
+  await mapReady(page);
+  await openPanel(page);
+  await page.getByRole("tab", { name: "Guides" }).click();
+  await page.getByRole("button", { name: "New guide" }).click();
+  await page.getByLabel("Title").fill("Submit me");
+  await expect(page.getByRole("button", { name: "Submit to gallery" })).toBeDisabled();
+  await page.getByRole("button", { name: "+ Note step" }).click();
+  await page.getByRole("textbox", { name: "+ Note step" }).fill("Start here");
+  await page.keyboard.press("Enter");
+  await expect(steps(page)).toHaveCount(1);
+  await expect(page.getByRole("button", { name: "Submit to gallery" })).toBeEnabled();
+  const popupPromise = context.waitForEvent("page");
+  await context.route("https://github.com/**", (r) => r.fulfill({ body: "ok" }));
+  await page.getByRole("button", { name: "Submit to gallery" }).click();
+  const tab = await popupPromise;
+  await tab.waitForLoadState();
+  const url = new URL(tab.url());
+  expect(url.pathname).toMatch(/\/issues\/new$/);
+  expect(url.searchParams.get("template")).toBe("guide.yml");
+  expect(url.searchParams.get("title")).toBe("Guide: Submit me");
+  expect(url.searchParams.get("link")).toMatch(/#guide=./);
+});
+
 test("while picking pins for a guide, a cluster click still zooms in", async ({ page }) => {
   test.skip(page.viewportSize()!.width < 800, "finds a cluster by hovering");
   await page.goto("./?kinds=package&view=1/500/480");

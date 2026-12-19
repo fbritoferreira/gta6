@@ -109,6 +109,8 @@ export const ru: Dict = {
   guideMoveDown: "Ниже",
   guideRemoveStep: "Убрать шаг",
   guideShare: "Поделиться ссылкой",
+  guideSubmit: "Отправить в галерею",
+  guideSubmitPaste: "Ссылка скопирована. Вставьте её в поле Share link формы.",
   guideDone: "Готово",
   guideLimit: "В гиде может быть не больше {n} шагов.",
   guideHint: "Нажмите на метку на карте, чтобы добавить её шагом.",

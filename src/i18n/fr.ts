@@ -105,6 +105,8 @@ export const fr: Dict = {
   guideMoveDown: "Descendre",
   guideRemoveStep: "Supprimer l'étape",
   guideShare: "Partager le lien",
+  guideSubmit: "Proposer à la galerie",
+  guideSubmitPaste: "Le lien est copié. Collez-le dans le champ Share link du formulaire.",
   guideDone: "Terminer la modification",
   guideLimit: "Un guide peut avoir au plus {n} étapes.",
   guideHint: "Cliquez sur un repère de la carte pour l'ajouter comme étape.",

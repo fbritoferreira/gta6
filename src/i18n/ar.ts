@@ -107,6 +107,8 @@ export const ar: Dict = {
   guideMoveDown: "نقل لأسفل",
   guideRemoveStep: "إزالة الخطوة",
   guideShare: "مشاركة الرابط",
+  guideSubmit: "إرسال إلى المعرض",
+  guideSubmitPaste: "تم نسخ الرابط. الصقه في حقل Share link في النموذج.",
   guideDone: "تم التعديل",
   guideLimit: "يمكن أن يحتوي الدليل على {n} خطوة كحد أقصى.",
   guideHint: "انقر على دبوس في الخريطة لإضافته كخطوة.",

@@ -1,6 +1,7 @@
 import { createSignal, For, onCleanup, Show } from "solid-js";
 import { LIMITS, type Step } from "../guide.ts";
 import { copy } from "../copy";
+import { guideSubmitUrl } from "../report";
 import { useApp } from "../state";
 import { t } from "../i18n";
 
@@ -13,6 +14,7 @@ export function GuideEditor() {
   const [note, setNote] = createSignal("");
   // Encoding can fail (a browser without CompressionStream): Share link is then disabled, not left copying nothing.
   const [shareFailed, setShareFailed] = createSignal(false);
+  const [paste, setPaste] = createSignal(false);
   let dragFrom = -1;
 
   const label = (step: Step) =>
@@ -194,10 +196,37 @@ export function GuideEditor() {
         >
           {t("guideShare")}
         </button>
+        <button
+          type="button"
+          class="btn"
+          disabled={!draft().title.trim() || !draft().steps.length || shareFailed()}
+          onClick={(e) => {
+            const btn = e.currentTarget;
+            setPaste(false);
+            guides.shareLink().then(
+              (link) => {
+                const url = guideSubmitUrl(draft().title, link);
+                if (!url) {
+                  void copy(link, btn);
+                  setPaste(true);
+                }
+                open(url ?? guideSubmitUrl(draft().title, "")!, "_blank", "noopener");
+              },
+              () => setShareFailed(true),
+            );
+          }}
+        >
+          {t("guideSubmit")}
+        </button>
         <button type="button" class="btn" onClick={() => guides.stopEditing()}>
           {t("guideDone")}
         </button>
       </div>
+      <Show when={paste()}>
+        <p class="guide-error" role="status">
+          {t("guideSubmitPaste")}
+        </p>
+      </Show>
     </div>
   );
 }

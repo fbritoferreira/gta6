@@ -111,6 +111,8 @@ export const en = {
   guideMoveDown: "Move down",
   guideRemoveStep: "Remove step",
   guideShare: "Share link",
+  guideSubmit: "Submit to gallery",
+  guideSubmitPaste: "The link is copied. Paste it into the Share link field of the form.",
   guideDone: "Done editing",
   guideLimit: "A guide can have at most {n} steps.",
   guideHint: "Click a pin on the map to add it as a step.",

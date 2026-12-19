@@ -107,6 +107,8 @@ export const pt: Dict = {
   guideMoveDown: "Descer",
   guideRemoveStep: "Remover passo",
   guideShare: "Partilhar ligação",
+  guideSubmit: "Enviar para a galeria",
+  guideSubmitPaste: "A ligação foi copiada. Cola-a no campo Share link do formulário.",
   guideDone: "Concluir edição",
   guideLimit: "Um guia pode ter no máximo {n} passos.",
   guideHint: "Clica num marcador no mapa para o adicionar como passo.",
