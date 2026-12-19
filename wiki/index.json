@@ -7,11 +7,6 @@
       "markers": 133
     },
     {
-      "title": "Map:GTA VI: Collectible Cards",
-      "path": "maps/card.json",
-      "markers": 596
-    },
-    {
       "title": "Map:GTA VI: SCOOP Containers",
       "path": "maps/scoop.json",
       "markers": 392
@@ -332,10 +327,6 @@
     {
       "title": "Standout Vehicles",
       "path": "articles/30.wiki"
-    },
-    {
-      "title": "Peewees Scavenger Hunt",
-      "path": "articles/31.wiki"
     }
   ]
 }
