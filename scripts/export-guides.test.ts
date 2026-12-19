@@ -29,6 +29,12 @@ describe("buildGuidePage", () => {
     expect(page).toContain("Note &lt;u&gt;here&lt;/u&gt;");
   });
 
+  it("credits only the licence when there is no author", () => {
+    expect(page).toContain("Guide by <bdi");
+    const bare = buildGuidePage("fast-run", { ...guide, author: "" }, items, site, en);
+    expect(bare).toContain(`<p class="muted">CC BY 4.0</p>`);
+  });
+
   it("marks guide text with its own language", () => {
     expect(page).toContain('<h1 lang="pt" dir="auto">');
   });
@@ -65,5 +71,13 @@ describe("buildGuideIndex", () => {
     expect(html.indexOf("Alpha")).toBeLessThan(html.indexOf("Zeta"));
     expect(html).toContain('href="../g/a/"');
     expect(html).toContain(`${site}/guides/`);
+  });
+
+  it("shows each guide's author, language name and a localized step count", () => {
+    const html = buildGuideIndex([{ slug: "a", guide }], site, pageLang("fr"));
+    expect(html).toContain("Ann &quot;A&quot; &lt;i&gt;</bdi> · ");
+    expect(html).toContain(`<bdi lang="pt">Português (Portugal)</bdi> · Étapes: 3`);
+    const bare = buildGuideIndex([{ slug: "a", guide: { ...guide, author: "", lang: "nl" } }], site, en);
+    expect(bare).toContain(`<span class="muted"><bdi lang="nl">nl</bdi> · Steps: 3</span>`);
   });
 });

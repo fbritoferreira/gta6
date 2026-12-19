@@ -178,6 +178,5 @@ export const ru: Dict = {
   hubGuidesIntro: "Пошаговые руководства по карте GTA 6 от игроков.",
   pageGuideBy: "Автор руководства: {author}, CC BY 4.0",
   pageGuideSteps: "Шаги",
-  pageGuideOpen: "Открыть на карте",
   guideGallery: "Галерея руководств",
 };

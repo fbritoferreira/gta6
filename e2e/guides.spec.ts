@@ -389,3 +389,16 @@ test("Share link is disabled when the guide cannot be encoded", async ({ page })
   await page.getByLabel("Title").fill("Broken now"); // the link is encoded again as the draft changes
   await expect(share).toBeDisabled();
 });
+
+test("the Guides tab asks for the gallery index once per page load", async ({ page }) => {
+  let asked = 0;
+  page.on("request", (r) => {
+    if (r.url().endsWith("/guides/index.json")) asked++;
+  });
+  await page.goto("./");
+  await mapReady(page);
+  await openPanel(page);
+  for (const tab of ["Guides", /^All/, "Guides"]) await page.getByRole("tab", { name: tab }).click();
+  await expect(page.getByRole("button", { name: "New guide" })).toBeVisible();
+  expect(asked).toBe(1);
+});

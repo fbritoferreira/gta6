@@ -181,7 +181,6 @@ export const en = {
   hubGuidesIntro: "Step-by-step guides on the GTA 6 map, shared by players.",
   pageGuideBy: "Guide by {author}, CC BY 4.0",
   pageGuideSteps: "Steps",
-  pageGuideOpen: "Open on the map",
   guideGallery: "Browse the guide gallery",
 } as const;
 

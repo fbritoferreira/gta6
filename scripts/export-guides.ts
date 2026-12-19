@@ -6,11 +6,15 @@
 import type { Guide } from "../src/guide.ts";
 import { breadcrumbLd, buildHub } from "./export-hubs.ts";
 import { alternates, languageLinks, mapLink, type PageLang } from "./page-lang.ts";
+import { LANGS } from "../src/i18n.ts";
 
 const esc = (s: string) =>
   s.replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]!);
 
 const DESCRIPTION_MAX = 155;
+
+/** The guide's language by its own name where the site has one, else its tag. */
+const langName = (tag: string) => (Object.hasOwn(LANGS, tag) ? LANGS[tag as keyof typeof LANGS] : tag);
 
 const homeCrumb = (siteUrl: string, loc: PageLang): [string, string] => [
   "Open GTA 6 Map",
@@ -34,7 +38,7 @@ export function buildGuideIndex(guides: { slug: string; guide: Guide }[], siteUr
     links: `<ul>\n${sorted
       .map(
         ({ slug, guide }) =>
-          `<li><a href="../g/${esc(slug)}/"><bdi lang="${esc(guide.lang)}" dir="auto">${esc(guide.title)}</bdi></a> <span class="muted"><bdi lang="${esc(guide.lang)}" dir="auto">${esc(guide.author)}</bdi>, ${guide.steps.length}</span></li>`,
+          `<li><a href="../g/${esc(slug)}/"><bdi lang="${esc(guide.lang)}" dir="auto">${esc(guide.title)}</bdi></a> <span class="muted">${guide.author ? `<bdi lang="${esc(guide.lang)}" dir="auto">${esc(guide.author)}</bdi> · ` : ""}<bdi lang="${esc(guide.lang)}">${esc(langName(guide.lang))}</bdi> · ${esc(t("pageGuideSteps"))}: ${guide.steps.length}</span></li>`,
       )
       .join("\n")}\n</ul>`,
     crumbs: [homeCrumb(siteUrl, loc), [t("hubGuides"), `${siteUrl}/${loc.prefix}guides/`]],
@@ -56,10 +60,10 @@ export function buildGuidePage(
   const up = "../".repeat((loc.prefix + path).split("/").filter(Boolean).length);
   const own = `lang="${esc(guide.lang)}" dir="auto"`;
   const description = (guide.intro || t("hubGuidesIntro")).slice(0, DESCRIPTION_MAX);
-  const byLine = esc(t("pageGuideBy", { author: "\u0000" })).replace(
-    "\u0000",
-    `<bdi ${own}>${esc(guide.author)}</bdi>`,
-  );
+  // No author: the credit is just the licence.
+  const byLine = guide.author
+    ? esc(t("pageGuideBy", { author: "\u0000" })).replace("\u0000", `<bdi ${own}>${esc(guide.author)}</bdi>`)
+    : "CC BY 4.0";
   const step = (s: Guide["steps"][number]) => {
     if (!("id" in s)) return `<li><span ${own}>${esc(s.note)}</span></li>`;
     const it = items.get(s.id);

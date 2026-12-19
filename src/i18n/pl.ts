@@ -176,6 +176,5 @@ export const pl: Dict = {
   hubGuidesIntro: "Poradniki krok po kroku na mapie GTA 6, udostępnione przez graczy.",
   pageGuideBy: "Poradnik autorstwa {author}, CC BY 4.0",
   pageGuideSteps: "Kroki",
-  pageGuideOpen: "Otwórz na mapie",
   guideGallery: "Przeglądaj galerię poradników",
 };

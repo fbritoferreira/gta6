@@ -5,18 +5,22 @@ import { GuideEditor } from "./GuideEditor";
 import { lang, t } from "../i18n";
 import { PREFIX } from "../pagePrefix.ts";
 
+/** Whether the gallery lists any guide: guides/index.json, fetched once per page load however often the tab mounts. */
+let galleryCheck: Promise<boolean> | undefined;
+const hasGallery = () =>
+  (galleryCheck ??= fetch("guides/index.json")
+    .then((r) => (r.ok ? r.json() : []))
+    .then((list: unknown) => Array.isArray(list) && list.length > 0)
+    .catch(() => false));
+
 const MARK = { done: "✓", current: "▶", todo: "", removed: "" };
 
 /** The Guides tab: the guide being followed, its steps and how far along it is, or what guides are. */
 export function GuidePanel() {
   const app = useApp();
   const guides = app.guides;
-  // Fetched once, when the panel mounts (tiny). The gallery link shows only when there is a guide.
   const [gallery, setGallery] = createSignal(false);
-  fetch("guides/index.json")
-    .then((r) => (r.ok ? r.json() : []))
-    .then((list: unknown) => setGallery(Array.isArray(list) && list.length > 0))
-    .catch(() => {});
+  void hasGallery().then(setGallery);
   // Copy and edit would replace a draft that has something in it, so it asks first.
   const [asking, setAsking] = createSignal(false);
   const hasDraft = () => !!guides.draft()?.title || !!guides.draft()?.steps.length;

@@ -176,6 +176,5 @@ export const ar: Dict = {
   hubGuidesIntro: "أدلة خطوة بخطوة على خريطة GTA 6 يشاركها اللاعبون.",
   pageGuideBy: "دليل من {author}، CC BY 4.0",
   pageGuideSteps: "الخطوات",
-  pageGuideOpen: "فتح على الخريطة",
   guideGallery: "تصفّح معرض الأدلة",
 };

@@ -48,7 +48,7 @@ keep their English slugs, each page links its other languages (and tells search 
 on the map" opens the map in the page's language. Arabic pages read right to left.
 
 The map keeps working with no signal. After one visit, `public/sw.js` (a service worker) answers from the browser's
-cache when the network doesn't: the page and data are fetched fresh when online, and tiles, pins and screenshots are
+cache when the network doesn't: the page, data and gallery guides are fetched fresh when online, and tiles, pins and screenshots are
 kept once viewed (shown from the cache, then refreshed in the background, so a replaced screenshot shows
 on the next visit). Areas you have never zoomed into stay blank offline. It only runs in the built site, not in
 `pnpm dev`.
@@ -118,7 +118,7 @@ or a missing `index.json` entry, so fix a guide whose pin was removed before mer
 ### Gallery pages
 
 The build writes a plain HTML page for every gallery guide, in every language (`scripts/export-guides.ts`): `/guides/` lists
-them by title and `/g/<slug>/` shows one (title, author, intro, ordered steps, each location linking to its `/l/<id>/` page
+them by title (with author, language and step count) and `/g/<slug>/` shows one (title, author, intro, ordered steps, each location linking to its `/l/<id>/` page
 when it has one, and an **Open on the map** link to `/?guide=<slug>`). Other languages sit under their prefix, like
 `/pt-pt/guides/` and `/ar/g/<slug>/`, with `hreflang` links between them, and both are in the sitemaps. With no guides in
 the gallery none of these pages is written, and the Guides tab shows its **Browse the guide gallery** link only once

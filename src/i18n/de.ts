@@ -175,6 +175,5 @@ export const de: Dict = {
   hubGuidesIntro: "Schritt-für-Schritt-Anleitungen auf der GTA-6-Karte, von Spielern geteilt.",
   pageGuideBy: "Anleitung von {author}, CC BY 4.0",
   pageGuideSteps: "Schritte",
-  pageGuideOpen: "Auf der Karte öffnen",
   guideGallery: "Anleitungen durchstöbern",
 };
