@@ -72,7 +72,7 @@ export function GuidePanel() {
             >
               <span role="group" aria-label={t("guideReplaceAsk")} class="guide-ask">
                 <span>{t("guideReplaceAsk")}</span>
-                <button type="button" class="btn" onClick={copyEdit}>
+                <button type="button" class="btn" ref={(el) => queueMicrotask(() => el.focus())} onClick={copyEdit}>
                   {t("guideReplace")}
                 </button>
                 <button type="button" class="btn" onClick={() => setAsking(false)}>

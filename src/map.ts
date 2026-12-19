@@ -835,7 +835,8 @@ export async function createMap(o: MapOptions) {
       return o.onPickPoint(x, y);
     }
     const f = hit(e.point);
-    if (picking === "pin") return f?.layer.id === "pins" ? o.onPickPin(String(f.properties.id)) : undefined;
+    // Making a guide takes over pin clicks only: clusters still zoom in, so their pins can be reached.
+    if (picking === "pin" && f?.layer.id === "pins") return o.onPickPin(String(f.properties.id));
     if (!f) return;
     if (f.layer.id === "guide-steps") openStep(f.properties);
     else if (f.layer.id === "pins") openItem(byId.get(String(f.properties.id))!);

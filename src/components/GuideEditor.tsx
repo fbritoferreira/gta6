@@ -11,6 +11,8 @@ export function GuideEditor() {
   const draft = () => guides.draft()!;
   const [adding, setAdding] = createSignal(false);
   const [note, setNote] = createSignal("");
+  // Encoding can fail (a browser without CompressionStream): Share link is then disabled, not left copying nothing.
+  const [shareFailed, setShareFailed] = createSignal(false);
   let dragFrom = -1;
 
   const label = (step: Step) =>
@@ -166,7 +168,6 @@ export function GuideEditor() {
             type="button"
             class="btn"
             disabled={!note().trim()}
-            aria-pressed={guides.pending() !== undefined ? "true" : "false"}
             onClick={() => {
               guides.place(note().trim());
               closeNote();
@@ -182,10 +183,13 @@ export function GuideEditor() {
         <button
           type="button"
           class="btn guide-next"
-          disabled={!draft().title.trim() || !draft().steps.length}
+          disabled={!draft().title.trim() || !draft().steps.length || shareFailed()}
           onClick={(e) => {
             const btn = e.currentTarget;
-            void guides.shareLink().then((link) => copy(link, btn));
+            guides.shareLink().then(
+              (link) => copy(link, btn),
+              () => setShareFailed(true),
+            );
           }}
         >
           {t("guideShare")}

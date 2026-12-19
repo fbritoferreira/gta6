@@ -178,7 +178,7 @@ test("new guide: click two pins and add a placed note, reorder with the keyboard
   }
   const map = (await page.locator("#map").boundingBox())!;
   await page.mouse.click(map.x + map.width * 0.9, map.y + map.height * 0.1);
-  await openPanel(page);
+  await expect(page.locator("body")).not.toHaveClass(/closed/); // a phone's panel comes back with the note
   await expect(steps(page)).toHaveCount(3);
   await expect(steps(page).nth(2)).toContainText("Meet <i>here</i>");
 
@@ -272,6 +272,55 @@ test("Copy and edit asks before replacing a draft that has something in it", asy
   await page.getByRole("button", { name: "Done editing" }).click();
 
   await page.getByRole("button", { name: "Copy and edit" }).click();
-  await page.getByRole("button", { name: "Replace", exact: true }).click();
+  await expect(page.getByRole("button", { name: "Replace", exact: true })).toBeFocused();
+  await page.keyboard.press("Enter");
   await expect(page.getByLabel("Title")).toHaveValue("Theirs");
+});
+
+test("while picking pins for a guide, a cluster click still zooms in", async ({ page }) => {
+  test.skip(page.viewportSize()!.width < 800, "finds a cluster by hovering");
+  await page.goto("./?kinds=package&view=1/500/480");
+  await mapReady(page);
+  await openPanel(page);
+  await page.getByRole("tab", { name: "Guides" }).click();
+  await page.getByRole("button", { name: "New guide" }).click();
+  await still(page);
+  const before = await page.evaluate(() => new URLSearchParams(location.search).get("view"));
+  // Hover across the map, right of the panel, until the tip names a cluster.
+  const map = (await page.locator("#map").boundingBox())!;
+  const side = (await page.locator("#side").boundingBox())!;
+  let found: { x: number; y: number } | undefined;
+  for (let y = map.y + 40; !found && y < map.y + map.height - 40; y += 24)
+    for (let x = side.x + side.width + 40; !found && x < map.x + map.width - 40; x += 24) {
+      await page.mouse.move(x, y);
+      const tip = await page.evaluate(() => document.querySelector(".maplibregl-popup.tip")?.textContent ?? "");
+      if (/locations/.test(tip)) found = { x, y };
+    }
+  expect(found).toBeDefined();
+  await page.mouse.click(found!.x, found!.y);
+  await expect.poll(() => page.evaluate(() => new URLSearchParams(location.search).get("view"))).not.toBe(before);
+  await expect(steps(page)).toHaveCount(0); // nothing added
+});
+
+test("Share link is disabled when the guide cannot be encoded", async ({ page }) => {
+  await page.goto("./");
+  await mapReady(page);
+  await openPanel(page);
+  await page.getByRole("tab", { name: "Guides" }).click();
+  await page.getByRole("button", { name: "New guide" }).click();
+  await page.getByLabel("Title").fill("Broken");
+  await page.getByRole("button", { name: "+ Note step" }).click();
+  await page.getByRole("textbox", { name: "+ Note step" }).fill("Somewhere");
+  await page.keyboard.press("Enter");
+  await expect(steps(page)).toHaveCount(1);
+  await page.evaluate(() => {
+    (window as unknown as { CompressionStream: unknown }).CompressionStream = class {
+      constructor() {
+        throw new Error("unsupported");
+      }
+    };
+  });
+  const share = page.getByRole("button", { name: "Share link" });
+  await share.click();
+  await expect(share).toBeDisabled();
 });

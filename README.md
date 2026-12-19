@@ -93,9 +93,9 @@ instead. Text in a guide is always shown as plain text, never as HTML.
 **New guide** in the Guides tab opens the editor. Fill in a title, an author and an intro, then add steps: click a pin
 on the map to add that location, or press **+ Note step**, type the note and press **Place on map** to give it a spot
 with one click (Enter adds it without a spot, Escape cancels placing). While you edit, the map draws your steps instead
-of the guide you follow, and clicking a pin adds it rather than opening its popup. Each step has **Move up** and
-**Move down** buttons (rows can also be dragged), a remove button and, for a location, an optional tip. **Copy and
-edit** on a guide you follow starts from a copy of it.
+of the guide you follow, and clicking a pin adds it rather than opening its popup (a cluster still zooms in). Each step
+has **Move up** and **Move down** buttons (rows can also be dragged), a remove button and, for a location, an optional
+tip. **Copy and edit** on a guide you follow starts from a copy of it.
 
 Your draft is kept in this browser (`guide-draft`), so closing the page loses nothing; **Edit your draft** picks it
 up again. **Share link** copies `#guide=` followed by the draft, compressed, so anyone who opens the link follows the
