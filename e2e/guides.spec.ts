@@ -296,6 +296,7 @@ test("Submit to gallery opens the guide form in a new tab with the title and sha
   await page.getByRole("button", { name: "New guide" }).click();
   await page.getByLabel("Title").fill("Submit me");
   await expect(page.getByRole("link", { name: "Submit to gallery" })).toHaveAttribute("aria-disabled", "true");
+  await expect(page.getByRole("link", { name: "Submit to gallery" })).not.toHaveAttribute("href", /./);
   await page.getByRole("button", { name: "+ Note step" }).click();
   await page.getByRole("textbox", { name: "+ Note step" }).fill("Start here");
   await page.keyboard.press("Enter");

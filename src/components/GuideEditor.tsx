@@ -213,6 +213,10 @@ export function GuideEditor() {
           target="_blank"
           rel="noopener"
           onClick={(e) => {
+            if (!ready()) {
+              e.preventDefault();
+              return;
+            }
             setPaste(false);
             if (submitUrl()) return;
             void copy(link(), e.currentTarget); // too long to pre-fill: the form opens without it

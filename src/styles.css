@@ -1376,9 +1376,13 @@ body.closed .side-toggle {
   margin: 10px 0;
 }
 .guide-actions .btn:disabled,
+.guide-actions .btn[aria-disabled="true"],
 .guide-step .btn:disabled {
   opacity: 0.45;
   cursor: default;
+}
+.guide-actions .btn[aria-disabled="true"] {
+  pointer-events: none;
 }
 .guide-steps {
   display: grid;
