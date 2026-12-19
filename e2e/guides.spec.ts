@@ -242,7 +242,12 @@ test("leaving the Guides tab while editing turns picking off: a pin click opens 
   await page.getByRole("button", { name: "New guide" }).click();
   await page.getByRole("tab", { name: /^Crime/ }).click();
   await page.getByRole("combobox", { name: /search/i }).fill("Cocaine Flamingo");
-  await page.keyboard.press("Enter");
+  // Click the location option: Enter takes the highlighted one, which can be the category instead.
+  await page
+    .getByRole("option", { name: "Cocaine Flamingo" })
+    .filter({ hasNotText: /Show only/ })
+    .first()
+    .click();
   await expect(popup(page).locator("h3")).toContainText("Cocaine Flamingo");
   await still(page);
   const box = (await page.locator(".maplibregl-popup:not(.tip)").boundingBox())!;
