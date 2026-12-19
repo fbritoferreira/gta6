@@ -37,7 +37,9 @@ export function createAppState(data: Data) {
     data.defaultKinds,
   );
   // Looking at someone's link or an embed must not replace the last visit. Reloading our own URL may.
-  const keepSession = !init.embed && (!location.search || location.search === `?${session.query}`);
+  // The guide param is ours, added to the address bar while a gallery guide is followed; session.query has none.
+  const ownSearch = location.search.replace(/([?&])guide=[^&]*&?/, "$1").replace(/[?&]$/, "");
+  const keepSession = !init.embed && (!location.search || ownSearch === `?${session.query}`);
   const itemById = new Map(data.items.map((it) => [it.id, it]));
   // Progress links: the trackable ids in the order the link's bits follow.
   const progressIds = trackableIds(data.items, (kind) => !!data.catBy[kind]?.pinnable);

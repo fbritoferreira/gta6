@@ -21,7 +21,7 @@ export function MapView() {
       openPanel: () => app.setPanelOpen(true),
       onDistrict: (name) => app.showDistrict(name),
       inGuide: (id) => app.guides.includes(id),
-      guideNext: () => app.guides.next(),
+      guideNext: (id) => app.guides.next(id),
       panelWidth: () => (untrack(() => app.state.panel.open) && innerWidth >= 800 ? 402 : 0),
     }).then((map) => {
       app.setMap(() => map);

@@ -140,4 +140,14 @@ describe("guide store", () => {
       expect(a.store.statuses()).toEqual(["todo", "todo", "todo"]);
     }
   });
+
+  it("next(id) from the current step's own location goes on to the next one to do", () => {
+    const a = setup();
+    a.store.follow(guide);
+    flush();
+    a.store.next("a");
+    a.store.next("b");
+    a.store.next();
+    expect(a.calls).toEqual(["focus b", "focus a", "focus a"]);
+  });
 });

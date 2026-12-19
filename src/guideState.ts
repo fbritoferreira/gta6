@@ -17,7 +17,8 @@ export type GuideDeps = {
   flyTo: (x: number, y: number) => void;
 };
 
-type Followed = { guide: Guide; slug?: string };
+/** inline is the #guide= code a link's own guide came in, kept so the address bar can keep it. */
+type Followed = { guide: Guide; slug?: string; inline?: string };
 const TICKS = "guide-ticks";
 
 export function createGuideStore(deps: GuideDeps) {
@@ -54,9 +55,9 @@ export function createGuideStore(deps: GuideDeps) {
     return f ? currentStep(f.guide, ctx()) : -1;
   });
 
-  function follow(guide: Guide, slug?: string) {
+  function follow(guide: Guide, slug?: string, inline?: string) {
     setError(undefined);
-    setFollowed({ guide, slug });
+    setFollowed({ guide, slug, inline });
   }
 
   function go(i: number) {
@@ -78,7 +79,7 @@ export function createGuideStore(deps: GuideDeps) {
       const inline = /^#guide=(.+)$/.exec(hash)?.[1];
       if (inline !== undefined) {
         const g = await decodeGuide(inline);
-        if (g) follow(g);
+        if (g) follow(g, undefined, inline);
         else setError("broken");
         return;
       }
@@ -116,6 +117,19 @@ export function createGuideStore(deps: GuideDeps) {
     },
     /** Goes to one step: its location's popup, or a note's spot on the map. */
     go,
-    next: () => go(untrack(current)),
+    /**
+     * Goes to the first step still to do. From a location's popup (fromId): when that location is the
+     * current step, the next one to do after it, so the button never reopens the same popup.
+     */
+    next(fromId?: string) {
+      const f = untrack(followed);
+      const cur = untrack(current);
+      const step = f?.guide.steps[cur];
+      if (f && step && fromId !== undefined && "id" in step && deps.resolve(step.id) === deps.resolve(fromId)) {
+        const after = untrack(statuses).findIndex((s, i) => i > cur && s === "todo");
+        if (after >= 0) return go(after);
+      }
+      go(cur);
+    },
   };
 }

@@ -59,8 +59,8 @@ export type MapOptions = {
   panelWidth(): number;
   /** Whether a location is a step of the guide being followed. */
   inGuide(id: string): boolean;
-  /** The popup's Next step button: go to the guide's next step to do. */
-  guideNext(): void;
+  /** The popup's Next step button, given the popup's location: go to the next step to do. */
+  guideNext(id: string): void;
 };
 /** A step of the followed guide, as the map draws it. Removed steps are left out. */
 export type GuideMark = {
@@ -732,7 +732,7 @@ export async function createMap(o: MapOptions) {
     const menu = el.querySelector<HTMLElement>(".pop-menu")!;
     for (const a of menu.querySelectorAll("a")) a.addEventListener("click", () => menu.hidePopover());
     const gn = el.querySelector<HTMLButtonElement>("[data-guide-next]");
-    if (gn) gn.onclick = () => o.guideNext();
+    if (gn) gn.onclick = () => o.guideNext(it.id);
     el.querySelector<HTMLButtonElement>("[data-copy]")!.onclick = (e) =>
       copy(`${BASE}?id=${encodeURIComponent(it.id)}`, e.currentTarget as HTMLElement);
     return el;

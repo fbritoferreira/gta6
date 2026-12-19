@@ -21,7 +21,7 @@ export function App(props: { data: Data }) {
       if (!ready || app.init.embed) return;
       const q = new URLSearchParams(query);
       if (guide?.slug) q.set("guide", guide.slug);
-      const hash = guide && !guide.slug ? location.hash : "";
+      const hash = guide?.inline ? `#guide=${guide.inline}` : "";
       history.replaceState(null, "", `${location.pathname}?${q}${hash}`);
     },
   );

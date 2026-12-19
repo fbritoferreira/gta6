@@ -76,10 +76,43 @@ test("reload keeps the guide", async ({ page }) => {
   await expect(page.locator(".guide-title")).toHaveText("Sticky");
 });
 
-test("HTML in the title and a note renders as text", async ({ page }) => {
+test("HTML in the title, author, intro and a note renders as text", async ({ page }) => {
   const html = "<img src=x onerror=window.__x=1>";
-  await open(page, { ...base, title: html, steps: [{ note: html, x: 500, y: 450 }] });
+  await open(page, { ...base, title: html, author: html, intro: html, steps: [{ note: html, x: 500, y: 450 }] });
+  const panel = page.locator("#categories");
   await expect(page.locator(".guide-title")).toHaveText(html);
+  await expect(panel.locator(".muted").first()).toContainText(html);
+  await expect(panel.locator(".guide-intro")).toHaveText(html);
   await expect(steps(page).first()).toContainText(html);
+
+  // Click the note's numbered marker on the map: its popup shows the note as text too.
+  await steps(page).first().getByRole("button", { name: "Go" }).click();
+  if (page.viewportSize()!.width < 800) await page.locator(".side-toggle").dispatchEvent("click"); // the panel covers the map; its toggle sits under it
+  await page.waitForTimeout(1200); // the fly-to
+  const map = (await page.locator("#map").boundingBox())!;
+  await page.mouse.click(map.x + map.width / 2, map.y + map.height / 2);
+  await expect(popup(page)).toContainText(html);
   expect(await page.evaluate(() => (window as unknown as { __x?: number }).__x)).toBeUndefined();
+});
+
+test("Stop following clears the panel and the URL", async ({ page }) => {
+  const errors = watchErrors(page);
+  await open(page, { ...base, title: "Short", steps: [{ id: FLAMINGO }] });
+  await page.mouse.wheel(0, -200);
+  await expect.poll(() => page.evaluate(() => location.search)).toContain("view=");
+  await page.getByRole("button", { name: "Stop following" }).click();
+  await expect(page.locator("#categories .guide-empty")).toBeVisible();
+  await expect(page.locator(".guide-title")).toHaveCount(0);
+  await page.mouse.wheel(0, 200);
+  await expect.poll(() => page.evaluate(() => location.hash)).toBe("");
+  expect(await page.evaluate(() => location.search)).not.toContain("guide");
+  expect(errors).toEqual([]);
+});
+
+test("Next step in a popup moves on from the current step", async ({ page }) => {
+  await open(page, { ...base, title: "Two", steps: [{ id: FLAMINGO }, { id: FLAMINGO_2 }] });
+  await page.locator(".guide-next").click();
+  await expect(popup(page).locator("h3")).toHaveText("Cocaine Flamingo");
+  await popup(page).getByRole("button", { name: "Next step" }).click();
+  await expect(popup(page).locator("h3")).toContainText("beach party");
 });
