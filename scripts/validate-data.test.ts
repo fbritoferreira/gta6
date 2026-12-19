@@ -299,6 +299,11 @@ describe("validateData guides", () => {
     expect(out).toContain("nope");
     expect(out).toContain("index.json");
   });
+  it("reports unparseable guide files instead of throwing", () => {
+    const root = withGuides({ "index.json": [] });
+    writeFileSync(join(root, "guides/bad.json"), "{");
+    expect(validateData(root).join()).toContain("bad.json is not valid JSON");
+  });
   it("flags a guide without a licence", () => {
     const bare = { ...g, license: undefined };
     expect(validateData(withGuides({ "t.json": bare, "index.json": [entry] })).join()).toContain("t.json");

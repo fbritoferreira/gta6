@@ -11,6 +11,14 @@ import { slug } from "./export-hubs.ts";
 const section = (body: string, heading: string) =>
   new RegExp(`^### ${heading}\\s*\\n([\\s\\S]*?)(?=^### |(?![\\s\\S]))`, "m").exec(body)?.[1].trim();
 
+export type GalleryEntry = { slug: string; title: string; author: string; lang: string; steps: number };
+
+/** The public/guides/index.json entries for these guides (by slug), sorted by title then slug. */
+export const galleryIndex = (guides: Record<string, Guide>): GalleryEntry[] =>
+  Object.entries(guides)
+    .map(([s, g]) => ({ slug: s, title: g.title, author: g.author, lang: g.lang, steps: g.steps.length }))
+    .sort((a, b) => a.title.localeCompare(b.title) || (a.slug < b.slug ? -1 : a.slug > b.slug ? 1 : 0));
+
 export function parseIssue(body: string): { link?: string; licensed: boolean } {
   const link = section(body, "Share link");
   return {
@@ -34,7 +42,8 @@ export async function importGuide(
   if (unknown.length) return { error: `unknown pin ids: ${unknown.join(", ")}` };
   const base = slug(guide.title) || "guide";
   let name = base;
-  for (let n = 2; existing.has(name); n++) name = `${base}-${n}`;
+  // "index" is public/guides/index.json, not a guide
+  for (let n = 2; existing.has(name) || name === "index"; n++) name = `${base}-${n}`;
   return { slug: name, guide: { ...guide, license: "CC-BY-4.0" } };
 }
 
@@ -44,9 +53,17 @@ if (import.meta.main) {
     console.error("Usage: pnpm guide:import <issue-number>");
     process.exit(1);
   }
-  const { body } = JSON.parse(execFileSync("gh", ["issue", "view", issue, "--json", "body"], { encoding: "utf8" })) as {
-    body: string;
-  };
+  let body: string;
+  try {
+    body = (
+      JSON.parse(execFileSync("gh", ["issue", "view", issue, "--json", "body"], { encoding: "utf8" })) as {
+        body: string;
+      }
+    ).body;
+  } catch {
+    console.error(`Cannot read issue #${issue}: is the GitHub CLI installed and signed in, and does the issue exist?`);
+    process.exit(1);
+  }
   const read = (p: string) => JSON.parse(readFileSync(p, "utf8")) as { id: string }[];
   const ids = new Set([...read("public/data/locations.json"), ...read("public/data/places.json")].map((e) => e.id));
   const dir = "public/guides";
@@ -60,14 +77,10 @@ if (import.meta.main) {
   }
   writeFileSync(`${dir}/${r.slug}.json`, JSON.stringify(r.guide, null, 2) + "\n");
   existing.add(r.slug);
-  const index = [...existing].map((s) =>
-    galleryEntry(s, JSON.parse(readFileSync(`${dir}/${s}.json`, "utf8")) as Guide),
+  const guides = Object.fromEntries(
+    [...existing].map((s) => [s, JSON.parse(readFileSync(`${dir}/${s}.json`, "utf8")) as Guide]),
   );
-  index.sort((a, b) => a.title.localeCompare(b.title));
+  const index = galleryIndex(guides);
   writeFileSync(`${dir}/index.json`, JSON.stringify(index, null, 2) + "\n");
   console.log(r.slug);
-}
-
-function galleryEntry(s: string, g: Guide) {
-  return { slug: s, title: g.title, author: g.author, lang: g.lang, steps: g.steps.length };
 }

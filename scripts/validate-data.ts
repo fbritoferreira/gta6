@@ -4,7 +4,8 @@
  */
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
-import { parseGuide } from "../src/guide.ts";
+import { parseGuide, type Guide } from "../src/guide.ts";
+import { galleryIndex } from "./guide-import.ts";
 
 type Entry = {
   id: string;
@@ -282,21 +283,31 @@ export function validateData(root: string): string[] {
   if (existsSync(guidesDir)) {
     const pinIds = new Set(entries.map((e) => e.id));
     const bad: string[] = [];
-    const index: { slug: string; title: string; author: string; lang: string; steps: number }[] = [];
+    const guides: Record<string, Guide> = {};
+    const parse = (f: string) => {
+      try {
+        return JSON.parse(readFileSync(join(guidesDir, f), "utf8")) as unknown;
+      } catch {
+        bad.push(`${f} is not valid JSON`);
+      }
+    };
     for (const f of readdirSync(guidesDir).filter((f) => f.endsWith(".json") && f !== "index.json")) {
-      const g = parseGuide(JSON.parse(readFileSync(join(guidesDir, f), "utf8")));
+      const raw = parse(f);
+      if (raw === undefined) continue;
+      const g = parseGuide(raw);
       if (!g) bad.push(`${f} is not a valid guide`);
       else {
         if (g.license !== "CC-BY-4.0") bad.push(`${f} has no CC-BY-4.0 license`);
         for (const s of g.steps) if ("id" in s && !pinIds.has(s.id)) bad.push(`${f} uses unknown id ${s.id}`);
-        index.push({ slug: f.slice(0, -5), title: g.title, author: g.author, lang: g.lang, steps: g.steps.length });
+        guides[f.slice(0, -5)] = g;
       }
     }
     report("Gallery guides (public/guides)", bad);
-    index.sort((a, b) => a.title.localeCompare(b.title));
-    const indexPath = join(guidesDir, "index.json");
-    const listed = existsSync(indexPath) ? JSON.stringify(JSON.parse(readFileSync(indexPath, "utf8"))) : "missing";
-    report("public/guides/index.json does not match the guide files", listed === JSON.stringify(index) ? [] : [listed]);
+    const listed = existsSync(join(guidesDir, "index.json")) ? JSON.stringify(parse("index.json")) : "missing";
+    report(
+      "public/guides/index.json does not match the guide files",
+      listed === JSON.stringify(galleryIndex(guides)) ? [] : [listed],
+    );
   }
 
   return problems;

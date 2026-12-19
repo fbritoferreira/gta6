@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { encodeGuide, type Guide } from "../src/guide.ts";
-import { importGuide, parseIssue } from "./guide-import.ts";
+import { galleryIndex, importGuide, parseIssue } from "./guide-import.ts";
 
 const guide = (over: Partial<Guide> = {}): Guide => ({
   v: 1,
@@ -48,5 +48,22 @@ describe("importGuide", () => {
     expect(r).toMatchObject({ slug: "cards-vice-city-3" });
     const r2 = await importGuide(await issue(guide()), ids, new Set(["cards-vice-city"]));
     expect(r2).toMatchObject({ slug: "cards-vice-city-2" });
+  });
+  it("never takes the index slug", async () => {
+    const r = await importGuide(await issue(guide({ title: "Index" })), ids, new Set());
+    expect(r).toMatchObject({ slug: "index-2" });
+  });
+  it("falls back to guide for a title with no latin letters", async () => {
+    const r = await importGuide(await issue(guide({ title: "指南" })), ids, new Set());
+    expect(r).toMatchObject({ slug: "guide" });
+  });
+});
+
+describe("galleryIndex", () => {
+  it("sorts by title, then slug, whatever the input order", () => {
+    const a = guide({ title: "Same" });
+    const index = galleryIndex({ "same-2": a, "same-1": a, aaa: guide({ title: "Zed" }) });
+    expect(index.map((e) => e.slug)).toEqual(["same-1", "same-2", "aaa"]);
+    expect(index[0]).toEqual({ slug: "same-1", title: "Same", author: "Ann", lang: "en", steps: 2 });
   });
 });
