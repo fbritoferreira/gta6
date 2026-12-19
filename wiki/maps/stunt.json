@@ -35,7 +35,7 @@
 				-4643
 			],
 			"popup": {
-				"title": "Stunst Jump LTF Airfield",
+				"title": "Stunt Jump LTF Airfield",
 				"description": "Location: [[Key Lento]]<br/>Challenge: Land the jump going over 65mph using a personal vehicle.",
 				"link": {
 					"url": "",
@@ -676,7 +676,7 @@
 			],
 			"popup": {
 				"title": "Prairie Court Stunt Jump",
-				"description": "Location: [[Port Gellhorn]]<br/>Stunt Jump Challenge: complete the jump with 2 wanted stars on a Maibatsu Sanchez. Challenge: Land the jump with a 2-star wanted level using a Maibatsu Sanchez.",
+				"description": "Location: [[Port Gellhorn]]<br/>Challenge: Land the jump with a 2-star wanted level using a Maibatsu Sanchez.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -2052,7 +2052,7 @@
 			],
 			"popup": {
 				"title": "Mile Zero Air Station Southeast Stunt Jump",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>6. Challenge: Land the jump while listening to The Chamber 106.6.",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Challenge: Land the jump while listening to The Chamber 106.6.",
 				"link": {
 					"url": "",
 					"label": ""
