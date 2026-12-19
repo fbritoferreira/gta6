@@ -233,7 +233,9 @@ test("a place that is also a synced location shows once, with both sets of detai
   await mapReady(page);
   const popup = page.locator(".maplibregl-popup:not(.tip) .maplibregl-popup-content");
   await expect(popup).toContainText("Real life:");
-  await expect(popup.locator(".pop-report", { hasText: "real-world spot" })).toBeVisible();
+  // The real-world link sits in the card's ⋯ menu, with Copy link and Report a problem.
+  await popup.getByRole("button", { name: "More" }).click();
+  await expect(page.locator(".pop-menu a", { hasText: "real-world spot" })).toBeVisible();
   await expect(page.locator(".maplibregl-popup:not(.tip)")).toHaveCount(1);
 });
 
@@ -363,4 +365,14 @@ test("100% checklist shows only the categories that count, with found ones hidde
   await expect(page).toHaveURL(/hidefound=1/);
   await expect(page.locator(".kind", { hasText: "Cocaine flamingos" }).locator("input")).toBeChecked();
   await expect(page.locator(".kind", { hasText: "Hidden packages" }).locator("input")).not.toBeChecked();
+});
+
+test("a stunt jump's card shows its challenge as its own row", async ({ page }) => {
+  await page.goto("./?id=stunt-jump-004");
+  await mapReady(page);
+  const popup = page.locator(".maplibregl-popup:not(.tip) .maplibregl-popup-content");
+  await expect(popup.locator(".pop-challenge")).toContainText("Challenge");
+  await expect(popup.locator(".pop-challenge p")).toHaveText("Land a double backflip.");
+  await popup.getByRole("button", { name: "More" }).click();
+  await expect(page.locator(".pop-menu .pop-report")).toHaveText("Report a problem");
 });

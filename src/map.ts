@@ -25,7 +25,7 @@ import type { Data, Item } from "./data";
 import type { Filters, View } from "./url";
 import { copy } from "./copy";
 import { LICENSE_URL, REPO_URL } from "./repo";
-import { splitFacts } from "./facts";
+import { splitChallenge, splitFacts } from "./facts";
 import { dir, t } from "./i18n";
 import { circle } from "./geo";
 import { lngLatToUnits, TILES, tilePath, toLeafletZoom, toMapZoom, unitsToLngLat } from "./coords";
@@ -603,13 +603,17 @@ export async function createMap(o: MapOptions) {
   }
   const openItem = (it: Item) => openPopup(at.get(it.id)!, popup(it), { minWidth: 280, offset: 22, ring: true });
 
-  /** The description's prose, then its labelled facts (take value, security...) as rows. */
+  /** The description's prose, a stunt jump's challenge, then its labelled facts (take value, security...) as rows. */
   function describe(it: Item) {
     if (!it.description) return "";
     const { text, facts } = splitFacts(it.description);
-    const prose = it.l10n?.description ?? text;
+    const label = o.data.factLabel("Challenge");
+    const { text: prose, challenge } = splitChallenge(it.l10n?.description ?? text, label);
     return (
       (prose ? `<p dir="auto">${esc(prose)}</p>` : "") +
+      (challenge
+        ? `<div class="pop-challenge"><span>${esc(label)}</span><p dir="auto">${esc(challenge)}</p></div>`
+        : "") +
       (facts.length
         ? `<dl class="pop-facts">${facts.map(([k, v]) => `<dt>${esc(o.data.factLabel(k))}</dt><dd><bdi>${esc(v)}</bdi></dd>`).join("")}</dl>`
         : "")
@@ -623,23 +627,26 @@ export async function createMap(o: MapOptions) {
     el.innerHTML = `
       ${it.screenshot ? `<a class="pop-shot" href="${esc(new URL(it.screenshot, ASSETS).href)}" target="_blank" rel="noopener"><img src="${esc(new URL(it.screenshot, ASSETS).href)}" alt="${esc(t("screenshotOf", { name: it.name }))}" loading="lazy"></a>` : ""}
       <div class="pop-body">
-        <div class="pop-kind"><img src="${itemIcon(it)}" alt=""><bdi>${esc(it.l10n?.type ?? (it.type || c.name))}</bdi></div>
+        <div class="pop-kind"><img src="${itemIcon(it)}" alt=""><bdi>${esc(it.l10n?.type ?? (it.type || c.name))}</bdi>${it.area || it.district ? `<bdi class="pop-where">${esc(it.area || it.district!)}</bdi>` : ""}</div>
         <h3><bdi>${esc(it.label)}</bdi></h3>
         ${it.label !== it.name ? `<p class="pop-orig" lang="en" dir="ltr">${esc(it.name)}</p>` : ""}
         ${it.edition === "ultimate" ? `<p class="pop-edition">${esc(t("ultimateOnly"))}</p>` : ""}
         ${describe(it)}
-        ${it.area || it.district ? `<p class="muted"><bdi>${esc(it.area || it.district)}</bdi></p>` : ""}
         ${it.real_life ? `<p><span class="muted">${esc(t("realLife"))}</span> <a href="${esc(realWorldMapUrl(it.real_life, it.real_life_lat, it.real_life_lng))}" target="_blank" rel="noopener"><bdi>${esc(it.real_life)}</bdi></a>${it.real_life_street_view_pano ? ` (<a href="${esc(streetViewUrl(it.real_life_street_view_pano))}" target="_blank" rel="noopener">${esc(t("streetView"))}</a>)` : ""}</p>` : ""}
         ${it.service ? `<p><span class="muted">${esc(t("service"))}</span> <bdi>${esc(it.service)}</bdi></p>` : ""}
+      </div>
+      <div class="pop-tray">
         <div class="pop-actions">
           ${c.pinnable ? '<button type="button" class="btn found-btn"></button>' : ""}
-          <button type="button" class="btn" data-copy>${esc(t("copyLink"))}</button>
           ${c.pinnable ? `<button type="button" class="btn" data-next>${esc(t("nextNearby"))}</button>` : ""}
+          <button type="button" class="btn pop-more" popovertarget="pop-menu" aria-label="${esc(t("more"))}"><span aria-hidden="true">⋯</span></button>
         </div>
-        <div class="pop-links">
-          <a class="pop-report" href="${esc(screenshotUrl(it))}" target="_blank" rel="noopener">${esc(t(it.screenshot ? "replaceScreenshot" : "addScreenshot"))}</a>
-          ${c.group === "Places" ? `<a class="pop-report" href="${esc(realWorldUrl(it))}" target="_blank" rel="noopener">${esc(t(it.real_life ? "wrongRealWorld" : "suggestRealWorld"))}</a>` : ""}
-          <a class="pop-report" href="${esc(wrongLocationUrl(it))}" target="_blank" rel="noopener">${esc(t("reportProblem"))}</a>
+        <div class="menu pop-menu" id="pop-menu" popover>
+          <button type="button" class="item" data-copy>${esc(t("copyLink"))}</button>
+          <a class="item" href="${esc(screenshotUrl(it))}" target="_blank" rel="noopener">${esc(t(it.screenshot ? "replaceScreenshot" : "addScreenshot"))}</a>
+          ${c.group === "Places" ? `<a class="item" href="${esc(realWorldUrl(it))}" target="_blank" rel="noopener">${esc(t(it.real_life ? "wrongRealWorld" : "suggestRealWorld"))}</a>` : ""}
+          <hr>
+          <a class="item pop-report" href="${esc(wrongLocationUrl(it))}" target="_blank" rel="noopener">${esc(t("reportProblem"))}</a>
         </div>
       </div>`;
     const fb = el.querySelector<HTMLButtonElement>(".found-btn");
@@ -669,6 +676,8 @@ export async function createMap(o: MapOptions) {
         if (target) controller.focus(target.id);
         else next.textContent = t("allFoundHere");
       };
+    const menu = el.querySelector<HTMLElement>(".pop-menu")!;
+    for (const a of menu.querySelectorAll("a")) a.addEventListener("click", () => menu.hidePopover());
     el.querySelector<HTMLButtonElement>("[data-copy]")!.onclick = (e) =>
       copy(`${BASE}?id=${encodeURIComponent(it.id)}`, e.currentTarget as HTMLElement);
     return el;

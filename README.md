@@ -53,8 +53,10 @@ kept once viewed (shown from the cache, then refreshed in the background, so a r
 on the next visit). Areas you have never zoomed into stay blank offline. It only runs in the built site, not in
 `pnpm dev`.
 
-Collectible and activity popups have **Next nearby**: it jumps to the closest one of the same category you
-haven't marked found, within the current district filter.
+Collectible and activity popups have **Mark as found** and **Next nearby** on one line: Next nearby jumps to the
+closest one of the same category you haven't marked found, within the current district filter. The card's **⋯** holds
+Copy link, Add or Replace screenshot and Report a problem. A stunt jump's bonus challenge shows as its own row, on the
+card and on its location page.
 
 The side panel files categories under tabs (All, Collectibles, Activities, Crime, Places, Other). Each group has a
 switch that shows or hides all of it, and its tab a bar for how much is found; **Show all** and **Hide all** cover every
