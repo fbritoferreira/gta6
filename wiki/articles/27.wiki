@@ -5,10 +5,6 @@
 |height=600
 |x:-2739, y:-7411, title:Nuestra Señora de la Noche Treasure 1/7, description:Leonida
 |x:-3290, y:-7408, title:Nuestra Señora de la Ética Laxa Treasure, description:Leonida
-|x:-1888, y:-7011, title:Urca de Santa Sierra Treasure, description:Leonida
-|x:-2598, y:-6803, title:Urca de Cinco Torres Treasure, description:Leonida
-|x:-2794, y:-6941, title:Nuestra Señora Lujuriosa Treasure, description:Leonida
-|x:-6539, y:-2388, title:Gold Doubloon, description:Leonida
 |x:907, y:5556, title:Ancient Bracelet (under the sea base), description:Leonida
 |x:-7642, y:-846, title:Lover's Grail (Belpoint Strait), description:Leonida
 |x:-7662, y:-854, title:Ancient Bracelet (Belpoint Strait), description:Leonida
@@ -51,17 +47,6 @@
 |x:-3244, y:-7502, title:Golden Pendant (Nuestra Señora de la Ética Laxa), description:Leonida
 |x:-3225, y:-7510, title:Ceremonial Spoon (Nuestra Señora de la Ética Laxa), description:Leonida
 |x:-3241, y:-7524, title:Battered Doubloon (Nuestra Señora de la Ética Laxa), description:Leonida
-|x:-469, y:-5270, title:Gold Doubloons (Nuestra Señora del Ocio), description:Leonida
-|x:-458, y:-5263, title:Gold Doubloon (Nuestra Señora del Ocio), description:Leonida
-|x:-469, y:-5276, title:Gold Doubloon (Nuestra Señora del Ocio) #2, description:Leonida
-|x:-455, y:-5266, title:Gold Doubloon (Nuestra Señora del Ocio) #3, description:Leonida
-|x:929, y:4759, title:Gold Doubloon, description:Leonida
-|x:-1363, y:-6341, title:Gold Doubloon, description:Leonida
-|x:-8369, y:2284, title:Gold Doubloon, description:Leonida
-|x:-4203, y:-6709, title:Gold Doubloon, description:Leonida
-|x:-6476, y:-2960, title:Gold Doubloon, description:Leonida
-|x:-6188, y:-3537, title:Gold Doubloon, description:Leonida
-|x:-2499, y:-7042, title:Gold Doubloon, description:Leonida
 |x:869, y:5475, title:Kenton's Treasure (Burg Facility), description:Leonida
 }}
 
@@ -81,26 +66,6 @@
 |[[State of Leonida|Leonida]]
 |
 |{{LeonidaDayMap|x:-3290, y:-7408|width=300|height=200|zoom=3}}
-|-
-|Urca de Santa Sierra Treasure
-|[[State of Leonida|Leonida]]
-|Contains 6 artifacts. Unlocked after completing Kenton's first three requests and checking in with him.
-|{{LeonidaDayMap|x:-1888, y:-7011|width=300|height=200|zoom=3}}
-|-
-|Urca de Cinco Torres Treasure
-|[[State of Leonida|Leonida]]
-|Contains 6 artifacts. Unlocked after completing Kenton's first three requests and checking in with him. In shallow water: you can see the wreck from above.
-|{{LeonidaDayMap|x:-2598, y:-6803|width=300|height=200|zoom=3}}
-|-
-|Nuestra Señora Lujuriosa Treasure
-|[[State of Leonida|Leonida]]
-|Contains 6 artifacts. Unlocked after completing Kenton's first three requests and checking in with him. In shallow water: you can see the wreck from above.
-|{{LeonidaDayMap|x:-2794, y:-6941|width=300|height=200|zoom=3}}
-|-
-|Gold Doubloon
-|[[State of Leonida|Leonida]]
-|Underwater, below the cluster of three huts.
-|{{LeonidaDayMap|x:-6539, y:-2388|width=300|height=200|zoom=3}}
 |-
 |Ancient Bracelet (under the sea base)
 |[[State of Leonida|Leonida]]
@@ -311,61 +276,6 @@
 |[[State of Leonida|Leonida]]
 |A battered gold piece. One of Kenton's treasures in the Nuestra Señora de la Ética Laxa wreck: dive down and dig it up with the metal detector.
 |{{LeonidaDayMap|x:-3241, y:-7524|width=300|height=200|zoom=3}}
-|-
-|Gold Doubloons (Nuestra Señora del Ocio)
-|[[State of Leonida|Leonida]]
-|
-|{{LeonidaDayMap|x:-469, y:-5270|width=300|height=200|zoom=3}}
-|-
-|Gold Doubloon (Nuestra Señora del Ocio)
-|[[State of Leonida|Leonida]]
-|
-|{{LeonidaDayMap|x:-458, y:-5263|width=300|height=200|zoom=3}}
-|-
-|Gold Doubloon (Nuestra Señora del Ocio) #2
-|[[State of Leonida|Leonida]]
-|
-|{{LeonidaDayMap|x:-469, y:-5276|width=300|height=200|zoom=3}}
-|-
-|Gold Doubloon (Nuestra Señora del Ocio) #3
-|[[State of Leonida|Leonida]]
-|
-|{{LeonidaDayMap|x:-455, y:-5266|width=300|height=200|zoom=3}}
-|-
-|Gold Doubloon
-|[[State of Leonida|Leonida]]
-|Underwater.
-|{{LeonidaDayMap|x:929, y:4759|width=300|height=200|zoom=3}}
-|-
-|Gold Doubloon
-|[[State of Leonida|Leonida]]
-|'''Hard to pinpoint:''' use the metal detector around here.
-|{{LeonidaDayMap|x:-1363, y:-6341|width=300|height=200|zoom=3}}
-|-
-|Gold Doubloon
-|[[State of Leonida|Leonida]]
-|Near a guard post.
-|{{LeonidaDayMap|x:-8369, y:2284|width=300|height=200|zoom=3}}
-|-
-|Gold Doubloon
-|[[State of Leonida|Leonida]]
-|Underwater at the base of the pier. Use the metal detector.
-|{{LeonidaDayMap|x:-4203, y:-6709|width=300|height=200|zoom=3}}
-|-
-|Gold Doubloon
-|[[State of Leonida|Leonida]]
-|'''Underwater:''' use the metal detector.
-|{{LeonidaDayMap|x:-6476, y:-2960|width=300|height=200|zoom=3}}
-|-
-|Gold Doubloon
-|[[State of Leonida|Leonida]]
-|'''Underwater:''' use the metal detector.
-|{{LeonidaDayMap|x:-6188, y:-3537|width=300|height=200|zoom=3}}
-|-
-|Gold Doubloon
-|[[State of Leonida|Leonida]]
-|West of the sunken fishing vessel, behind this rock formation, about 75 m from the front of the vessel.
-|{{LeonidaDayMap|x:-2499, y:-7042|width=300|height=200|zoom=3}}
 |-
 |Kenton's Treasure (Burg Facility)
 |[[State of Leonida|Leonida]]

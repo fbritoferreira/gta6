@@ -16506,6 +16506,22 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1031",
+			"position": [
+				-602,
+				4102
+			],
+			"popup": {
+				"title": "Give Ole' Beefslap a Ride",
+				"description": "Location: [[Waning Sands]]<br/>Ole' Beefslap asks you for a ride. Reported in Waning Sands, near Evergreen Shopping Mall.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

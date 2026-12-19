@@ -63,70 +63,6 @@
 			"categoryId": "1",
 			"id": "3",
 			"position": [
-				-1888,
-				-7011
-			],
-			"popup": {
-				"title": "Urca de Santa Sierra Treasure",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>Contains 6 artifacts. Unlocked after completing Kenton's first three requests and checking in with him.",
-				"link": {
-					"url": "",
-					"label": ""
-				}
-			}
-		},
-		{
-			"categoryId": "1",
-			"id": "4",
-			"position": [
-				-2598,
-				-6803
-			],
-			"popup": {
-				"title": "Urca de Cinco Torres Treasure",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>Contains 6 artifacts. Unlocked after completing Kenton's first three requests and checking in with him. In shallow water: you can see the wreck from above.",
-				"link": {
-					"url": "",
-					"label": ""
-				}
-			}
-		},
-		{
-			"categoryId": "1",
-			"id": "5",
-			"position": [
-				-2794,
-				-6941
-			],
-			"popup": {
-				"title": "Nuestra Señora Lujuriosa Treasure",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>Contains 6 artifacts. Unlocked after completing Kenton's first three requests and checking in with him. In shallow water: you can see the wreck from above.",
-				"link": {
-					"url": "",
-					"label": ""
-				}
-			}
-		},
-		{
-			"categoryId": "1",
-			"id": "6",
-			"position": [
-				-6539,
-				-2388
-			],
-			"popup": {
-				"title": "Gold Doubloon",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>Underwater, below the cluster of three huts.",
-				"link": {
-					"url": "",
-					"label": ""
-				}
-			}
-		},
-		{
-			"categoryId": "1",
-			"id": "7",
-			"position": [
 				907,
 				5556
 			],
@@ -141,7 +77,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "8",
+			"id": "4",
 			"position": [
 				-7642,
 				-846
@@ -157,7 +93,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "9",
+			"id": "5",
 			"position": [
 				-7662,
 				-854
@@ -173,7 +109,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "10",
+			"id": "6",
 			"position": [
 				-7606,
 				-865
@@ -189,7 +125,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "11",
+			"id": "7",
 			"position": [
 				-7626,
 				-866
@@ -205,7 +141,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "12",
+			"id": "8",
 			"position": [
 				-7624,
 				-877
@@ -221,7 +157,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "13",
+			"id": "9",
 			"position": [
 				-7094,
 				-2542
@@ -237,7 +173,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "14",
+			"id": "10",
 			"position": [
 				-7068,
 				-2545
@@ -253,7 +189,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "15",
+			"id": "11",
 			"position": [
 				-7051,
 				-2569
@@ -269,7 +205,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "16",
+			"id": "12",
 			"position": [
 				-7104,
 				-2575
@@ -285,7 +221,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "17",
+			"id": "13",
 			"position": [
 				-7080,
 				-2579
@@ -301,7 +237,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "18",
+			"id": "14",
 			"position": [
 				-7060,
 				-2582
@@ -317,7 +253,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "19",
+			"id": "15",
 			"position": [
 				-2572,
 				-6801
@@ -333,7 +269,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "20",
+			"id": "16",
 			"position": [
 				-2560,
 				-6809
@@ -349,7 +285,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "21",
+			"id": "17",
 			"position": [
 				-2585,
 				-6811
@@ -365,7 +301,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "22",
+			"id": "18",
 			"position": [
 				-2574,
 				-6815
@@ -381,7 +317,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "23",
+			"id": "19",
 			"position": [
 				-2561,
 				-6820
@@ -397,7 +333,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "24",
+			"id": "20",
 			"position": [
 				-2572,
 				-6824
@@ -413,7 +349,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "25",
+			"id": "21",
 			"position": [
 				-2793,
 				-6893
@@ -429,7 +365,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "26",
+			"id": "22",
 			"position": [
 				-2815,
 				-6902
@@ -445,7 +381,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "27",
+			"id": "23",
 			"position": [
 				-2781,
 				-6904
@@ -461,7 +397,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "28",
+			"id": "24",
 			"position": [
 				-2794,
 				-6908
@@ -477,7 +413,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "29",
+			"id": "25",
 			"position": [
 				-2770,
 				-6910
@@ -493,7 +429,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "30",
+			"id": "26",
 			"position": [
 				-2762,
 				-6924
@@ -509,7 +445,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "31",
+			"id": "27",
 			"position": [
 				-1863,
 				-6988
@@ -525,7 +461,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "32",
+			"id": "28",
 			"position": [
 				-1867,
 				-7002
@@ -541,7 +477,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "33",
+			"id": "29",
 			"position": [
 				-1877,
 				-7017
@@ -557,7 +493,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "34",
+			"id": "30",
 			"position": [
 				-1878,
 				-7026
@@ -573,7 +509,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "35",
+			"id": "31",
 			"position": [
 				-1862,
 				-7031
@@ -589,7 +525,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "36",
+			"id": "32",
 			"position": [
 				-1872,
 				-7039
@@ -605,7 +541,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "37",
+			"id": "33",
 			"position": [
 				-2639,
 				-7157
@@ -621,7 +557,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "38",
+			"id": "34",
 			"position": [
 				-2628,
 				-7157
@@ -637,7 +573,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "39",
+			"id": "35",
 			"position": [
 				-2594,
 				-7162
@@ -653,7 +589,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "40",
+			"id": "36",
 			"position": [
 				-2648,
 				-7164
@@ -669,7 +605,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "41",
+			"id": "37",
 			"position": [
 				-2611,
 				-7164
@@ -685,7 +621,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "42",
+			"id": "38",
 			"position": [
 				-2622,
 				-7170
@@ -701,7 +637,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "43",
+			"id": "39",
 			"position": [
 				-2640,
 				-7172
@@ -717,7 +653,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "44",
+			"id": "40",
 			"position": [
 				-3250,
 				-7494
@@ -733,7 +669,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "45",
+			"id": "41",
 			"position": [
 				-3248,
 				-7495
@@ -749,7 +685,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "46",
+			"id": "42",
 			"position": [
 				-3244,
 				-7502
@@ -765,7 +701,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "47",
+			"id": "43",
 			"position": [
 				-3225,
 				-7510
@@ -781,7 +717,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "48",
+			"id": "44",
 			"position": [
 				-3241,
 				-7524
@@ -797,183 +733,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "49",
-			"position": [
-				-469,
-				-5270
-			],
-			"popup": {
-				"title": "Gold Doubloons (Nuestra Señora del Ocio)",
-				"description": "Location: [[State of Leonida|Leonida]]",
-				"link": {
-					"url": "",
-					"label": ""
-				}
-			}
-		},
-		{
-			"categoryId": "1",
-			"id": "50",
-			"position": [
-				-458,
-				-5263
-			],
-			"popup": {
-				"title": "Gold Doubloon (Nuestra Señora del Ocio)",
-				"description": "Location: [[State of Leonida|Leonida]]",
-				"link": {
-					"url": "",
-					"label": ""
-				}
-			}
-		},
-		{
-			"categoryId": "1",
-			"id": "51",
-			"position": [
-				-469,
-				-5276
-			],
-			"popup": {
-				"title": "Gold Doubloon (Nuestra Señora del Ocio) #2",
-				"description": "Location: [[State of Leonida|Leonida]]",
-				"link": {
-					"url": "",
-					"label": ""
-				}
-			}
-		},
-		{
-			"categoryId": "1",
-			"id": "52",
-			"position": [
-				-455,
-				-5266
-			],
-			"popup": {
-				"title": "Gold Doubloon (Nuestra Señora del Ocio) #3",
-				"description": "Location: [[State of Leonida|Leonida]]",
-				"link": {
-					"url": "",
-					"label": ""
-				}
-			}
-		},
-		{
-			"categoryId": "1",
-			"id": "53",
-			"position": [
-				929,
-				4759
-			],
-			"popup": {
-				"title": "Gold Doubloon",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>Underwater.",
-				"link": {
-					"url": "",
-					"label": ""
-				}
-			}
-		},
-		{
-			"categoryId": "1",
-			"id": "54",
-			"position": [
-				-1363,
-				-6341
-			],
-			"popup": {
-				"title": "Gold Doubloon",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>Hard to pinpoint: use the metal detector around here.",
-				"link": {
-					"url": "",
-					"label": ""
-				}
-			}
-		},
-		{
-			"categoryId": "1",
-			"id": "55",
-			"position": [
-				-8369,
-				2284
-			],
-			"popup": {
-				"title": "Gold Doubloon",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>Near a guard post.",
-				"link": {
-					"url": "",
-					"label": ""
-				}
-			}
-		},
-		{
-			"categoryId": "1",
-			"id": "56",
-			"position": [
-				-4203,
-				-6709
-			],
-			"popup": {
-				"title": "Gold Doubloon",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>Underwater at the base of the pier. Use the metal detector.",
-				"link": {
-					"url": "",
-					"label": ""
-				}
-			}
-		},
-		{
-			"categoryId": "1",
-			"id": "57",
-			"position": [
-				-6476,
-				-2960
-			],
-			"popup": {
-				"title": "Gold Doubloon",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>Underwater: use the metal detector.",
-				"link": {
-					"url": "",
-					"label": ""
-				}
-			}
-		},
-		{
-			"categoryId": "1",
-			"id": "58",
-			"position": [
-				-6188,
-				-3537
-			],
-			"popup": {
-				"title": "Gold Doubloon",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>Underwater: use the metal detector.",
-				"link": {
-					"url": "",
-					"label": ""
-				}
-			}
-		},
-		{
-			"categoryId": "1",
-			"id": "59",
-			"position": [
-				-2499,
-				-7042
-			],
-			"popup": {
-				"title": "Gold Doubloon",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>West of the sunken fishing vessel, behind this rock formation, about 75 m from the front of the vessel.",
-				"link": {
-					"url": "",
-					"label": ""
-				}
-			}
-		},
-		{
-			"categoryId": "1",
-			"id": "60",
+			"id": "45",
 			"position": [
 				869,
 				5475

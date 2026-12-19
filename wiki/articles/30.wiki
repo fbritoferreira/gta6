@@ -185,7 +185,6 @@
 |x:-2014, y:317, title:Western Cultist Nightblade, description:Vice City
 |x:-6637, y:218, title:Maibatsu Party Girl Penumbra, description:Capri
 |x:-6855, y:196, title:Sirius Springtime Sungrazer, description:Capri
-|x:-24, y:-10, title:Maibatsu Speedy Boomazoom, description:Vice City
 |x:-2603, y:-61, title:Lapwing Booty Bang Nimbus, description:Vice City
 |x:-2488, y:-92, title:Buckingham Love Fist Shamal, description:Vice City
 |x:-5671, y:-97, title:Vapid Citrus Ganado, description:Leonida

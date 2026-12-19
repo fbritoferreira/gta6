@@ -64,15 +64,6 @@
       "completion": true
     },
     {
-      "key": "kenton",
-      "name": "Kenton sets",
-      "colour": "#f4a261",
-      "icon": "🎯",
-      "group": "Collectibles",
-      "pinnable": true,
-      "completion": true
-    },
-    {
       "key": "playlist",
       "name": "Unique playlists",
       "colour": "#e76f51",
@@ -267,7 +258,8 @@
       "colour": "#e0a100",
       "icon": "💰",
       "group": "Collectibles",
-      "pinnable": true
+      "pinnable": true,
+      "completion": true
     },
     {
       "key": "bottle",

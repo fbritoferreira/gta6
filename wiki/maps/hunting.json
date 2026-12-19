@@ -1007,38 +1007,6 @@
 			"categoryId": "1",
 			"id": "62",
 			"position": [
-				-1564,
-				3698
-			],
-			"popup": {
-				"title": "Unique Coyote (Bret's request)",
-				"description": "Location: [[Ambrosia]]<br/>After enough of his hunting missions, Bret texts you to hunt this coyote. Use a Hawk & Little rifle for a pristine kill.",
-				"link": {
-					"url": "",
-					"label": ""
-				}
-			}
-		},
-		{
-			"categoryId": "1",
-			"id": "63",
-			"position": [
-				-4772,
-				2733
-			],
-			"popup": {
-				"title": "Unique White Fox (Bret's request)",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>Bret texts you to hunt this fox for his organization. Use a Hawk & Little rifle for a pristine kill; it is around the small patch of water.",
-				"link": {
-					"url": "",
-					"label": ""
-				}
-			}
-		},
-		{
-			"categoryId": "1",
-			"id": "64",
-			"position": [
 				70,
 				-1680
 			],
@@ -1053,7 +1021,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "65",
+			"id": "63",
 			"position": [
 				-3654,
 				-5213
@@ -1069,7 +1037,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "66",
+			"id": "64",
 			"position": [
 				-6124,
 				-2561
@@ -1085,7 +1053,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "67",
+			"id": "65",
 			"position": [
 				-5751,
 				-2393
@@ -1101,7 +1069,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "68",
+			"id": "66",
 			"position": [
 				-6200,
 				-2249
@@ -1117,7 +1085,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "69",
+			"id": "67",
 			"position": [
 				-4607,
 				3685
@@ -1133,7 +1101,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "70",
+			"id": "68",
 			"position": [
 				-3738,
 				1543
@@ -1149,7 +1117,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "71",
+			"id": "69",
 			"position": [
 				-2457,
 				-4191
@@ -1165,7 +1133,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "72",
+			"id": "70",
 			"position": [
 				-8584,
 				-91
@@ -1181,7 +1149,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "73",
+			"id": "71",
 			"position": [
 				-4570,
 				689
@@ -1197,7 +1165,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "74",
+			"id": "72",
 			"position": [
 				-2242,
 				-5419
@@ -1213,7 +1181,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "75",
+			"id": "73",
 			"position": [
 				1534,
 				54
@@ -1229,7 +1197,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "76",
+			"id": "74",
 			"position": [
 				-2767,
 				-6144
@@ -1245,7 +1213,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "77",
+			"id": "75",
 			"position": [
 				-6459,
 				-1559
@@ -1261,7 +1229,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "78",
+			"id": "76",
 			"position": [
 				-8590,
 				-339
@@ -1277,7 +1245,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "79",
+			"id": "77",
 			"position": [
 				-293,
 				2211
@@ -1293,7 +1261,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "80",
+			"id": "78",
 			"position": [
 				-7273,
 				3604
@@ -1309,7 +1277,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "81",
+			"id": "79",
 			"position": [
 				-1147,
 				3127
@@ -1325,7 +1293,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "82",
+			"id": "80",
 			"position": [
 				598,
 				6841
@@ -1341,7 +1309,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "83",
+			"id": "81",
 			"position": [
 				-2833,
 				-3733
@@ -1357,7 +1325,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "84",
+			"id": "82",
 			"position": [
 				-3781,
 				1206
@@ -1373,7 +1341,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "85",
+			"id": "83",
 			"position": [
 				-6540,
 				-1563
@@ -1389,7 +1357,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "86",
+			"id": "84",
 			"position": [
 				-3180,
 				-2517
@@ -1405,7 +1373,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "87",
+			"id": "85",
 			"position": [
 				-6419,
 				-2548
@@ -1421,7 +1389,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "88",
+			"id": "86",
 			"position": [
 				-7588,
 				3383
@@ -1437,7 +1405,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "89",
+			"id": "87",
 			"position": [
 				-6699,
 				3364
@@ -1453,7 +1421,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "90",
+			"id": "88",
 			"position": [
 				-4525,
 				-4407
@@ -1469,23 +1437,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "91",
-			"position": [
-				-8446,
-				-532
-			],
-			"popup": {
-				"title": "Unique Panther (Bret's request)",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>Bret's Snapmatic panther, with purple fur. It roams the middle of Belpoint Island; found here under a tree.",
-				"link": {
-					"url": "",
-					"label": ""
-				}
-			}
-		},
-		{
-			"categoryId": "1",
-			"id": "92",
+			"id": "89",
 			"position": [
 				-6075,
 				5683
@@ -1501,7 +1453,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "93",
+			"id": "90",
 			"position": [
 				-5181,
 				6515
@@ -1517,7 +1469,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "94",
+			"id": "91",
 			"position": [
 				-4402,
 				2141
@@ -1533,7 +1485,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "95",
+			"id": "92",
 			"position": [
 				-5311,
 				-1301
@@ -1549,7 +1501,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "96",
+			"id": "93",
 			"position": [
 				-6252,
 				4914
@@ -1565,7 +1517,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "97",
+			"id": "94",
 			"position": [
 				-2878,
 				-6371
@@ -1581,7 +1533,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "98",
+			"id": "95",
 			"position": [
 				-6581,
 				-1764
@@ -1597,7 +1549,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "99",
+			"id": "96",
 			"position": [
 				-3276,
 				7319
@@ -1613,7 +1565,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "100",
+			"id": "97",
 			"position": [
 				-6266,
 				-690
@@ -1629,7 +1581,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "101",
+			"id": "98",
 			"position": [
 				-5398,
 				-7264

@@ -16,7 +16,6 @@
 |x:654, y:1152, title:Ashure Chrono, description:Leonida
 |x:426, y:1409, title:Crowex Ambassador, description:Leonida
 |x:-6743, y:30, title:B&G Ark Royal Quantum, description:Capri
-|x:-8371, y:-297, title:B&G Ark Royal Ashore, description:Leonida
 |x:-6653, y:-247, title:Luxury Watch B&G Ark Royal Ashore, description:Capri
 |x:1450, y:110, title:Luxury Watch Crowex Submerge 'Ratface', description:Vice Beach
 |x:-2357, y:705, title:Luxury Watch B&G Ark Royal Ashore (gang hideout), description:Vice City
@@ -35,7 +34,7 @@
 |x:1627, y:-178, title:Luxury Watch Novak Laurent Haute Grandeur, description:Vice Beach
 |x:-1637, y:-582, title:Luxury Watch Crowex Octane Pluto, description:Vice City
 |x:-6636, y:75, title:Luxury Watch B&G Ark Royal Ashore Chrono, description:Capri
-|x:-8343, y:-327, title:Luxury Watch (sunken yacht safe), description:Leonida
+|x:-8343, y:-327, title:Luxury Watch B&G Ark Royal Ashore (sunken yacht safe), description:Leonida
 |x:-2072, y:-5682, title:Luxury Watch (party house), description:Key Lento
 |x:-1738, y:335, title:Luxury Watch Crowex Submerge (Domestobot), description:Vice City
 |x:-1717, y:-2159, title:Luxury Watch B&G Ark Royal Ashore, description:Vice City
@@ -120,11 +119,6 @@
 |[[Capri]]
 |In the safe at the VR gamer's house.
 |{{LeonidaDayMap|x:-6743, y:30|width=300|height=200|zoom=3}}
-|-
-|B&G Ark Royal Ashore
-|[[State of Leonida|Leonida]]
-|Inside the safe.
-|{{LeonidaDayMap|x:-8371, y:-297|width=300|height=200|zoom=3}}
 |-
 |Luxury Watch: B&G Ark Royal Ashore
 |[[Capri]]
@@ -216,7 +210,7 @@
 |In the safe between the two bedrooms.
 |{{LeonidaDayMap|x:-6636, y:75|width=300|height=200|zoom=3}}
 |-
-|Luxury Watch (sunken yacht safe)
+|Luxury Watch: B&G Ark Royal Ashore (sunken yacht safe)
 |[[State of Leonida|Leonida]]
 |In the safe inside the sunken yacht.
 |{{LeonidaDayMap|x:-8343, y:-327|width=300|height=200|zoom=3}}

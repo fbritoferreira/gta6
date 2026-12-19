@@ -4,7 +4,7 @@
     {
       "title": "Map:GTA VI: Cocaine Flamingos",
       "path": "maps/flamingo.json",
-      "markers": 133
+      "markers": 132
     },
     {
       "title": "Map:GTA VI: SCOOP Containers",
@@ -99,12 +99,12 @@
     {
       "title": "Map:GTA VI: Doubloons",
       "path": "maps/doubloon.json",
-      "markers": 80
+      "markers": 90
     },
     {
       "title": "Map:GTA VI: Luxury Watches",
       "path": "maps/watch.json",
-      "markers": 44
+      "markers": 43
     },
     {
       "title": "Map:GTA VI: Clothing Pickups",
@@ -129,7 +129,7 @@
     {
       "title": "Map:GTA VI: Treasures",
       "path": "maps/treasure.json",
-      "markers": 60
+      "markers": 45
     },
     {
       "title": "Map:GTA VI: Messages in a Bottle",
@@ -149,7 +149,7 @@
     {
       "title": "Map:GTA VI: Standout Vehicles",
       "path": "maps/vehicle.json",
-      "markers": 857
+      "markers": 856
     },
     {
       "title": "Map:GTA VI: Under the Bridge Flights",
@@ -174,12 +174,12 @@
     {
       "title": "Map:GTA VI: Hunting Locations",
       "path": "maps/hunting.json",
-      "markers": 101
+      "markers": 98
     },
     {
       "title": "Map:GTA VI: Random Events",
       "path": "maps/event.json",
-      "markers": 1030
+      "markers": 1031
     },
     {
       "title": "Map:GTA VI: Safes",
@@ -204,7 +204,7 @@
     {
       "title": "Map:GTA VI: 100% Completion",
       "path": "maps/completion.json",
-      "markers": 2281
+      "markers": 2280
     }
   ],
   "articles": [
