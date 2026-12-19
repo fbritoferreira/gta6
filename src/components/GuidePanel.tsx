@@ -3,9 +3,7 @@ import type { Step } from "../guide.ts";
 import { useApp } from "../state";
 import { GuideEditor } from "./GuideEditor";
 import { lang, t } from "../i18n";
-
-/** The page-language prefix of the static pages (scripts/page-lang.ts): "", "pt-pt/", "ar/". */
-const PAGE_PREFIX = lang === "en" ? "" : lang === "pt" ? "pt-pt/" : `${lang.toLowerCase()}/`;
+import { PREFIX } from "../pagePrefix.ts";
 
 const MARK = { done: "✓", current: "▶", todo: "", removed: "" };
 
@@ -13,7 +11,7 @@ const MARK = { done: "✓", current: "▶", todo: "", removed: "" };
 export function GuidePanel() {
   const app = useApp();
   const guides = app.guides;
-  // Fetched once, when the tab first opens (tiny). The gallery link shows only when there is a guide.
+  // Fetched once, when the panel mounts (tiny). The gallery link shows only when there is a guide.
   const [gallery, setGallery] = createSignal(false);
   fetch("guides/index.json")
     .then((r) => (r.ok ? r.json() : []))
@@ -132,7 +130,7 @@ export function GuidePanel() {
           </ol>
         </Show>
         <Show when={gallery()}>
-          <a class="guide-gallery" href={`${PAGE_PREFIX}guides/`}>
+          <a class="guide-gallery" href={`${PREFIX[lang]}guides/`}>
             {t("guideGallery")}
           </a>
         </Show>

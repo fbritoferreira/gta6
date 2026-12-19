@@ -4,22 +4,12 @@
  * pages under a prefix: /pt-pt/c/meteorites/, /ar/l/<id>/. Slugs stay English in every language, so
  * one location or category has the same path everywhere and the pages can point at each other.
  */
+import { PREFIX } from "../src/pagePrefix.ts";
 import { dirOf, LANGS, t as translate, type Lang } from "../src/i18n.ts";
 import { localize, type L10n } from "../src/l10n.ts";
 import type { Key } from "../src/i18n/en.ts";
 
-/** The path prefix of each language: lowercase tags, as URLs conventionally are. */
-export const PREFIX: Record<Lang, string> = {
-  en: "",
-  ru: "ru/",
-  fr: "fr/",
-  de: "de/",
-  es: "es/",
-  pt: "pt-pt/",
-  "pt-BR": "pt-br/",
-  pl: "pl/",
-  ar: "ar/",
-};
+export { PREFIX };
 
 /** hreflang values: European Portuguese is pt-PT there, where the app's own tag is plain pt. */
 const HREFLANG: Record<Lang, string> = {
