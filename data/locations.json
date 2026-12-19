@@ -105144,8 +105144,16 @@
         "description": "Target deck 1 of 15. Targets: Whitetail Buck, Whitetail Doe. The circles are approximate: Bret marks the exact search areas on the map once he sends the deck.",
         "screenshot": null,
         "areas": [
-            [405, 313, 12],
-            [427, 330, 12]
+            [
+                405,
+                313,
+                12
+            ],
+            [
+                427,
+                330,
+                12
+            ]
         ]
     },
     {
@@ -105158,9 +105166,21 @@
         "description": "Target deck 2 of 15. Targets: Leonida Wild White Tom, Spotted Skunk (at night), Wild Boar. The circles are approximate: Bret marks the exact search areas on the map once he sends the deck.",
         "screenshot": null,
         "areas": [
-            [402, 276, 12],
-            [386, 255, 12],
-            [405, 313, 12]
+            [
+                402,
+                276,
+                12
+            ],
+            [
+                386,
+                255,
+                12
+            ],
+            [
+                405,
+                313,
+                12
+            ]
         ]
     },
     {
@@ -105173,9 +105193,21 @@
         "description": "Target deck 3 of 15. Targets: Cane Toad, Nutria, Nile Monitor. The circles are approximate: Bret marks the exact search areas on the map once he sends the deck.",
         "screenshot": null,
         "areas": [
-            [393, 461, 12],
-            [373, 459, 12],
-            [409, 670, 12]
+            [
+                393,
+                461,
+                12
+            ],
+            [
+                373,
+                459,
+                12
+            ],
+            [
+                409,
+                670,
+                12
+            ]
         ]
     },
     {
@@ -105188,8 +105220,16 @@
         "description": "Target deck 4 of 15. Targets: Golden Fox, Rattlesnake, Armadillo. The circles are approximate: Bret marks the exact search areas on the map once he sends the deck.",
         "screenshot": null,
         "areas": [
-            [402, 413, 12],
-            [371, 397, 12]
+            [
+                402,
+                413,
+                12
+            ],
+            [
+                371,
+                397,
+                12
+            ]
         ]
     },
     {
@@ -105202,9 +105242,21 @@
         "description": "Target deck 5 of 15. Targets: Black Coyote, Black Fox, Leonida Black Panther. The circles are approximate: Bret marks the exact search areas on the map once he sends the deck.",
         "screenshot": null,
         "areas": [
-            [356, 567, 12],
-            [395, 345, 12],
-            [397, 625, 12]
+            [
+                356,
+                567,
+                12
+            ],
+            [
+                395,
+                345,
+                12
+            ],
+            [
+                397,
+                625,
+                12
+            ]
         ]
     },
     {
@@ -105217,8 +105269,16 @@
         "description": "Target deck 6 of 15. Targets: American Crocodile, Marsh Rabbit, Cottonmouth. The circles are approximate: Bret marks the exact search areas on the map once he sends the deck.",
         "screenshot": null,
         "areas": [
-            [409, 670, 12],
-            [372, 745, 12]
+            [
+                409,
+                670,
+                12
+            ],
+            [
+                372,
+                745,
+                12
+            ]
         ]
     },
     {
@@ -105231,9 +105291,21 @@
         "description": "Target deck 7 of 15. Targets: Northern Albino Raccoon (at night), Canada Goose, North American White River Otter. The circles are approximate: Bret marks the exact search areas on the map once he sends the deck.",
         "screenshot": null,
         "areas": [
-            [395, 345, 12],
-            [371, 397, 12],
-            [402, 413, 12]
+            [
+                395,
+                345,
+                12
+            ],
+            [
+                371,
+                397,
+                12
+            ],
+            [
+                402,
+                413,
+                12
+            ]
         ]
     },
     {
@@ -105246,9 +105318,21 @@
         "description": "Target deck 8 of 15. Targets: Gloriana Opossum (at night), Spotted Wild Boar, American Black Bear. The circles are approximate: Bret marks the exact search areas on the map once he sends the deck.",
         "screenshot": null,
         "areas": [
-            [475, 312, 12],
-            [333, 461, 12],
-            [345, 313, 12]
+            [
+                475,
+                312,
+                12
+            ],
+            [
+                333,
+                461,
+                12
+            ],
+            [
+                345,
+                313,
+                12
+            ]
         ]
     },
     {
@@ -105261,9 +105345,21 @@
         "description": "Target deck 9 of 15. Targets: Leonida Black Bobcat, Blue Axanthic Iguana, Gulf Coast Box Turtle. The circles are approximate: Bret marks the exact search areas on the map once he sends the deck.",
         "screenshot": null,
         "areas": [
-            [316, 551, 12],
-            [311, 538, 12],
-            [318, 579, 12]
+            [
+                316,
+                551,
+                12
+            ],
+            [
+                311,
+                538,
+                12
+            ],
+            [
+                318,
+                579,
+                12
+            ]
         ]
     },
     {
@@ -105276,9 +105372,21 @@
         "description": "Target deck 10 of 15. Targets: Mosaic Mottled Duck, Albino American Alligator, Round-tailed Muskrat. The circles are approximate: Bret marks the exact search areas on the map once he sends the deck.",
         "screenshot": null,
         "areas": [
-            [450, 364, 12],
-            [393, 461, 12],
-            [402, 413, 12]
+            [
+                450,
+                364,
+                12
+            ],
+            [
+                393,
+                461,
+                12
+            ],
+            [
+                402,
+                413,
+                12
+            ]
         ]
     },
     {
@@ -105291,9 +105399,21 @@
         "description": "Target deck 11 of 15. Targets: Super Red Iguana, Softshell Turtle, Piebald Whitetail Buck. The circles are approximate: Bret marks the exact search areas on the map once he sends the deck.",
         "screenshot": null,
         "areas": [
-            [421, 611, 12],
-            [473, 654, 12],
-            [372, 745, 12]
+            [
+                421,
+                611,
+                12
+            ],
+            [
+                473,
+                654,
+                12
+            ],
+            [
+                372,
+                745,
+                12
+            ]
         ]
     },
     {
@@ -105306,9 +105426,131 @@
         "description": "Target deck 12 of 15. Targets: Northern Silver Coyote, Soot-Spotted Cottontail Rabbit, Albino Spectacled Caiman. The circles are approximate: Bret marks the exact search areas on the map once he sends the deck.",
         "screenshot": null,
         "areas": [
-            [378, 448, 12],
-            [396, 608, 12],
-            [397, 625, 12]
+            [
+                378,
+                448,
+                12
+            ],
+            [
+                396,
+                608,
+                12
+            ],
+            [
+                397,
+                625,
+                12
+            ]
         ]
+    },
+    {
+        "id": "parachuting-040",
+        "kind": "basejump",
+        "x": 509.15625,
+        "y": 539.15625,
+        "name": "Parachute (top of the crane)",
+        "type": "Parachuting",
+        "description": "At the top of the construction crane.",
+        "screenshot": "screenshots/gta6-parachuting-040.webp"
+    },
+    {
+        "id": "vehicle-spawn-526",
+        "kind": "vehicle",
+        "x": 520.5,
+        "y": 365.875,
+        "name": "Vapid Dominator '65",
+        "type": "Standout vehicle",
+        "description": "Parked in the driveway of the house.",
+        "screenshot": "screenshots/gta6-vehicle-spawn-526.webp"
+    },
+    {
+        "id": "random-event-1037",
+        "kind": "event",
+        "x": 498.8125,
+        "y": 520.40625,
+        "name": "Robbed at the ATM",
+        "type": "Random event",
+        "description": "A nervous kid asks you about the ATM, then pulls a gun and demands all your cash. Calmly refuse and he puts the gun away and walks off.",
+        "screenshot": "screenshots/gta6-random-event-1037.webp"
+    },
+    {
+        "id": "vehicle-spawn-525",
+        "kind": "vehicle",
+        "x": 531.125,
+        "y": 474.15625,
+        "name": "Pegassi Vitello",
+        "type": "Standout vehicle",
+        "description": "Parked in front of the garage. On Randy's wish list.",
+        "screenshot": "screenshots/gta6-vehicle-spawn-525.webp"
+    },
+    {
+        "id": "yellow-loot-box-1002",
+        "kind": "loot",
+        "x": 513.15625,
+        "y": 495.125,
+        "name": "Yellow Loot Box (under the bridge, by the trailer)",
+        "type": "Yellow Loot Box",
+        "description": "Under the bridge where the workers are, next to the site trailer. Random contents.",
+        "screenshot": "screenshots/gta6-yellow-loot-box-1002.webp"
+    },
+    {
+        "id": "random-event-1038",
+        "kind": "event",
+        "x": 440.5,
+        "y": 498.46875,
+        "name": "Failed Carjacking",
+        "type": "Random event",
+        "description": "Around 3 AM in the parking lot, a man tries to steal a car by the lamppost, but the driver fights back and takes him down. Check the green car's trunk for loot.",
+        "screenshot": "screenshots/gta6-random-event-1038.webp"
+    },
+    {
+        "id": "random-event-1036",
+        "kind": "event",
+        "x": 361.115625,
+        "y": 617.875,
+        "name": "Gasoline Bath",
+        "type": "Random event",
+        "description": "A man fills the bed of his pickup with gasoline at the gas station and accuses you of being a robot. Mock him and he pours gasoline on you.",
+        "screenshot": "screenshots/gta6-random-event-1036.webp"
+    },
+    {
+        "id": "standout-vehicle-323",
+        "kind": "vehicle",
+        "x": 477.09375,
+        "y": 474.21875,
+        "name": "Nagasaki KD's SFB 1000",
+        "type": "Standout vehicle",
+        "description": "Set: Race Bikes; Unique Nagasaki SFB 1000 used to rescue Dre'Quan and KD from Cash City. Comes with custom mods and an iridescent finish.; Unlocked: Dre'Quan's Gift, a few in-game days after Photo/Shoot (Chapter 4)",
+        "screenshot": null
+    },
+    {
+        "id": "vehicle-spawn-524",
+        "kind": "vehicle",
+        "x": 438.6875,
+        "y": 685.34375,
+        "name": "Vapid Ganado '70",
+        "type": "Standout vehicle",
+        "description": "Jason's own car, parked outside his house in the Leonida Keys.",
+        "screenshot": "screenshots/gta6-vehicle-spawn-524.webp"
+    },
+    {
+        "id": "vehicle-spawn-527",
+        "kind": "vehicle",
+        "x": 484.5625,
+        "y": 482.90625,
+        "name": "Sirius Transgressor '67",
+        "type": "Standout vehicle",
+        "description": "Rare spawn: on a trailer towed by a truck, inside the fenced police impound under the I-97 overpass. Another car can spawn instead: save first and reload until the Transgressor is there.",
+        "screenshot": "screenshots/gta6-vehicle-spawn-527.webp"
+    },
+    {
+        "id": "vehicle-spawn-528",
+        "kind": "vehicle",
+        "x": 315.625,
+        "y": 380.5,
+        "name": "Schyster Deviant '72",
+        "type": "Standout vehicle",
+        "description": "Rare spawn: loaded on a trailer hitched to a pickup, near Wasteland Off-Road. Lower the trailer, get in and unhitch it to drive away.",
+        "screenshot": null
     }
 ]

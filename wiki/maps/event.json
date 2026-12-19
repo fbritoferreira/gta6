@@ -16522,6 +16522,54 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1032",
+			"position": [
+				-422,
+				-269
+			],
+			"popup": {
+				"title": "Robbed at the ATM",
+				"description": "Location: [[Vice City]]<br/>A nervous kid asks you about the ATM, then pulls a gun and demands all your cash. Calmly refuse and he puts the gun away and walks off.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1033",
+			"position": [
+				-2288,
+				433
+			],
+			"popup": {
+				"title": "Failed Carjacking",
+				"description": "Location: [[Vice City]]<br/>Around 3 AM in the parking lot, a man tries to steal a car by the lamppost, but the driver fights back and takes him down. Check the green car's trunk for loot.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1034",
+			"position": [
+				-4828,
+				-3388
+			],
+			"popup": {
+				"title": "Gasoline Bath",
+				"description": "Location: [[Watson Bay]]<br/>A man fills the bed of his pickup with gasoline at the gas station and accuses you of being a robot. Mock him and he pours gasoline on you.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

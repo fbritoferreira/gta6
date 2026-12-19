@@ -13722,6 +13722,102 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "857",
+			"position": [
+				272,
+				4676
+			],
+			"popup": {
+				"title": "Vapid Dominator '65",
+				"description": "Location: [[Waning Sands]]<br/>Parked in the driveway of the house.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "858",
+			"position": [
+				612,
+				1211
+			],
+			"popup": {
+				"title": "Pegassi Vitello",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Parked in front of the garage. On Randy's wish list.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "859",
+			"position": [
+				-1117,
+				1209
+			],
+			"popup": {
+				"title": "Nagasaki KD's SFB 1000",
+				"description": "Location: [[Vice City]]<br/>Set: Race Bikes; Unique Nagasaki SFB 1000 used to rescue Dre'Quan and KD from Cash City. Comes with custom mods and an iridescent finish.; Unlocked: Dre'Quan's Gift, a few in-game days after Photo/Shoot (Chapter 4)",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "860",
+			"position": [
+				-2346,
+				-5547
+			],
+			"popup": {
+				"title": "Vapid Ganado '70",
+				"description": "Location: [[Key Lento]]<br/>Jason's own car, parked outside his house in the Leonida Keys.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "861",
+			"position": [
+				-878,
+				931
+			],
+			"popup": {
+				"title": "Sirius Transgressor '67",
+				"description": "Location: [[Vice City]]<br/>Rare spawn: on a trailer towed by a truck, inside the fenced police impound under the I-97 overpass. Another car can spawn instead: save first and reload until the Transgressor is there.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "862",
+			"position": [
+				-6284,
+				4208
+			],
+			"popup": {
+				"title": "Schyster Deviant '72",
+				"description": "Location: [[Port Gellhorn]]<br/>Rare spawn: loaded on a trailer hitched to a pickup, near Wasteland Off-Road. Lower the trailer, get in and unhitch it to drive away.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

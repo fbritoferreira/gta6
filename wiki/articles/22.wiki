@@ -1000,6 +1000,7 @@
 |x:-1991, y:-3431, title:Yellow Loot Box (behind the building, by the generators), description:Hamlet
 |x:-6675, y:185, title:Yellow Loot Box (by the ladder, pool side), description:Capri
 |x:-1426, y:584, title:Yellow Loot Box (rooftop), description:Vice City
+|x:37, y:540, title:Yellow Loot Box (under the bridge, by the trailer), description:Vice City
 }}
 
 <!-- Locations: end -->

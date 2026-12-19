@@ -1050,6 +1050,22 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "65",
+			"position": [
+				-91,
+				-869
+			],
+			"popup": {
+				"title": "Parachute (top of the crane)",
+				"description": "Location: [[Vice City]]<br/>At the top of the construction crane.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

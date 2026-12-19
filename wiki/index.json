@@ -94,7 +94,7 @@
     {
       "title": "Map:GTA VI: Yellow Loot Boxes",
       "path": "maps/loot.json",
-      "markers": 997
+      "markers": 998
     },
     {
       "title": "Map:GTA VI: Doubloons",
@@ -149,7 +149,7 @@
     {
       "title": "Map:GTA VI: Standout Vehicles",
       "path": "maps/vehicle.json",
-      "markers": 856
+      "markers": 862
     },
     {
       "title": "Map:GTA VI: Under the Bridge Flights",
@@ -164,7 +164,7 @@
     {
       "title": "Map:GTA VI: BASE Jumps",
       "path": "maps/basejump.json",
-      "markers": 64
+      "markers": 65
     },
     {
       "title": "Map:GTA VI: Fishing Spots",
@@ -179,7 +179,7 @@
     {
       "title": "Map:GTA VI: Random Events",
       "path": "maps/event.json",
-      "markers": 1031
+      "markers": 1034
     },
     {
       "title": "Map:GTA VI: Safes",
@@ -204,7 +204,7 @@
     {
       "title": "Map:GTA VI: 100% Completion",
       "path": "maps/completion.json",
-      "markers": 2280
+      "markers": 2281
     }
   ],
   "articles": [

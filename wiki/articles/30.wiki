@@ -229,6 +229,7 @@
 |x:-394, y:2245, title:Albany Sunrise Emperor, description:Vice City
 |x:371, y:3148, title:Ambergris Torlan, description:Waning Sands
 |x:-6386, y:3256, title:Monster Futo, description:Port Gellhorn
+|x:-1117, y:1209, title:Nagasaki KD's SFB 1000, description:Vice City
 }}
 
 <!-- Locations: end -->

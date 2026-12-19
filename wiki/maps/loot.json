@@ -15978,6 +15978,22 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "998",
+			"position": [
+				37,
+				540
+			],
+			"popup": {
+				"title": "Yellow Loot Box (under the bridge, by the trailer)",
+				"description": "Location: [[Vice City]]<br/>Under the bridge where the workers are, next to the site trailer. Random contents.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true
