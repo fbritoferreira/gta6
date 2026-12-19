@@ -1434,3 +1434,45 @@ body.closed .side-toggle {
   border-color: var(--teal);
   color: var(--gulf);
 }
+
+/* Making a guide */
+.guide-field {
+  display: grid;
+  gap: 2px;
+  margin: 0 0 8px;
+  color: var(--haze);
+  font-size: 13px;
+}
+.guide-field input,
+.guide-field textarea,
+.guide-note input,
+.guide-tip {
+  inline-size: 100%;
+  box-sizing: border-box;
+  padding: 6px 8px;
+  border: 1px solid var(--sand);
+  border-radius: 8px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+}
+.guide-tip {
+  margin-block-start: 4px;
+  padding: 3px 6px;
+  font-size: 13px;
+}
+.guide-note {
+  display: flex;
+  gap: 8px;
+  margin-block: 8px;
+}
+.guide-note .btn[aria-pressed="true"] {
+  background: var(--teal);
+  color: var(--gulf);
+}
+.guide-editor .guide-step[draggable="true"] {
+  cursor: grab;
+}
+.guide-new {
+  margin-block-start: 12px;
+}

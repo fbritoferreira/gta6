@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { createRoot, createSignal, flush } from "solid-js";
-import { encodeGuide, guideKey, type Guide } from "./guide.ts";
+import { decodeGuide, encodeGuide, guideKey, LIMITS, type Guide } from "./guide.ts";
 import { createGuideStore, type GuideDeps } from "./guideState";
 
 const guide: Guide = {
@@ -17,6 +17,8 @@ function setup(over: Partial<GuideDeps> = {}, disk: Record<string, unknown> = {}
   const deps: GuideDeps = {
     storage: { get: (k, f) => (disk[k] as never) ?? f, set: (k, v) => void (disk[k] = v) },
     location: { hash: "", search: "" },
+    base: "https://x.test/map/",
+    lang: "pt",
     fetchJson: () => Promise.resolve(undefined),
     isFound: (id) => found().has(id),
     toggleFound: (id) => {
@@ -167,5 +169,126 @@ describe("guide store", () => {
     expect(a.calls).toEqual(["panel", "panel", "panel"]);
     expect(a.store.shown()?.i).toBe(2);
     expect(a.store.shown()).not.toBe(first);
+  });
+
+  describe("editor", () => {
+    it("startNew makes an empty draft in the interface language and edits it", () => {
+      const a = setup();
+      a.store.startNew();
+      flush();
+      expect(a.store.editing()).toBe(true);
+      expect(a.store.draft()).toMatchObject({ v: 1, title: "", author: "", lang: "pt", steps: [] });
+    });
+
+    it("addPin and addNote append; addPin past the step limit refuses", () => {
+      const a = setup();
+      a.store.startNew();
+      a.store.addPin("a");
+      a.store.addNote("here", { x: 1, y: 2 });
+      a.store.addNote("anywhere");
+      flush();
+      expect(a.store.draft()?.steps).toEqual([{ id: "a" }, { note: "here", x: 1, y: 2 }, { note: "anywhere" }]);
+      a.store.startNew();
+      a.store.edit({ ...guide, steps: Array.from({ length: LIMITS.steps }, (_, i) => ({ id: "p" + i })) });
+      a.store.addPin("late");
+      a.store.addNote("late");
+      flush();
+      expect(a.store.draft()?.steps).toHaveLength(LIMITS.steps);
+    });
+
+    it("addNote refuses an empty or over-long note", () => {
+      const a = setup();
+      a.store.startNew();
+      a.store.addNote("   ");
+      a.store.addNote("x".repeat(LIMITS.text + 1));
+      flush();
+      expect(a.store.draft()?.steps).toEqual([]);
+    });
+
+    it("move(0, 2) reorders and remove drops a step", () => {
+      const a = setup();
+      a.store.edit(guide);
+      a.store.move(0, 2);
+      flush();
+      expect(a.store.draft()?.steps).toEqual([{ id: "b" }, { note: "n", x: 1, y: 2 }, { id: "a" }]);
+      a.store.move(0, 9);
+      a.store.remove(1);
+      flush();
+      expect(a.store.draft()?.steps).toEqual([{ id: "b" }, { id: "a" }]);
+    });
+
+    it("setMeta and setTip enforce limits", () => {
+      const a = setup();
+      a.store.edit(guide);
+      a.store.setMeta({ title: "New", intro: "hi" });
+      a.store.setMeta({ author: "x".repeat(LIMITS.author + 1) });
+      a.store.setTip(0, "careful");
+      a.store.setTip(1, "y".repeat(LIMITS.text + 1));
+      a.store.setTip(2, "no tips on notes");
+      flush();
+      expect(a.store.draft()).toMatchObject({ title: "New", author: "A", intro: "hi" });
+      expect(a.store.draft()?.steps).toEqual([{ id: "a", tip: "careful" }, { id: "b" }, { note: "n", x: 1, y: 2 }]);
+      a.store.setTip(0, "");
+      flush();
+      expect(a.store.draft()?.steps[0]).toEqual({ id: "a" });
+    });
+
+    it("the draft survives re-creation", () => {
+      const a = setup();
+      a.store.startNew();
+      a.store.setMeta({ title: "Mine" });
+      a.store.addPin("a");
+      flush();
+      expect(a.disk["guide-draft"]).toMatchObject({ title: "Mine" });
+      const b = setup({}, a.disk);
+      expect(b.store.draft()).toMatchObject({ title: "Mine", steps: [{ id: "a" }] });
+      expect(b.store.editing()).toBe(false);
+      expect(setup({}, { "guide-draft": { v: 2 } }).store.draft()).toBeUndefined();
+    });
+
+    it("edit() of a gallery guide drops license and copies the steps", () => {
+      const a = setup();
+      const gallery: Guide = { ...guide, license: "CC-BY-4.0" };
+      a.store.edit(gallery);
+      flush();
+      expect(a.store.draft()?.license).toBeUndefined();
+      expect(a.store.draft()?.steps).toEqual(gallery.steps);
+      expect(a.store.draft()?.steps).not.toBe(gallery.steps);
+      expect(a.store.editing()).toBe(true);
+      a.store.stopEditing();
+      flush();
+      expect(a.store.editing()).toBe(false);
+    });
+
+    it("shareLink is BASE#guide=code of the draft", async () => {
+      const a = setup();
+      a.store.edit(guide);
+      flush();
+      const link = await a.store.shareLink();
+      expect(link.startsWith("https://x.test/map/#guide=")).toBe(true);
+      expect(await decodeGuide(link.split("#guide=")[1])).toEqual(a.store.draft());
+    });
+
+    it("picking is pin while editing, point while placing a note, and Escape-able", () => {
+      const a = setup();
+      expect(a.store.picking()).toBeUndefined();
+      a.store.startNew();
+      flush();
+      expect(a.store.picking()).toBe("pin");
+      a.store.place("look here");
+      flush();
+      expect(a.store.picking()).toBe("point");
+      a.store.pickPoint(3, 4);
+      flush();
+      expect(a.store.draft()?.steps).toEqual([{ note: "look here", x: 3, y: 4 }]);
+      expect(a.store.picking()).toBe("pin");
+      a.store.place("x");
+      a.store.cancelPlace();
+      flush();
+      expect(a.store.picking()).toBe("pin");
+      a.store.stopEditing();
+      flush();
+      expect(a.store.picking()).toBeUndefined();
+    });
   });
 });

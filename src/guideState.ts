@@ -1,11 +1,26 @@
 // The guide being followed: which one, its per-guide ticks, and the step to go to next.
 
 import { createMemo, createSignal, untrack } from "solid-js";
-import { currentStep, decodeGuide, guideKey, parseGuide, stepStatus, type Guide, type StepCtx } from "./guide.ts";
+import {
+  currentStep,
+  decodeGuide,
+  encodeGuide,
+  guideKey,
+  LIMITS,
+  parseGuide,
+  stepStatus,
+  type Guide,
+  type Step,
+  type StepCtx,
+} from "./guide.ts";
 
 export type GuideDeps = {
   storage: { get: <T>(key: string, fallback: T) => T; set: (key: string, value: unknown) => void };
   location: { hash: string; search: string };
+  /** The page address without query or fragment, which a share link is built on. */
+  base: string;
+  /** The interface language, which a new draft is written in. */
+  lang: string;
   fetchJson: (path: string) => Promise<unknown>;
   isFound: (id: string) => boolean;
   toggleFound: (id: string) => boolean;
@@ -22,6 +37,15 @@ export type GuideDeps = {
 /** inline is the #guide= code a link's own guide came in, kept so the address bar can keep it. */
 type Followed = { guide: Guide; slug?: string; inline?: string };
 const TICKS = "guide-ticks";
+const DRAFT = "guide-draft";
+
+/** The stored draft, or undefined when it is missing or damaged. A draft may still have no title. */
+function readDraft(raw: unknown): Guide | undefined {
+  if (typeof raw !== "object" || raw === null) return undefined;
+  const title = (raw as { title?: unknown }).title;
+  const g = parseGuide({ ...raw, title: title || "-" });
+  return g && { ...g, title: title ? g.title : "" };
+}
 
 export function createGuideStore(deps: GuideDeps) {
   const [followed, setFollowed] = createSignal<Followed>();
@@ -59,6 +83,32 @@ export function createGuideStore(deps: GuideDeps) {
     return f ? currentStep(f.guide, ctx()) : -1;
   });
 
+  // The draft being made. It lives in storage, so closing the page loses nothing.
+  // latestDraft is read by edits, not the signal: Solid batches writes, so a second edit in one batch would lose the first.
+  let latestDraft = readDraft(deps.storage.get<unknown>(DRAFT, undefined));
+  const [draft, setDraft] = createSignal(latestDraft);
+  const [editing, setEditing] = createSignal(false);
+  // The note typed in the panel while its spot is picked on the map.
+  const [pending, setPending] = createSignal<string>();
+  const picking = (): "pin" | "point" | undefined =>
+    pending() !== undefined ? "point" : editing() ? "pin" : undefined;
+  const save = (g: Guide) => {
+    latestDraft = g;
+    setDraft(g);
+    deps.storage.set(DRAFT, g);
+  };
+  /** Changes the draft with one function of it; returning nothing refuses the change. */
+  const change = (fn: (g: Guide) => Guide | undefined) => {
+    const next = latestDraft && fn(latestDraft);
+    if (next) save(next);
+  };
+  const append = (step: Step) =>
+    change((g) => (g.steps.length < LIMITS.steps ? { ...g, steps: [...g.steps, step] } : undefined));
+  const addNote = (note: string, at?: { x: number; y: number }) => {
+    const text = note.trim();
+    if (text && text.length <= LIMITS.text) append(at ? { note: text, ...at } : { note: text });
+  };
+
   function follow(guide: Guide, slug?: string, inline?: string) {
     setError(undefined);
     setShown(undefined);
@@ -84,6 +134,65 @@ export function createGuideStore(deps: GuideDeps) {
     current,
     follow,
     stop: () => setFollowed(undefined),
+    draft,
+    editing,
+    picking,
+    pending,
+    startNew() {
+      if (!latestDraft) save({ v: 1, title: "", author: "", lang: deps.lang, steps: [] });
+      setEditing(true);
+    },
+    /** Copy and edit: the guide becomes the draft, without the licence, which is the gallery's to give. */
+    edit(g: Guide) {
+      const copy: Guide = { ...g, steps: [...g.steps] };
+      delete copy.license;
+      save(copy);
+      setEditing(true);
+    },
+    stopEditing() {
+      setPending(undefined);
+      setEditing(false);
+    },
+    addPin: (id: string) => append({ id }),
+    addNote,
+    /** Starts placing a note: its text is kept while the next map click picks the spot. */
+    place: (note: string) => setPending(note),
+    cancelPlace: () => setPending(undefined),
+    pickPoint(x: number, y: number) {
+      const note = untrack(pending);
+      setPending(undefined);
+      if (note !== undefined) addNote(note, { x, y });
+    },
+    move(from: number, to: number) {
+      change((g) => {
+        if (!g.steps[from] || !g.steps[to] || from === to) return undefined;
+        const steps = [...g.steps];
+        steps.splice(to, 0, ...steps.splice(from, 1));
+        return { ...g, steps };
+      });
+    },
+    remove: (i: number) => change((g) => (g.steps[i] ? { ...g, steps: g.steps.filter((_, j) => j !== i) } : undefined)),
+    setMeta(m: Partial<Pick<Guide, "title" | "author" | "intro">>) {
+      change((g) =>
+        (["title", "author", "intro"] as const).every((k) => (m[k]?.length ?? 0) <= LIMITS[k])
+          ? { ...g, ...m }
+          : undefined,
+      );
+    },
+    /** A tip goes on a location step; an empty one removes it. */
+    setTip(i: number, tip: string) {
+      change((g) => {
+        const step = g.steps[i];
+        if (!step || !("id" in step) || tip.length > LIMITS.text) return undefined;
+        const steps = [...g.steps];
+        steps[i] = tip ? { id: step.id, tip } : { id: step.id };
+        return { ...g, steps };
+      });
+    },
+    async shareLink() {
+      const g = latestDraft;
+      return `${deps.base}#guide=${g ? await encodeGuide(g) : ""}`;
+    },
     async load() {
       const { hash, search } = deps.location;
       const inline = /^#guide=(.+)$/.exec(hash)?.[1];

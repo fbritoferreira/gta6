@@ -88,6 +88,19 @@ tracked) is ticked per guide, in the browser. A location that has since been rem
 is skipped. A note with no spot on the map has nothing to fly to, so **Next step** and **Go** open the tab on it
 instead. Text in a guide is always shown as plain text, never as HTML.
 
+### Making a guide
+
+**New guide** in the Guides tab opens the editor. Fill in a title, an author and an intro, then add steps: click a pin
+on the map to add that location, or press **+ Note step**, type the note and press **Place on map** to give it a spot
+with one click (Enter adds it without a spot, Escape cancels placing). While you edit, the map draws your steps instead
+of the guide you follow, and clicking a pin adds it rather than opening its popup. Each step has **Move up** and
+**Move down** buttons (rows can also be dragged), a remove button and, for a location, an optional tip. **Copy and
+edit** on a guide you follow starts from a copy of it.
+
+Your draft is kept in this browser (`guide-draft`), so closing the page loses nothing; **Edit your draft** picks it
+up again. **Share link** copies `#guide=` followed by the draft, compressed, so anyone who opens the link follows the
+same steps. Limits: title 80 characters, author 40, intro 500, a tip or note 200, and 1,000 steps.
+
 ## Use the data
 
 Every file in [`public/`](public) is published at the same path on the site, so the URL for any file is the site
@@ -294,7 +307,7 @@ src/               the map app (Solid 2 + MapLibre GL JS)
   coords.ts        map units and Leaflet zoom to MapLibre coordinates and tile files
   state.ts         shared state: URL-backed filters, found progress, panel
   guide.ts         the guide format: validation, the #guide= link, step status
-  guideState.ts    the followed guide and its ticks
+  guideState.ts    the followed guide, its ticks and the draft being made
   url.ts           reading and writing the query string
   data.ts          loading the data and picking each location's pin
   i18n.ts, i18n/   interface language and its strings, one file per language

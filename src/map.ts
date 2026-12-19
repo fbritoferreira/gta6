@@ -61,6 +61,11 @@ export type MapOptions = {
   inGuide(id: string): boolean;
   /** The popup's Next step button, given the popup's location: go to the next step to do. */
   guideNext(id: string): void;
+  /** What a map click is for while a guide is being made: a pin to add, a spot for a note, or nothing. */
+  picking(): "pin" | "point" | undefined;
+  onPickPin(id: string): void;
+  /** A spot for a note, in map units. */
+  onPickPoint(x: number, y: number): void;
 };
 /** A step of the followed guide, as the map draws it. Removed steps are left out. */
 export type GuideMark = {
@@ -774,7 +779,7 @@ export async function createMap(o: MapOptions) {
     coords.textContent = `X ${fmt(gx)}   Y ${fmt(gy)}   ${t("coordsHint")}`;
     const f = hit(e.point),
       layer = f?.layer.id;
-    map.getCanvas().style.cursor = f ? "pointer" : "";
+    map.getCanvas().style.cursor = o.picking() === "point" ? "crosshair" : f ? "pointer" : "";
     setHoverDistrict(layer?.startsWith("district") ? String(f!.properties.name) : undefined);
     if (layer === "guide-steps") tip.remove();
     else if (layer === "pins") {
@@ -824,7 +829,13 @@ export async function createMap(o: MapOptions) {
 
   map.on("click", (e) => {
     if ((e.originalEvent.target as Element).closest(".maplibregl-marker")) return; // district names handle themselves
+    const picking = o.picking();
+    if (picking === "point") {
+      const { x, y } = lngLatToUnits(e.lngLat);
+      return o.onPickPoint(x, y);
+    }
     const f = hit(e.point);
+    if (picking === "pin") return f?.layer.id === "pins" ? o.onPickPin(String(f.properties.id)) : undefined;
     if (!f) return;
     if (f.layer.id === "guide-steps") openStep(f.properties);
     else if (f.layer.id === "pins") openItem(byId.get(String(f.properties.id))!);

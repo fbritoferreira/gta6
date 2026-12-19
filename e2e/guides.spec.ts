@@ -9,6 +9,22 @@ const FLAMINGO_2 = "hidden-package-020";
 const popup = (page: Page) => page.locator(".maplibregl-popup:not(.tip) .maplibregl-popup-content");
 const steps = (page: Page) => page.locator("#categories .guide-step");
 
+/** Waits for the fly-to to end: the address bar follows the map, so it stops changing. */
+async function still(page: Page) {
+  let last = "";
+  await expect
+    .poll(
+      async () => {
+        const now = await page.evaluate(() => location.search);
+        const same = now === last;
+        last = now;
+        return same;
+      },
+      { intervals: [400] },
+    )
+    .toBe(true);
+}
+
 async function open(page: Page, guide: unknown) {
   await page.goto(`./#guide=${guideCode(guide)}`);
   await mapReady(page);
@@ -85,9 +101,9 @@ test("HTML in the title, author, intro and a note renders as text", async ({ pag
 
   // Click the note's numbered marker on the map: its popup shows the note as text too.
   await steps(page).first().getByRole("button", { name: "Go" }).click();
-  if (page.viewportSize()!.width < 800) await page.locator(".side-toggle").dispatchEvent("click"); // the panel covers the map; its toggle sits under it
-  await page.waitForTimeout(1200); // the fly-to
+  if (page.viewportSize()!.width < 800) await page.getByRole("button", { name: "Hide panel" }).click(); // the panel covers the map
   const map = (await page.locator("#map").boundingBox())!;
+  await still(page);
   await page.mouse.click(map.x + map.width / 2, map.y + map.height / 2);
   await expect(popup(page)).toContainText(html);
   expect(await page.evaluate(() => (window as unknown as { __x?: number }).__x)).toBeUndefined();
@@ -113,4 +129,105 @@ test("Next step in a popup moves on from the current step", async ({ page }) => 
   await expect(popup(page).locator("h3")).toHaveText("Cocaine Flamingo");
   await popup(page).getByRole("button", { name: "Next step" }).click();
   await expect(popup(page).locator("h3")).toContainText("beach party");
+});
+
+// Making a guide.
+
+/** Searches for a location, then clicks the pin the map flew to (just below its popup). */
+async function clickPin(page: Page, query: string) {
+  await openPanel(page);
+  await page.getByRole("combobox", { name: /search/i }).fill(query);
+  await page.keyboard.press("Enter");
+  await expect(popup(page).locator("h3")).toContainText(query, { ignoreCase: true });
+  await still(page);
+  // The popup sits right above its pin.
+  const box = (await page.locator(".maplibregl-popup:not(.tip)").boundingBox())!;
+  await page.mouse.click(box.x + box.width / 2, box.y + box.height + 12);
+}
+
+test("new guide: click two pins and add a placed note, reorder with the keyboard buttons, Share link opens the same 3 steps in a new page", async ({
+  page,
+  context,
+}) => {
+  await context.grantPermissions(["clipboard-read", "clipboard-write"]);
+  const errors = watchErrors(page);
+  await page.goto("./");
+  await mapReady(page);
+  await openPanel(page);
+  await page.getByRole("tab", { name: "Guides" }).click();
+  await page.getByRole("button", { name: "New guide" }).click();
+  await page.getByLabel("Title").fill("My <b>run</b>");
+  await page.getByLabel("Author").fill("Me");
+  await expect(page.getByRole("button", { name: "Share link" })).toBeDisabled(); // no steps yet
+
+  await clickPin(page, "Cocaine Flamingo");
+  await clickPin(page, "Giant Grab");
+  await openPanel(page);
+  await expect(steps(page)).toHaveCount(2);
+
+  await page.getByRole("button", { name: "+ Note step" }).click();
+  await page.getByRole("textbox", { name: "+ Note step" }).fill("Meet <i>here</i>");
+  await page.getByRole("button", { name: "Place on map" }).click();
+  await expect(page.locator(".guide-editor [role=status]")).toContainText("Escape cancels");
+  if (page.viewportSize()!.width < 800) {
+    // placing hides a phone's panel; wait for it to slide off
+    const side = page.locator("#side");
+    await expect
+      .poll(async () => (await side.boundingBox())!.x + (await side.boundingBox())!.width)
+      .toBeLessThanOrEqual(0);
+  }
+  const map = (await page.locator("#map").boundingBox())!;
+  await page.mouse.click(map.x + map.width * 0.9, map.y + map.height * 0.1);
+  await openPanel(page);
+  await expect(steps(page)).toHaveCount(3);
+  await expect(steps(page).nth(2)).toContainText("Meet <i>here</i>");
+
+  await page.getByRole("button", { name: /^Move up: Meet/ }).click();
+  await expect(steps(page).nth(1)).toContainText("Meet <i>here</i>");
+
+  await page.getByRole("button", { name: "Share link" }).click();
+  await expect(page.getByRole("button", { name: "Copied" })).toBeVisible();
+  const link = await page.evaluate(() => navigator.clipboard.readText());
+  expect(link).toMatch(/#guide=./);
+
+  const other = await context.newPage();
+  await other.goto(link);
+  await mapReady(other);
+  await openPanel(other);
+  await expect(other.locator(".guide-title")).toHaveText("My <b>run</b>");
+  await expect(steps(other)).toHaveCount(3);
+  await expect(steps(other).nth(0)).toContainText("Cocaine Flamingo");
+  await expect(steps(other).nth(1)).toContainText("Meet <i>here</i>");
+  await expect(steps(other).nth(2)).toContainText("Giant Grab");
+  expect(errors).toEqual([]);
+});
+
+test("Escape cancels placing a note, and the draft is still there after a reload", async ({ page }) => {
+  await page.goto("./");
+  await mapReady(page);
+  await openPanel(page);
+  await page.getByRole("tab", { name: "Guides" }).click();
+  await page.getByRole("button", { name: "New guide" }).click();
+  await page.getByLabel("Title").fill("Kept");
+  await page.getByRole("button", { name: "+ Note step" }).click();
+  await page.getByRole("textbox", { name: "+ Note step" }).fill("Nope");
+  await page.getByRole("button", { name: "Place on map" }).click();
+  await page.keyboard.press("Escape");
+  await expect(page.locator(".guide-editor [role=status]")).not.toContainText("Escape cancels");
+  await expect(steps(page)).toHaveCount(0);
+  await page.reload();
+  await mapReady(page);
+  await openPanel(page);
+  await page.getByRole("tab", { name: "Guides" }).click();
+  await page.getByRole("button", { name: "Edit your draft" }).click();
+  await expect(page.getByLabel("Title")).toHaveValue("Kept");
+});
+
+test("Copy and edit turns a followed guide into a draft", async ({ page }) => {
+  await open(page, { ...base, title: "Theirs", steps: [{ id: FLAMINGO }] });
+  await page.getByRole("button", { name: "Copy and edit" }).click();
+  await expect(page.getByLabel("Title")).toHaveValue("Theirs");
+  await expect(steps(page)).toHaveCount(1);
+  await page.getByRole("button", { name: "Done editing" }).click();
+  await expect(page.locator(".guide-title")).toHaveText("Theirs");
 });

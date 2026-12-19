@@ -1,0 +1,198 @@
+import { createSignal, For, onCleanup, Show } from "solid-js";
+import { LIMITS, type Step } from "../guide.ts";
+import { copy } from "../copy";
+import { useApp } from "../state";
+import { t } from "../i18n";
+
+/** Making a guide: its text, its steps (pins clicked on the map, notes) and the link to share it. */
+export function GuideEditor() {
+  const app = useApp();
+  const guides = app.guides;
+  const draft = () => guides.draft()!;
+  const [adding, setAdding] = createSignal(false);
+  const [note, setNote] = createSignal("");
+  let dragFrom = -1;
+
+  const label = (step: Step) =>
+    "id" in step ? (app.itemById.get(app.data.merged.get(step.id) ?? step.id)?.label ?? step.id) : step.note;
+  const closeNote = () => {
+    setAdding(false);
+    setNote("");
+  };
+  const addNote = () => {
+    guides.addNote(note());
+    closeNote();
+  };
+
+  // Escape gives up placing a note, or failing that closes the note field.
+  const onKey = (e: KeyboardEvent) => {
+    if (e.key !== "Escape") return;
+    if (guides.pending() !== undefined) guides.cancelPlace();
+    else closeNote();
+  };
+  window.addEventListener("keydown", onKey);
+  onCleanup(() => window.removeEventListener("keydown", onKey));
+
+  return (
+    <div class="guide guide-editor">
+      <label class="guide-field">
+        <span>{t("guideTitle")}</span>
+        <input
+          type="text"
+          dir="auto"
+          maxlength={LIMITS.title}
+          value={draft().title}
+          onInput={(e) => guides.setMeta({ title: e.currentTarget.value })}
+        />
+      </label>
+      <label class="guide-field">
+        <span>{t("guideAuthor")}</span>
+        <input
+          type="text"
+          dir="auto"
+          maxlength={LIMITS.author}
+          value={draft().author}
+          onInput={(e) => guides.setMeta({ author: e.currentTarget.value })}
+        />
+      </label>
+      <label class="guide-field">
+        <span>{t("guideIntro")}</span>
+        <textarea
+          dir="auto"
+          rows="3"
+          maxlength={LIMITS.intro}
+          value={draft().intro ?? ""}
+          onInput={(e) => guides.setMeta({ intro: e.currentTarget.value })}
+        />
+      </label>
+
+      <p class="muted" role="status">
+        {guides.pending() !== undefined ? t("guidePlacing") : t("guideHint")}
+      </p>
+      <Show when={draft().steps.length >= LIMITS.steps}>
+        <p class="guide-error" role="alert">
+          {t("guideLimit", { n: LIMITS.steps })}
+        </p>
+      </Show>
+
+      <ol class="guide-steps">
+        <For each={draft().steps}>
+          {(step, i) => (
+            <li
+              class="guide-step"
+              draggable="true"
+              onDragStart={() => (dragFrom = i())}
+              onDragOver={(e) => e.preventDefault()}
+              onDrop={(e) => {
+                e.preventDefault();
+                guides.move(dragFrom, i());
+              }}
+            >
+              <span class="guide-mark" aria-hidden="true">
+                {i() + 1}
+              </span>
+              <span class="guide-text" dir="auto">
+                {label(step)}
+                <Show when={"id" in step}>
+                  <input
+                    type="text"
+                    dir="auto"
+                    class="guide-tip"
+                    maxlength={LIMITS.text}
+                    placeholder={t("guideTip")}
+                    aria-label={`${t("guideTip")}: ${label(step)}`}
+                    value={"tip" in step ? (step.tip ?? "") : ""}
+                    onChange={(e) => guides.setTip(i(), e.currentTarget.value)}
+                  />
+                </Show>
+              </span>
+              <button
+                type="button"
+                class="btn"
+                disabled={i() === 0}
+                aria-label={`${t("guideMoveUp")}: ${label(step)}`}
+                onClick={() => guides.move(i(), i() - 1)}
+              >
+                ↑
+              </button>
+              <button
+                type="button"
+                class="btn"
+                disabled={i() === draft().steps.length - 1}
+                aria-label={`${t("guideMoveDown")}: ${label(step)}`}
+                onClick={() => guides.move(i(), i() + 1)}
+              >
+                ↓
+              </button>
+              <button
+                type="button"
+                class="btn"
+                aria-label={`${t("guideRemoveStep")}: ${label(step)}`}
+                onClick={() => guides.remove(i())}
+              >
+                ×
+              </button>
+            </li>
+          )}
+        </For>
+      </ol>
+
+      <Show
+        when={adding()}
+        fallback={
+          <button type="button" class="btn" onClick={() => setAdding(true)}>
+            {t("guideAddNote")}
+          </button>
+        }
+      >
+        <form
+          class="guide-note"
+          onSubmit={(e) => {
+            e.preventDefault();
+            addNote();
+          }}
+        >
+          <input
+            type="text"
+            dir="auto"
+            ref={(el) => queueMicrotask(() => el.focus())}
+            maxlength={LIMITS.text}
+            aria-label={t("guideAddNote")}
+            value={note()}
+            onInput={(e) => setNote(e.currentTarget.value)}
+          />
+          <button
+            type="button"
+            class="btn"
+            disabled={!note().trim()}
+            aria-pressed={guides.pending() !== undefined ? "true" : "false"}
+            onClick={() => {
+              guides.place(note().trim());
+              closeNote();
+              if (innerWidth < 800) app.setPanelOpen(false); // a phone's panel covers the map
+            }}
+          >
+            {t("guidePlaceNote")}
+          </button>
+        </form>
+      </Show>
+
+      <div class="guide-actions">
+        <button
+          type="button"
+          class="btn guide-next"
+          disabled={!draft().title.trim() || !draft().steps.length}
+          onClick={(e) => {
+            const btn = e.currentTarget;
+            void guides.shareLink().then((link) => copy(link, btn));
+          }}
+        >
+          {t("guideShare")}
+        </button>
+        <button type="button" class="btn" onClick={() => guides.stopEditing()}>
+          {t("guideDone")}
+        </button>
+      </div>
+    </div>
+  );
+}

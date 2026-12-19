@@ -3,6 +3,7 @@ import type { Data } from "./data";
 import type { GuideMark, MapController } from "./map";
 import { readUrl, writeUrl, type Filters } from "./url";
 import { storage } from "./storage";
+import { lang } from "./i18n";
 import { createGuideStore } from "./guideState";
 import { decodeProgress, encodeProgress, trackableIds, type Decoded } from "./progress";
 
@@ -133,6 +134,8 @@ export function createAppState(data: Data) {
   const guides = createGuideStore({
     storage,
     location,
+    base: BASE,
+    lang,
     fetchJson: async (path) => {
       const r = await fetch(path);
       return r.ok ? ((await r.json()) as unknown) : undefined;
@@ -153,13 +156,14 @@ export function createAppState(data: Data) {
       }),
   });
 
-  /** The followed guide's steps as the map draws them. Notes without a spot have no mark. */
+  /** The steps as the map draws them: the draft while editing, else the followed guide. Notes without a spot have no mark. */
   const guideMarks = createMemo(() => {
-    const f = guides.followed();
+    const editing = guides.editing();
+    const steps = editing ? guides.draft()?.steps : guides.followed()?.guide.steps;
     const marks: GuideMark[] = [];
-    f?.guide.steps.forEach((step, i) => {
+    steps?.forEach((step, i) => {
       const status = guides.statuses()[i];
-      const state = status === "todo" && i === guides.current() ? "current" : status;
+      const state = editing ? "todo" : status === "todo" && i === guides.current() ? "current" : status;
       if ("id" in step) {
         const it = itemById.get(data.merged.get(step.id) ?? step.id);
         if (it) marks.push({ n: i + 1, x: it.x, y: it.y, state, id: it.id });
