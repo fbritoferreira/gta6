@@ -137,7 +137,13 @@ test("Next step in a popup moves on from the current step", async ({ page }) => 
 async function clickPin(page: Page, query: string) {
   await openPanel(page);
   await page.getByRole("combobox", { name: /search/i }).fill(query);
-  await page.keyboard.press("Enter");
+  // Click the location option itself: Enter picks the highlighted one, and the pointer resting over the
+  // results list moves that highlight as they render, so it could pick a category or a namesake instead.
+  await page
+    .getByRole("option", { name: query })
+    .filter({ hasNotText: /Show only/ })
+    .first()
+    .click();
   await expect(popup(page).locator("h3")).toContainText(query, { ignoreCase: true });
   await still(page);
   // The popup sits right above its pin.
