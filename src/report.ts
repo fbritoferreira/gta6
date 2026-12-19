@@ -48,8 +48,8 @@ export function realWorldUrl(it: Pick<Item, "id" | "name" | "real_life">) {
   });
 }
 
-// A conservative cap: a longer pre-filled URL risks being rejected, so the link is pasted instead.
-const MAX_URL = 8000;
+// GitHub fails pre-filled issue URLs from about 7,000 characters; 6,000 leaves room.
+const MAX_URL = 6000;
 
 /** Opens the guide-submission form with the share link filled in; undefined when the URL would be too long. */
 export function guideSubmitUrl(title: string, link: string) {

@@ -103,7 +103,7 @@ same steps. Limits: title 80 characters, author 40, intro 500, a tip or note 200
 
 **Submit to gallery** opens a pre-filled GitHub issue (`.github/ISSUE_TEMPLATE/guide.yml`, label `guide`) with the title and
 share link, for a guide you want in the repository gallery; submitting means agreeing to publish it under CC BY 4.0. If
-the link is too long for a pre-filled URL (8,000 characters), it is copied and the form opens without it, to paste.
+the link is too long for a pre-filled URL (6,000 characters), it is copied and the form opens without it, to paste.
 
 ## Use the data
 

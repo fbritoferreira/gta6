@@ -118,11 +118,11 @@ describe("exact real-world links", () => {
 });
 
 describe("guideSubmitUrl", () => {
-  it("returns a template=guide.yml URL with the link, and undefined past 8,000 characters", () => {
+  it("returns a template=guide.yml URL with the link, and undefined past 6,000 characters", () => {
     const u = new URL(guideSubmitUrl("Flamingos", "https://x.test/#guide=abc")!);
     expect(u.searchParams.get("template")).toBe("guide.yml");
     expect(u.searchParams.get("title")).toBe("Guide: Flamingos");
     expect(u.searchParams.get("link")).toBe("https://x.test/#guide=abc");
-    expect(guideSubmitUrl("Flamingos", "https://x.test/#guide=" + "a".repeat(8000))).toBeUndefined();
+    expect(guideSubmitUrl("Flamingos", "https://x.test/#guide=" + "a".repeat(6000))).toBeUndefined();
   });
 });

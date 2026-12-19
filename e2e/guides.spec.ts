@@ -295,15 +295,15 @@ test("Submit to gallery opens the guide form in a new tab with the title and sha
   await page.getByRole("tab", { name: "Guides" }).click();
   await page.getByRole("button", { name: "New guide" }).click();
   await page.getByLabel("Title").fill("Submit me");
-  await expect(page.getByRole("button", { name: "Submit to gallery" })).toBeDisabled();
+  await expect(page.getByRole("link", { name: "Submit to gallery" })).toHaveAttribute("aria-disabled", "true");
   await page.getByRole("button", { name: "+ Note step" }).click();
   await page.getByRole("textbox", { name: "+ Note step" }).fill("Start here");
   await page.keyboard.press("Enter");
   await expect(steps(page)).toHaveCount(1);
-  await expect(page.getByRole("button", { name: "Submit to gallery" })).toBeEnabled();
+  await expect(page.getByRole("link", { name: "Submit to gallery" })).not.toHaveAttribute("aria-disabled", "true");
   const popupPromise = context.waitForEvent("page");
   await context.route("https://github.com/**", (r) => r.fulfill({ body: "ok" }));
-  await page.getByRole("button", { name: "Submit to gallery" }).click();
+  await page.getByRole("link", { name: "Submit to gallery" }).click();
   const tab = await popupPromise;
   await tab.waitForLoadState();
   const url = new URL(tab.url());
@@ -311,6 +311,33 @@ test("Submit to gallery opens the guide form in a new tab with the title and sha
   expect(url.searchParams.get("template")).toBe("guide.yml");
   expect(url.searchParams.get("title")).toBe("Guide: Submit me");
   expect(url.searchParams.get("link")).toMatch(/#guide=./);
+});
+
+test("Submit to gallery with a link too long to pre-fill copies it and opens the form without it", async ({
+  page,
+  context,
+}) => {
+  await context.grantPermissions(["clipboard-read", "clipboard-write"]);
+  await page.addInitScript(() => {
+    const rnd = () => Array.from({ length: 190 }, () => Math.random().toString(36)[2]).join("");
+    const steps = Array.from({ length: 100 }, () => ({ note: rnd() }));
+    localStorage.setItem("guide-draft", JSON.stringify({ v: 1, title: "Long", author: "", lang: "en", steps }));
+  });
+  await page.goto("./");
+  await mapReady(page);
+  await openPanel(page);
+  await page.getByRole("tab", { name: "Guides" }).click();
+  await page.getByRole("button", { name: "Edit your draft" }).click();
+  const submit = page.getByRole("link", { name: "Submit to gallery" });
+  await expect(submit).toHaveAttribute("href", /issues\/new/);
+  await expect(submit).toHaveAttribute("target", "_blank");
+  expect(new URL((await submit.getAttribute("href"))!).searchParams.has("link")).toBe(false);
+  await context.route("https://github.com/**", (r) => r.fulfill({ body: "ok" }));
+  const popup = context.waitForEvent("page");
+  await submit.click();
+  await popup;
+  await expect(page.locator(".guide-editor .guide-error")).toContainText("copied");
+  expect(await page.evaluate(() => navigator.clipboard.readText())).toMatch(/#guide=./);
 });
 
 test("while picking pins for a guide, a cluster click still zooms in", async ({ page }) => {
@@ -357,6 +384,7 @@ test("Share link is disabled when the guide cannot be encoded", async ({ page })
     };
   });
   const share = page.getByRole("button", { name: "Share link" });
-  await share.click();
+  await expect(share).toBeEnabled();
+  await page.getByLabel("Title").fill("Broken now"); // the link is encoded again as the draft changes
   await expect(share).toBeDisabled();
 });

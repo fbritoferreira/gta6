@@ -6,13 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        The quickest way: build the guide in the map's **Guides** tab and press **Submit to gallery**; the title and link come pre-filled. If the link did not fit, paste it below (it was copied for you).
-  - type: input
-    id: title
-    attributes:
-      label: Guide title
-    validations:
-      required: true
+        The quickest way: build the guide in the map's **Guides** tab and press **Submit to gallery**; the link comes pre-filled. If the link did not fit, paste it below (it was copied for you).
   - type: input
     id: link
     attributes:
