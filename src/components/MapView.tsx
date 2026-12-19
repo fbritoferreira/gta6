@@ -20,6 +20,8 @@ export function MapView() {
       onMove: app.moved,
       openPanel: () => app.setPanelOpen(true),
       onDistrict: (name) => app.showDistrict(name),
+      inGuide: (id) => app.guides.includes(id),
+      guideNext: () => app.guides.next(),
       panelWidth: () => (untrack(() => app.state.panel.open) && innerWidth >= 800 ? 402 : 0),
     }).then((map) => {
       app.setMap(() => map);
@@ -36,6 +38,10 @@ export function MapView() {
   createEffect(
     () => ({ map: app.map(), found: app.state.found }),
     ({ map }) => map?.foundChanged(),
+  );
+  createEffect(
+    () => ({ map: app.map(), marks: app.guideMarks() }),
+    ({ map, marks }) => map?.setGuide(marks),
   );
 
   return <div id="map" ref={el} aria-label={t("mapLabel")} />;

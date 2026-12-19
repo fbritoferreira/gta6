@@ -23,27 +23,47 @@ const TICKS = "guide-ticks";
 export function createGuideStore(deps: GuideDeps) {
   const [followed, setFollowed] = createSignal<Followed>();
   const [error, setError] = createSignal<"broken" | "missing">();
-  const [ticks, setTicks] = createSignal(deps.storage.get<Record<string, number[]>>(TICKS, {}));
+  // Corrupt storage (not a plain object of number arrays) counts as no ticks.
+  const stored = deps.storage.get<unknown>(TICKS, {});
+  let latest: Record<string, number[]> =
+    typeof stored === "object" &&
+    stored !== null &&
+    !Array.isArray(stored) &&
+    Object.values(stored).every((v) => Array.isArray(v) && v.every((n) => typeof n === "number"))
+      ? (stored as Record<string, number[]>)
+      : {};
+  const [ticks, setTicks] = createSignal(latest);
+  const key = createMemo(() => {
+    const f = followed();
+    return f ? guideKey(f.guide) : "";
+  });
 
   // isFound reads state.found, so statuses follow found changes.
-  const ctx = (g: Guide): StepCtx => ({
+  const ctx = (): StepCtx => ({
     resolve: deps.resolve,
     trackable: deps.trackable,
     found: deps.isFound,
-    ticked: new Set(ticks()[guideKey(g)]),
+    ticked: new Set(ticks()[key()]),
   });
   const statuses = createMemo(() => {
     const f = followed();
-    return f ? f.guide.steps.map((s, i) => stepStatus(s, i, ctx(f.guide))) : [];
+    return f ? f.guide.steps.map((s, i) => stepStatus(s, i, ctx())) : [];
   });
   const current = createMemo(() => {
     const f = followed();
-    return f ? currentStep(f.guide, ctx(f.guide)) : -1;
+    return f ? currentStep(f.guide, ctx()) : -1;
   });
 
   function follow(guide: Guide, slug?: string) {
     setError(undefined);
     setFollowed({ guide, slug });
+  }
+
+  function go(i: number) {
+    const step = untrack(followed)?.guide.steps[i];
+    if (!step || untrack(statuses)[i] === "removed") return;
+    if ("id" in step) deps.focus(step.id);
+    else if (step.x !== undefined && step.y !== undefined) deps.flyTo(step.x, step.y);
   }
 
   return {
@@ -76,25 +96,26 @@ export function createGuideStore(deps: GuideDeps) {
     tick(i: number) {
       const f = untrack(followed);
       const step = f?.guide.steps[i];
-      if (!f || !step) return;
+      if (!f || !step || untrack(statuses)[i] === "removed") return;
       if ("id" in step) {
         const id = deps.resolve(step.id);
         if (id !== undefined && deps.trackable(id)) return void deps.toggleFound(id);
       }
-      const all = untrack(ticks);
-      const key = guideKey(f.guide);
-      const set = new Set(all[key]);
+      // Read from latest, not the signal: Solid batches writes, so a second tick in one batch would lose the first.
+      const k = untrack(key);
+      const set = new Set(latest[k]);
       if (!set.delete(i)) set.add(i);
-      const next = { ...all, [key]: [...set].sort((a, b) => a - b) };
-      setTicks(next);
-      deps.storage.set(TICKS, next);
+      latest = { ...latest, [k]: [...set].sort((a, b) => a - b) };
+      setTicks(latest);
+      deps.storage.set(TICKS, latest);
     },
-    next() {
-      const f = untrack(followed);
-      const step = f?.guide.steps[untrack(current)];
-      if (!step) return;
-      if ("id" in step) deps.focus(step.id);
-      else if (step.x !== undefined && step.y !== undefined) deps.flyTo(step.x, step.y);
+    /** Whether a location is a step of the guide being followed. */
+    includes(id: string) {
+      const now = deps.resolve(id);
+      return !!untrack(followed)?.guide.steps.some((s) => "id" in s && deps.resolve(s.id) === now);
     },
+    /** Goes to one step: its location's popup, or a note's spot on the map. */
+    go,
+    next: () => go(untrack(current)),
   };
 }

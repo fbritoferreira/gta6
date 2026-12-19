@@ -111,4 +111,33 @@ describe("guide store", () => {
     flush();
     expect(a.store.followed()).toBeUndefined();
   });
+
+  it("two ticks in one batch both stick", () => {
+    const a = setup();
+    a.store.follow(guide);
+    flush();
+    a.store.tick(1);
+    a.store.tick(2);
+    flush();
+    expect(a.store.statuses()).toEqual(["todo", "done", "done"]);
+  });
+
+  it("ticking a removed step does nothing", () => {
+    const a = setup({ resolve: (id) => (id === "b" ? undefined : id) });
+    a.store.follow(guide);
+    flush();
+    a.store.tick(1);
+    flush();
+    expect(a.disk["guide-ticks"]).toBeUndefined();
+    expect(a.store.statuses()[1]).toBe("removed");
+  });
+
+  it("corrupt stored ticks read as none", () => {
+    for (const bad of ["x", [1], { k: "no" }, { k: ["no"] }, null]) {
+      const a = setup({}, { "guide-ticks": bad });
+      a.store.follow(guide);
+      flush();
+      expect(a.store.statuses()).toEqual(["todo", "todo", "todo"]);
+    }
+  });
 });

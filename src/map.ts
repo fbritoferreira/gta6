@@ -57,6 +57,19 @@ export type MapOptions = {
   onDistrict(name: string): void;
   /** Room the panel takes on its side (left, or right in a right-to-left language), so fitted views centre in the space beside it. */
   panelWidth(): number;
+  /** Whether a location is a step of the guide being followed. */
+  inGuide(id: string): boolean;
+  /** The popup's Next step button: go to the guide's next step to do. */
+  guideNext(): void;
+};
+/** A step of the followed guide, as the map draws it. Removed steps are left out. */
+export type GuideMark = {
+  n: number;
+  x: number;
+  y: number;
+  state: "done" | "todo" | "current" | "removed";
+  id?: string;
+  note?: string;
 };
 export type MapController = Awaited<ReturnType<typeof createMap>>;
 
@@ -82,6 +95,7 @@ const CLUSTER_RADIUS = 40; // px
 const PIN_GROWS_AT = 3; // pins step from radius 10 to 12 here
 const DISTRICT_FILL_UNTIL = 3; // districts are clickable areas below this zoom
 const FOUND_FILL = "#56627A";
+const STEP_FILL = { todo: "#0F1D30", current: "#F2D7A6", done: "#3FE0D0" };
 
 type Sprite = HTMLCanvasElement & { w: number; h: number; ax: number; ay: number };
 type XY = [number, number];
@@ -244,6 +258,22 @@ export async function createMap(o: MapOptions) {
       x.globalAlpha = 1;
     });
   }
+  /** A numbered disc for a guide step: dark when to do, gold when current, teal when done. */
+  const stepSprite = (n: number, state: keyof typeof STEP_FILL) =>
+    makeSprite(`step:${n}:${state}`, 34, 34, 17, 17, (x) => {
+      x.beginPath();
+      x.arc(17, 17, 13, 0, Math.PI * 2);
+      x.fillStyle = STEP_FILL[state];
+      x.fill();
+      x.lineWidth = 2.5;
+      x.strokeStyle = state === "todo" ? "#F5EFE6" : "#0F1D30";
+      x.stroke();
+      x.fillStyle = state === "todo" ? "#F5EFE6" : "#0F1D30";
+      x.textAlign = "center";
+      x.textBaseline = "middle";
+      x.font = `700 ${n > 99 ? 10 : 13}px Archivo, system-ui, sans-serif`;
+      x.fillText(String(n), 17, 18);
+    });
   /** A hand-drawn pin, tail tip on the spot; found ones go grey. */
   function pinSprite(slug: string, r: number, done: boolean): Sprite {
     const key = `pin:${slug}:${r}:${done}`;
@@ -400,6 +430,7 @@ export async function createMap(o: MapOptions) {
       },
       districts: { type: "geojson", data: districtData, promoteId: "name" },
       areas: { type: "geojson", data: areaData() },
+      guide: { type: "geojson", data: { type: "FeatureCollection", features: [] } },
       pins: {
         type: "geojson",
         data: pinData(),
@@ -459,6 +490,26 @@ export async function createMap(o: MapOptions) {
           "icon-image": ["step", ["zoom"], sized("10"), toMapZoom(PIN_GROWS_AT), sized("12")],
           "icon-anchor": "bottom",
           "icon-offset": ["step", ["zoom"], tailGap(7), toMapZoom(PIN_GROWS_AT), tailGap(8)],
+          "icon-allow-overlap": true,
+          "icon-ignore-placement": true,
+        },
+      },
+      // The followed guide: drawn above the pins, and not subject to the category or district filters.
+      {
+        id: "guide-line",
+        type: "line",
+        source: "guide",
+        filter: ["==", ["geometry-type"], "LineString"],
+        layout: { "line-join": "round", "line-cap": "round" },
+        paint: { "line-color": "#F2D7A6", "line-width": 3, "line-opacity": 0.85, "line-dasharray": [2, 1.5] },
+      },
+      {
+        id: "guide-steps",
+        type: "symbol",
+        source: "guide",
+        filter: ["==", ["geometry-type"], "Point"],
+        layout: {
+          "icon-image": ["concat", "step|", ["to-string", ["get", "n"]], "|", ["get", "state"]],
           "icon-allow-overlap": true,
           "icon-ignore-placement": true,
         },
@@ -532,6 +583,7 @@ export async function createMap(o: MapOptions) {
       ]);
     } else if (type === "pin") s = pinSprite(a, Number(b), c === "true");
     else if (type === "badge") s = badge(a, Number(b), c === "true");
+    else if (type === "step") s = stepSprite(Number(a), b as keyof typeof STEP_FILL);
     else return;
     map.addImage(id, s.getContext("2d")!.getImageData(0, 0, s.width, s.height), {
       pixelRatio: devicePixelRatio || 1,
@@ -639,6 +691,7 @@ export async function createMap(o: MapOptions) {
         <div class="pop-actions">
           ${c.pinnable ? '<button type="button" class="btn found-btn"></button>' : ""}
           ${c.pinnable ? `<button type="button" class="btn" data-next>${esc(t("nextNearby"))}</button>` : ""}
+          ${o.inGuide(it.id) ? `<button type="button" class="btn" data-guide-next>${esc(t("nextStep"))}</button>` : ""}
           <button type="button" class="btn pop-more" popovertarget="pop-menu" aria-label="${esc(t("more"))}"><span aria-hidden="true">⋯</span></button>
         </div>
         <div class="menu pop-menu" id="pop-menu" popover>
@@ -678,6 +731,8 @@ export async function createMap(o: MapOptions) {
       };
     const menu = el.querySelector<HTMLElement>(".pop-menu")!;
     for (const a of menu.querySelectorAll("a")) a.addEventListener("click", () => menu.hidePopover());
+    const gn = el.querySelector<HTMLButtonElement>("[data-guide-next]");
+    if (gn) gn.onclick = () => o.guideNext();
     el.querySelector<HTMLButtonElement>("[data-copy]")!.onclick = (e) =>
       copy(`${BASE}?id=${encodeURIComponent(it.id)}`, e.currentTarget as HTMLElement);
     return el;
@@ -691,7 +746,7 @@ export async function createMap(o: MapOptions) {
         [p.x - 3, p.y - 3],
         [p.x + 3, p.y + 3],
       ],
-      { layers: ["pins", "clusters", ...(filters.labels ? ["district-line", "district-fill"] : [])] },
+      { layers: ["guide-steps", "pins", "clusters", ...(filters.labels ? ["district-line", "district-fill"] : [])] },
     )[0];
   let hoverDistrict: string | undefined;
   const setHoverDistrict = (name?: string) => {
@@ -721,7 +776,8 @@ export async function createMap(o: MapOptions) {
       layer = f?.layer.id;
     map.getCanvas().style.cursor = f ? "pointer" : "";
     setHoverDistrict(layer?.startsWith("district") ? String(f!.properties.name) : undefined);
-    if (layer === "pins") {
+    if (layer === "guide-steps") tip.remove();
+    else if (layer === "pins") {
       const it = byId.get(String(f!.properties.id))!;
       tip
         .setOffset(28)
@@ -742,6 +798,16 @@ export async function createMap(o: MapOptions) {
     setHoverDistrict();
   });
 
+  /** A guide step: a pin step opens its location, a note step a small popup with the note as plain text. */
+  function openStep(p: Record<string, unknown>) {
+    const it = typeof p.id === "string" ? byId.get(p.id) : undefined;
+    if (it) return void openItem(it);
+    const el = document.createElement("div");
+    el.className = "pop";
+    el.innerHTML = `<div class="pop-body"><p dir="auto"><bdi>${esc(typeof p.note === "string" ? p.note : "")}</bdi></p></div>`;
+    openPopup(lngLat(Number(p.x), Number(p.y)), el, { minWidth: 160, offset: 18, ring: false });
+  }
+
   const zoomToCluster = async (f: MapGeoJSONFeature) => {
     const src = map.getSource<GeoJSONSource>("pins")!;
     const leaves = await src.getClusterLeaves(Number(f.properties.cluster_id), Number(f.properties.point_count), 0);
@@ -760,7 +826,8 @@ export async function createMap(o: MapOptions) {
     if ((e.originalEvent.target as Element).closest(".maplibregl-marker")) return; // district names handle themselves
     const f = hit(e.point);
     if (!f) return;
-    if (f.layer.id === "pins") openItem(byId.get(String(f.properties.id))!);
+    if (f.layer.id === "guide-steps") openStep(f.properties);
+    else if (f.layer.id === "pins") openItem(byId.get(String(f.properties.id))!);
     else if (f.layer.id === "clusters") void zoomToCluster(f);
     else o.onDistrict(String(f.properties.name));
   });
@@ -929,6 +996,22 @@ export async function createMap(o: MapOptions) {
       const dist = (it: Item) => (it.x - c.x) ** 2 + (it.y - c.y) ** 2;
       shown.sort((p, q) => dist(p) - dist(q));
       return { total: shown.length, items: shown.slice(0, limit) };
+    },
+    /** Draws the guide being followed (numbered steps joined by a line), or clears it. */
+    setGuide(marks?: GuideMark[]) {
+      const shown = (marks ?? []).filter((m) => m.state !== "removed");
+      const features: GeoJSON.Feature[] = shown.map((m) => ({
+        type: "Feature",
+        geometry: { type: "Point", coordinates: lngLat(m.x, m.y) },
+        properties: { n: m.n, state: m.state, id: m.id ?? null, note: m.note ?? null, x: m.x, y: m.y },
+      }));
+      if (shown.length > 1)
+        features.push({
+          type: "Feature",
+          geometry: { type: "LineString", coordinates: shown.map((m) => lngLat(m.x, m.y)) },
+          properties: {},
+        });
+      void map.getSource<GeoJSONSource>("guide")!.setData({ type: "FeatureCollection", features });
     },
     /** Flies to a district. */
     showDistrict(name: string) {

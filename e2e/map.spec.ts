@@ -1,19 +1,5 @@
 import { expect, test, type Page } from "@playwright/test";
-
-/** Fails the test on any console error or failed request for the site's own files. */
-/** Waits until the map has loaded its icons, pins and handlers. */
-const mapReady = (page: Page) => page.locator("#map[data-ready]").waitFor();
-
-function watchErrors(page: Page) {
-  const errors: string[] = [];
-  page.on("console", (m) => {
-    if (m.type() === "error") errors.push(m.text());
-  });
-  page.on("response", (r) => {
-    if (r.status() >= 400 && r.url().startsWith("http://localhost")) errors.push(`${r.status()} ${r.url()}`);
-  });
-  return errors;
-}
+import { mapReady, watchErrors } from "./helpers";
 
 test("loads the map, its tiles and the category list without errors", async ({ page }) => {
   const errors = watchErrors(page);

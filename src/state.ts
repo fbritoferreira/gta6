@@ -1,6 +1,6 @@
 import { createContext, createEffect, createMemo, createSignal, createStore, untrack, useContext } from "solid-js";
 import type { Data } from "./data";
-import type { MapController } from "./map";
+import type { GuideMark, MapController } from "./map";
 import { readUrl, writeUrl, type Filters } from "./url";
 import { storage } from "./storage";
 import { createGuideStore } from "./guideState";
@@ -9,6 +9,8 @@ import { decodeProgress, encodeProgress, trackableIds, type Decoded } from "./pr
 export const BASE = location.origin + location.pathname;
 /** The overview tab, next to one tab per category group. */
 export const ALL_TAB = "all";
+/** The tab after the group tabs: the guide being followed. */
+export const GUIDES_TAB = "guides";
 
 type PanelState = { open: boolean; tab: string; openGroups: string[] };
 /** The last visit: filters and view as the query string a link would carry, and how the panel was left. */
@@ -146,9 +148,27 @@ export function createAppState(data: Data) {
     flyTo: (x, y) => untrack(map)?.flyTo(x, y),
   });
 
+  /** The followed guide's steps as the map draws them. Notes without a spot have no mark. */
+  const guideMarks = createMemo(() => {
+    const f = guides.followed();
+    const marks: GuideMark[] = [];
+    f?.guide.steps.forEach((step, i) => {
+      const status = guides.statuses()[i];
+      const state = status === "todo" && i === guides.current() ? "current" : status;
+      if ("id" in step) {
+        const it = itemById.get(data.merged.get(step.id) ?? step.id);
+        if (it) marks.push({ n: i + 1, x: it.x, y: it.y, state, id: it.id });
+      } else if (step.x !== undefined && step.y !== undefined)
+        marks.push({ n: i + 1, x: step.x, y: step.y, state, note: step.note });
+    });
+    return marks;
+  });
+
   return {
     data,
     init,
+    itemById,
+    guideMarks,
     state,
     /** For plain assignments; changes that take more than that have a function below. */
     setState,

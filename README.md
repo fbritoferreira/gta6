@@ -72,6 +72,21 @@ instead of marking the wrong locations (`src/progress.ts`). There are no account
 nothing is sent to a server. The live site counts visits with Google Analytics (GA4 through Google Tag Manager, [`public/ga.js`](public/ga.js));
 previews, local builds and forks do not load it.
 
+## Guides
+
+A guide is an ordered list of steps on the map: a title, an author, a short intro and steps that are either a location
+or a note (a note can point at a spot on the map). Guides live in the link, so there is no server: a guide link carries
+its steps after `#guide=` (compressed with the browser's `CompressionStream`, `src/guide.ts`), and a guide kept in
+the repository opens as `?guide=<name>`. Opening one selects the **Guides** tab in the panel and draws the steps on the
+map as numbered markers joined by a line, above the pins and whatever the category and district filters show. The
+address bar keeps the guide while you follow it, so a reload carries on; **Stop following** drops it.
+
+In the tab, **Next step** (also in a location's popup) goes to the first step still to do. **Tick** marks a step done
+and **Go** shows it again. A step on a collectible or activity is done when that location is marked found, so ticking
+it changes your found progress too, and sharing progress shares it. Any other step (a note, or a place that isn't
+tracked) is ticked per guide, in the browser. A location that has since been removed from the map shows as removed and
+is skipped. Text in a guide is always shown as plain text, never as HTML.
+
 ## Use the data
 
 Every file in [`public/`](public) is published at the same path on the site, so the URL for any file is the site
@@ -276,6 +291,8 @@ src/               the map app (Solid 2 + MapLibre GL JS)
   map.ts           the MapLibre map, drawn on the GPU, driven imperatively
   coords.ts        map units and Leaflet zoom to MapLibre coordinates and tile files
   state.ts         shared state: URL-backed filters, found progress, panel
+  guide.ts         the guide format: validation, the #guide= link, step status
+  guideState.ts    the followed guide and its ticks
   url.ts           reading and writing the query string
   data.ts          loading the data and picking each location's pin
   i18n.ts, i18n/   interface language and its strings, one file per language

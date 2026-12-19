@@ -1345,3 +1345,88 @@ body.closed .side-toggle {
     display: none;
   }
 }
+
+/* The Guides tab: a followed guide's title, actions and numbered steps */
+.guide {
+  padding: 12px 4px;
+}
+.guide-title {
+  margin: 0 0 4px;
+  font-size: 18px;
+  overflow-wrap: anywhere;
+}
+.guide .muted {
+  margin: 2px 0;
+  color: var(--haze);
+  font-size: 13px;
+}
+.guide-intro {
+  margin: 8px 0;
+  overflow-wrap: anywhere;
+}
+.guide-error {
+  padding: 8px 10px;
+  border: 1px solid var(--sand);
+  border-radius: 10px;
+}
+.guide-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 10px 0;
+}
+.guide-actions .btn:disabled,
+.guide-step .btn:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+.guide-steps {
+  display: grid;
+  gap: 4px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.guide-step {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 8px;
+  border-radius: 10px;
+}
+.guide-step[data-status="current"] {
+  background: rgba(242, 215, 166, 0.12);
+}
+.guide-step[data-status="done"] .guide-text,
+.guide-step[data-status="removed"] .guide-text {
+  color: var(--haze);
+}
+.guide-step[data-status="removed"] .guide-text {
+  text-decoration: line-through;
+}
+.guide-mark {
+  flex: none;
+  inline-size: 24px;
+  text-align: center;
+  color: var(--sand);
+  font-weight: 700;
+}
+.guide-text {
+  flex: 1;
+  min-inline-size: 0;
+  overflow-wrap: anywhere;
+}
+.guide-text small {
+  display: block;
+  color: var(--haze);
+}
+.guide-step .btn {
+  flex: none;
+  padding: 4px 10px;
+  font-size: 13px;
+}
+.guide-step .btn[aria-pressed="true"] {
+  background: var(--teal);
+  border-color: var(--teal);
+  color: var(--gulf);
+}
