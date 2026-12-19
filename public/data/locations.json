@@ -38775,47 +38775,6 @@
         "source_urls": []
     },
     {
-        "id": "treasure-003",
-        "kind": "treasure",
-        "x": 453,
-        "y": 731.1,
-        "name": "Urca de Santa Sierra Treasure",
-        "type": "Treasure",
-        "description": "Contains 6 artifacts. Unlocked after completing Kenton's first three requests and checking in with him.",
-        "screenshot": "screenshots/treasure-003.webp",
-        "region": "vice",
-        "confidence": "community",
-        "source_urls": []
-    },
-    {
-        "id": "treasure-004",
-        "kind": "treasure",
-        "x": 430.8,
-        "y": 724.6,
-        "name": "Urca de Cinco Torres Treasure",
-        "type": "Treasure",
-        "description": "Contains 6 artifacts. Unlocked after completing Kenton's first three requests and checking in with him. In shallow water: you can see the wreck from above.",
-        "screenshot": "screenshots/treasure-004.webp",
-        "area": "Key Lento",
-        "region": "keys",
-        "confidence": "community",
-        "source_urls": []
-    },
-    {
-        "id": "treasure-005",
-        "kind": "treasure",
-        "x": 424.7,
-        "y": 728.9,
-        "name": "Nuestra Señora Lujuriosa Treasure",
-        "type": "Treasure",
-        "description": "Contains 6 artifacts. Unlocked after completing Kenton's first three requests and checking in with him. In shallow water: you can see the wreck from above.",
-        "screenshot": "screenshots/treasure-005.webp",
-        "area": "Key Lento",
-        "region": "keys",
-        "confidence": "community",
-        "source_urls": []
-    },
-    {
         "id": "card-delights-002",
         "kind": "card",
         "x": 345,
@@ -52706,16 +52665,6 @@
         "screenshot": "screenshots/gta6-standout-vehicle-253.webp"
     },
     {
-        "id": "standout-vehicle-254",
-        "kind": "vehicle",
-        "x": 511.253125,
-        "y": 512.3125,
-        "name": "Maibatsu Speedy Boomazoom",
-        "type": "Standout vehicle",
-        "description": "Set: Leonida Man; Souped-up Maibatsu Boomazoom with extra speed for a competitive edge. Discovered in a garage in Little Cuba.",
-        "screenshot": "screenshots/gta6-standout-vehicle-254.webp"
-    },
-    {
         "id": "standout-vehicle-255",
         "kind": "vehicle",
         "x": 430.659375,
@@ -53174,16 +53123,6 @@
         "type": "Yellow Loot Box",
         "description": "On the roof of the bigger building, in a yellow phone box on the wall near the door. Can contain a Liberty City card.",
         "screenshot": "screenshots/gta6-yellow-loot-box-138.webp"
-    },
-    {
-        "id": "luxury-watch-015",
-        "kind": "watch",
-        "x": 250.40625,
-        "y": 521.28125,
-        "name": "B&G Ark Royal Ashore",
-        "type": "Luxury Watch",
-        "description": "Inside the safe.",
-        "screenshot": null
     },
     {
         "id": "random-event-207",
@@ -56087,12 +56026,12 @@
     },
     {
         "id": "treasure-006",
-        "kind": "treasure",
+        "kind": "doubloon",
         "x": 307.65625,
         "y": 586.625,
         "name": "Gold Doubloon",
-        "type": "Treasure",
-        "description": "Underwater, below the cluster of three huts.",
+        "type": "Doubloon",
+        "description": "Underwater, below the cluster of three huts, about 3 m down.",
         "screenshot": "screenshots/gta6-treasure-006.webp"
     },
     {
@@ -63956,16 +63895,6 @@
         "screenshot": "screenshots/gta6-yellow-loot-box-375.webp"
     },
     {
-        "id": "cocaine-flamingo-015",
-        "kind": "flamingo",
-        "x": 300.78125,
-        "y": 392.21875,
-        "name": "Cocaine Flamingo (trailer)",
-        "type": "Cocaine Flamingo",
-        "description": "Next to a trailer.",
-        "screenshot": "screenshots/gta6-cocaine-flamingo-015.webp"
-    },
-    {
         "id": "random-event-385",
         "kind": "event",
         "x": 426.65625,
@@ -66370,7 +66299,7 @@
         "kind": "watch",
         "x": 251.28125,
         "y": 522.21875,
-        "name": "Luxury Watch (sunken yacht safe)",
+        "name": "Luxury Watch: B&G Ark Royal Ashore (sunken yacht safe)",
         "type": "Luxury Watch",
         "description": "In the safe inside the sunken yacht.",
         "screenshot": "screenshots/gta6-luxury-watch-036.webp"
@@ -72147,41 +72076,41 @@
     },
     {
         "id": "treasure-051",
-        "kind": "treasure",
+        "kind": "doubloon",
         "x": 497.34375,
         "y": 676.6875,
         "name": "Gold Doubloons (Nuestra Señora del Ocio)",
-        "type": "Treasure",
+        "type": "Doubloon",
         "description": "",
         "screenshot": null
     },
     {
         "id": "treasure-052",
-        "kind": "treasure",
+        "kind": "doubloon",
         "x": 497.6875,
         "y": 676.46875,
         "name": "Gold Doubloon (Nuestra Señora del Ocio)",
-        "type": "Treasure",
+        "type": "Doubloon",
         "description": "",
         "screenshot": null
     },
     {
         "id": "treasure-053",
-        "kind": "treasure",
+        "kind": "doubloon",
         "x": 497.34375,
         "y": 676.875,
         "name": "Gold Doubloon (Nuestra Señora del Ocio) #2",
-        "type": "Treasure",
+        "type": "Doubloon",
         "description": "",
         "screenshot": null
     },
     {
         "id": "treasure-054",
-        "kind": "treasure",
+        "kind": "doubloon",
         "x": 497.78125,
         "y": 676.5625,
         "name": "Gold Doubloon (Nuestra Señora del Ocio) #3",
-        "type": "Treasure",
+        "type": "Doubloon",
         "description": "",
         "screenshot": null
     },
@@ -77637,11 +77566,11 @@
     },
     {
         "id": "treasure-055",
-        "kind": "treasure",
+        "kind": "doubloon",
         "x": 541.03125,
         "y": 363.28125,
         "name": "Gold Doubloon",
-        "type": "Treasure",
+        "type": "Doubloon",
         "description": "Underwater.",
         "screenshot": "screenshots/gta6-treasure-055.webp"
     },
@@ -78807,11 +78736,11 @@
     },
     {
         "id": "treasure-056",
-        "kind": "treasure",
+        "kind": "doubloon",
         "x": 469.40625,
         "y": 710.15625,
         "name": "Gold Doubloon",
-        "type": "Treasure",
+        "type": "Doubloon",
         "description": "Hard to pinpoint: use the metal detector around here.",
         "screenshot": "screenshots/gta6-treasure-056.webp"
     },
@@ -79007,11 +78936,11 @@
     },
     {
         "id": "treasure-057",
-        "kind": "treasure",
+        "kind": "doubloon",
         "x": 250.46875,
         "y": 440.625,
         "name": "Gold Doubloon",
-        "type": "Treasure",
+        "type": "Doubloon",
         "description": "Near a guard post.",
         "screenshot": "screenshots/gta6-treasure-057.webp"
     },
@@ -80607,11 +80536,11 @@
     },
     {
         "id": "treasure-058",
-        "kind": "treasure",
+        "kind": "doubloon",
         "x": 380.65625,
         "y": 721.65625,
         "name": "Gold Doubloon",
-        "type": "Treasure",
+        "type": "Doubloon",
         "description": "Underwater at the base of the pier. Use the metal detector.",
         "screenshot": "screenshots/gta6-treasure-058.webp"
     },
@@ -82457,21 +82386,21 @@
     },
     {
         "id": "treasure-059",
-        "kind": "treasure",
+        "kind": "doubloon",
         "x": 309.625,
         "y": 604.5,
         "name": "Gold Doubloon",
-        "type": "Treasure",
+        "type": "Doubloon",
         "description": "Underwater: use the metal detector.",
         "screenshot": "screenshots/gta6-treasure-059.webp"
     },
     {
         "id": "treasure-060",
-        "kind": "treasure",
+        "kind": "doubloon",
         "x": 318.625,
         "y": 622.53125,
         "name": "Gold Doubloon",
-        "type": "Treasure",
+        "type": "Doubloon",
         "description": "Underwater: use the metal detector.",
         "screenshot": "screenshots/gta6-treasure-060.webp"
     },
@@ -84864,16 +84793,6 @@
         "type": "Random event",
         "description": "A man shoots a driver to take his car. The trunk holds a load of cocaine.",
         "screenshot": "screenshots/gta6-random-event-667.webp"
-    },
-    {
-        "id": "treasure-061",
-        "kind": "treasure",
-        "x": 433.90625,
-        "y": 732.0625,
-        "name": "Gold Doubloon",
-        "type": "Treasure",
-        "description": "West of the sunken fishing vessel, behind this rock formation, about 75 m from the front of the vessel.",
-        "screenshot": "screenshots/gta6-treasure-061.webp"
     },
     {
         "id": "vehicle-spawn-258",
@@ -88324,16 +88243,6 @@
         "type": "Doubloon",
         "description": "A gold doubloon on the sea floor, about 5 m under water.",
         "screenshot": "screenshots/gta6-doubloon-036.webp"
-    },
-    {
-        "id": "doubloon-037",
-        "kind": "doubloon",
-        "x": 307.40625,
-        "y": 586.9375,
-        "name": "Gold Doubloon",
-        "type": "Doubloon",
-        "description": "A gold doubloon on the sea floor, about 3 m under water.",
-        "screenshot": null
     },
     {
         "id": "doubloon-039",
@@ -100237,12 +100146,12 @@
     },
     {
         "id": "hunting-062",
-        "kind": "hunting",
+        "kind": "bret",
         "x": 463.125,
         "y": 396.4375,
         "name": "Unique Coyote (Bret's request)",
-        "type": "Hunting",
-        "description": "After enough of his hunting missions, Bret texts you to hunt this coyote. Use a Hawk & Little rifle for a pristine kill.",
+        "type": "Target deck",
+        "description": "Target deck 14 of 15. After enough of his hunting missions, Bret texts you to hunt this coyote. Use a Hawk & Little rifle for a pristine kill.",
         "screenshot": "screenshots/gta6-hunting-062.webp"
     },
     {
@@ -100387,12 +100296,12 @@
     },
     {
         "id": "hunting-063",
-        "kind": "hunting",
+        "kind": "bret",
         "x": 362.875,
         "y": 426.59375,
         "name": "Unique White Fox (Bret's request)",
-        "type": "Hunting",
-        "description": "Bret texts you to hunt this fox for his organization. Use a Hawk & Little rifle for a pristine kill; it is around the small patch of water.",
+        "type": "Target deck",
+        "description": "Target deck 15 of 15. Bret texts you to hunt this fox for his organization. Use a Hawk & Little rifle for a pristine kill; it is around the small patch of water.",
         "screenshot": "screenshots/gta6-hunting-063.webp"
     },
     {
@@ -104607,12 +104516,12 @@
     },
     {
         "id": "hunting-091",
-        "kind": "hunting",
+        "kind": "bret",
         "x": 248.0625,
         "y": 528.625,
         "name": "Unique Panther (Bret's request)",
-        "type": "Hunting",
-        "description": "Bret's Snapmatic panther, with purple fur. It roams the middle of Belpoint Island; found here under a tree.",
+        "type": "Target deck",
+        "description": "Target deck 13 of 15. Bret's Snapmatic panther, with purple fur. It roams the middle of Belpoint Island; found here under a tree.",
         "screenshot": "screenshots/gta6-hunting-091.webp"
     },
     {
@@ -105214,5 +105123,15 @@
         "type": "Magazine",
         "description": "On the magazine racks in the gas station shop.",
         "screenshot": "screenshots/gta6-magazine-168.webp"
+    },
+    {
+        "id": "random-event-9002",
+        "kind": "event",
+        "x": 493.2,
+        "y": 383.8,
+        "name": "Give Ole' Beefslap a Ride",
+        "type": "Random event",
+        "description": "Ole' Beefslap asks you for a ride. Reported in Waning Sands, near Evergreen Shopping Mall.",
+        "screenshot": null
     }
 ]

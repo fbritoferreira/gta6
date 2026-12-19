@@ -206,7 +206,9 @@ Everything here lives in `public/` and is served as is.
   names don't show it, give the place `"same_as": "<location id>"` ("Watkins Auto Parts" is Moses's shop). The map
   merges these when it loads (`src/merge.ts`), and the place's old `?id=` and `/l/<id>/` links lead to the location.
 - `data/categories.json`: every `kind` with its name, colour, icon (an emoji glyph), group, whether players can mark
-  it as found, and `completion: true` on the categories the in-game 100% Completion checklist counts.
+  it as found, and `completion: true` on the categories the in-game 100% Completion checklist counts. Kenton's seven
+  treasure sets are the `treasure` category (loose gold doubloons go in `doubloon`), and `bret` holds the three
+  target decks with a fixed spot (13 to 15); decks 1 to 12 are search areas Bret marks in the game.
 - `pnpm validate` also lists possible duplicates to check by hand (same name close together, or two entries at the
   same coordinates); they are notes, not errors, since some are real pairs. A pair checked and kept goes in
   `data/not-duplicates.json` (its ids and a reason) so it isn't listed again.
