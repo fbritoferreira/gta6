@@ -94,7 +94,7 @@
     {
       "title": "Map:GTA VI: Yellow Loot Boxes",
       "path": "maps/loot.json",
-      "markers": 998
+      "markers": 1078
     },
     {
       "title": "Map:GTA VI: Doubloons",
@@ -119,7 +119,7 @@
     {
       "title": "Map:GTA VI: Hidden Packages",
       "path": "maps/package.json",
-      "markers": 346
+      "markers": 374
     },
     {
       "title": "Map:GTA VI: Meteorites",
@@ -179,7 +179,7 @@
     {
       "title": "Map:GTA VI: Random Events",
       "path": "maps/event.json",
-      "markers": 1034
+      "markers": 1117
     },
     {
       "title": "Map:GTA VI: Safes",

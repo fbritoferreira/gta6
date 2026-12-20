@@ -16570,6 +16570,1334 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1035",
+			"position": [
+				-4992,
+				6533
+			],
+			"popup": {
+				"title": "Street Race Challenge (truck)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A truck challenges you to a race; it unlocks more races.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1036",
+			"position": [
+				-3004,
+				7016
+			],
+			"popup": {
+				"title": "Alvan's Ghost",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A few in-game days after finishing the Missing Persons story, go back into the mine shaft at night: Alvan's ghost appears.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1037",
+			"position": [
+				1403,
+				1022
+			],
+			"popup": {
+				"title": "Homeless Woman Car Theft",
+				"description": "Location: [[Vice Beach]]<br/>A junkie asks you to help her steal a car.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1038",
+			"position": [
+				-723,
+				-1036
+			],
+			"popup": {
+				"title": "Man Being Tracked",
+				"description": "Location: [[Vice City]]<br/>A man leans against the Piker Financial Center building and asks to borrow some money, claiming he is being tracked.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1039",
+			"position": [
+				-806,
+				-577
+			],
+			"popup": {
+				"title": "Hungry Man in Your Car",
+				"description": "Location: [[Vice City]]<br/>A homeless man naps in your car when you come back from the gym.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1040",
+			"position": [
+				-6442,
+				2825
+			],
+			"popup": {
+				"title": "Snake in the Trunk",
+				"description": "Location: [[Port Gellhorn]]<br/>A snake comes out of the trunk of the car.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1041",
+			"position": [
+				539,
+				1290
+			],
+			"popup": {
+				"title": "Snake in the Trunk",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A snake comes out of the trunk of the car.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1042",
+			"position": [
+				-894,
+				905
+			],
+			"popup": {
+				"title": "Dumpster Lawyer",
+				"description": "Location: [[Vice City]]<br/>An attorney asks for pills. If you give him pills, he gives you legal advice.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1043",
+			"position": [
+				-614,
+				1925
+			],
+			"popup": {
+				"title": "Banana Robbery",
+				"description": "Location: [[Vice City]]<br/>A guy holds up this farm market with a banana: defuse the situation or cheer him on.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1044",
+			"position": [
+				-4263,
+				7323
+			],
+			"popup": {
+				"title": "Snake in the Trunk",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A snake comes out of the trunk of the car.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1045",
+			"position": [
+				-761,
+				-328
+			],
+			"popup": {
+				"title": "Tow Truck Road Rage",
+				"description": "Location: [[Vice City]]<br/>A man kicks a tow truck driver while his car is being hoisted. Fight the man to save the tow truck driver.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1046",
+			"position": [
+				-3131,
+				-4756
+			],
+			"popup": {
+				"title": "Skunk Ape Sighting",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>The Skunk Ape kills a deer and runs off into the swamp with green smoke coming off it. Follow it and you pass out. Report the sighting to Kirk from your contacts.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1047",
+			"position": [
+				-1706,
+				-2404
+			],
+			"popup": {
+				"title": "Dumpster Lawyer",
+				"description": "Location: [[Vice City]]<br/>An attorney asks for pills. If you give him pills, he gives you legal advice.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1048",
+			"position": [
+				-2213,
+				1122
+			],
+			"popup": {
+				"title": "Dumpster Lawyer",
+				"description": "Location: [[Vice City]]<br/>An attorney asks for pills. If you give him pills, he gives you legal advice.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1049",
+			"position": [
+				-1346,
+				733
+			],
+			"popup": {
+				"title": "Hungry Man in Your Car",
+				"description": "Location: [[Vice City]]<br/>A homeless man naps in your car when you come back from the gym.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1050",
+			"position": [
+				1349,
+				627
+			],
+			"popup": {
+				"title": "Dumpster Lawyer",
+				"description": "Location: [[Vice Beach]]<br/>An attorney asks for pills. If you give him pills, he gives you legal advice.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1051",
+			"position": [
+				-1132,
+				6275
+			],
+			"popup": {
+				"title": "Man Walking His Pet Fox",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A man walks his pet fox down the street.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1052",
+			"position": [
+				-6541,
+				-199
+			],
+			"popup": {
+				"title": "Corrupt Cops Stop a Woman (Golf Clubs)",
+				"description": "Location: [[Capri]]<br/>Three cops pull over a woman, search her car and only find golf clubs, then rough her up over a broken taillight. Step in and they leave. It can happen in several places: once completed, it won't appear again.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1053",
+			"position": [
+				-666,
+				1452
+			],
+			"popup": {
+				"title": "Dumpster Lawyer",
+				"description": "Location: [[Vice City]]<br/>An attorney asks for pills. If you give him pills, he gives you legal advice.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1054",
+			"position": [
+				-6326,
+				-737
+			],
+			"popup": {
+				"title": "Plane Crash",
+				"description": "Location: [[Capri]]<br/>Driving on the highway you see a small plane trailing black smoke. Follow it to where it crashes on the nearby hill.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1055",
+			"position": [
+				-2314,
+				783
+			],
+			"popup": {
+				"title": "Man Tied to a Chair",
+				"description": "Location: [[Vice City]]<br/>In this warehouse two men are torturing a tied-up plain-clothes police officer. Listen in, or kill them and untie the cop.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1056",
+			"position": [
+				-3804,
+				7423
+			],
+			"popup": {
+				"title": "Iguana Shooting Contest",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Three \"ecologists\" are shooting pumpkins. They challenge you to a $250 contest: shoot the most iguanas after they release them from a cage.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1057",
+			"position": [
+				-610,
+				1108
+			],
+			"popup": {
+				"title": "Kitty Claps",
+				"description": "Location: [[Vice City]]<br/>A woman gets into your car and takes a photo of herself for Snapmatic.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1058",
+			"position": [
+				-1052,
+				-587
+			],
+			"popup": {
+				"title": "Help the Sahara Delivery Driver",
+				"description": "Location: [[Vice City]]<br/>Deliver 3 packages for a broken-down Sahara driver.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1059",
+			"position": [
+				-565,
+				-361
+			],
+			"popup": {
+				"title": "Paranoid Beggar",
+				"description": "Location: [[Vice City]]<br/>A beggar asks for money and says he is being followed. He gets shot and drops a ticket with a diagram on the back.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1060",
+			"position": [
+				-1225,
+				-693
+			],
+			"popup": {
+				"title": "Dumpster Lawyer",
+				"description": "Location: [[Vice City]]<br/>An attorney asks for pills. If you give him pills, he gives you legal advice.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1061",
+			"position": [
+				-4861,
+				3662
+			],
+			"popup": {
+				"title": "Paleo Bro",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>After the caveman deals with a panther, he challenges you to a race.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1062",
+			"position": [
+				-2313,
+				-3288
+			],
+			"popup": {
+				"title": "Self-Driving Car Security System",
+				"description": "Location: [[Hamlet]]<br/>Steal the car and its anti-theft system takes over: it locks the doors and windows and drives you to the police station. It is not tied to this spot: it can happen with other cars too, such as the Coil Raiden.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1063",
+			"position": [
+				2072,
+				1604
+			],
+			"popup": {
+				"title": "Sleeper Agent Accuser",
+				"description": "Location: [[Vice Beach]]<br/>Behind the hotel, a man accuses you of being an alien sleeper agent.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1064",
+			"position": [
+				-251,
+				2329
+			],
+			"popup": {
+				"title": "Hungry Man in Your Car",
+				"description": "Location: [[Vice City]]<br/>A homeless man naps in your car when you come back from the gym.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1065",
+			"position": [
+				-3003,
+				-3183
+			],
+			"popup": {
+				"title": "Snake in the Trunk",
+				"description": "Location: [[Hamlet]]<br/>A snake comes out of the trunk of the car.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1066",
+			"position": [
+				-1598,
+				454
+			],
+			"popup": {
+				"title": "Dumpster Lawyer",
+				"description": "Location: [[Vice City]]<br/>An attorney asks for pills. If you give him pills, he gives you legal advice.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1067",
+			"position": [
+				-6033,
+				-7589
+			],
+			"popup": {
+				"title": "Finbuster Sales Pitch",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A man pitches an EMP device. Blow it up, hide the bodies and get the police to leave.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1068",
+			"position": [
+				-5929,
+				-3755
+			],
+			"popup": {
+				"title": "Cool Dog on a Jet Ski",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Jump off a boat in this area and swim for a moment until you hear a dog barking. Turn around to find a dog on a jet ski: hop on and he takes you to a dog island.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1069",
+			"position": [
+				-939,
+				1244
+			],
+			"popup": {
+				"title": "Cigarette Tip-Off",
+				"description": "Location: [[Vice City]]<br/>An older man by a trailer asks for a cigarette; give him one and he tells you about a San4San studio.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1070",
+			"position": [
+				-179,
+				2173
+			],
+			"popup": {
+				"title": "Dumpster Lawyer",
+				"description": "Location: [[Vice City]]<br/>An attorney asks for pills. If you give him pills, he gives you legal advice.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1071",
+			"position": [
+				-852,
+				-1004
+			],
+			"popup": {
+				"title": "ATM Theft",
+				"description": "Location: [[Vice City]]<br/>At night, thieves rip the ATM out with a tow truck.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1072",
+			"position": [
+				-2947,
+				-6380
+			],
+			"popup": {
+				"title": "Cigarette Trick",
+				"description": "Location: [[Key Lento]]<br/>A man shows you a cigarette trick if you give him a cigarette.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1073",
+			"position": [
+				-6360,
+				3511
+			],
+			"popup": {
+				"title": "Kolt & Associates Ambush (store)",
+				"description": "Location: [[Port Gellhorn]]<br/>While you are inside, someone on the phone says \"she's walking in the store right now\". When you walk out, several Kolt & Associates members shoot at you.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1074",
+			"position": [
+				703,
+				1973
+			],
+			"popup": {
+				"title": "Highway Crash and Car Theft",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>After a three-car crash, two people steal one of the cars. Follow them to a parking lot: they attack you and drop a bag of loot.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1075",
+			"position": [
+				-4498,
+				230
+			],
+			"popup": {
+				"title": "Cashier Wants Your Gun",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>If you rob him, the cashier asks to hold your gun.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1076",
+			"position": [
+				1948,
+				771
+			],
+			"popup": {
+				"title": "Drug Bust (Focus event)",
+				"description": "Location: [[Vice Beach]]<br/>Cops bust a woman making a sale, and one of them hints at keeping the drugs. Seen around 10:30 pm.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1077",
+			"position": [
+				1734,
+				657
+			],
+			"popup": {
+				"title": "Cop Shoots Cop",
+				"description": "Location: [[Vice Beach]]<br/>A cop shoots another cop trying to shoot a civilian escaping through the vehicle window,",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1078",
+			"position": [
+				1897,
+				44
+			],
+			"popup": {
+				"title": "Tow Truck Road Rage",
+				"description": "Location: [[Vice Beach]]<br/>A man kicks a tow truck driver while his car is being hoisted. Fight the man to save the tow truck driver.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1079",
+			"position": [
+				-2606,
+				-3193
+			],
+			"popup": {
+				"title": "Woman Asks for a Cigarette",
+				"description": "Location: [[Hamlet]]<br/>A woman asks you for a cigarette, talks about the M7 gang members and tells you to be careful.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1080",
+			"position": [
+				-5636,
+				1857
+			],
+			"popup": {
+				"title": "Iguana Shooting Contest",
+				"description": "Location: [[Port Gellhorn]]<br/>Three \"ecologists\" are shooting pumpkins. They challenge you to a $250 contest: shoot the most iguanas after they release them from a cage.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1081",
+			"position": [
+				-5726,
+				3300
+			],
+			"popup": {
+				"title": "Beefslap Needs a Ride",
+				"description": "Location: [[Port Gellhorn]]<br/>A race driver has broken down on the side of the road and asks for a ride to a race before it's too late.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1082",
+			"position": [
+				-1166,
+				32
+			],
+			"popup": {
+				"title": "Dumpster Lawyer",
+				"description": "Location: [[Vice City]]<br/>An attorney asks for pills. If you give him pills, he gives you legal advice.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1083",
+			"position": [
+				1640,
+				2553
+			],
+			"popup": {
+				"title": "Give Two Women a Ride",
+				"description": "Location: [[Vice Beach]]<br/>They ask you to drive them to Ocean Drive and cruise there for a while, then on to their next stop.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1084",
+			"position": [
+				1741,
+				191
+			],
+			"popup": {
+				"title": "Cigarette Trick",
+				"description": "Location: [[Vice Beach]]<br/>A man shows you a cigarette trick if you give him a cigarette.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1085",
+			"position": [
+				1811,
+				177
+			],
+			"popup": {
+				"title": "Robbed at the ATM",
+				"description": "Location: [[Vice Beach]]<br/>A man in a floral shirt pulls a gun as you start a deposit and demands all your cash. Hand it over, or refuse and he tries to kill you.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1086",
+			"position": [
+				-5345,
+				6687
+			],
+			"popup": {
+				"title": "Final Chapter Beating",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Two 'Final Chapter' members punching a bleeding man and talk about their vest. If you kill them, he will thank you and gives you the illegal operation \"Hog Stars Garage.\" Time: 10 pm",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1087",
+			"position": [
+				-2421,
+				1149
+			],
+			"popup": {
+				"title": "Snake in the Trunk",
+				"description": "Location: [[Vice City]]<br/>A snake comes out of the trunk of the car.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1088",
+			"position": [
+				-2748,
+				880
+			],
+			"popup": {
+				"title": "Woman with a Broken-Down Car",
+				"description": "Location: [[Vice City]]<br/>A woman with a damaged car refuses help and gets aggressive. There is a stash in the trunk.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1089",
+			"position": [
+				-893,
+				1373
+			],
+			"popup": {
+				"title": "Car Accident Police Check",
+				"description": "Location: [[Vice City]]<br/>A car on its roof after another car smashed into it, with a sheriff dealing with it. The trunk contents are random.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1090",
+			"position": [
+				-2988,
+				-6327
+			],
+			"popup": {
+				"title": "Cigarette Trick",
+				"description": "Location: [[Key Lento]]<br/>A man shows you a cigarette trick if you give him a cigarette.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1091",
+			"position": [
+				-2777,
+				1485
+			],
+			"popup": {
+				"title": "Bridge Jump",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A group asks you to jump into the water with them. You can accept or leave. A member reports that if you jump, they steal your car.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1092",
+			"position": [
+				-3780,
+				-3287
+			],
+			"popup": {
+				"title": "Skunk Ape Sighting",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>The Skunk Ape kills a deer and runs off into the swamp with green smoke coming off it. Follow it and you pass out. Report the sighting to Kirk from your contacts.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1093",
+			"position": [
+				-1190,
+				38
+			],
+			"popup": {
+				"title": "Man with the USA Flag",
+				"description": "Location: [[Vice City]]<br/>A man runs down this street with a USA flag. You can take the flag to the top of Mount Kalaga for an easter egg.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1094",
+			"position": [
+				-455,
+				1735
+			],
+			"popup": {
+				"title": "Dumpster Lawyer",
+				"description": "Location: [[Vice City]]<br/>An attorney asks for pills. If you give him pills, he gives you legal advice.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1095",
+			"position": [
+				-3256,
+				-4312
+			],
+			"popup": {
+				"title": "Skunk Ape Sighting",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>The Skunk Ape kills a deer and runs off into the swamp with green smoke coming off it. Follow it and you pass out. Report the sighting to Kirk from your contacts.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1096",
+			"position": [
+				62,
+				3711
+			],
+			"popup": {
+				"title": "Self-Driving Car Security System",
+				"description": "Location: [[Waning Sands]]<br/>Steal the car and its anti-theft system takes over: it locks the doors and windows and drives you to the police station. It is not tied to this spot: it can happen with other cars too, such as the Coil Raiden.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1097",
+			"position": [
+				-739,
+				1780
+			],
+			"popup": {
+				"title": "Dumpster Lawyer",
+				"description": "Location: [[Vice City]]<br/>An attorney asks for pills. If you give him pills, he gives you legal advice.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1098",
+			"position": [
+				1486,
+				2796
+			],
+			"popup": {
+				"title": "Thieving Dog",
+				"description": "Location: [[Vice Beach]]<br/>A dog starts barking on the coast: follow it to a stash with a watch, then it follows you for a while.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1099",
+			"position": [
+				-3573,
+				707
+			],
+			"popup": {
+				"title": "Gator Van",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A man in a van brake-checks you. If you hit the back of the van, the doors fly open and reveal an alligator: the driver gets out angry and the gator attacks him.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1100",
+			"position": [
+				69,
+				2148
+			],
+			"popup": {
+				"title": "Dumpster Lawyer",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>An attorney asks for pills. If you give him pills, he gives you legal advice.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1101",
+			"position": [
+				2132,
+				1011
+			],
+			"popup": {
+				"title": "Tourists on a Pink Golf Cart (ATM)",
+				"description": "Location: [[Vice Beach]]<br/>Three tourists on a pink golf cart ask you for an ATM. Unlike similar events, they really just want an ATM: after asking, the girl driving finds one.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1102",
+			"position": [
+				-6268,
+				3319
+			],
+			"popup": {
+				"title": "Car Accident Police Check",
+				"description": "Location: [[Port Gellhorn]]<br/>A car on its roof after another car smashed into it, with a sheriff dealing with it. The trunk contents are random.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1103",
+			"position": [
+				-5148,
+				-3272
+			],
+			"popup": {
+				"title": "Carjacking (woman with a bag)",
+				"description": "Location: [[Watson Bay]]<br/>A woman carrying a stash bag tries to steal your car and get away.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1104",
+			"position": [
+				1446,
+				1745
+			],
+			"popup": {
+				"title": "Woman at the Gym",
+				"description": "Location: [[Vice Beach]]<br/>A woman at the gym compliments you, then asks you to watch her squats.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1105",
+			"position": [
+				-3634,
+				759
+			],
+			"popup": {
+				"title": "Gasoline Bath",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A redneck ranting about the deep state is filling up a bathtub in a pickup truck bed with gasoline. He will spray it at the player if they get too close and will usually drive off and explode as he crashes somehow",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1106",
+			"position": [
+				-6305,
+				3219
+			],
+			"popup": {
+				"title": "Woman with a Broken-Down Car",
+				"description": "Location: [[Port Gellhorn]]<br/>A woman with a damaged car refuses help and gets aggressive. There is a stash in the trunk.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1107",
+			"position": [
+				-4375,
+				-236
+			],
+			"popup": {
+				"title": "Man Tied to a Chair",
+				"description": "Location: [[Vice City]]<br/>In this warehouse two men are torturing a tied-up plain-clothes police officer. Listen in, or kill them and untie the cop.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1108",
+			"position": [
+				-1132,
+				-201
+			],
+			"popup": {
+				"title": "Dumpster Lawyer",
+				"description": "Location: [[Vice City]]<br/>An attorney asks for pills. If you give him pills, he gives you legal advice.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1109",
+			"position": [
+				-1089,
+				-674
+			],
+			"popup": {
+				"title": "Dumpster Lawyer",
+				"description": "Location: [[Vice City]]<br/>An attorney asks for pills. If you give him pills, he gives you legal advice.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1110",
+			"position": [
+				-651,
+				1164
+			],
+			"popup": {
+				"title": "Kitty Claps",
+				"description": "Location: [[Vice City]]<br/>A woman gets into your car and takes a photo of herself for Snapmatic.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1111",
+			"position": [
+				-1723,
+				-2474
+			],
+			"popup": {
+				"title": "Hungry Man in Your Car",
+				"description": "Location: [[Vice City]]<br/>A homeless man naps in your car when you come back from the gym.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1112",
+			"position": [
+				-3327,
+				9110
+			],
+			"popup": {
+				"title": "Cool Dog on a Jet Ski",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Jump off a boat in this area and swim for a moment until you hear a dog barking. Turn around to find a dog on a jet ski: hop on and he takes you to a dog island.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1113",
+			"position": [
+				-1359,
+				603
+			],
+			"popup": {
+				"title": "Gator Van",
+				"description": "Location: [[Vice City]]<br/>A man in a van brake-checks you. If you hit the back of the van, the doors fly open and reveal an alligator: the driver gets out angry and the gator attacks him.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1114",
+			"position": [
+				1991,
+				157
+			],
+			"popup": {
+				"title": "Homeless Woman Car Theft",
+				"description": "Location: [[Vice Beach]]<br/>A junkie asks you to help her steal a car.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1115",
+			"position": [
+				1808,
+				1826
+			],
+			"popup": {
+				"title": "Give Two Women a Ride",
+				"description": "Location: [[Vice Beach]]<br/>They ask you to drive them to Ocean Drive and cruise there for a while, then on to their next stop.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1116",
+			"position": [
+				1541,
+				561
+			],
+			"popup": {
+				"title": "Dumpster Lawyer",
+				"description": "Location: [[Vice Beach]]<br/>An attorney asks for pills. If you give him pills, he gives you legal advice.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1117",
+			"position": [
+				-1218,
+				1088
+			],
+			"popup": {
+				"title": "Dumpster Lawyer",
+				"description": "Location: [[Vice City]]<br/>An attorney asks for pills. If you give him pills, he gives you legal advice.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true
