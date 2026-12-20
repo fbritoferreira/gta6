@@ -13818,6 +13818,22 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "863",
+			"position": [
+				-4519,
+				-6799
+			],
+			"popup": {
+				"title": "Bottcher Buzzard (military)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A military helicopter you can steal easily here: low security nearby.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

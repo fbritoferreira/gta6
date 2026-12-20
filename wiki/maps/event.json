@@ -17898,6 +17898,38 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1118",
+			"position": [
+				-6725,
+				53
+			],
+			"popup": {
+				"title": "Alligator in the Pool",
+				"description": "Location: [[Capri]]<br/>An alligator sits in the small pool of this house. Wait a bit and someone tries to take it out.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1119",
+			"position": [
+				-1179,
+				-1213
+			],
+			"popup": {
+				"title": "Car Bomber",
+				"description": "Location: [[Vice City]]<br/>After shopping at the gun store you get a text: \"NICE CAR. ¡DISFRUTALO!\". Step outside and your car blows up.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

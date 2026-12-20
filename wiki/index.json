@@ -9,7 +9,7 @@
     {
       "title": "Map:GTA VI: SCOOP Containers",
       "path": "maps/scoop.json",
-      "markers": 392
+      "markers": 412
     },
     {
       "title": "Map:GTA VI: WAiNK Scans",
@@ -149,7 +149,7 @@
     {
       "title": "Map:GTA VI: Standout Vehicles",
       "path": "maps/vehicle.json",
-      "markers": 862
+      "markers": 863
     },
     {
       "title": "Map:GTA VI: Under the Bridge Flights",
@@ -179,7 +179,7 @@
     {
       "title": "Map:GTA VI: Random Events",
       "path": "maps/event.json",
-      "markers": 1117
+      "markers": 1119
     },
     {
       "title": "Map:GTA VI: Safes",
