@@ -248,6 +248,22 @@
 |x:-3069, y:-6428, title:Golf Club, description:Key Lento
 |x:-5708, y:-1620, title:Sticky Bombs & Frag Grenades (IAA Blacksite), description:Leonida
 |x:-1096, y:-1427, title:Brass Knuckles, description:Vice City
+|x:-1526, y:1030, title:Wrench, description:Vice City
+|x:1437, y:1002, title:Baseball Bat, description:Vice Beach
+|x:-940, y:-303, title:WCR1 Compact Revolver, description:Vice City
+|x:-2391, y:3961, title:Arras Bullhead Speargun, description:Ambrosia
+|x:-2809, y:6158, title:Shrewsbury SM-69, description:Leonida
+|x:-508, y:1543, title:Zhang Wu Type 9, description:Vice City
+|x:-3988, y:3819, title:Shovel, description:Ambrosia
+|x:-2731, y:-6132, title:Sledgehammer, description:Key Lento
+|x:-2064, y:-5744, title:Scorpio Nipper .38, description:Key Lento
+|x:-6610, y:4287, title:Duke Arms 556 Assault Rifle, description:Leonida
+|x:-1123, y:386, title:Kozlov KZ-59, description:Vice City
+|x:-2823, y:-6292, title:Baseball Bat, description:Key Lento
+|x:-617, y:1127, title:Duke Arms 1922, description:Vice City
+|x:1093, y:-28, title:Rocket Launcher (coast guard depot), description:Vice Beach
+|x:-3461, y:-2346, title:Hauners H-AT, description:Hamlet
+|x:-729, y:858, title:Brass Knuckles, description:Vice City
 }}
 
 <!-- Locations: end -->

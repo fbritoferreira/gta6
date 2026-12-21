@@ -17930,6 +17930,166 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1120",
+			"position": [
+				333,
+				4461
+			],
+			"popup": {
+				"title": "Elevator Roleplay",
+				"description": "Location: [[Waning Sands]]<br/>An old couple doing a sex roleplay in the elevator.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1121",
+			"position": [
+				-263,
+				2257
+			],
+			"popup": {
+				"title": "Woman Walking a Flamingo",
+				"description": "Location: [[Vice City]]<br/>A woman walks her pet flamingo.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1122",
+			"position": [
+				2118,
+				-414
+			],
+			"popup": {
+				"title": "Man Walking a Crocodile",
+				"description": "Location: [[Vice Beach]]<br/>A man walks a crocodile on a leash on the beach.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1123",
+			"position": [
+				-821,
+				880
+			],
+			"popup": {
+				"title": "Dumpster Lawyer",
+				"description": "Location: [[Vice City]]<br/>At night, alone, give the lawyer in the dumpster some pills.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1124",
+			"position": [
+				-3138,
+				3962
+			],
+			"popup": {
+				"title": "Woman Walking a Star-Spangled Raccoon",
+				"description": "Location: [[Ambrosia]]<br/>A woman walks a Star-Spangled Raccoon, which you can study. Not always there: seen around 4:20 PM.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1125",
+			"position": [
+				1801,
+				1399
+			],
+			"popup": {
+				"title": "Man Walking a Rainbow Poodle",
+				"description": "Location: [[Vice Beach]]<br/>A man in a pink suit walks a rainbow-colored poodle.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1126",
+			"position": [
+				642,
+				4122
+			],
+			"popup": {
+				"title": "Money Dog",
+				"description": "Location: [[Waning Sands]]<br/>A barking dog leads you to an abandoned campsite, where you find a wallet with $300 and a Royal Oak watch.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1127",
+			"position": [
+				-2522,
+				7711
+			],
+			"popup": {
+				"title": "Satellite Crash Site",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Where the satellite hits during the random encounter with Bud, the UFO believer.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1128",
+			"position": [
+				-6149,
+				3840
+			],
+			"popup": {
+				"title": "Missing Person: Trailer",
+				"description": "Location: [[Port Gellhorn]]<br/>The body of one of the missing persons from the posters is on the ground in a blue trailer, under some wreckage.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1129",
+			"position": [
+				-6519,
+				3234
+			],
+			"popup": {
+				"title": "Missing Person: Ferris Wheel",
+				"description": "Location: [[Port Gellhorn]]<br/>If you take too long to finish the Gellhorn's Missing Tourists side mission, Zach from the Starlet Motel is murdered: his body is in the lowest carriage of the old Ferris wheel.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

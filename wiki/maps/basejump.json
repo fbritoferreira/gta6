@@ -1066,6 +1066,198 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "66",
+			"position": [
+				-249,
+				-811
+			],
+			"popup": {
+				"title": "Parachute (high-rise rooftop)",
+				"description": "Location: [[Vice City]]<br/>A box of parachutes on the roof of the high-rise.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "67",
+			"position": [
+				1501,
+				2646
+			],
+			"popup": {
+				"title": "Parachute (Aichi Condo terrace)",
+				"description": "Location: [[Vice Beach]]<br/>On the rooftop of the Aichi Condo, by the second terrace.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "68",
+			"position": [
+				-394,
+				2207
+			],
+			"popup": {
+				"title": "Parachute (rooftop bin)",
+				"description": "Location: [[Vice City]]<br/>A bin of parachutes on the roof.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "69",
+			"position": [
+				-362,
+				1606
+			],
+			"popup": {
+				"title": "Parachute (bank roof)",
+				"description": "Location: [[Vice City]]<br/>On the roof of the bank.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "70",
+			"position": [
+				-6369,
+				-6288
+			],
+			"popup": {
+				"title": "Parachute (radio tower)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On top of the radio tower.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "71",
+			"position": [
+				-745,
+				320
+			],
+			"popup": {
+				"title": "Parachute (rooftop, north edge)",
+				"description": "Location: [[Vice City]]<br/>On the north edge of the roof.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "72",
+			"position": [
+				-957,
+				-984
+			],
+			"popup": {
+				"title": "Parachute (rooftop by the gym courtyard)",
+				"description": "Location: [[Vice City]]<br/>On the rooftop above the courtyard outside the gym: take the stairs on the left side of the courtyard.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "73",
+			"position": [
+				-6408,
+				3400
+			],
+			"popup": {
+				"title": "Parachute (radio tower)",
+				"description": "Location: [[Port Gellhorn]]<br/>On top of the radio tower.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "74",
+			"position": [
+				-593,
+				1330
+			],
+			"popup": {
+				"title": "Parachutes (rooftop lockup)",
+				"description": "Location: [[Vice City]]<br/>A lockup with several parachutes on the roof.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "75",
+			"position": [
+				1480,
+				2619
+			],
+			"popup": {
+				"title": "Parachute (pool terrace)",
+				"description": "Location: [[Vice Beach]]<br/>On the rooftop pool terrace, at the bottom of the stairs.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "76",
+			"position": [
+				1629,
+				321
+			],
+			"popup": {
+				"title": "Parachute (Ocean Beach Plus parking garage)",
+				"description": "Location: [[Vice Beach]]<br/>On the 4th floor of the parking garage, at the top of the stairs.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "77",
+			"position": [
+				-846,
+				-112
+			],
+			"popup": {
+				"title": "Parachute (Circolocko tower)",
+				"description": "Location: [[Vice City]]<br/>On top of the Circolocko tower.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

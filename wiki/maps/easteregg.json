@@ -4490,6 +4490,662 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "280",
+			"position": [
+				-2122,
+				-2302
+			],
+			"popup": {
+				"title": "Bridge Operator Watching Porn",
+				"description": "Location: [[Vice City]]<br/>In the bridge operator's booth, the operator is watching porn. A few hundred dollars in cash inside.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "281",
+			"position": [
+				-1925,
+				-3779
+			],
+			"popup": {
+				"title": "Alligator Attack Scene",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>The remains of an alligator attack on the bank: belongings and cigarettes left on the ground.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "282",
+			"position": [
+				-5831,
+				1445
+			],
+			"popup": {
+				"title": "Forest Grave",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A makeshift grave in the forest.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "283",
+			"position": [
+				-7519,
+				-2430
+			],
+			"popup": {
+				"title": "Undaunted Yacht Massacre",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A yacht with three bodies floating in the water around it. Loose cash on the main deck, and cocaine upstairs marked with the black moth of La Polilla Negra.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "284",
+			"position": [
+				-3299,
+				-5041
+			],
+			"popup": {
+				"title": "Toxic Waste Dump",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A toxic waste site with mutated crocodiles. The fumes blur your vision.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "285",
+			"position": [
+				-2319,
+				-2282
+			],
+			"popup": {
+				"title": "The Dildo Grave",
+				"description": "Location: [[Vice City]]<br/>A grave with a dildo on it: \"Hard to love but easy to bury\".",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "286",
+			"position": [
+				-3024,
+				4031
+			],
+			"popup": {
+				"title": "Red Dead Redemption Wagon",
+				"description": "Location: [[Ambrosia]]<br/>A wagon from Red Dead Redemption under the carport.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "287",
+			"position": [
+				-6282,
+				-6501
+			],
+			"popup": {
+				"title": "The Monsters Are Real (graffiti)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Written on a shipping container: \"Deep state = deep space, deep throat = deep sea, the monsters are real\".",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "288",
+			"position": [
+				-4827,
+				-4201
+			],
+			"popup": {
+				"title": "Dead NoFlusher",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A NoFlusher found dead on his toilet.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "289",
+			"position": [
+				-4951,
+				-3409
+			],
+			"popup": {
+				"title": "The Earth Is Hollow Graffiti",
+				"description": "Location: [[Watson Bay]]<br/>\"The Earth is hollow\" painted on the wall.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "290",
+			"position": [
+				467,
+				-1251
+			],
+			"popup": {
+				"title": "Cloning Chamber",
+				"description": "Location: [[Gloriana Key]]<br/>After the Don't Flush mission, bring your other character here for the same stamina boost, at the price of being cloned too.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "291",
+			"position": [
+				-2747,
+				-4246
+			],
+			"popup": {
+				"title": "UFO Watchers' Observation Room",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A screen shows feeds from several cameras next to strange numbers, with clues about aliens throughout the rooms.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "292",
+			"position": [
+				-2025,
+				7034
+			],
+			"popup": {
+				"title": "Sex Toys and Cameras",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In the second room upstairs: sex toys and two cameras aimed at the bed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "293",
+			"position": [
+				-2576,
+				4253
+			],
+			"popup": {
+				"title": "Copperheads Fan's Plot",
+				"description": "Location: [[Ambrosia]]<br/>A Copperheads fan's room planning \"Operation Eliminate Jackals\": a whiteboard full of crazy ideas, and a Jackals sweater with a cleaver next to it.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "294",
+			"position": [
+				358,
+				4893
+			],
+			"popup": {
+				"title": "Nude Beach",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>The beach north of this sign is a nude beach, with plenty of nudists.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "295",
+			"position": [
+				-6631,
+				-83
+			],
+			"popup": {
+				"title": "Red Hot Hustler Clues",
+				"description": "Location: [[Capri]]<br/>A fumigated house that dazes you. The Hustler photos in the garage and the La Costa Hotel card in the bedroom lead to the Red Hot Hustler, behind the La Costa Capri Hotel.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "296",
+			"position": [
+				-6915,
+				1002
+			],
+			"popup": {
+				"title": "The Simulation Is Real Graffiti",
+				"description": "Location: [[Capri]]<br/>\"Triste is just a prop. The simulation is real\" written on the wall.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "297",
+			"position": [
+				-3126,
+				6183
+			],
+			"popup": {
+				"title": "Camp Hit by a Meteorite",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A camp half destroyed by a meteorite, with a crater and debris all over.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "298",
+			"position": [
+				-9686,
+				3331
+			],
+			"popup": {
+				"title": "Cool Dog's Jet Ski Ride",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Dive into the water here: when you resurface, Cool Dog arrives on a jet ski and takes you to the beach where he hangs out with his dog friends.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "299",
+			"position": [
+				-9276,
+				3679
+			],
+			"popup": {
+				"title": "Cool Dog's Camp",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>The upside-down boat where Cool Dog lives; you can pick up a pair of glasses here.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "300",
+			"position": [
+				-8774,
+				497
+			],
+			"popup": {
+				"title": "Scared Killer's Hideout",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>The man from the phone footage hides in this cabin.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "301",
+			"position": [
+				-4405,
+				-240
+			],
+			"popup": {
+				"title": "Raccoon Gathering",
+				"description": "Location: [[Vice City]]<br/>Three raccoons gather around a blood-like stain behind the building. Seen at 20:35.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "302",
+			"position": [
+				-5605,
+				1866
+			],
+			"popup": {
+				"title": "Exploding Pumpkins Shooting Range",
+				"description": "Location: [[Port Gellhorn]]<br/>The pumpkins at this shooting range explode when shot with a high-caliber gun.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "303",
+			"position": [
+				1581,
+				-176
+			],
+			"popup": {
+				"title": "Party Aftermath",
+				"description": "Location: [[Vice Beach]]<br/>An apartment trashed after a party. Pick up the phone to watch its videos.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "304",
+			"position": [
+				-1140,
+				389
+			],
+			"popup": {
+				"title": "Lombank Heist Plans",
+				"description": "Location: [[Vice City]]<br/>Inside the warehouse, the plans of the Lombank: someone is planning a heist.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "305",
+			"position": [
+				-3730,
+				-4004
+			],
+			"popup": {
+				"title": "Abandoned Airboat",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A rusty airboat abandoned among the mangroves, overgrown with vines.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "306",
+			"position": [
+				-4966,
+				-3443
+			],
+			"popup": {
+				"title": "Aliens Are Probing the Hollow Earth Graffiti",
+				"description": "Location: [[Watson Bay]]<br/>\"The aliens are probing the hollow Earth\" written on the wall.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "307",
+			"position": [
+				-4384,
+				-4256
+			],
+			"popup": {
+				"title": "Python Poachers' Camp",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Four python poachers, lots of python skins, and a python skin hat on the shed table.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "308",
+			"position": [
+				-1577,
+				6459
+			],
+			"popup": {
+				"title": "Tree Huggers Protest",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Hippies protesting, camping and painting graffiti on the street.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "309",
+			"position": [
+				-2243,
+				814
+			],
+			"popup": {
+				"title": "Silo Pool Party",
+				"description": "Location: [[Vice City]]<br/>A silo filled with water and inflatables.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "310",
+			"position": [
+				-2480,
+				-6035
+			],
+			"popup": {
+				"title": "House Full of Dogs",
+				"description": "Location: [[Key Lento]]<br/>A house full of dogs.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "311",
+			"position": [
+				-4631,
+				-3170
+			],
+			"popup": {
+				"title": "Poop House",
+				"description": "Location: [[Watson Bay]]<br/>A bathroom covered in poop.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "312",
+			"position": [
+				-7745,
+				-3316
+			],
+			"popup": {
+				"title": "Island of Debris",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A floating island of debris, a nod to the \"7th continent\".",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "313",
+			"position": [
+				-2707,
+				6529
+			],
+			"popup": {
+				"title": "Lovers' Spot",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A lovers' den with a log book.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "314",
+			"position": [
+				-1045,
+				6060
+			],
+			"popup": {
+				"title": "Mutilated Cow Carcass",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A dead cow with strange, unnatural injuries.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "315",
+			"position": [
+				-8156,
+				-467
+			],
+			"popup": {
+				"title": "Go-Kart Crash",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A completely burned body next to a go-kart that crashed into a tree.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "316",
+			"position": [
+				-4279,
+				-6809
+			],
+			"popup": {
+				"title": "Aliens Are Closer Than You Think Graffiti",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>\"Aliens are closer than you think\" written on the wall.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "317",
+			"position": [
+				-2772,
+				7547
+			],
+			"popup": {
+				"title": "Green and Purple Bikes",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Two bikes, one green and one purple, left on the railway tracks.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "318",
+			"position": [
+				-5377,
+				6969
+			],
+			"popup": {
+				"title": "Missing Pets Posters",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>\"Missing pet\" posters all over Grayson, a nod to Stephen King's Pet Sematary.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "319",
+			"position": [
+				-989,
+				-4025
+			],
+			"popup": {
+				"title": "Research Hollow Earth Graffiti",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>\"Research hollow Earth\" written on the north side of the building.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "320",
+			"position": [
+				-4353,
+				-7147
+			],
+			"popup": {
+				"title": "Herbie Watches You Flush Graffiti",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>\"Herbie watches you flush\" written on the side of the guardhouse.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

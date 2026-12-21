@@ -5786,6 +5786,262 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "361",
+			"position": [
+				-1526,
+				1030
+			],
+			"popup": {
+				"title": "Wrench",
+				"description": "Location: [[Vice City]]<br/>On the ledge under the Marcus banner at Fleeca Stadium.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "362",
+			"position": [
+				1437,
+				1002
+			],
+			"popup": {
+				"title": "Baseball Bat",
+				"description": "Location: [[Vice Beach]]<br/>On a bench inside the covered dugout of the baseball field.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "363",
+			"position": [
+				-940,
+				-303
+			],
+			"popup": {
+				"title": "WCR1 Compact Revolver",
+				"description": "Location: [[Vice City]]<br/>On the ground under the highway.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "364",
+			"position": [
+				-2391,
+				3961
+			],
+			"popup": {
+				"title": "Arras Bullhead Speargun",
+				"description": "Location: [[Ambrosia]]<br/>In a small garage in the north-west corner of Captain O'Malley's Marina, on the workbench. No scuba gear needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "365",
+			"position": [
+				-2809,
+				6158
+			],
+			"popup": {
+				"title": "Shrewsbury SM-69",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Leaning against the deck railing.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "366",
+			"position": [
+				-508,
+				1543
+			],
+			"popup": {
+				"title": "Zhang Wu Type 9",
+				"description": "Location: [[Vice City]]<br/>Ozius Hotel: take the elevator to the 6th floor and the door to the roof. On the table on the balcony.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "367",
+			"position": [
+				-3988,
+				3819
+			],
+			"popup": {
+				"title": "Shovel",
+				"description": "Location: [[Ambrosia]]<br/>Leaning against the wooden crate outside the shed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "368",
+			"position": [
+				-2731,
+				-6132
+			],
+			"popup": {
+				"title": "Sledgehammer",
+				"description": "Location: [[Key Lento]]<br/>Along the right wall of the Key Lento Medical Office parking lot.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "369",
+			"position": [
+				-2064,
+				-5744
+			],
+			"popup": {
+				"title": "Scorpio Nipper .38",
+				"description": "Location: [[Key Lento]]<br/>On the porch table.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "370",
+			"position": [
+				-6610,
+				4287
+			],
+			"popup": {
+				"title": "Duke Arms 556 Assault Rifle",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Leaning against the green dumpster on the dock. Approach from the water: the gate here is unlocked.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "371",
+			"position": [
+				-1123,
+				386
+			],
+			"popup": {
+				"title": "Kozlov KZ-59",
+				"description": "Location: [[Vice City]]<br/>Inside the compound, leaning against the stair railing at a side entrance of the warehouse.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "372",
+			"position": [
+				-2823,
+				-6292
+			],
+			"popup": {
+				"title": "Baseball Bat",
+				"description": "Location: [[Key Lento]]<br/>Behind the Key Lento mini mart, next to the chair.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "373",
+			"position": [
+				-617,
+				1127
+			],
+			"popup": {
+				"title": "Duke Arms 1922",
+				"description": "Location: [[Vice City]]<br/>In apartment 009, on the office desk.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "374",
+			"position": [
+				1093,
+				-28
+			],
+			"popup": {
+				"title": "Rocket Launcher (coast guard depot)",
+				"description": "Location: [[Vice Beach]]<br/>In a wooden crate in the restricted depot area of the coast guard building.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "375",
+			"position": [
+				-3461,
+				-2346
+			],
+			"popup": {
+				"title": "Hauners H-AT",
+				"description": "Location: [[Hamlet]]<br/>In a wooden crate inside the open shipping container, next to the two blue portable toilets.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "376",
+			"position": [
+				-729,
+				858
+			],
+			"popup": {
+				"title": "Brass Knuckles",
+				"description": "Location: [[Vice City]]<br/>On a couch next to a pizza box.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

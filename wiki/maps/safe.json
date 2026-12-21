@@ -5386,6 +5386,38 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "336",
+			"position": [
+				-4756,
+				-3132
+			],
+			"popup": {
+				"title": "Safe (far right bedroom)",
+				"description": "Location: [[Watson Bay]]<br/>On the floor of the bedroom furthest on the right, next to the shelf.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "337",
+			"position": [
+				-1018,
+				1185
+			],
+			"popup": {
+				"title": "Safe (workshop back room)",
+				"description": "Location: [[Vice City]]<br/>Through the door behind the car on the right: a safe with cash, in the room where you can destroy the surveillance footage.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

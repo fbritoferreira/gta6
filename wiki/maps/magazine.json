@@ -2570,6 +2570,22 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "160",
+			"position": [
+				934,
+				2934
+			],
+			"popup": {
+				"title": "Pêche",
+				"description": "Location: [[Vice Beach]]<br/>Issue: Number 69. On the magazine rack by the register inside the Xero Gas station.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true
