@@ -6298,6 +6298,326 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "393",
+			"position": [
+				-1523,
+				737
+			],
+			"popup": {
+				"title": "SCOOP Crate (main warehouse)",
+				"description": "Location: [[Vice City]]<br/>In the main warehouse: through the front roller door, by the shelves on the right. A wooden SCOOP crate: break it open, no Cut-Off Tool needed. Random contents.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "394",
+			"position": [
+				-1324,
+				-230
+			],
+			"popup": {
+				"title": "SCOOP Crate",
+				"description": "Location: [[Vice City]]<br/>A wooden SCOOP crate: break it open, no Cut-Off Tool needed. Random contents.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "395",
+			"position": [
+				-2334,
+				773
+			],
+			"popup": {
+				"title": "SCOOP Crate",
+				"description": "Location: [[Vice City]]<br/>A wooden SCOOP crate: break it open, no Cut-Off Tool needed. Random contents.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "396",
+			"position": [
+				-3150,
+				-3045
+			],
+			"popup": {
+				"title": "SCOOP Crate (behind the dumpsters)",
+				"description": "Location: [[Hamlet]]<br/>In the abandoned car park, behind the dumpsters on the far right. A wooden SCOOP crate: break it open, no Cut-Off Tool needed. Random contents.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "397",
+			"position": [
+				-6369,
+				-6417
+			],
+			"popup": {
+				"title": "SCOOP Crate (store storeroom)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In the storeroom of the store. A wooden SCOOP crate: break it open, no Cut-Off Tool needed. Random contents.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "398",
+			"position": [
+				-1724,
+				-2303
+			],
+			"popup": {
+				"title": "SCOOP Crate",
+				"description": "Location: [[Vice City]]<br/>A wooden SCOOP crate: break it open, no Cut-Off Tool needed. Random contents.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "399",
+			"position": [
+				-556,
+				1318
+			],
+			"popup": {
+				"title": "SCOOP Crates (2)",
+				"description": "Location: [[Vice City]]<br/>Two wooden SCOOP crates next to each other: break them open, no Cut-Off Tool needed. Random contents.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "400",
+			"position": [
+				1074,
+				9
+			],
+			"popup": {
+				"title": "SCOOP Crate (National Guard warehouse)",
+				"description": "Location: [[Vice Beach]]<br/>Inside the warehouse, towards the north end. A wooden SCOOP crate: break it open, no Cut-Off Tool needed. Random contents.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "401",
+			"position": [
+				1969,
+				-1034
+			],
+			"popup": {
+				"title": "SCOOP Container (cargo barge)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the cargo barge, with a bed inside. Open it with the Cut-Off Tool. Can contain money inside.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "402",
+			"position": [
+				-1916,
+				421
+			],
+			"popup": {
+				"title": "SCOOP Crate",
+				"description": "Location: [[Vice City]]<br/>A wooden SCOOP crate: break it open, no Cut-Off Tool needed. Random contents.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "403",
+			"position": [
+				-2007,
+				430
+			],
+			"popup": {
+				"title": "SCOOP Crate (warehouse)",
+				"description": "Location: [[Vice City]]<br/>A wooden SCOOP crate: break it open, no Cut-Off Tool needed. Random contents.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "404",
+			"position": [
+				-6235,
+				3454
+			],
+			"popup": {
+				"title": "SCOOP Crate (Lando Corp warehouse)",
+				"description": "Location: [[Port Gellhorn]]<br/>At the back of the warehouse, to the right of the reception. A wooden SCOOP crate: break it open, no Cut-Off Tool needed. Random contents.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "405",
+			"position": [
+				805,
+				-1782
+			],
+			"popup": {
+				"title": "SCOOP Crate (workshop)",
+				"description": "Location: [[Gloriana Key]]<br/>A wooden SCOOP crate: break it open, no Cut-Off Tool needed. Random contents.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "406",
+			"position": [
+				-575,
+				1348
+			],
+			"popup": {
+				"title": "SCOOP Crate (north of the building)",
+				"description": "Location: [[Vice City]]<br/>A wooden SCOOP crate: break it open, no Cut-Off Tool needed. Random contents.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "407",
+			"position": [
+				-99,
+				2130
+			],
+			"popup": {
+				"title": "SCOOP Crate",
+				"description": "Location: [[Vice City]]<br/>A wooden SCOOP crate: break it open, no Cut-Off Tool needed. Random contents.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "408",
+			"position": [
+				-1448,
+				577
+			],
+			"popup": {
+				"title": "SCOOP Crate (No Parking shutters)",
+				"description": "Location: [[Vice City]]<br/>Between the No Parking shutters, behind the truck with the boat. A wooden SCOOP crate: break it open, no Cut-Off Tool needed. Random contents.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "409",
+			"position": [
+				-3501,
+				-2338
+			],
+			"popup": {
+				"title": "SCOOP Crate (inside a shipping container)",
+				"description": "Location: [[Hamlet]]<br/>Inside the shipping container at the far end of the lot. A wooden SCOOP crate: break it open, no Cut-Off Tool needed. Random contents.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "410",
+			"position": [
+				-3160,
+				-1169
+			],
+			"popup": {
+				"title": "SCOOP Crate (loading bay)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A wooden SCOOP crate: break it open, no Cut-Off Tool needed. Random contents.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "411",
+			"position": [
+				569,
+				-763
+			],
+			"popup": {
+				"title": "2x SCOOP Containers",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Under the Navitrak containers in the port yard. Open them with the Cut-Off Tool. Workers and security guards will attack you.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "412",
+			"position": [
+				-1664,
+				55
+			],
+			"popup": {
+				"title": "SCOOP Crate (blue bins)",
+				"description": "Location: [[Vice City]]<br/>Against the white and blue wall, next to the blue bins. A wooden SCOOP crate: break it open, no Cut-Off Tool needed. Random contents.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

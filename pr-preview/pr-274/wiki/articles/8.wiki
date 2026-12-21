@@ -395,6 +395,26 @@
 |x:986, y:2142, title:SCOOP Crate (hospital warehouse, by the red bins), description:Vice Beach
 |x:1048, y:2165, title:SCOOP Crate (hospital storage, by the drums), description:Vice Beach
 |x:-2886, y:3215, title:SCOOP Container (warehouse entrance), description:Ambrosia
+|x:-1523, y:737, title:SCOOP Crate (main warehouse), description:Vice City
+|x:-1324, y:-230, title:SCOOP Crate, description:Vice City
+|x:-2334, y:773, title:SCOOP Crate, description:Vice City
+|x:-3150, y:-3045, title:SCOOP Crate (behind the dumpsters), description:Hamlet
+|x:-6369, y:-6417, title:SCOOP Crate (store storeroom), description:Leonida
+|x:-1724, y:-2303, title:SCOOP Crate, description:Vice City
+|x:-556, y:1318, title:SCOOP Crates (2), description:Vice City
+|x:1074, y:9, title:SCOOP Crate (National Guard warehouse), description:Vice Beach
+|x:1969, y:-1034, title:SCOOP Container (cargo barge), description:Leonida
+|x:-1916, y:421, title:SCOOP Crate, description:Vice City
+|x:-2007, y:430, title:SCOOP Crate (warehouse), description:Vice City
+|x:-6235, y:3454, title:SCOOP Crate (Lando Corp warehouse), description:Port Gellhorn
+|x:805, y:-1782, title:SCOOP Crate (workshop), description:Gloriana Key
+|x:-575, y:1348, title:SCOOP Crate (north of the building), description:Vice City
+|x:-99, y:2130, title:SCOOP Crate, description:Vice City
+|x:-1448, y:577, title:SCOOP Crate (No Parking shutters), description:Vice City
+|x:-3501, y:-2338, title:SCOOP Crate (inside a shipping container), description:Hamlet
+|x:-3160, y:-1169, title:SCOOP Crate (loading bay), description:Leonida
+|x:569, y:-763, title:2x SCOOP Containers, description:Leonida
+|x:-1664, y:55, title:SCOOP Crate (blue bins), description:Vice City
 }}
 
 ==Locations==
@@ -2363,5 +2383,105 @@
 |[[Ambrosia]]
 |At the entrance of the warehouse. Open it with the Cut-Off Tool. Random contents.
 |{{LeonidaDayMap|x:-2886, y:3215|width=300|height=200|zoom=3}}
+|-
+|SCOOP Crate (main warehouse)
+|[[Vice City]]
+|'''In the main warehouse:''' through the front roller door, by the shelves on the right. A wooden SCOOP crate: break it open, no Cut-Off Tool needed. Random contents.
+|{{LeonidaDayMap|x:-1523, y:737|width=300|height=200|zoom=3}}
+|-
+|SCOOP Crate
+|[[Vice City]]
+|'''A wooden SCOOP crate:''' break it open, no Cut-Off Tool needed. Random contents.
+|{{LeonidaDayMap|x:-1324, y:-230|width=300|height=200|zoom=3}}
+|-
+|SCOOP Crate
+|[[Vice City]]
+|'''A wooden SCOOP crate:''' break it open, no Cut-Off Tool needed. Random contents.
+|{{LeonidaDayMap|x:-2334, y:773|width=300|height=200|zoom=3}}
+|-
+|SCOOP Crate (behind the dumpsters)
+|[[Hamlet]]
+|In the abandoned car park, behind the dumpsters on the far right. A wooden SCOOP crate: break it open, no Cut-Off Tool needed. Random contents.
+|{{LeonidaDayMap|x:-3150, y:-3045|width=300|height=200|zoom=3}}
+|-
+|SCOOP Crate (store storeroom)
+|[[State of Leonida|Leonida]]
+|In the storeroom of the store. A wooden SCOOP crate: break it open, no Cut-Off Tool needed. Random contents.
+|{{LeonidaDayMap|x:-6369, y:-6417|width=300|height=200|zoom=3}}
+|-
+|SCOOP Crate
+|[[Vice City]]
+|'''A wooden SCOOP crate:''' break it open, no Cut-Off Tool needed. Random contents.
+|{{LeonidaDayMap|x:-1724, y:-2303|width=300|height=200|zoom=3}}
+|-
+|SCOOP Crates (2)
+|[[Vice City]]
+|Two wooden SCOOP crates next to each other: break them open, no Cut-Off Tool needed. Random contents.
+|{{LeonidaDayMap|x:-556, y:1318|width=300|height=200|zoom=3}}
+|-
+|SCOOP Crate (National Guard warehouse)
+|[[Vice Beach]]
+|Inside the warehouse, towards the north end. A wooden SCOOP crate: break it open, no Cut-Off Tool needed. Random contents.
+|{{LeonidaDayMap|x:1074, y:9|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container (cargo barge)
+|[[State of Leonida|Leonida]]
+|On the cargo barge, with a bed inside. Open it with the Cut-Off Tool. Can contain money inside.
+|{{LeonidaDayMap|x:1969, y:-1034|width=300|height=200|zoom=3}}
+|-
+|SCOOP Crate
+|[[Vice City]]
+|'''A wooden SCOOP crate:''' break it open, no Cut-Off Tool needed. Random contents.
+|{{LeonidaDayMap|x:-1916, y:421|width=300|height=200|zoom=3}}
+|-
+|SCOOP Crate (warehouse)
+|[[Vice City]]
+|'''A wooden SCOOP crate:''' break it open, no Cut-Off Tool needed. Random contents.
+|{{LeonidaDayMap|x:-2007, y:430|width=300|height=200|zoom=3}}
+|-
+|SCOOP Crate (Lando Corp warehouse)
+|[[Port Gellhorn]]
+|At the back of the warehouse, to the right of the reception. A wooden SCOOP crate: break it open, no Cut-Off Tool needed. Random contents.
+|{{LeonidaDayMap|x:-6235, y:3454|width=300|height=200|zoom=3}}
+|-
+|SCOOP Crate (workshop)
+|[[Gloriana Key]]
+|'''A wooden SCOOP crate:''' break it open, no Cut-Off Tool needed. Random contents.
+|{{LeonidaDayMap|x:805, y:-1782|width=300|height=200|zoom=3}}
+|-
+|SCOOP Crate (north of the building)
+|[[Vice City]]
+|'''A wooden SCOOP crate:''' break it open, no Cut-Off Tool needed. Random contents.
+|{{LeonidaDayMap|x:-575, y:1348|width=300|height=200|zoom=3}}
+|-
+|SCOOP Crate
+|[[Vice City]]
+|'''A wooden SCOOP crate:''' break it open, no Cut-Off Tool needed. Random contents.
+|{{LeonidaDayMap|x:-99, y:2130|width=300|height=200|zoom=3}}
+|-
+|SCOOP Crate (No Parking shutters)
+|[[Vice City]]
+|Between the No Parking shutters, behind the truck with the boat. A wooden SCOOP crate: break it open, no Cut-Off Tool needed. Random contents.
+|{{LeonidaDayMap|x:-1448, y:577|width=300|height=200|zoom=3}}
+|-
+|SCOOP Crate (inside a shipping container)
+|[[Hamlet]]
+|Inside the shipping container at the far end of the lot. A wooden SCOOP crate: break it open, no Cut-Off Tool needed. Random contents.
+|{{LeonidaDayMap|x:-3501, y:-2338|width=300|height=200|zoom=3}}
+|-
+|SCOOP Crate (loading bay)
+|[[State of Leonida|Leonida]]
+|'''A wooden SCOOP crate:''' break it open, no Cut-Off Tool needed. Random contents.
+|{{LeonidaDayMap|x:-3160, y:-1169|width=300|height=200|zoom=3}}
+|-
+|2x SCOOP Containers
+|[[State of Leonida|Leonida]]
+|Under the Navitrak containers in the port yard. Open them with the Cut-Off Tool. Workers and security guards will attack you.
+|{{LeonidaDayMap|x:569, y:-763|width=300|height=200|zoom=3}}
+|-
+|SCOOP Crate (blue bins)
+|[[Vice City]]
+|Against the white and blue wall, next to the blue bins. A wooden SCOOP crate: break it open, no Cut-Off Tool needed. Random contents.
+|{{LeonidaDayMap|x:-1664, y:55|width=300|height=200|zoom=3}}
 |}
 <!-- Locations: end -->

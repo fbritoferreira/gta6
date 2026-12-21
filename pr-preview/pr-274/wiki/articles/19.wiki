@@ -281,6 +281,48 @@
 |x:-4587, y:-1946, title:Party Porta Potty, description:Leonida
 |x:-1252, y:1, title:Strange Twerking Dancer, description:Vice City
 |x:528, y:1453, title:Red Dead Redemption Undead Nightmare Paintings, description:Leonida
+|x:238, y:5414, title:Cool Dog's Camp, description:Leonida
+|x:-2122, y:-2302, title:Bridge Operator Watching Porn, description:Vice City
+|x:-1925, y:-3779, title:Alligator Attack Scene, description:Leonida
+|x:-5831, y:1445, title:Forest Grave, description:Leonida
+|x:-7519, y:-2430, title:Undaunted Yacht Massacre, description:Leonida
+|x:-3299, y:-5041, title:Toxic Waste Dump, description:Leonida
+|x:-2319, y:-2282, title:The Dildo Grave, description:Vice City
+|x:-3024, y:4031, title:Red Dead Redemption Wagon, description:Ambrosia
+|x:-6282, y:-6501, title:The Monsters Are Real (graffiti), description:Leonida
+|x:-4827, y:-4201, title:Dead NoFlusher, description:Leonida
+|x:-4951, y:-3409, title:The Earth Is Hollow Graffiti, description:Watson Bay
+|x:467, y:-1251, title:Cloning Chamber, description:Gloriana Key
+|x:-2747, y:-4246, title:UFO Watchers' Observation Room, description:Leonida
+|x:-2025, y:7034, title:Sex Toys and Cameras, description:Leonida
+|x:-2576, y:4253, title:Copperheads Fan's Plot, description:Ambrosia
+|x:358, y:4893, title:Nude Beach, description:Leonida
+|x:-6631, y:-83, title:Red Hot Hustler Clues, description:Capri
+|x:-6915, y:1002, title:The Simulation Is Real Graffiti, description:Capri
+|x:-3126, y:6183, title:Camp Hit by a Meteorite, description:Leonida
+|x:-9686, y:3331, title:Cool Dog's Jet Ski Ride, description:Leonida
+|x:-9276, y:3679, title:Cool Dog's Camp, description:Leonida
+|x:-8774, y:497, title:Scared Killer's Hideout, description:Leonida
+|x:-4405, y:-240, title:Raccoon Gathering, description:Vice City
+|x:-5605, y:1866, title:Exploding Pumpkins Shooting Range, description:Port Gellhorn
+|x:1581, y:-176, title:Party Aftermath, description:Vice Beach
+|x:-1140, y:389, title:Lombank Heist Plans, description:Vice City
+|x:-3730, y:-4004, title:Abandoned Airboat, description:Leonida
+|x:-4966, y:-3443, title:Aliens Are Probing the Hollow Earth Graffiti, description:Watson Bay
+|x:-4384, y:-4256, title:Python Poachers' Camp, description:Leonida
+|x:-1577, y:6459, title:Tree Huggers Protest, description:Leonida
+|x:-2243, y:814, title:Silo Pool Party, description:Vice City
+|x:-2480, y:-6035, title:House Full of Dogs, description:Key Lento
+|x:-4631, y:-3170, title:Poop House, description:Watson Bay
+|x:-7745, y:-3316, title:Island of Debris, description:Leonida
+|x:-2707, y:6529, title:Lovers' Spot, description:Leonida
+|x:-1045, y:6060, title:Mutilated Cow Carcass, description:Leonida
+|x:-8156, y:-467, title:Go-Kart Crash, description:Leonida
+|x:-4279, y:-6809, title:Aliens Are Closer Than You Think Graffiti, description:Leonida
+|x:-2772, y:7547, title:Green and Purple Bikes, description:Leonida
+|x:-5377, y:6969, title:Missing Pets Posters, description:Leonida
+|x:-989, y:-4025, title:Research Hollow Earth Graffiti, description:Leonida
+|x:-4353, y:-7147, title:Herbie Watches You Flush Graffiti, description:Leonida
 }}
 
 <!-- Locations: end -->

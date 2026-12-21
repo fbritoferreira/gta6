@@ -1268,7 +1268,7 @@
 			],
 			"popup": {
 				"title": "Yellow Loot Box",
-				"description": "Location: [[Port Gellhorn]]<br/>Random contents (a card, cash, jewelry...).",
+				"description": "Location: [[Port Gellhorn]]<br/>On the roof, behind the AC units. Climb the ladder at the back of the building on the far right. Random contents (a card, cash, jewelry...).",
 				"link": {
 					"url": "",
 					"label": ""
@@ -15989,6 +15989,2150 @@
 			"popup": {
 				"title": "Yellow Loot Box (under the bridge, by the trailer)",
 				"description": "Location: [[Vice City]]<br/>Under the bridge where the workers are, next to the site trailer. Random contents.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "999",
+			"position": [
+				-394,
+				2134
+			],
+			"popup": {
+				"title": "Yellow Loot Box (corner building roof)",
+				"description": "Location: [[Vice City]]<br/>On the roof of the corner building.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1000",
+			"position": [
+				-3195,
+				-2820
+			],
+			"popup": {
+				"title": "Yellow Loot Box (sewage treatment plant)",
+				"description": "Location: [[Hamlet]]<br/>Take the ladder up and head right.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1001",
+			"position": [
+				-68,
+				5888
+			],
+			"popup": {
+				"title": "Yellow Loot Box (fallen tree)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the fallen tree on the beach.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1002",
+			"position": [
+				-6651,
+				-127
+			],
+			"popup": {
+				"title": "Yellow Loot Box (phone box)",
+				"description": "Location: [[Capri]]<br/>In the yellow phone box.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1003",
+			"position": [
+				-1039,
+				281
+			],
+			"popup": {
+				"title": "Yellow Loot Box (rooftop table)",
+				"description": "Location: [[Vice City]]<br/>On a table on the roof. Take the elevator to the roof.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1004",
+			"position": [
+				-160,
+				3109
+			],
+			"popup": {
+				"title": "Yellow Loot Box (roof above the Welcome sign)",
+				"description": "Location: [[Waning Sands]]<br/>On the roof above the Welcome sign.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1005",
+			"position": [
+				1392,
+				2101
+			],
+			"popup": {
+				"title": "Yellow Loot Box (Shunk billboard)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the walkway of the Shunk Cosmetic Surgery billboard by the river.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1006",
+			"position": [
+				-118,
+				5268
+			],
+			"popup": {
+				"title": "Yellow Loot Box (hanging from a rope)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Hanging from a rope between the floors: shoot it down with a pistol.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1007",
+			"position": [
+				-1195,
+				1067
+			],
+			"popup": {
+				"title": "Yellow Loot Box (by the air vent)",
+				"description": "Location: [[Vice City]]<br/>Next to an air vent and a plastic chair.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1008",
+			"position": [
+				431,
+				-1405
+			],
+			"popup": {
+				"title": "Yellow Loot Box (roof)",
+				"description": "Location: [[Gloriana Key]]<br/>On the roof.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1009",
+			"position": [
+				-2658,
+				-3384
+			],
+			"popup": {
+				"title": "Yellow Loot Box (rooftop table)",
+				"description": "Location: [[Hamlet]]<br/>On a table on the roof of the building.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1010",
+			"position": [
+				1714,
+				1255
+			],
+			"popup": {
+				"title": "Yellow Loot Box (rooftop billboard)",
+				"description": "Location: [[Vice Beach]]<br/>On the billboard on the roof.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1011",
+			"position": [
+				-1144,
+				603
+			],
+			"popup": {
+				"title": "Yellow Loot Box (by the stairs)",
+				"description": "Location: [[Vice City]]<br/>Next to the stairs up to the door.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1012",
+			"position": [
+				1721,
+				1162
+			],
+			"popup": {
+				"title": "Yellow Loot Box (highest roof platform)",
+				"description": "Location: [[Vice Beach]]<br/>On top of the highest roof platform.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1013",
+			"position": [
+				-651,
+				1468
+			],
+			"popup": {
+				"title": "Yellow Loot Box (roof, south-west corner)",
+				"description": "Location: [[Vice City]]<br/>In the south-west corner of the roof.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1014",
+			"position": [
+				-1178,
+				-317
+			],
+			"popup": {
+				"title": "Yellow Loot Box (electrical room)",
+				"description": "Location: [[Vice City]]<br/>Inside the electrical room.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1015",
+			"position": [
+				-500,
+				295
+			],
+			"popup": {
+				"title": "Yellow Loot Box (roof phone box)",
+				"description": "Location: [[Vice City]]<br/>In the phone box on the roof.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1016",
+			"position": [
+				-785,
+				6488
+			],
+			"popup": {
+				"title": "Yellow Loot Box (2nd floor, by the white chair)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the second floor, next to a white chair.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1017",
+			"position": [
+				-789,
+				6506
+			],
+			"popup": {
+				"title": "Yellow Loot Box (roof, by the vent)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the roof, next to the vent.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1018",
+			"position": [
+				-880,
+				6425
+			],
+			"popup": {
+				"title": "Yellow Loot Box (by the railing)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Next to the railing.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1019",
+			"position": [
+				-6569,
+				4964
+			],
+			"popup": {
+				"title": "Yellow Loot Box (bridge control office roof)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the roof of the bridge control office, reached from the railway tracks.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1020",
+			"position": [
+				-840,
+				-977
+			],
+			"popup": {
+				"title": "Yellow Loot Box (roof, Uncle Jack's Liquor)",
+				"description": "Location: [[Vice City]]<br/>On the roof next to Uncle Jack's Liquor.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1021",
+			"position": [
+				-696,
+				-822
+			],
+			"popup": {
+				"title": "Yellow Loot Box (top roof)",
+				"description": "Location: [[Vice City]]<br/>On the top roof, near the workers.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1022",
+			"position": [
+				-2812,
+				-6192
+			],
+			"popup": {
+				"title": "Yellow Loot Box (by the jacuzzi)",
+				"description": "Location: [[Key Lento]]<br/>Next to the jacuzzi. People may be around.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1023",
+			"position": [
+				-1002,
+				1206
+			],
+			"popup": {
+				"title": "Yellow Loot Box (Rockridge communication tower)",
+				"description": "Location: [[Vice City]]<br/>In the yellow phone box at the top of the tower.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1024",
+			"position": [
+				-2701,
+				-6125
+			],
+			"popup": {
+				"title": "Yellow Loot Box (roof, by the AC unit)",
+				"description": "Location: [[Key Lento]]<br/>On the roof, next to the AC unit.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1025",
+			"position": [
+				-950,
+				1314
+			],
+			"popup": {
+				"title": "Yellow Loot Box (Aunt Zola's roof)",
+				"description": "Location: [[Vice City]]<br/>On the roof of Aunt Zola's Soul Food, behind the billboard.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1026",
+			"position": [
+				-1598,
+				-1929
+			],
+			"popup": {
+				"title": "Yellow Loot Box (south wall phone box)",
+				"description": "Location: [[Vice City]]<br/>On the south wall inside the lot of the \"Sell With A Click\" building.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1027",
+			"position": [
+				-737,
+				83
+			],
+			"popup": {
+				"title": "Yellow Loot Box (rooftop, south-west corner)",
+				"description": "Location: [[Vice City]]<br/>Take the elevator up, then the stairs to the roof: south-west corner, in the fenced AC area.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1028",
+			"position": [
+				-1555,
+				-581
+			],
+			"popup": {
+				"title": "Yellow Loot Box (Dave's Pit Stop roof)",
+				"description": "Location: [[Vice City]]<br/>On the roof of Dave's Pit Stop: the ladder is on the north side.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1029",
+			"position": [
+				-2088,
+				794
+			],
+			"popup": {
+				"title": "Yellow Loot Box (railway office barrels)",
+				"description": "Location: [[Vice City]]<br/>On the barrels on the railway side of the building.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1030",
+			"position": [
+				-9316,
+				3938
+			],
+			"popup": {
+				"title": "Yellow Loot Box (under the dock)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Under the wooden dock.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1031",
+			"position": [
+				-2568,
+				2946
+			],
+			"popup": {
+				"title": "Yellow Loot Box (abandoned gas station)",
+				"description": "Location: [[Ambrosia]]<br/>Inside the cage at the corner of the building.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1032",
+			"position": [
+				-2625,
+				969
+			],
+			"popup": {
+				"title": "Yellow Loot Box (LPL substation)",
+				"description": "Location: [[Vice City]]<br/>On a chair in the corner of the larger room.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1033",
+			"position": [
+				-1561,
+				119
+			],
+			"popup": {
+				"title": "Yellow Loot Box (fire station roof)",
+				"description": "Location: [[Vice City]]<br/>On the roof of the fire station, next to the red door.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1034",
+			"position": [
+				-740,
+				230
+			],
+			"popup": {
+				"title": "Yellow Loot Box (rooftop vent)",
+				"description": "Location: [[Vice City]]<br/>On the roof, beside the vent.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1035",
+			"position": [
+				-1017,
+				3238
+			],
+			"popup": {
+				"title": "Yellow Loot Box (pump hut)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Inside the hut, between the two pumps.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1036",
+			"position": [
+				-1171,
+				1224
+			],
+			"popup": {
+				"title": "Yellow Loot Box (collapsed roof beams)",
+				"description": "Location: [[Vice City]]<br/>On the beams of the collapsed roof: it can't be opened from the roof.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1037",
+			"position": [
+				-903,
+				-2014
+			],
+			"popup": {
+				"title": "Yellow Loot Box (under the boat)",
+				"description": "Location: [[Vice City]]<br/>Under the boat with the blue tarp.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1038",
+			"position": [
+				-773,
+				792
+			],
+			"popup": {
+				"title": "Yellow Loot Box (roof phone box)",
+				"description": "Location: [[Vice City]]<br/>In the phone box in the walled section of the roof.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1039",
+			"position": [
+				-1376,
+				4627
+			],
+			"popup": {
+				"title": "Yellow Loot Box (roof, by the stunt jump)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the roof, next to the stunt jump.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1040",
+			"position": [
+				1792,
+				-426
+			],
+			"popup": {
+				"title": "Yellow Loot Box (Ocean Beach Park)",
+				"description": "Location: [[Vice Beach]]<br/>On a table.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1041",
+			"position": [
+				-3294,
+				-1032
+			],
+			"popup": {
+				"title": "Yellow Loot Box (VCAI security stop)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Inside the security booth.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1042",
+			"position": [
+				-4825,
+				607
+			],
+			"popup": {
+				"title": "Yellow Loot Box (top of the tower)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the platform at the top of the tower.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1043",
+			"position": [
+				156,
+				-639
+			],
+			"popup": {
+				"title": "Yellow Loot Box (rooftop)",
+				"description": "Location: [[Vice City]]<br/>On the roof.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1044",
+			"position": [
+				-841,
+				866
+			],
+			"popup": {
+				"title": "Yellow Loot Box (roof by the police station)",
+				"description": "Location: [[Vice City]]<br/>On the roof: use the truck at the back to climb up.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1045",
+			"position": [
+				-894,
+				6816
+			],
+			"popup": {
+				"title": "Yellow Loot Box (roof)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the roof.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1046",
+			"position": [
+				1506,
+				2058
+			],
+			"popup": {
+				"title": "Yellow Loot Box (Bonita Court Garage roof)",
+				"description": "Location: [[Vice Beach]]<br/>In the phone box on the roof. Climb the ladder on the left by the stairs, then jump across.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1047",
+			"position": [
+				-2631,
+				-5948
+			],
+			"popup": {
+				"title": "Yellow Loot Box (apartment courtyard)",
+				"description": "Location: [[Key Lento]]<br/>In the small ground-floor courtyard of the apartments, behind the wall with the apartments 1-6 sign.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1048",
+			"position": [
+				-5851,
+				3261
+			],
+			"popup": {
+				"title": "Yellow Loot Box (by the well)",
+				"description": "Location: [[Port Gellhorn]]<br/>Next to the old well.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1049",
+			"position": [
+				-6229,
+				-6824
+			],
+			"popup": {
+				"title": "Yellow Loot Box (Coast Guard Station)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Through the open door at the back of the Coast Guard Station, above the electrical panel.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1050",
+			"position": [
+				1574,
+				2636
+			],
+			"popup": {
+				"title": "Yellow Loot Box (Brandy Carmine Hotel roof)",
+				"description": "Location: [[Vice Beach]]<br/>On the left side of the roof.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1051",
+			"position": [
+				-2701,
+				-5956
+			],
+			"popup": {
+				"title": "Yellow Loot Box (on top of the AC unit)",
+				"description": "Location: [[Key Lento]]<br/>Upstairs, outside, on top of the AC unit: shoot it down.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1052",
+			"position": [
+				-752,
+				-1001
+			],
+			"popup": {
+				"title": "Yellow Loot Box (phone box by the helipad)",
+				"description": "Location: [[Vice City]]<br/>In the phone box next to the helipad.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1053",
+			"position": [
+				-2702,
+				-3422
+			],
+			"popup": {
+				"title": "Yellow Loot Box (gym roof)",
+				"description": "Location: [[Hamlet]]<br/>On the roof of the gym.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1054",
+			"position": [
+				1684,
+				133
+			],
+			"popup": {
+				"title": "Yellow Loot Box (roof, by the umbrella)",
+				"description": "Location: [[Vice Beach]]<br/>On the roof, near the umbrella.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1055",
+			"position": [
+				784,
+				-524
+			],
+			"popup": {
+				"title": "Yellow Loot Box (barrel by the portable toilet)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On top of a barrel next to a portable toilet.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1056",
+			"position": [
+				-372,
+				-427
+			],
+			"popup": {
+				"title": "Yellow Loot Box (bridge pillar)",
+				"description": "Location: [[Vice City]]<br/>Under the bridge, on top of the pillar: shoot it down with a silenced gun.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1057",
+			"position": [
+				-7116,
+				-6213
+			],
+			"popup": {
+				"title": "Yellow Loot Box (building by the pond)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Next to the small building by the pond.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1058",
+			"position": [
+				-2139,
+				-1170
+			],
+			"popup": {
+				"title": "Yellow Loot Box (airport office)",
+				"description": "Location: [[Vice City]]<br/>On a metal step ladder next to a computer desk in a small office at Vice City International Airport.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1059",
+			"position": [
+				-265,
+				-1253
+			],
+			"popup": {
+				"title": "Yellow Loot Box (Bright Spring Apartments roof)",
+				"description": "Location: [[Vice City]]<br/>On the upper section of the roof: take the rooftop ladders near the AC units.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1060",
+			"position": [
+				-1706,
+				-2167
+			],
+			"popup": {
+				"title": "Yellow Loot Box (Xero Car Wash)",
+				"description": "Location: [[Vice City]]<br/>On the right side of the car wash when facing the entrance, on the wall with the electrical boxes.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1061",
+			"position": [
+				-470,
+				1839
+			],
+			"popup": {
+				"title": "Yellow Loot Box (Lot6 billboard)",
+				"description": "Location: [[Vice City]]<br/>On the rooftop billboard, reached from the second floor of Lot6 or from a ladder behind the outdoor bar.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1062",
+			"position": [
+				-3512,
+				5814
+			],
+			"popup": {
+				"title": "Yellow Loot Box (highway billboard)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Climb the billboard next to the highway and walk along the railing to the front.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1063",
+			"position": [
+				-862,
+				932
+			],
+			"popup": {
+				"title": "Yellow Loot Box (billboard)",
+				"description": "Location: [[Vice City]]<br/>On the billboard walkway.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1064",
+			"position": [
+				1782,
+				368
+			],
+			"popup": {
+				"title": "Yellow Loot Box (top of the tower)",
+				"description": "Location: [[Vice Beach]]<br/>At the top of the tower.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1065",
+			"position": [
+				-4926,
+				-3368
+			],
+			"popup": {
+				"title": "Yellow Loot Box (roof, by the AC units)",
+				"description": "Location: [[Watson Bay]]<br/>On the roof, next to the AC units.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1066",
+			"position": [
+				-2531,
+				610
+			],
+			"popup": {
+				"title": "Yellow Loot Box (warehouse storage room)",
+				"description": "Location: [[Vice City]]<br/>In the storage room off the hallway of the warehouse.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1067",
+			"position": [
+				-111,
+				3103
+			],
+			"popup": {
+				"title": "Yellow Loot Box (casino roof)",
+				"description": "Location: [[Waning Sands]]<br/>On the roof, north of the large AC units.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1068",
+			"position": [
+				1825,
+				691
+			],
+			"popup": {
+				"title": "Yellow Loot Box (Ocean Beach parking garage roof)",
+				"description": "Location: [[Vice Beach]]<br/>On the roof, next to the stunt jump.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1069",
+			"position": [
+				-6342,
+				2710
+			],
+			"popup": {
+				"title": "Yellow Loot Box (advertising sign)",
+				"description": "Location: [[Port Gellhorn]]<br/>On the walkway of the advertising sign.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1070",
+			"position": [
+				-843,
+				-700
+			],
+			"popup": {
+				"title": "Yellow Loot Box (ledge by the double doors)",
+				"description": "Location: [[Vice City]]<br/>Go up the stairs to the locked double doors and climb the ledge on their left.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1071",
+			"position": [
+				1361,
+				256
+			],
+			"popup": {
+				"title": "Yellow Loot Box (roof)",
+				"description": "Location: [[Vice Beach]]<br/>On the roof.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1072",
+			"position": [
+				-1158,
+				-1571
+			],
+			"popup": {
+				"title": "Yellow Loot Box (roof phone box, north door)",
+				"description": "Location: [[Vice City]]<br/>On the roof, next to the north door.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1073",
+			"position": [
+				-726,
+				1046
+			],
+			"popup": {
+				"title": "Yellow Loot Box (north side)",
+				"description": "Location: [[Vice City]]<br/>On the north side of the building.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1074",
+			"position": [
+				-4742,
+				2103
+			],
+			"popup": {
+				"title": "Yellow Loot Box (Emerald River tower)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>At the top.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1075",
+			"position": [
+				1421,
+				109
+			],
+			"popup": {
+				"title": "Yellow Loot Box (rooftop table)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On a table on the roof.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1076",
+			"position": [
+				-5238,
+				-3150
+			],
+			"popup": {
+				"title": "Yellow Loot Box (big boat by the dock)",
+				"description": "Location: [[Watson Bay]]<br/>On the big boat on the right side of the dock.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1077",
+			"position": [
+				375,
+				1129
+			],
+			"popup": {
+				"title": "Yellow Loot Box (highest roof)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the highest roof.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1078",
+			"position": [
+				-835,
+				979
+			],
+			"popup": {
+				"title": "Yellow Loot Box (Flaming Grill roof)",
+				"description": "Location: [[Vice City]]<br/>On the roof, under the left metro track, next to an AC vent.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1079",
+			"position": [
+				-2400,
+				352
+			],
+			"popup": {
+				"title": "Yellow Loot Box (roof, by the ladders)",
+				"description": "Location: [[Vice City]]<br/>On the roof.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1080",
+			"position": [
+				-502,
+				760
+			],
+			"popup": {
+				"title": "Yellow Loot Box (hospital, by the AC units)",
+				"description": "Location: [[Vice City]]<br/>On the 4th floor, go through the left doors all the way outside. Go right through another set of double doors, past the construction materials and all the way around to the AC units: drop down, the box is next to them.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1081",
+			"position": [
+				-2521,
+				714
+			],
+			"popup": {
+				"title": "Yellow Loot Box (yellow walkway)",
+				"description": "Location: [[Vice City]]<br/>At the top, on the right-hand side.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1082",
+			"position": [
+				-1021,
+				249
+			],
+			"popup": {
+				"title": "Yellow Loot Box (laundry room)",
+				"description": "Location: [[Vice City]]<br/>Inside the building: take the elevator to the roof. Can contain a collectible card in it.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1083",
+			"position": [
+				1463,
+				-52
+			],
+			"popup": {
+				"title": "Yellow Loot Box (roof)",
+				"description": "Location: [[Vice Beach]]<br/>Step out of the elevator through either door and go up the stairs along the wall.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1084",
+			"position": [
+				-5335,
+				162
+			],
+			"popup": {
+				"title": "Yellow Loot Box (fishing spot by the river)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>By the river, next to the fishing rods.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1085",
+			"position": [
+				-405,
+				1626
+			],
+			"popup": {
+				"title": "Black Loot Box (storage room)",
+				"description": "Location: [[Vice City]]<br/>In the storage section.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1086",
+			"position": [
+				-2555,
+				-3916
+			],
+			"popup": {
+				"title": "Yellow Loot Box (phone box)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Phone box on the wall. Random contents: can contain a collectible card in it.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1087",
+			"position": [
+				-3266,
+				-1256
+			],
+			"popup": {
+				"title": "Yellow Loot Box (electrical room)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On top of an electrical box in the electrical room. Can contain cash in it.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1088",
+			"position": [
+				-2614,
+				725
+			],
+			"popup": {
+				"title": "Yellow Loot Box (backyard)",
+				"description": "Location: [[Vice City]]<br/>In the backyard of the house. Can contain a Delights card in it.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1089",
+			"position": [
+				-6437,
+				76
+			],
+			"popup": {
+				"title": "Yellow Loot Box (walkway)",
+				"description": "Location: [[Capri]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1090",
+			"position": [
+				-3568,
+				-1025
+			],
+			"popup": {
+				"title": "Yellow Loot Box (on the cable spool)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On top of the cable spool in the yard.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1091",
+			"position": [
+				-767,
+				2016
+			],
+			"popup": {
+				"title": "Yellow Loot Box (under the bridge, on the ledge)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Under the bridge, on the ledge by the water. Can contain the Bill Norton card in it.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1092",
+			"position": [
+				1507,
+				2639
+			],
+			"popup": {
+				"title": "Black Loot Box (under the stairs to the roof)",
+				"description": "Location: [[Vice Beach]]<br/>Under the stairs leading to the rooftop on the second terrace: take the Aichi lobby elevator.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1093",
+			"position": [
+				-5339,
+				4904
+			],
+			"popup": {
+				"title": "Yellow Loot Box (fishing chair by the river)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Next to a fishing chair by the river.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1094",
+			"position": [
+				-487,
+				415
+			],
+			"popup": {
+				"title": "Yellow Loot Box (on top of the building)",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1095",
+			"position": [
+				-3088,
+				4141
+			],
+			"popup": {
+				"title": "Black Loot Box (garage)",
+				"description": "Location: [[Ambrosia]]<br/>After the random event where you go into the girl's garage, come back and open the black box.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1096",
+			"position": [
+				-7653,
+				4672
+			],
+			"popup": {
+				"title": "Yellow Loot Box (phone box, back of the building)",
+				"description": "Location: [[Port Gellhorn]]<br/>Phone box on the back wall of the building.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1097",
+			"position": [
+				-2682,
+				4200
+			],
+			"popup": {
+				"title": "Yellow Loot Box (in front of the restrooms)",
+				"description": "Location: [[Ambrosia]]<br/>In front of the restrooms.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1098",
+			"position": [
+				-1660,
+				304
+			],
+			"popup": {
+				"title": "Yellow Loot Box (by the AC units)",
+				"description": "Location: [[Vice City]]<br/>On the roof, next to the AC units.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1099",
+			"position": [
+				-825,
+				940
+			],
+			"popup": {
+				"title": "Yellow Loot Box (roof)",
+				"description": "Location: [[Vice City]]<br/>On the roof.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1100",
+			"position": [
+				232,
+				2558
+			],
+			"popup": {
+				"title": "Yellow Loot Box (patio coffee table)",
+				"description": "Location: [[Vice City]]<br/>On the coffee table in the courtyard.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1101",
+			"position": [
+				-4267,
+				-1798
+			],
+			"popup": {
+				"title": "Yellow Loot Box (behind the locked door)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Behind a door you need to unlock.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1102",
+			"position": [
+				-6996,
+				5830
+			],
+			"popup": {
+				"title": "Yellow Loot Box (crate by the beach)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On a wooden crate near the beach. Can contain a collectible card in it.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1103",
+			"position": [
+				-3461,
+				-1448
+			],
+			"popup": {
+				"title": "Yellow Loot Box (roof)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the roof.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1104",
+			"position": [
+				-1823,
+				854
+			],
+			"popup": {
+				"title": "Yellow Loot Box (silo walkway)",
+				"description": "Location: [[Vice City]]<br/>Across the walkway from the yellow phone box at the top of the silos.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1105",
+			"position": [
+				-936,
+				-1785
+			],
+			"popup": {
+				"title": "Yellow Loot Box (garage shelf)",
+				"description": "Location: [[Vice City]]<br/>On a shelf in the garage.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1106",
+			"position": [
+				-911,
+				230
+			],
+			"popup": {
+				"title": "Yellow Loot Box (top of the crane)",
+				"description": "Location: [[Vice City]]<br/>At the top of the crane.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1107",
+			"position": [
+				-1996,
+				464
+			],
+			"popup": {
+				"title": "Yellow Loot Box (phone box, roof)",
+				"description": "Location: [[Vice City]]<br/>Phone box on top of the building. Can contain a collectible card in it.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1108",
+			"position": [
+				-4280,
+				-860
+			],
+			"popup": {
+				"title": "Grey Loot Box (office desk)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the office desk. Random contents.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1109",
+			"position": [
+				-4683,
+				5017
+			],
+			"popup": {
+				"title": "Yellow Loot Box (under the boulders)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Shoot the explosive barrels: the blast breaks the rock and uncovers the box. Random contents.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1110",
+			"position": [
+				-630,
+				1913
+			],
+			"popup": {
+				"title": "Grey Loot Box (office)",
+				"description": "Location: [[Vice City]]<br/>Go in from the back alley: it's in the office.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1111",
+			"position": [
+				937,
+				2181
+			],
+			"popup": {
+				"title": "Grey Loot Box (behind the locked gate)",
+				"description": "Location: [[Vice Beach]]<br/>Inside the warehouse, behind the alarmed locked gate.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1112",
+			"position": [
+				-1519,
+				1688
+			],
+			"popup": {
+				"title": "Yellow Loot Box (rooftop grating)",
+				"description": "Location: [[Vice City]]<br/>Can contain the Reggie Pierce card (Vice City Manatees) in it.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1113",
+			"position": [
+				-5370,
+				154
+			],
+			"popup": {
+				"title": "Yellow Loot Box (fishing spot)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Random contents.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1114",
+			"position": [
+				-443,
+				-548
+			],
+			"popup": {
+				"title": "Yellow Loot Box (table by the stunt jump)",
+				"description": "Location: [[Vice City]]<br/>On the table next to the jump.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1115",
+			"position": [
+				-4900,
+				-4183
+			],
+			"popup": {
+				"title": "Yellow Loot Box (campsite)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Next to the green chair.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1116",
+			"position": [
+				-346,
+				-1874
+			],
+			"popup": {
+				"title": "Yellow Loot Box (stadium stairs)",
+				"description": "Location: [[Vice City]]<br/>By the stair railing in the stands.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1117",
+			"position": [
+				-4762,
+				-1407
+			],
+			"popup": {
+				"title": "Yellow Loot Box (phone box, north side of the building)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Phone box on the north side of the building.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1118",
+			"position": [
+				798,
+				656
+			],
+			"popup": {
+				"title": "Yellow Loot Box (bricks by the shore)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the bricks by the shore.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1119",
+			"position": [
+				-416,
+				950
+			],
+			"popup": {
+				"title": "Yellow Loot Box (apartment walkway)",
+				"description": "Location: [[Vice City]]<br/>On the walkway of the apartment building.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1120",
+			"position": [
+				-2582,
+				-2093
+			],
+			"popup": {
+				"title": "Yellow Loot Box (shack)",
+				"description": "Location: [[Vice City]]<br/>Can contain cash in it.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1121",
+			"position": [
+				1486,
+				269
+			],
+			"popup": {
+				"title": "Yellow Loot Box (construction site)",
+				"description": "Location: [[Vice Beach]]<br/>In the middle of the site.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1122",
+			"position": [
+				-4498,
+				-3775
+			],
+			"popup": {
+				"title": "Yellow Loot Box (top of the green water tower)",
+				"description": "Location: [[Watson Bay]]<br/>On top of the green water tower.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1123",
+			"position": [
+				-2141,
+				-1060
+			],
+			"popup": {
+				"title": "Yellow Loot Box (airport storage)",
+				"description": "Location: [[Vice City]]<br/>On a shelf in the storage room, ground level, east side of the building.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1124",
+			"position": [
+				-3137,
+				3003
+			],
+			"popup": {
+				"title": "Yellow Loot Box (under the pier)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Can contain drugs in it.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1125",
+			"position": [
+				-2611,
+				619
+			],
+			"popup": {
+				"title": "Yellow Loot Box (backyard picnic table)",
+				"description": "Location: [[Vice City]]<br/>On the picnic table in the backyard. Can contain a Vice City Narcos rookie card in it.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1126",
+			"position": [
+				-2637,
+				993
+			],
+			"popup": {
+				"title": "Yellow Loot Box (electrical room, up the ladder)",
+				"description": "Location: [[Vice City]]<br/>Climb the ladder and get in with the lockpick gun.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1127",
+			"position": [
+				-1325,
+				-2587
+			],
+			"popup": {
+				"title": "Yellow Loot Box (construction site, cinder blocks)",
+				"description": "Location: [[Vice City]]<br/>On the cinder blocks at the construction site.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1128",
+			"position": [
+				-184,
+				-891
+			],
+			"popup": {
+				"title": "Yellow Loot Box (on cinder blocks)",
+				"description": "Location: [[Vice City]]<br/>On the cinder blocks.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1129",
+			"position": [
+				-246,
+				1069
+			],
+			"popup": {
+				"title": "Yellow Loot Box (rocks)",
+				"description": "Location: [[Vice City]]<br/>Among the rocks.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1130",
+			"position": [
+				1744,
+				1858
+			],
+			"popup": {
+				"title": "Yellow Loot Box (end of the pier)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>At the end of the first pier, on the ground.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1131",
+			"position": [
+				-2777,
+				-6109
+			],
+			"popup": {
+				"title": "Yellow Loot Box (garage)",
+				"description": "Location: [[Key Lento]]<br/>In the garage. Can contain a Liberty City Swingers card in it.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1132",
+			"position": [
+				1863,
+				2147
+			],
+			"popup": {
+				"title": "Yellow Loot Box (phone box, rooftop)",
+				"description": "Location: [[Vice Beach]]<br/>Up the ladder of the L-shaped small houses.",
 				"link": {
 					"url": "",
 					"label": ""

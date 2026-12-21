@@ -5562,6 +5562,966 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "347",
+			"position": [
+				-4798,
+				4418
+			],
+			"popup": {
+				"title": "Weed (by the radio)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A bag of weed next to a radio and fireworks.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "348",
+			"position": [
+				-6359,
+				4334
+			],
+			"popup": {
+				"title": "Cash (wall vent, Stash House)",
+				"description": "Location: [[Port Gellhorn]]<br/>Inside a wall vent on the main wall, opposite the back door. Use Focus to spot it.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "349",
+			"position": [
+				-1354,
+				406
+			],
+			"popup": {
+				"title": "Cash Box (garage behind Hyper Ink)",
+				"description": "Location: [[Vice City]]<br/>In the garage behind the tattoo parlor. Break in through the garage door or through the back of the shop.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "350",
+			"position": [
+				-1220,
+				-425
+			],
+			"popup": {
+				"title": "Lockbox (ground-floor storage room)",
+				"description": "Location: [[Vice City]]<br/>In the back storage room on the ground floor.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "351",
+			"position": [
+				1937,
+				1783
+			],
+			"popup": {
+				"title": "Cash Box (Albany Hotel)",
+				"description": "Location: [[Vice Beach]]<br/>Inside the Albany Hotel. Enter through the grey door at the bottom left of the building, on the south side.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "352",
+			"position": [
+				-6837,
+				-3
+			],
+			"popup": {
+				"title": "Antibiotics, Wallet and Anabolics (Pet Pep Veterinary)",
+				"description": "Location: [[Capri]]<br/>Antibiotics, a wallet with cash, an adrenaline shot and anabolics inside the Pet Pep veterinary clinic.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "353",
+			"position": [
+				-1278,
+				988
+			],
+			"popup": {
+				"title": "Weed (store storage room)",
+				"description": "Location: [[Vice City]]<br/>On the freezer in the storage room of the Xero Food Mart.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "354",
+			"position": [
+				-1260,
+				30
+			],
+			"popup": {
+				"title": "Cash (toilet tank)",
+				"description": "Location: [[Vice City]]<br/>Open the toilet tank in the bathroom.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "355",
+			"position": [
+				-7632,
+				-4805
+			],
+			"popup": {
+				"title": "Weed (Burg Facility 4)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the table inside the underwater facility.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "356",
+			"position": [
+				-8047,
+				-6784
+			],
+			"popup": {
+				"title": "Half Brick of Cocaine (flamingo hideout)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On a table inside, where the Cocaine Flamingo is.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "357",
+			"position": [
+				20,
+				3673
+			],
+			"popup": {
+				"title": "Crystal (garage shelf)",
+				"description": "Location: [[Waning Sands]]<br/>On the metal wire shelf at the back left of the garage.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "358",
+			"position": [
+				-848,
+				1658
+			],
+			"popup": {
+				"title": "Cocaine Brick (back bedroom)",
+				"description": "Location: [[Vice City]]<br/>On the dresser in the back bedroom. The people sleeping inside turn hostile.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "359",
+			"position": [
+				-2814,
+				6162
+			],
+			"popup": {
+				"title": "Weed (on the bench)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A package of weed on the bench.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "360",
+			"position": [
+				1419,
+				2104
+			],
+			"popup": {
+				"title": "Cash Envelope (reception desk)",
+				"description": "Location: [[Vice Beach]]<br/>An envelope of cash behind the receptionist's desk.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "361",
+			"position": [
+				-958,
+				6544
+			],
+			"popup": {
+				"title": "Cash Box (employee break room)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Inside the employee building, on the left, on top of the microwave. The employees turn hostile.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "362",
+			"position": [
+				-950,
+				-2192
+			],
+			"popup": {
+				"title": "Cash Box (City Hall office)",
+				"description": "Location: [[Vice City]]<br/>Through the City Hall back door, straight on and then right into the storage room; the cash box is in the office.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "363",
+			"position": [
+				-1410,
+				834
+			],
+			"popup": {
+				"title": "Weed (storage room, by the exit door)",
+				"description": "Location: [[Vice City]]<br/>On the west side of the storage room, next to the exit door.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "364",
+			"position": [
+				1734,
+				1928
+			],
+			"popup": {
+				"title": "Cocaine (abandoned boat)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In the abandoned boat in the middle of the island. Move the metal sheet to find cocaine and a yellow loot box.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "365",
+			"position": [
+				-1290,
+				800
+			],
+			"popup": {
+				"title": "Cannabis Vape Oil (garage)",
+				"description": "Location: [[Vice City]]<br/>Two packages on the left side of the garage, next to the moped.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "366",
+			"position": [
+				-1448,
+				-1295
+			],
+			"popup": {
+				"title": "Weed and Purple Drank (apartment below the Kitty Litter Lab)",
+				"description": "Location: [[Vice City]]<br/>In the apartment below the Kitty Litter Lab on SW 7th Ave. The people inside turn hostile.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "367",
+			"position": [
+				-2296,
+				3922
+			],
+			"popup": {
+				"title": "Pills (boat workshop)",
+				"description": "Location: [[Ambrosia]]<br/>Pills on the tables next to the boat being stripped in the workshop.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "368",
+			"position": [
+				36,
+				3187
+			],
+			"popup": {
+				"title": "Weed (garage shelf, side door)",
+				"description": "Location: [[Waning Sands]]<br/>Enter the garage through the side door: the weed is on a shelf in the corner on the left.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "369",
+			"position": [
+				895,
+				1279
+			],
+			"popup": {
+				"title": "Lockbox (workbench)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the workbench.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "370",
+			"position": [
+				934,
+				2165
+			],
+			"popup": {
+				"title": "Acid, Pills, Purple Drank and Anabolics (warehouse)",
+				"description": "Location: [[Vice Beach]]<br/>On the shelves behind the barred gates in the warehouse.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "371",
+			"position": [
+				-2690,
+				576
+			],
+			"popup": {
+				"title": "Cash Box (house)",
+				"description": "Location: [[Vice City]]<br/>A box with a small amount of cash.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "372",
+			"position": [
+				418,
+				1403
+			],
+			"popup": {
+				"title": "Jewellery (bedroom table)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On a table in the bedroom.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "373",
+			"position": [
+				-3902,
+				-2046
+			],
+			"popup": {
+				"title": "Weed (ruined building)",
+				"description": "Location: [[Watson Bay]]<br/>Four bags of weed on the table in the north-west corner of the ruined building.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "374",
+			"position": [
+				-1904,
+				-5497
+			],
+			"popup": {
+				"title": "Cash Box (Manatee's Rest)",
+				"description": "Location: [[Key Lento]]<br/>In the back of the bar.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "375",
+			"position": [
+				-761,
+				1243
+			],
+			"popup": {
+				"title": "Cash, Wallet and Purple Drank (3rd-floor apartment)",
+				"description": "Location: [[Vice City]]<br/>3rd-floor apartment: a cash bundle on the drawer by the bed, a wallet with cash on the bed, and purple drank by the bathroom mirror.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "376",
+			"position": [
+				-736,
+				1212
+			],
+			"popup": {
+				"title": "Purple Drank (pink living room)",
+				"description": "Location: [[Vice City]]<br/>On the TV cabinet in the pink living room.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "377",
+			"position": [
+				-648,
+				1130
+			],
+			"popup": {
+				"title": "Purple Drank and Cash (bedroom drawers)",
+				"description": "Location: [[Vice City]]<br/>In the bedroom: purple drank on the drawer next to the bed and a cash bundle on the large drawer.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "378",
+			"position": [
+				236,
+				-318
+			],
+			"popup": {
+				"title": "Black Package (luggage building storage room)",
+				"description": "Location: [[Vice City]]<br/>In the luggage building: enter door number 2, then the door marked \"Storage\". The package is in the open desk drawer.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "379",
+			"position": [
+				-1215,
+				794
+			],
+			"popup": {
+				"title": "Lockbox (second floor)",
+				"description": "Location: [[Vice City]]<br/>On the second floor, in a room. A member found cash in it.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "380",
+			"position": [
+				-473,
+				1807
+			],
+			"popup": {
+				"title": "Clutch Bag and Purple Drank (offices)",
+				"description": "Location: [[Vice City]]<br/>A clutch bag on the desk in the main office, and purple drank in the second-floor office.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "381",
+			"position": [
+				-2674,
+				-3488
+			],
+			"popup": {
+				"title": "Cash Box (office, code 8651)",
+				"description": "Location: [[Hamlet]]<br/>Inside the building, behind the door with the code 8651: on the shelf in the office. Drugs are also on the black shelf and by the outside door.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "382",
+			"position": [
+				-1114,
+				-207
+			],
+			"popup": {
+				"title": "Cash (rooftop vent)",
+				"description": "Location: [[Vice City]]<br/>On the vent on the roof.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "383",
+			"position": [
+				-1044,
+				109
+			],
+			"popup": {
+				"title": "Weed (living room table)",
+				"description": "Location: [[Vice City]]<br/>Inside the house, on the table in the living room.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "384",
+			"position": [
+				1467,
+				87
+			],
+			"popup": {
+				"title": "Clutch Bags (lobby and roof)",
+				"description": "Location: [[Vice Beach]]<br/>Two clutch bags: one on the left-hand table in the lobby, the other in the room on the roof.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "385",
+			"position": [
+				-1966,
+				6994
+			],
+			"popup": {
+				"title": "Weed (fireplace)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the fireplace, next to the beers.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "386",
+			"position": [
+				-7565,
+				1971
+			],
+			"popup": {
+				"title": "Lockbox (Coast Guard storage room)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Second floor: cross the office and take the door on the left, then the storage room on the left. The box is on the shelf behind the door.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "387",
+			"position": [
+				-2762,
+				490
+			],
+			"popup": {
+				"title": "Weed (abandoned mobile home)",
+				"description": "Location: [[Vice City]]<br/>Inside the abandoned mobile home, where a drifter keeps his stash.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "388",
+			"position": [
+				-7236,
+				168
+			],
+			"popup": {
+				"title": "Clutch (front desk)",
+				"description": "Location: [[Capri]]<br/>On the table by the reception desk, on the right as you go into the club. About $80 inside.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "389",
+			"position": [
+				-1573,
+				4344
+			],
+			"popup": {
+				"title": "Stash (ladies' restroom toilet)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Hidden in the toilet in the ladies' restroom.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "390",
+			"position": [
+				-4409,
+				-250
+			],
+			"popup": {
+				"title": "Wooden Crate (garage storage)",
+				"description": "Location: [[Vice City]]<br/>In the storage area of the garage: a wooden crate with adrenaline and cash.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "391",
+			"position": [
+				-4098,
+				-2350
+			],
+			"popup": {
+				"title": "Lockbox (store storage room)",
+				"description": "Location: [[Watson Bay]]<br/>Black lockbox in the largest storage room of the store.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "392",
+			"position": [
+				-1417,
+				800
+			],
+			"popup": {
+				"title": "Purple Drank (2nd-floor living room)",
+				"description": "Location: [[Vice City]]<br/>On the table in the living room, on the second floor.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "393",
+			"position": [
+				-5721,
+				3802
+			],
+			"popup": {
+				"title": "Weed (blanket)",
+				"description": "Location: [[Port Gellhorn]]<br/>A pack of weed on the blanket at the dumping ground.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "394",
+			"position": [
+				1139,
+				2365
+			],
+			"popup": {
+				"title": "Lockbox (on the bed)",
+				"description": "Location: [[Vice Beach]]<br/>On the bed in the bedroom.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "395",
+			"position": [
+				-2198,
+				-5235
+			],
+			"popup": {
+				"title": "Black Lockbox (upstairs bedroom)",
+				"description": "Location: [[Key Lento]]<br/>In the upstairs bedroom.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "396",
+			"position": [
+				-3592,
+				-4448
+			],
+			"popup": {
+				"title": "Black Lockbox (boat at the end of the pier)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the boat at the end of the pier: cocaine and cash.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "397",
+			"position": [
+				-3365,
+				-4500
+			],
+			"popup": {
+				"title": "Black Lockbox (boat by the dock)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the boat moored at the end of the pier: cocaine and cash.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "398",
+			"position": [
+				-2207,
+				-2275
+			],
+			"popup": {
+				"title": "Cash (mausoleum)",
+				"description": "Location: [[Vice City]]<br/>A little cash inside the mausoleum; the door is open.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "399",
+			"position": [
+				-1095,
+				716
+			],
+			"popup": {
+				"title": "Cash Box (Emilio's Auto Center)",
+				"description": "Location: [[Vice City]]<br/>On the office desk. No code or padlock.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "400",
+			"position": [
+				-4594,
+				-2937
+			],
+			"popup": {
+				"title": "Lockbox (garage shelf)",
+				"description": "Location: [[Watson Bay]]<br/>In the garage, on the shelf behind the car. Cash inside.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "401",
+			"position": [
+				-1334,
+				-903
+			],
+			"popup": {
+				"title": "Cocaine and Purple Drank (storage units)",
+				"description": "Location: [[Vice City]]<br/>Cocaine on the shelf in the third storage unit from the right, purple drank in the second unit from the left.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "402",
+			"position": [
+				-6476,
+				3093
+			],
+			"popup": {
+				"title": "Lockbox (corner room)",
+				"description": "Location: [[Port Gellhorn]]<br/>On a table in the corner of the room behind the single door on the south side of the building. Random contents: a member found a collectible card in it.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "403",
+			"position": [
+				-612,
+				1121
+			],
+			"popup": {
+				"title": "Drugs and Cash (apartment 209)",
+				"description": "Location: [[Vice City]]<br/>Second floor, apartment 209: weed in the living room, crystal on the dining table, purple drank in the kitchen and the bathroom, a cash bundle and a black lockbox in the bedroom.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "404",
+			"position": [
+				-2350,
+				-777
+			],
+			"popup": {
+				"title": "Purple Drank and Cocaine (airport lost and found)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In the airport's lost and found room: one purple drank and one brick of cocaine.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "405",
+			"position": [
+				-1721,
+				-1772
+			],
+			"popup": {
+				"title": "Lockbox (store office)",
+				"description": "Location: [[Vice City]]<br/>In the office at the back of the convenience store. Cash inside.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "406",
+			"position": [
+				-1212,
+				-1211
+			],
+			"popup": {
+				"title": "Lockbox (Frank's Waffles)",
+				"description": "Location: [[Vice City]]<br/>In the back room of Frank's Waffles.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true
