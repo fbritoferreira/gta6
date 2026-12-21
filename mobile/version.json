@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T06:43:50.244Z",
+  "generated": "2026-12-21T09:06:25.240Z",
   "tiles": {
     "day": {
       "url": "https://github.com/fbritoferreira/gta6/releases/download/tiles/leonida-day.pmtiles",
@@ -13,14 +13,14 @@
   "files": {
     "data/categories.json": "c2d3615d17f98ce6",
     "data/districts.json": "087020dd1f64b2c4",
-    "data/l10n-ar.json": "8e161efb89041339",
+    "data/l10n-ar.json": "5e53113db01d14c5",
     "data/l10n-de.json": "7fe1edabd40139a6",
     "data/l10n-es.json": "113ac4ce98703321",
     "data/l10n-fr.json": "d9a8334d182bc7d0",
     "data/l10n-pl.json": "3570ed55a46ed133",
     "data/l10n-pt-BR.json": "162a4cff38edabfc",
     "data/l10n-pt.json": "0810faa085269d63",
-    "data/l10n-ru.json": "6889693c2e3a368b",
+    "data/l10n-ru.json": "03dc991933e96a1d",
     "data/labels.json": "9e2ee3295d7c901e",
     "data/land.json": "d3dd45d38e220b12",
     "data/locations.json": "26686f6dbec5a73a",
