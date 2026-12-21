@@ -47,7 +47,6 @@
 |x:-3244, y:-7502, title:Golden Pendant (Nuestra Señora de la Ética Laxa), description:Leonida
 |x:-3225, y:-7510, title:Ceremonial Spoon (Nuestra Señora de la Ética Laxa), description:Leonida
 |x:-3241, y:-7524, title:Battered Doubloon (Nuestra Señora de la Ética Laxa), description:Leonida
-|x:869, y:5475, title:Kenton's Treasure (Burg Facility), description:Leonida
 }}
 
 ==Locations==
@@ -69,7 +68,7 @@
 |-
 |Ancient Bracelet (under the sea base)
 |[[State of Leonida|Leonida]]
-|Under the sea base.
+|Under the sea base, on the seabed next to a fire extinguisher by one of the supports of the underwater Burg facility.
 |{{LeonidaDayMap|x:907, y:5556|width=300|height=200|zoom=3}}
 |-
 |Lover's Grail (Belpoint Strait)
@@ -276,10 +275,5 @@
 |[[State of Leonida|Leonida]]
 |A battered gold piece. One of Kenton's treasures in the Nuestra Señora de la Ética Laxa wreck: dive down and dig it up with the metal detector.
 |{{LeonidaDayMap|x:-3241, y:-7524|width=300|height=200|zoom=3}}
-|-
-|Kenton's Treasure (Burg Facility)
-|[[State of Leonida|Leonida]]
-|On the seabed next to a fire extinguisher, by one of the supports of the underwater Burg facility.
-|{{LeonidaDayMap|x:869, y:5475|width=300|height=200|zoom=3}}
 |}
 <!-- Locations: end -->

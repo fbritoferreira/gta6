@@ -543,22 +543,6 @@
 			"categoryId": "1",
 			"id": "33",
 			"position": [
-				-835,
-				2778
-			],
-			"popup": {
-				"title": "Drumboyz",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>Scouse gang",
-				"link": {
-					"url": "",
-					"label": ""
-				}
-			}
-		},
-		{
-			"categoryId": "1",
-			"id": "34",
-			"position": [
 				-4714,
 				4150
 			],
@@ -573,7 +557,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "35",
+			"id": "34",
 			"position": [
 				-2765,
 				4064
@@ -589,7 +573,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "36",
+			"id": "35",
 			"position": [
 				496,
 				1213
@@ -605,7 +589,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "37",
+			"id": "36",
 			"position": [
 				1818,
 				602
@@ -621,7 +605,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "38",
+			"id": "37",
 			"position": [
 				-5341,
 				-1168
@@ -637,7 +621,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "39",
+			"id": "38",
 			"position": [
 				-1706,
 				-1818
@@ -653,7 +637,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "40",
+			"id": "39",
 			"position": [
 				-4947,
 				-2547
@@ -669,7 +653,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "41",
+			"id": "40",
 			"position": [
 				-4576,
 				-2938
@@ -685,7 +669,7 @@
 		},
 		{
 			"categoryId": "1",
-			"id": "42",
+			"id": "41",
 			"position": [
 				-4204,
 				1924

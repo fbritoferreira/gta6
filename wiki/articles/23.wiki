@@ -173,7 +173,6 @@
 |x:-7943, y:3806, title:Meterorite at the bottom of the sea bed., description:Leonida
 |x:-467, y:6530, title:Meteorite next to one in pipe, description:Leonida
 |x:-4248, y:-6029, title:Meteorite, description:Leonida
-|x:845, y:5512, title:Meteorite, description:Leonida
 |x:890, y:5378, title:Meteorite, description:Leonida
 |x:-8645, y:-6734, title:Burg base meteorites, description:Leonida
 |x:-9718, y:3321, title:Meteorite fragment near Facility 3, description:Leonida

@@ -64,7 +64,7 @@
     {
       "title": "Map:GTA VI: Gang Operations",
       "path": "maps/gang.json",
-      "markers": 42
+      "markers": 41
     },
     {
       "title": "Map:GTA VI: Banks and Vaults",
@@ -124,12 +124,12 @@
     {
       "title": "Map:GTA VI: Meteorites",
       "path": "maps/meteorite.json",
-      "markers": 328
+      "markers": 327
     },
     {
       "title": "Map:GTA VI: Treasures",
       "path": "maps/treasure.json",
-      "markers": 45
+      "markers": 44
     },
     {
       "title": "Map:GTA VI: Messages in a Bottle",
@@ -199,12 +199,12 @@
     {
       "title": "Map:GTA VI: Weapon Pickups",
       "path": "maps/weapon.json",
-      "markers": 376
+      "markers": 375
     },
     {
       "title": "Map:GTA VI: 100% Completion",
       "path": "maps/completion.json",
-      "markers": 2319
+      "markers": 2317
     }
   ],
   "articles": [

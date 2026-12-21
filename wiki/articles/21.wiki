@@ -78,7 +78,6 @@
 |x:-594, y:667, title:Sniper Rifle & Cleaver (butcher's workshop), description:Vice City
 |x:-6856, y:3975, title:Grenade Launcher & Body Armor, description:Leonida
 |x:-2801, y:-1418, title:Hauners H-AT, description:Leonida
-|x:-2623, y:6812, title:Twin Laird 350 Sniper Rifle, description:Leonida
 |x:-6391, y:4564, title:H&L .38 Revolver, description:Port Gellhorn
 |x:-2241, y:-5391, title:Gun Stash House, description:Key Lento
 |x:-4030, y:4058, title:Shovels (hangar wall), description:Ambrosia

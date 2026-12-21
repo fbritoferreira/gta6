@@ -68,7 +68,7 @@
 			],
 			"popup": {
 				"title": "Ancient Bracelet (under the sea base)",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>Under the sea base.",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Under the sea base, on the seabed next to a fire extinguisher by one of the supports of the underwater Burg facility.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -725,22 +725,6 @@
 			"popup": {
 				"title": "Battered Doubloon (Nuestra Señora de la Ética Laxa)",
 				"description": "Location: [[State of Leonida|Leonida]]<br/>A battered gold piece. One of Kenton's treasures in the Nuestra Señora de la Ética Laxa wreck: dive down and dig it up with the metal detector.",
-				"link": {
-					"url": "",
-					"label": ""
-				}
-			}
-		},
-		{
-			"categoryId": "1",
-			"id": "45",
-			"position": [
-				869,
-				5475
-			],
-			"popup": {
-				"title": "Kenton's Treasure (Burg Facility)",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>On the seabed next to a fire extinguisher, by one of the supports of the underwater Burg facility.",
 				"link": {
 					"url": "",
 					"label": ""
