@@ -281,6 +281,7 @@
 |x:-4587, y:-1946, title:Party Porta Potty, description:Leonida
 |x:-1252, y:1, title:Strange Twerking Dancer, description:Vice City
 |x:528, y:1453, title:Red Dead Redemption Undead Nightmare Paintings, description:Leonida
+|x:238, y:5414, title:Cool Dog's Camp, description:Leonida
 }}
 
 <!-- Locations: end -->

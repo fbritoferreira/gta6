@@ -4474,6 +4474,22 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "279",
+			"position": [
+				238,
+				5414
+			],
+			"popup": {
+				"title": "Cool Dog's Camp",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>The upside-down boat where Cool Dog lives; you can pick up a pair of glasses here.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true
