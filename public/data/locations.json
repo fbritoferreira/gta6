@@ -12669,19 +12669,6 @@
         "source_urls": []
     },
     {
-        "id": "gang-compound-002",
-        "kind": "gang",
-        "x": 485.9,
-        "y": 425.2,
-        "name": "Drumboyz",
-        "type": "Gang compound",
-        "description": "Scouse gang",
-        "screenshot": null,
-        "region": "vice",
-        "confidence": "community",
-        "source_urls": []
-    },
-    {
         "id": "weapon-spawn-002",
         "kind": "weapon",
         "x": 338.5,
@@ -22210,7 +22197,7 @@
         "y": 402.7,
         "name": "Jack of Hearts card: Zaria RI RI Luckett (Silver)",
         "type": "Jack Of Hearts card",
-        "description": "Inside the abandoned yellow train carriage beside the tracks.",
+        "description": "Inside the abandoned yellow train carriage beside the tracks, on the floor in the back left corner next to a backpack. Hard to spot.",
         "screenshot": "screenshots/gta6-collectible-card-025.webp",
         "area": "Port Gellhorn",
         "region": "gellhorn",
@@ -46781,7 +46768,7 @@
         "y": 407.125,
         "name": "Cocaine Flamingo",
         "type": "Cocaine Flamingo",
-        "description": "In front of the house by the highway.",
+        "description": "In front of the house by the highway, on the right side of the house near the sprinkler and the green gnomes.",
         "screenshot": "screenshots/gta6-hidden-package-074.webp"
     },
     {
@@ -49041,7 +49028,7 @@
         "y": 413.25,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "Random contents (a card, cash, jewelry...).",
+        "description": "On the roof, behind the AC units. Climb the ladder at the back of the building on the far right. Random contents (a card, cash, jewelry...).",
         "screenshot": "screenshots/gta6-yellow-loot-box-075.webp"
     },
     {
@@ -54915,16 +54902,6 @@
         "screenshot": "screenshots/gta6-scoop-container-025.webp"
     },
     {
-        "id": "weapon-spawn-096",
-        "kind": "weapon",
-        "x": 430.03125,
-        "y": 299.125,
-        "name": "Twin Laird 350 Sniper Rifle",
-        "type": "Weapon pickup",
-        "description": "Below the tree stand (where the magazine is), next to a body.",
-        "screenshot": null
-    },
-    {
         "id": "scoop-container-026",
         "kind": "scoop",
         "x": 385.84375,
@@ -59101,7 +59078,7 @@
         "y": 338.375,
         "name": "Ancient Bracelet (under the sea base)",
         "type": "Treasure",
-        "description": "Under the sea base.",
+        "description": "Under the sea base, on the seabed next to a fire extinguisher by one of the supports of the underwater Burg facility.",
         "screenshot": "screenshots/gta6-treasure-009.webp"
     },
     {
@@ -68391,7 +68368,7 @@
         "y": 338,
         "name": "Meteorite Fragment (Underwater Facility 2)",
         "type": "Meteorite",
-        "description": "On a table inside the underwater facility (sea base).",
+        "description": "On a table inside the underwater facility (sea base). Get in through the floor of the facility.",
         "screenshot": "screenshots/gta6-meteorite-116.webp"
     },
     {
@@ -85235,16 +85212,6 @@
         "screenshot": "screenshots/gta6-scoop-container-325.webp"
     },
     {
-        "id": "meteorite-311",
-        "kind": "meteorite",
-        "x": 538.40625,
-        "y": 339.75,
-        "name": "Meteorite",
-        "type": "Meteorite",
-        "description": "Deep Underwater Facility. Can be entered through the floor of the Facility.",
-        "screenshot": "screenshots/gta6-meteorite-311.webp"
-    },
-    {
         "id": "scoop-container-326",
         "kind": "scoop",
         "x": 433.34375,
@@ -98673,16 +98640,6 @@
         "type": "Safe",
         "description": "In the back office of the convenience store.",
         "screenshot": "screenshots/gta6-safe-325.webp"
-    },
-    {
-        "id": "treasure-062",
-        "kind": "treasure",
-        "x": 539.15625,
-        "y": 340.90625,
-        "name": "Kenton's Treasure (Burg Facility)",
-        "type": "Treasure",
-        "description": "On the seabed next to a fire extinguisher, by one of the supports of the underwater Burg facility.",
-        "screenshot": "screenshots/gta6-treasure-062.webp"
     },
     {
         "id": "vehicle-spawn-420",
