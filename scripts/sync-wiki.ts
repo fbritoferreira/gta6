@@ -36,7 +36,14 @@ export function sameJson(current: string | undefined, next: string): boolean {
 /** The generated block's lines, trimmed and without blank ones (the wiki trims whitespace on save). */
 const blockLines = (page?: string) => {
   const at = page === undefined ? undefined : findSection(page);
-  return at && page!.slice(...at).split("\n").map((l) => l.trim()).filter(Boolean);
+  return (
+    at &&
+    page!
+      .slice(...at)
+      .split("\n")
+      .map((l) => l.trim())
+      .filter(Boolean)
+  );
 };
 
 /**
