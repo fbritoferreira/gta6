@@ -15850,6 +15850,54 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "990",
+			"position": [
+				-3986,
+				4817
+			],
+			"popup": {
+				"title": "Karin Contender",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Red Contender with a unique livery, by the first aid station of the mud club.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "991",
+			"position": [
+				-3887,
+				4917
+			],
+			"popup": {
+				"title": "Nagasaki Sea Sparrow",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In the mud at the mud club.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "992",
+			"position": [
+				-6250,
+				4351
+			],
+			"popup": {
+				"title": "Dinka Enduro '72",
+				"description": "Location: [[Port Gellhorn]]<br/>In the car wash, next to the open garage door.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true
