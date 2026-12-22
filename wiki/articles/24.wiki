@@ -340,6 +340,8 @@
 |x:-8775, y:-6752, title:Safe (Burg Facility 1), description:Leonida
 |x:-4756, y:-3132, title:Safe (far right bedroom), description:Watson Bay
 |x:-1018, y:1185, title:Safe (workshop back room), description:Vice City
+|x:-679, y:1182, title:Safe (Pawn Shop Back Office), description:Vice City
+|x:-5064, y:-3274, title:Safe (Bank Office), description:Watson Bay
 }}
 
 <!-- Locations: end -->

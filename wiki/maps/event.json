@@ -18090,6 +18090,1078 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1130",
+			"position": [
+				-1098,
+				-1901
+			],
+			"popup": {
+				"title": "Dumpster Lawyer",
+				"description": "Location: [[Vice City]]<br/>In the parking lot. If you carry a stash bag, a lawyer pops out of the dumpster and asks for some of your loot. Accept and he gives you the Dumpster K17 MCD.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1131",
+			"position": [
+				-1289,
+				1280
+			],
+			"popup": {
+				"title": "Mugging Attempt",
+				"description": "Location: [[Vice City]]<br/>If you carry a bag, gang members stop you and try to take it.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1132",
+			"position": [
+				-1353,
+				-605
+			],
+			"popup": {
+				"title": "Mugging Attempt",
+				"description": "Location: [[Vice City]]<br/>If you carry a bag, gang members stop you and try to take it.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1133",
+			"position": [
+				-1061,
+				1372
+			],
+			"popup": {
+				"title": "Dumpster Lawyer",
+				"description": "Location: [[Vice City]]<br/>If you carry a stash bag, a lawyer pops out of the dumpster and asks for some of your loot.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1134",
+			"position": [
+				-1406,
+				182
+			],
+			"popup": {
+				"title": "Guardia Brothers Execution",
+				"description": "Location: [[Vice City]]<br/>The first time you come here, the Guardia Brothers lead a man inside as he begs for his life. A gunshot follows.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1135",
+			"position": [
+				-660,
+				163
+			],
+			"popup": {
+				"title": "Street Robbery",
+				"description": "Location: [[Vice City]]<br/>A man stops you on the street and demands your cash. You can hand it over or refuse.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1136",
+			"position": [
+				-2526,
+				-3474
+			],
+			"popup": {
+				"title": "Drug Deal Gone Wrong",
+				"description": "Location: [[Hamlet]]<br/>A drug deal at a parked car goes wrong and a man gets shot. Check the car's trunk for cash and drugs.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1137",
+			"position": [
+				-2454,
+				6191
+			],
+			"popup": {
+				"title": "Paleo Bro",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A man taunts a panther in a tree and stops it with his urine, then challenges you to a race.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1138",
+			"position": [
+				-345,
+				1475
+			],
+			"popup": {
+				"title": "Criminal Carjacker (Harborside Park)",
+				"description": "Location: [[Vice City]]<br/>A criminal gets into your car and asks you to drive him to Harborside Park.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1139",
+			"position": [
+				1736,
+				67
+			],
+			"popup": {
+				"title": "Street Robbery",
+				"description": "Location: [[Vice Beach]]<br/>A man stops you on the street and demands your cash. You can hand it over or refuse.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1140",
+			"position": [
+				-6347,
+				3705
+			],
+			"popup": {
+				"title": "Mugging Attempt",
+				"description": "Location: [[Port Gellhorn]]<br/>If you carry a bag, gang members stop you and try to take it.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1141",
+			"position": [
+				-3235,
+				-4684
+			],
+			"popup": {
+				"title": "Skunk Ape Effigy 11",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A wooden figure on a tree. Stay close for too long and you pass out, see a creature and wake up nearby.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1142",
+			"position": [
+				1959,
+				906
+			],
+			"popup": {
+				"title": "Drug Deal Gone Wrong",
+				"description": "Location: [[Vice Beach]]<br/>A drug deal at a parked car goes wrong and a man gets shot. Check the car's trunk for cash and drugs.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1143",
+			"position": [
+				-1986,
+				-2146
+			],
+			"popup": {
+				"title": "Police Raid a Car Party",
+				"description": "Location: [[Vice City]]<br/>A group plays music by their car until the police arrive. There is ecstasy in the trunk. Follow the runaways to find their hideout. Seen after midnight.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1144",
+			"position": [
+				-6112,
+				4384
+			],
+			"popup": {
+				"title": "Trunk Thief",
+				"description": "Location: [[Port Gellhorn]]<br/>Leave your car parked here with a stash bag in the trunk: a man may try to steal it.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1145",
+			"position": [
+				2030,
+				585
+			],
+			"popup": {
+				"title": "Man Tries to Impress Lucia",
+				"description": "Location: [[Vice Beach]]<br/>Playing as Lucia, a man walks up and shows off his muscles.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1146",
+			"position": [
+				-4657,
+				-3575
+			],
+			"popup": {
+				"title": "Skunk Ape Effigy 12",
+				"description": "Location: [[Watson Bay]]<br/>A wooden figure on a tree, surrounded by glowing flowers.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1147",
+			"position": [
+				-4034,
+				7172
+			],
+			"popup": {
+				"title": "Staged Robbery Cashier",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>The cashier recognizes Jason and Lucia and offers a staged robbery.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1148",
+			"position": [
+				-6573,
+				3870
+			],
+			"popup": {
+				"title": "Drug Deal Gone Wrong",
+				"description": "Location: [[Port Gellhorn]]<br/>A drug deal at a parked car goes wrong and a man gets shot. Check the car's trunk for cash and drugs.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1149",
+			"position": [
+				-930,
+				-15
+			],
+			"popup": {
+				"title": "Paranoid Beggar",
+				"description": "Location: [[Vice City]]<br/>A beggar asks for money and says he is being followed. He leaves behind a ticket with a diagram on the back.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1150",
+			"position": [
+				-1249,
+				-659
+			],
+			"popup": {
+				"title": "Mugged by Two Women",
+				"description": "Location: [[Vice City]]<br/>Two women pull in front of your car, force you to stop and get out with weapons drawn.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1151",
+			"position": [
+				-871,
+				887
+			],
+			"popup": {
+				"title": "Store Hold-up",
+				"description": "Location: [[Vice City]]<br/>A woman holds up the store. Stop her without killing her and the clerk leaves, so the shop is unguarded.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1152",
+			"position": [
+				-1656,
+				-2368
+			],
+			"popup": {
+				"title": "Police Raid a Car Party",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>PTT Youngin$ members play music by their car until the police arrive and chase them. Check the trunk for drugs.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1153",
+			"position": [
+				-473,
+				1228
+			],
+			"popup": {
+				"title": "Lucia's Pole Dance",
+				"description": "Location: [[Vice City]]<br/>Playing as Jason, find Lucia by the pole in the living room and pick the heart option. Requires relationship level 3. Seen in the first half of Chapter 3.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1154",
+			"position": [
+				-7254,
+				167
+			],
+			"popup": {
+				"title": "Man Pays You to Leave Town",
+				"description": "Location: [[Capri]]<br/>On the back patio, a man offers you $100 to leave town.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1155",
+			"position": [
+				-2582,
+				-3371
+			],
+			"popup": {
+				"title": "Gang Robbery",
+				"description": "Location: [[Hamlet]]<br/>A group of men demands all the cash you are carrying. You can hand it over or refuse.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1156",
+			"position": [
+				-5525,
+				6936
+			],
+			"popup": {
+				"title": "Scarlet's Ghost Car",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Around 3 a.m., a parked SUV drives off by itself and slowly comes to a stop. There is nobody inside, only tarot cards, crystals and scrolls in the trunk.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1157",
+			"position": [
+				-452,
+				-890
+			],
+			"popup": {
+				"title": "Hot Tub Party",
+				"description": "Location: [[Vice City]]<br/>A party in the hot tub on the hotel roof, with people filming and taking photos.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1158",
+			"position": [
+				-6270,
+				4235
+			],
+			"popup": {
+				"title": "Drug Deal Gone Wrong",
+				"description": "Location: [[Port Gellhorn]]<br/>A drug deal at a parked car goes wrong and a man gets shot. Check the car's trunk for cash and drugs.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1159",
+			"position": [
+				-1237,
+				399
+			],
+			"popup": {
+				"title": "Street Robbery",
+				"description": "Location: [[Vice City]]<br/>A man at the bus stop shouts at you, then pulls a gun and demands all your money.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1160",
+			"position": [
+				-793,
+				1414
+			],
+			"popup": {
+				"title": "Drug Deal Gone Wrong",
+				"description": "Location: [[Vice City]]<br/>A drug deal at a parked car goes wrong and a man gets shot. Check the car's trunk for cash and drugs.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1161",
+			"position": [
+				-5347,
+				3462
+			],
+			"popup": {
+				"title": "Vicki Confronts Zach",
+				"description": "Location: [[Port Gellhorn]]<br/>Vicki gets mad at Zach for looking through her window. Seen around 2 p.m. game time.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1162",
+			"position": [
+				1915,
+				1607
+			],
+			"popup": {
+				"title": "Celine's Workout",
+				"description": "Location: [[Vice Beach]]<br/>Celine lifts dumbbells with her trainer Fernando, sends him away, drinks from her flask and steps outside.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1163",
+			"position": [
+				2053,
+				1586
+			],
+			"popup": {
+				"title": "Celine by the Pool",
+				"description": "Location: [[Vice Beach]]<br/>Celine lounges by the pool. She tells you about her exhausting day, then suddenly falls asleep.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1164",
+			"position": [
+				-2258,
+				3317
+			],
+			"popup": {
+				"title": "Final Chapter Beating",
+				"description": "Location: [[Ambrosia]]<br/>Two Final Chapter members are beating a man. Take them out and untie him, and he tells you about their hideout.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1165",
+			"position": [
+				-651,
+				1158
+			],
+			"popup": {
+				"title": "Street Robbery",
+				"description": "Location: [[Vice City]]<br/>A man stops you on the street and demands your cash. You can hand it over or refuse.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1166",
+			"position": [
+				2024,
+				455
+			],
+			"popup": {
+				"title": "Man Tries to Impress Lucia",
+				"description": "Location: [[Vice Beach]]<br/>Playing as Lucia, an arrogant man tries to chat her up. You can mock or reject him.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1167",
+			"position": [
+				-2098,
+				-2872
+			],
+			"popup": {
+				"title": "Trunk Thief",
+				"description": "Location: [[Vice City]]<br/>Leave your car parked here and a thief may go for the bags in the trunk.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1168",
+			"position": [
+				-1297,
+				6335
+			],
+			"popup": {
+				"title": "Vagrant at the ATM",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>After you use the ATM, a vagrant asks you for $20.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1169",
+			"position": [
+				1607,
+				524
+			],
+			"popup": {
+				"title": "Robbed Naked Man",
+				"description": "Location: [[Vice Beach]]<br/>A naked man in the street asks for a ride home.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1170",
+			"position": [
+				1967,
+				1582
+			],
+			"popup": {
+				"title": "Tourist Asking for Drugs",
+				"description": "Location: [[Vice Beach]]<br/>A British tourist asks the receptionist for drugs. You can step in and send him away, then ask the receptionist if he has any.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1171",
+			"position": [
+				-443,
+				1356
+			],
+			"popup": {
+				"title": "Street Robbery",
+				"description": "Location: [[Vice City]]<br/>A stranger asks if you recognize him, then pulls a gun and demands your money. You can hand it over or refuse.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1172",
+			"position": [
+				-2446,
+				4217
+			],
+			"popup": {
+				"title": "Bag Thief",
+				"description": "Location: [[Ambrosia]]<br/>Come in with a bag of loot and a local tries to take it. You can hand it over or refuse.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1173",
+			"position": [
+				1556,
+				-52
+			],
+			"popup": {
+				"title": "Dumpster Lawyer",
+				"description": "Location: [[Vice Beach]]<br/>If you carry a stash bag, a lawyer pops out of the dumpster and asks for some of your loot.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1174",
+			"position": [
+				-1081,
+				736
+			],
+			"popup": {
+				"title": "San4San Ambush (Store)",
+				"description": "Location: [[Vice City]]<br/>As you leave the store, a car pulls up: three San4San members attack you and set their dog on you.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1175",
+			"position": [
+				-951,
+				-1854
+			],
+			"popup": {
+				"title": "Carjacker at Gunpoint",
+				"description": "Location: [[Vice City]]<br/>An armed man with a stash bag takes your vehicle at gunpoint.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1176",
+			"position": [
+				1233,
+				2692
+			],
+			"popup": {
+				"title": "Carjacker at Gunpoint",
+				"description": "Location: [[Vice Beach]]<br/>A stranger gets into your car, holds you at gunpoint and tells you to drive.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1177",
+			"position": [
+				-2865,
+				-3599
+			],
+			"popup": {
+				"title": "Carjacking (woman with a bag)",
+				"description": "Location: [[Hamlet]]<br/>A masked woman carrying a bag of marked bills tries to steal your car at gunpoint.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1178",
+			"position": [
+				-4376,
+				-3065
+			],
+			"popup": {
+				"title": "Snake in the Trunk",
+				"description": "Location: [[Watson Bay]]<br/>A python jumps out when you open the trunk of the car.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1179",
+			"position": [
+				-954,
+				1303
+			],
+			"popup": {
+				"title": "Carjacker at Gunpoint",
+				"description": "Location: [[Vice City]]<br/>A stranger gets into your car, holds you at gunpoint and tells you to drive.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1180",
+			"position": [
+				-485,
+				-167
+			],
+			"popup": {
+				"title": "Dumpster Lawyer",
+				"description": "Location: [[Vice City]]<br/>If you carry a stash bag, a lawyer pops out of the dumpster and asks for some of your loot.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1181",
+			"position": [
+				-6320,
+				3299
+			],
+			"popup": {
+				"title": "Sleeping Cashier",
+				"description": "Location: [[Port Gellhorn]]<br/>Just before dawn, the cashier is asleep at the register. Stay quiet and you can rob the store.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1182",
+			"position": [
+				-5359,
+				3517
+			],
+			"popup": {
+				"title": "Zach and the Dead Raccoon",
+				"description": "Location: [[Port Gellhorn]]<br/>At night, Zach is outside the Starlet Motel, poking at a dead raccoon. Seen in Chapter 2.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1183",
+			"position": [
+				1901,
+				1593
+			],
+			"popup": {
+				"title": "Drunk Celine at the Gym Bar",
+				"description": "Location: [[Vice Beach]]<br/>Celine wants alcohol at the gym bar and falls off her chair. You can help her up.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1184",
+			"position": [
+				1586,
+				1378
+			],
+			"popup": {
+				"title": "Sobriety Test",
+				"description": "Location: [[Vice Beach]]<br/>The police give a drunk man a sobriety test, and he points finger guns at them.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1185",
+			"position": [
+				-631,
+				1161
+			],
+			"popup": {
+				"title": "Carjacker at Gunpoint",
+				"description": "Location: [[Vice City]]<br/>A stranger gets into your car, holds you at gunpoint and tells you to drive.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1186",
+			"position": [
+				-1566,
+				-721
+			],
+			"popup": {
+				"title": "Meth Head (Advice for Cash)",
+				"description": "Location: [[Vice City]]<br/>A woman offers advice for cash: bad advice for $1, good advice for $5.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1187",
+			"position": [
+				-6355,
+				2786
+			],
+			"popup": {
+				"title": "Car Bomber",
+				"description": "Location: [[Port Gellhorn]]<br/>You get a text from a stranger about where you parked. When you go back to your car, it blows up.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1188",
+			"position": [
+				-2337,
+				-6725
+			],
+			"popup": {
+				"title": "Smuggler Boat Explosion",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A boat explodes here, leaving packages of cocaine in the water. Watch out for the shark. Seen around 5 a.m. game time.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1189",
+			"position": [
+				-656,
+				179
+			],
+			"popup": {
+				"title": "Drive-By Shooting",
+				"description": "Location: [[Vice City]]<br/>A man talking on the phone at the corner is gunned down from a passing car.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1190",
+			"position": [
+				-1856,
+				344
+			],
+			"popup": {
+				"title": "Dumpster Lawyer",
+				"description": "Location: [[Vice City]]<br/>If you carry a stash bag, a lawyer pops out of the dumpster and asks for some of your loot.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1191",
+			"position": [
+				1465,
+				320
+			],
+			"popup": {
+				"title": "Paranoid Beggar",
+				"description": "Location: [[Vice Beach]]<br/>A beggar asks for money and says he is being followed. He leaves behind a ticket with a diagram on the back.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1192",
+			"position": [
+				-1433,
+				-1951
+			],
+			"popup": {
+				"title": "Dumpster Lawyer",
+				"description": "Location: [[Vice City]]<br/>If you carry a stash bag, a lawyer pops out of the dumpster and asks for some of your loot.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1193",
+			"position": [
+				-4799,
+				2114
+			],
+			"popup": {
+				"title": "Harper Hiding in Your Car",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Leave your car unlocked here and step away: a woman may hide in the back seat and ask for help.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1194",
+			"position": [
+				-6484,
+				3335
+			],
+			"popup": {
+				"title": "Gator Van",
+				"description": "Location: [[Port Gellhorn]]<br/>Crash into the back of the van and the doors open, revealing an alligator.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1195",
+			"position": [
+				-977,
+				1407
+			],
+			"popup": {
+				"title": "Drug Deal Gone Wrong",
+				"description": "Location: [[Vice City]]<br/>A drug deal at a parked car goes wrong and a man gets shot. Check the car's trunk for cash and drugs.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1196",
+			"position": [
+				-62,
+				2382
+			],
+			"popup": {
+				"title": "Cigarette Tip-Off",
+				"description": "Location: [[Vice City]]<br/>A man under the bridge asks for a cigarette. Give him one and he tells you about a San4San studio.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

@@ -94,7 +94,7 @@
     {
       "title": "Map:GTA VI: Yellow Loot Boxes",
       "path": "maps/loot.json",
-      "markers": 1132
+      "markers": 1140
     },
     {
       "title": "Map:GTA VI: Doubloons",
@@ -114,12 +114,12 @@
     {
       "title": "Map:GTA VI: Secrets and Easter Eggs",
       "path": "maps/easteregg.json",
-      "markers": 320
+      "markers": 322
     },
     {
       "title": "Map:GTA VI: Hidden Packages",
       "path": "maps/package.json",
-      "markers": 406
+      "markers": 418
     },
     {
       "title": "Map:GTA VI: Meteorites",
@@ -174,17 +174,17 @@
     {
       "title": "Map:GTA VI: Hunting Locations",
       "path": "maps/hunting.json",
-      "markers": 98
+      "markers": 110
     },
     {
       "title": "Map:GTA VI: Random Events",
       "path": "maps/event.json",
-      "markers": 1129
+      "markers": 1196
     },
     {
       "title": "Map:GTA VI: Safes",
       "path": "maps/safe.json",
-      "markers": 337
+      "markers": 339
     },
     {
       "title": "Map:GTA VI: Towable ATMs",
@@ -199,12 +199,12 @@
     {
       "title": "Map:GTA VI: Weapon Pickups",
       "path": "maps/weapon.json",
-      "markers": 375
+      "markers": 378
     },
     {
       "title": "Map:GTA VI: 100% Completion",
       "path": "maps/completion.json",
-      "markers": 2317
+      "markers": 2320
     }
   ],
   "articles": [

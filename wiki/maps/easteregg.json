@@ -5146,6 +5146,38 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "321",
+			"position": [
+				-5345,
+				6681
+			],
+			"popup": {
+				"title": "Burning House",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>The house can be found on fire at random.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "322",
+			"position": [
+				19,
+				125
+			],
+			"popup": {
+				"title": "Ferris Wheel Date",
+				"description": "Location: [[Vice City]]<br/>Ride with Jason and Lucia, sit down together and wait a few seconds without pressing the prompt to hear a unique conversation.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

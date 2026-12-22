@@ -5418,6 +5418,38 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "338",
+			"position": [
+				-679,
+				1182
+			],
+			"popup": {
+				"title": "Safe (Pawn Shop Back Office)",
+				"description": "Location: [[Vice City]]<br/>On top of the filing cabinet in the back office of the pawn shop, on the first floor.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "339",
+			"position": [
+				-5064,
+				-3274
+			],
+			"popup": {
+				"title": "Safe (Bank Office)",
+				"description": "Location: [[Watson Bay]]<br/>On the cabinet in the bank's office. No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

@@ -18138,6 +18138,134 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1133",
+			"position": [
+				-5273,
+				1768
+			],
+			"popup": {
+				"title": "Yellow Loot Box (Prison Building Roof)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the roof, by the black pipes.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1134",
+			"position": [
+				-3919,
+				-1829
+			],
+			"popup": {
+				"title": "Yellow Loot Box (Quarry Phone Box)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In the phone box on the wall of the building, next to the shutter.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1135",
+			"position": [
+				-1218,
+				1239
+			],
+			"popup": {
+				"title": "Yellow Loot Box (Broken Skylight)",
+				"description": "Location: [[Vice City]]<br/>Look down through the broken skylight on the roof.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1136",
+			"position": [
+				-5218,
+				-3122
+			],
+			"popup": {
+				"title": "Yellow Loot Box (Roof by the Dock)",
+				"description": "Location: [[Watson Bay]]<br/>On the roof, on a sawhorse table.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1137",
+			"position": [
+				556,
+				-1857
+			],
+			"popup": {
+				"title": "Yellow Loot Box (Aqua Stadium Stands)",
+				"description": "Location: [[Gloriana Key]]<br/>In the last row of the stands, by the graffiti wall. Can contain a Molotov in it.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1138",
+			"position": [
+				-2890,
+				50
+			],
+			"popup": {
+				"title": "Yellow Loot Box (Airport Phone Box)",
+				"description": "Location: [[Vice City]]<br/>In the phone box on the wall, next to the electric meters.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1139",
+			"position": [
+				-2520,
+				-89
+			],
+			"popup": {
+				"title": "Yellow Loot Box (Airport Crates)",
+				"description": "Location: [[Vice City]]<br/>Outside the hangar, on a wooden crate.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1140",
+			"position": [
+				-1288,
+				6367
+			],
+			"popup": {
+				"title": "Yellow Loot Box (Gas Station Canopy)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On top of the canopy above the gas pumps, next to a bucket.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

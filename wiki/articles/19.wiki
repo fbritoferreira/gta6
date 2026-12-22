@@ -323,6 +323,8 @@
 |x:-5377, y:6969, title:Missing Pets Posters, description:Leonida
 |x:-989, y:-4025, title:Research Hollow Earth Graffiti, description:Leonida
 |x:-4353, y:-7147, title:Herbie Watches You Flush Graffiti, description:Leonida
+|x:-5345, y:6681, title:Burning House, description:Leonida
+|x:19, y:125, title:Ferris Wheel Date, description:Vice City
 }}
 
 <!-- Locations: end -->

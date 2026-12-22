@@ -1135,6 +1135,14 @@
 |x:1744, y:1858, title:Yellow Loot Box (end of the pier), description:Leonida
 |x:-2777, y:-6109, title:Yellow Loot Box (garage), description:Key Lento
 |x:1863, y:2147, title:Yellow Loot Box (phone box, rooftop), description:Vice Beach
+|x:-5273, y:1768, title:Yellow Loot Box (Prison Building Roof), description:Leonida
+|x:-3919, y:-1829, title:Yellow Loot Box (Quarry Phone Box), description:Leonida
+|x:-1218, y:1239, title:Yellow Loot Box (Broken Skylight), description:Vice City
+|x:-5218, y:-3122, title:Yellow Loot Box (Roof by the Dock), description:Watson Bay
+|x:556, y:-1857, title:Yellow Loot Box (Aqua Stadium Stands), description:Gloriana Key
+|x:-2890, y:50, title:Yellow Loot Box (Airport Phone Box), description:Vice City
+|x:-2520, y:-89, title:Yellow Loot Box (Airport Crates), description:Vice City
+|x:-1288, y:6367, title:Yellow Loot Box (Gas Station Canopy), description:Leonida
 }}
 
 <!-- Locations: end -->

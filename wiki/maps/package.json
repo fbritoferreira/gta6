@@ -6522,6 +6522,198 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "407",
+			"position": [
+				-1633,
+				1411
+			],
+			"popup": {
+				"title": "Black Lockbox (Warehouse Office)",
+				"description": "Location: [[Vice City]]<br/>On the blue shelves in the office. A member found $1,750 here.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "408",
+			"position": [
+				-1786,
+				142
+			],
+			"popup": {
+				"title": "Cash Box (Ride & Glide Office)",
+				"description": "Location: [[Vice City]]<br/>On the filing cabinet next to the printer, in the small office.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "409",
+			"position": [
+				-4493,
+				215
+			],
+			"popup": {
+				"title": "Lockbox (247 Storage Room)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the shelves in the storage room of the store.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "410",
+			"position": [
+				-7622,
+				4856
+			],
+			"popup": {
+				"title": "Weed (Pond)",
+				"description": "Location: [[Port Gellhorn]]<br/>In the pond, on the overturned shopping cart.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "411",
+			"position": [
+				-4523,
+				-4418
+			],
+			"popup": {
+				"title": "Black Lockbox (Fishing Shacks Boat)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the boat moored at the dock. A member found cash and cocaine in it.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "412",
+			"position": [
+				-2690,
+				494
+			],
+			"popup": {
+				"title": "Purple Drank (Mobile Home Shelf)",
+				"description": "Location: [[Vice City]]<br/>On the shelf against the wall, inside the mobile home.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "413",
+			"position": [
+				-5163,
+				-2914
+			],
+			"popup": {
+				"title": "Black Lockbox (Garth's Boat Repairs)",
+				"description": "Location: [[Watson Bay]]<br/>On the outdoor workbench.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "414",
+			"position": [
+				-5327,
+				-3038
+			],
+			"popup": {
+				"title": "Black Lockbox (Bait Shop)",
+				"description": "Location: [[Watson Bay]]<br/>Behind the bait shop, on top of the white cooler. A member found some cash in it.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "415",
+			"position": [
+				1458,
+				-3
+			],
+			"popup": {
+				"title": "Clutch Bag (Roof Terrace)",
+				"description": "Location: [[Vice Beach]]<br/>Take the elevator to the roof, climb the ladder next to the tower, then go down the ladder on the other side. The bag is on a table. A member also found adrenaline on the next table.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "416",
+			"position": [
+				-1405,
+				-1315
+			],
+			"popup": {
+				"title": "Lockbox (Warehouse Office)",
+				"description": "Location: [[Vice City]]<br/>On the filing cabinet in the office. Cash inside.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "417",
+			"position": [
+				818,
+				1408
+			],
+			"popup": {
+				"title": "Anabolics (Gym Room)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Upstairs in the gym room, on the white console.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "418",
+			"position": [
+				-1178,
+				237
+			],
+			"popup": {
+				"title": "Jewelry Bags (Fast Cash Toilet Tank)",
+				"description": "Location: [[Vice City]]<br/>Three jewelry bags hidden in the toilet tank, in the restricted office area of Fast Cash. Shoot the lid off the tank to reach them.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

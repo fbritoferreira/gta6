@@ -6026,6 +6026,54 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "376",
+			"position": [
+				-900,
+				929
+			],
+			"popup": {
+				"title": "Bae-Luxe's W-10",
+				"description": "Location: [[Vice City]]<br/>Unique Micro SMG, reward for the main mission Photo/Shoot (Chapter 4). You get it automatically at the end of the mission.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "377",
+			"position": [
+				-897,
+				926
+			],
+			"popup": {
+				"title": "Roxy's W-10",
+				"description": "Location: [[Vice City]]<br/>Unique Micro SMG, reward for the main mission Photo/Shoot (Chapter 4). You get it automatically at the end of the mission.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "378",
+			"position": [
+				-687,
+				1024
+			],
+			"popup": {
+				"title": "Bae-Luxe's Bat",
+				"description": "Location: [[Vice City]]<br/>Unique baseball bat, reward for the main mission Cooties (Chapter 3). You get it automatically at the end of the mission.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true
