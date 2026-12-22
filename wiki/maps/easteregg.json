@@ -5178,6 +5178,70 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "323",
+			"position": [
+				-2215,
+				-5440
+			],
+			"popup": {
+				"title": "Mandy's Car Trunk",
+				"description": "Location: [[Key Lento]]<br/>Open the trunk of the car parked in front of Mandy's house: inside are a cleaver, garden shears, tape, a spool of wire and a jug of battery acid.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "324",
+			"position": [
+				-5343,
+				-5062
+			],
+			"popup": {
+				"title": "Underwater Ruins",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A field of ancient ruins on the sea floor, with stone slabs, pillars, steps and a large stone ring. Players call it Atlantis.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "325",
+			"position": [
+				-4933,
+				-3421
+			],
+			"popup": {
+				"title": "Marcus Fielding's Email",
+				"description": "Location: [[Watson Bay]]<br/>On the computer in the back office, behind the Employees Only door. Photograph the email with the symbols: it is one of the two emails you need to open the Evergreen cabin at Lake Tallaloko.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "326",
+			"position": [
+				-3830,
+				-2623
+			],
+			"popup": {
+				"title": "Skunk Ape Graffiti",
+				"description": "Location: [[Watson Bay]]<br/>\"Skunk Ape sighted 06.17 22:42\" written on the low wall.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

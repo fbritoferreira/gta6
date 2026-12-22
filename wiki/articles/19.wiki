@@ -325,6 +325,10 @@
 |x:-4353, y:-7147, title:Herbie Watches You Flush Graffiti, description:Leonida
 |x:-5345, y:6681, title:Burning House, description:Leonida
 |x:19, y:125, title:Ferris Wheel Date, description:Vice City
+|x:-2215, y:-5440, title:Mandy's Car Trunk, description:Key Lento
+|x:-5343, y:-5062, title:Underwater Ruins, description:Leonida
+|x:-4933, y:-3421, title:Marcus Fielding's Email, description:Watson Bay
+|x:-3830, y:-2623, title:Skunk Ape Graffiti, description:Watson Bay
 }}
 
 <!-- Locations: end -->

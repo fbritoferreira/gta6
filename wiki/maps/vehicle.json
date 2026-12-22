@@ -15898,6 +15898,22 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "993",
+			"position": [
+				85,
+				-920
+			],
+			"popup": {
+				"title": "Clarion",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A Clarion speedboat docked by the Pegassi Residences, unlocked and with no alarm.; Unlocked: Chapter 5",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

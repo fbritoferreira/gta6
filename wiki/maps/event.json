@@ -19162,6 +19162,70 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1197",
+			"position": [
+				-2264,
+				-5267
+			],
+			"popup": {
+				"title": "Rhonda at the Rusty Anchor",
+				"description": "Location: [[Key Lento]]<br/>Rhonda sits at the outdoor bar. Talk to her to learn more about her and Cal.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1198",
+			"position": [
+				-2200,
+				-5456
+			],
+			"popup": {
+				"title": "Mandy Cleaning Up a Bloodstain",
+				"description": "Location: [[Key Lento]]<br/>After you fix Mandy's sink, come back at night and look through her window: she is cleaning a bloodstain in the bathroom.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1199",
+			"position": [
+				-764,
+				436
+			],
+			"popup": {
+				"title": "Man Walking a Leonida Bobcat",
+				"description": "Location: [[Vice City]]<br/>A man with blue hair walks his pet bobcat on a leash. Bother him and he gets angry, while the bobcat growls at you. Seen around 2:10 PM.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1200",
+			"position": [
+				-7070,
+				-65
+			],
+			"popup": {
+				"title": "Golden Street Performer",
+				"description": "Location: [[Capri]]<br/>Tip the golden statue performer or steal her jar. She warns you about the police, then two officers turn up and chase her away.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true
