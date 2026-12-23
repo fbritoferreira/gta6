@@ -6618,6 +6618,38 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "413",
+			"position": [
+				-2494,
+				-2660
+			],
+			"popup": {
+				"title": "SCOOP Crate (By the Lumber Stacks)",
+				"description": "Location: [[Hamlet]]<br/>On the grass, in front of the tall stacks of lumber. A wooden SCOOP crate: break it open, no Cut-Off Tool needed. Random contents.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "414",
+			"position": [
+				-2894,
+				-1549
+			],
+			"popup": {
+				"title": "SCOOP Crate",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Under the shelter, in the corner.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

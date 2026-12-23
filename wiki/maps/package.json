@@ -6714,6 +6714,246 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "419",
+			"position": [
+				-1289,
+				-1676
+			],
+			"popup": {
+				"title": "Cash Box (Bank Storage Room)",
+				"description": "Location: [[Vice City]]<br/>A black cash box on the table in the storage room of the Fleeca bank. Random contents.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "420",
+			"position": [
+				-6760,
+				3772
+			],
+			"popup": {
+				"title": "Weed (Trailer Bed)",
+				"description": "Location: [[Port Gellhorn]]<br/>In the trailer, on the bed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "421",
+			"position": [
+				-6569,
+				4351
+			],
+			"popup": {
+				"title": "Pills (Boat Crate)",
+				"description": "Location: [[Port Gellhorn]]<br/>In the crate on the boat behind Brooks Boatworks: 3 packs of pills.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "422",
+			"position": [
+				-1142,
+				7045
+			],
+			"popup": {
+				"title": "Weed (Car Trunk)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Two bags of weed in the trunk of the parked car: shoot the trunk to open it.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "423",
+			"position": [
+				-2599,
+				-3180
+			],
+			"popup": {
+				"title": "Purple Drank (Cafeteria Counter)",
+				"description": "Location: [[Hamlet]]<br/>Behind the counter in Mariana's Cafeteria.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "424",
+			"position": [
+				-2641,
+				-3175
+			],
+			"popup": {
+				"title": "Weed and Jewelry (Apartment Table)",
+				"description": "Location: [[Hamlet]]<br/>Top-floor apartment on the right: on the table as you enter.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "425",
+			"position": [
+				-2646,
+				-3184
+			],
+			"popup": {
+				"title": "Purple Drank (Green Bathroom)",
+				"description": "Location: [[Hamlet]]<br/>First-floor apartment on the right, in the bathroom.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "426",
+			"position": [
+				-2668,
+				-3177
+			],
+			"popup": {
+				"title": "Weed (Bathroom Sink)",
+				"description": "Location: [[Hamlet]]<br/>First-floor apartment on the left, in the bathroom.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "427",
+			"position": [
+				-6869,
+				3975
+			],
+			"popup": {
+				"title": "Pills (La Cascara Motel, Top Floor)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the tables on the top floor, with 9 more packs in the room with the safe.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "428",
+			"position": [
+				-2680,
+				-3169
+			],
+			"popup": {
+				"title": "Purple Drank (Pink Bathroom)",
+				"description": "Location: [[Hamlet]]<br/>First-floor apartment on the right, in the bathroom.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "429",
+			"position": [
+				-2693,
+				-3167
+			],
+			"popup": {
+				"title": "Purple Drank (Top-Floor Bathroom)",
+				"description": "Location: [[Hamlet]]<br/>Top-floor apartment on the left, in the bathroom.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "430",
+			"position": [
+				-6385,
+				3893
+			],
+			"popup": {
+				"title": "Cash Box (Shoe Store Storage Room)",
+				"description": "Location: [[Port Gellhorn]]<br/>A black cash box on the shelf with the shoe boxes, near the garage door.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "431",
+			"position": [
+				-1349,
+				7120
+			],
+			"popup": {
+				"title": "Cash (Ventilation Shaft)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>At the back of the building: climb up to the ledge and use Focus to spot the vent.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "432",
+			"position": [
+				-1359,
+				7159
+			],
+			"popup": {
+				"title": "Weed and Explosives (Open Container)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In the open container: weed, ammo, sticky bombs, grenades and a grenade launcher.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "433",
+			"position": [
+				-7415,
+				534
+			],
+			"popup": {
+				"title": "Jewelry (Main Bedroom)",
+				"description": "Location: [[Capri]]<br/>On the bedside table, on the counter under the TV and on the table next to the armchair.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

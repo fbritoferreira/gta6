@@ -5450,6 +5450,22 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "340",
+			"position": [
+				-785,
+				897
+			],
+			"popup": {
+				"title": "Safe (Down Town Pawn)",
+				"description": "Location: [[Vice City]]<br/>In the back office of Down Town Pawn. No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

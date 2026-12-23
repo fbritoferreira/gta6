@@ -15914,6 +15914,246 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "994",
+			"position": [
+				-910,
+				902
+			],
+			"popup": {
+				"title": "Übermacht FCR 1000",
+				"description": "Location: [[Vice City]]<br/>Inside a Lock'N'Store unit under the overpass.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "995",
+			"position": [
+				-1233,
+				589
+			],
+			"popup": {
+				"title": "Dinka Double-T",
+				"description": "Location: [[Vice City]]<br/>Parked next to the tire stacks by the garage.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "996",
+			"position": [
+				-4552,
+				3815
+			],
+			"popup": {
+				"title": "Vapid Shifter",
+				"description": "Location: [[Ambrosia]]<br/>A van with a Milk King livery, in front of The Horn cafeteria.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "997",
+			"position": [
+				-4095,
+				-4507
+			],
+			"popup": {
+				"title": "Airgator Airboat 09",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the shore, by the water.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "998",
+			"position": [
+				-3263,
+				4091
+			],
+			"popup": {
+				"title": "Declasse Tulip M-100 '78",
+				"description": "Location: [[Ambrosia]]<br/>On the grass beside the house, near the shed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "999",
+			"position": [
+				-7388,
+				632
+			],
+			"popup": {
+				"title": "Pegassi Infernus '96",
+				"description": "Location: [[Capri]]<br/>In the driveway of the villa.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1000",
+			"position": [
+				63,
+				3860
+			],
+			"popup": {
+				"title": "Maibatsu Caddy '82",
+				"description": "Location: [[Waning Sands]]<br/>With a PAD Homes livery, outside the show home.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1001",
+			"position": [
+				-5587,
+				1089
+			],
+			"popup": {
+				"title": "Vapid Stanier G2",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Wreck, inside the open shed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1002",
+			"position": [
+				-1121,
+				432
+			],
+			"popup": {
+				"title": "Nagasaki SFB 1000",
+				"description": "Location: [[Vice City]]<br/>Two bikes under the bridge, next to a pile of wood.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1003",
+			"position": [
+				-6913,
+				620
+			],
+			"popup": {
+				"title": "Maibatsu Caddy '82",
+				"description": "Location: [[Capri]]<br/>With a Rusty Town livery, parked in the lot.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1004",
+			"position": [
+				-6327,
+				3452
+			],
+			"popup": {
+				"title": "Benefactor Schafter V12",
+				"description": "Location: [[Port Gellhorn]]<br/>Parked in the lot by the main road.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1005",
+			"position": [
+				-1042,
+				212
+			],
+			"popup": {
+				"title": "Walter Crusher",
+				"description": "Location: [[Vice City]]<br/>In the garage of the gas station.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1006",
+			"position": [
+				-4033,
+				5261
+			],
+			"popup": {
+				"title": "Maibatsu Sanchez",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Outside the tunnel, after you deliver the Impaler to Billy and Wyman.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1007",
+			"position": [
+				-4388,
+				2824
+			],
+			"popup": {
+				"title": "Lure Predator L35P",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>At the marina, with scuba gear on board.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1008",
+			"position": [
+				-982,
+				-2406
+			],
+			"popup": {
+				"title": "Pegassi Speeder",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Moored at the pier, at the 9th berth on the right.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

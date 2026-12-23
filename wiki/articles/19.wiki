@@ -329,6 +329,12 @@
 |x:-5343, y:-5062, title:Underwater Ruins, description:Leonida
 |x:-4933, y:-3421, title:Marcus Fielding's Email, description:Watson Bay
 |x:-3830, y:-2623, title:Skunk Ape Graffiti, description:Watson Bay
+|x:-3278, y:8348, title:Campfire Boost, description:Leonida
+|x:-5661, y:-1612, title:President Russo's Bunkers Big Pine Bunker, description:Leonida
+|x:1550, y:542, title:"Content" Filming Terrace, description:Vice Beach
+|x:-3063, y:7109, title:Watch Guard Logbook (Mount Kalaga), description:Leonida
+|x:-2555, y:6289, title:Watch Guard Logbook (Switchback), description:Leonida
+|x:57, y:1230, title:Flamingo Graveyard, description:Leonida
 }}
 
 <!-- Locations: end -->

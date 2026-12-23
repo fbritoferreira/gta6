@@ -1143,6 +1143,17 @@
 |x:-2890, y:50, title:Yellow Loot Box (Airport Phone Box), description:Vice City
 |x:-2520, y:-89, title:Yellow Loot Box (Airport Crates), description:Vice City
 |x:-1288, y:6367, title:Yellow Loot Box (Gas Station Canopy), description:Leonida
+|x:-1313, y:6620, title:Yellow Loot Box (Railway Platform), description:Leonida
+|x:-701, y:-143, title:Yellow Loot Box (Lower Rooftop), description:Vice City
+|x:-1327, y:277, title:Yellow Loot Box (By the Tree), description:Vice City
+|x:-6100, y:4763, title:Yellow Loot Box (Bridge Support Beam), description:Port Gellhorn
+|x:1992, y:895, title:Yellow Loot Box (Below the Rooftop Bar), description:Vice Beach
+|x:-607, y:284, title:Yellow Loot Box (Rooftop, by the A/C Unit), description:Vice City
+|x:-2721, y:4364, title:Yellow Loot Box (Next to the Automatic Door), description:Ambrosia
+|x:-852, y:-91, title:Yellow Loot Box (On the Scaffolding), description:Vice City
+|x:-2270, y:-5347, title:Yellow Loot Box (Next to the Back Steps), description:Key Lento
+|x:-6307, y:3001, title:Yellow Loot Box (Billboard), description:Port Gellhorn
+|x:-1040, y:-796, title:Yellow Loot Box (Rooftop Metal Platform), description:Vice City
 }}
 
 <!-- Locations: end -->

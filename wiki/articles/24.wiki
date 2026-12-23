@@ -342,6 +342,7 @@
 |x:-1018, y:1185, title:Safe (workshop back room), description:Vice City
 |x:-679, y:1182, title:Safe (Pawn Shop Back Office), description:Vice City
 |x:-5064, y:-3274, title:Safe (Bank Office), description:Watson Bay
+|x:-785, y:897, title:Safe (Down Town Pawn), description:Vice City
 }}
 
 <!-- Locations: end -->

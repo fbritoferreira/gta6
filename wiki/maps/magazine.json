@@ -2586,6 +2586,22 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "161",
+			"position": [
+				-71,
+				1908
+			],
+			"popup": {
+				"title": "Body Copy",
+				"description": "Location: [[Vice City]]<br/>Issue \"Pump Action America\", on the magazine rack inside the gas station.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

@@ -263,6 +263,14 @@
 |x:1093, y:-28, title:Rocket Launcher (coast guard depot), description:Vice Beach
 |x:-3461, y:-2346, title:Hauners H-AT, description:Hamlet
 |x:-729, y:858, title:Brass Knuckles, description:Vice City
+|x:-1155, y:7029, title:Baseball Bat, description:Leonida
+|x:-4736, y:4156, title:Duke Arms 556 Assault Rifle, description:Ambrosia
+|x:-462, y:975, title:Hammer, description:Vice City
+|x:-4576, y:-2948, title:Sticky Bombs, description:Watson Bay
+|x:-3024, y:-4109, title:Molotov Cocktails, description:Leonida
+|x:-4705, y:4141, title:Duke Arms 556 Assault Rifle, description:Ambrosia
+|x:-2355, y:-5633, title:WCR1 Compact Revolver, description:Key Lento
+|x:-3889, y:8577, title:Molotov Cocktails, description:Leonida
 }}
 
 <!-- Locations: end -->

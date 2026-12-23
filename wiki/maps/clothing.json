@@ -1754,6 +1754,214 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "109",
+			"position": [
+				-201,
+				-20
+			],
+			"popup": {
+				"title": "Scuba Gear",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the left side of the deck of a boat, across from Pollo Diablo.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "110",
+			"position": [
+				-830,
+				-2395
+			],
+			"popup": {
+				"title": "Scuba Gear",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the dock, next to the white storage box.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "111",
+			"position": [
+				-4589,
+				-3274
+			],
+			"popup": {
+				"title": "Changing Bag (swimwear)",
+				"description": "Location: [[Watson Bay]]<br/>In the boat on dry land behind the marina.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "112",
+			"position": [
+				-4733,
+				-3110
+			],
+			"popup": {
+				"title": "Scuba Gear",
+				"description": "Location: [[Watson Bay]]<br/>On the side of the house.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "113",
+			"position": [
+				-5143,
+				-2876
+			],
+			"popup": {
+				"title": "Scuba Gear",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the boat at the dock.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "114",
+			"position": [
+				-5306,
+				-2923
+			],
+			"popup": {
+				"title": "Changing Bag (swimwear)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the boat at the dock.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "115",
+			"position": [
+				-5199,
+				-3151
+			],
+			"popup": {
+				"title": "Changing Bag (swimwear)",
+				"description": "Location: [[Watson Bay]]<br/>In the small boat.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "116",
+			"position": [
+				-1593,
+				-2436
+			],
+			"popup": {
+				"title": "Dodos Rising Cap",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>During the Free the Bear Protest: tell the driver to open the doors, let the bear run off, then pick up the cap from the ground.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "117",
+			"position": [
+				-1164,
+				-656
+			],
+			"popup": {
+				"title": "Scuba Gear",
+				"description": "Location: [[Vice City]]<br/>Outside the building, under the window.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "118",
+			"position": [
+				-6260,
+				-6456
+			],
+			"popup": {
+				"title": "Scuba Gear",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Towards the end of the dock, by the lifebuoy.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "119",
+			"position": [
+				-2979,
+				7022
+			],
+			"popup": {
+				"title": "Square Glasses",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>At the end of the Missing Persons side mission: win the fight before he reaches the hole, then pick up the glasses.; Missable: Missing Persons",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "120",
+			"position": [
+				-3807,
+				-5221
+			],
+			"popup": {
+				"title": "Cool Glasses",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In the loot box at the camp where Cool Dog takes you on his jet ski.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "121",
+			"position": [
+				-4082,
+				7401
+			],
+			"popup": {
+				"title": "J & L Baseball Caps",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Smoke the bong on the table, then look up above the tallest part of the ruin: shoot the see-through block and the two caps drop.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

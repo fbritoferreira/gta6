@@ -18266,6 +18266,182 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1141",
+			"position": [
+				-1313,
+				6620
+			],
+			"popup": {
+				"title": "Yellow Loot Box (Railway Platform)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the platform beside the railway bridge, above the small cemetery.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1142",
+			"position": [
+				-701,
+				-143
+			],
+			"popup": {
+				"title": "Yellow Loot Box (Lower Rooftop)",
+				"description": "Location: [[Vice City]]<br/>On the lower rooftop, next to the green folding chair and the radio.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1143",
+			"position": [
+				-1327,
+				277
+			],
+			"popup": {
+				"title": "Yellow Loot Box (By the Tree)",
+				"description": "Location: [[Vice City]]<br/>On the ground, at the foot of the big tree.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1144",
+			"position": [
+				-6100,
+				4763
+			],
+			"popup": {
+				"title": "Yellow Loot Box (Bridge Support Beam)",
+				"description": "Location: [[Port Gellhorn]]<br/>Over the side of the bridge railing, on a support beam.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1145",
+			"position": [
+				1992,
+				895
+			],
+			"popup": {
+				"title": "Yellow Loot Box (Below the Rooftop Bar)",
+				"description": "Location: [[Vice Beach]]<br/>From the rooftop bar, go north and jump down to the lower roof.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1146",
+			"position": [
+				-607,
+				284
+			],
+			"popup": {
+				"title": "Yellow Loot Box (Rooftop, by the A/C Unit)",
+				"description": "Location: [[Vice City]]<br/>On the roof, next to the A/C unit.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1147",
+			"position": [
+				-2721,
+				4364
+			],
+			"popup": {
+				"title": "Yellow Loot Box (Next to the Automatic Door)",
+				"description": "Location: [[Ambrosia]]<br/>On the green barrel to the right of the automatic door.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1148",
+			"position": [
+				-852,
+				-91
+			],
+			"popup": {
+				"title": "Yellow Loot Box (On the Scaffolding)",
+				"description": "Location: [[Vice City]]<br/>On the yellow scaffolding, near the blue portable toilet.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1149",
+			"position": [
+				-2270,
+				-5347
+			],
+			"popup": {
+				"title": "Yellow Loot Box (Next to the Back Steps)",
+				"description": "Location: [[Key Lento]]<br/>Behind the house, on the ground next to the back steps. Random contents.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1150",
+			"position": [
+				-6307,
+				3001
+			],
+			"popup": {
+				"title": "Yellow Loot Box (Billboard)",
+				"description": "Location: [[Port Gellhorn]]<br/>On the walkway of the billboard.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1151",
+			"position": [
+				-1040,
+				-796
+			],
+			"popup": {
+				"title": "Yellow Loot Box (Rooftop Metal Platform)",
+				"description": "Location: [[Vice City]]<br/>On the metal platform on the roof, near the folding chair.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

@@ -1258,6 +1258,150 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "78",
+			"position": [
+				-4989,
+				-3157
+			],
+			"popup": {
+				"title": "Parachute (Triangle Tower)",
+				"description": "Location: [[Watson Bay]]<br/>At the top of the triangle-shaped tower.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "79",
+			"position": [
+				-776,
+				-1257
+			],
+			"popup": {
+				"title": "Parachute (By the Helipad)",
+				"description": "Location: [[Vice City]]<br/>In the crate on the metal walkway, on the roof.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "80",
+			"position": [
+				-991,
+				-1358
+			],
+			"popup": {
+				"title": "Parachute (By the Stairs)",
+				"description": "Location: [[Vice City]]<br/>In the crate against the wall, near the stairs.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "81",
+			"position": [
+				-864,
+				-1308
+			],
+			"popup": {
+				"title": "Parachute (Rooftop Walkway)",
+				"description": "Location: [[Vice City]]<br/>In the crate on the metal walkway, at the edge of the roof.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "82",
+			"position": [
+				-312,
+				961
+			],
+			"popup": {
+				"title": "Parachute (Gemini Tower)",
+				"description": "Location: [[Vice City]]<br/>On the left as you come out of the roof access.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "83",
+			"position": [
+				-1011,
+				-1253
+			],
+			"popup": {
+				"title": "Parachute (Grand Majestic Roof)",
+				"description": "Location: [[Vice City]]<br/>In the crate on the metal walkway, on the roof.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "84",
+			"position": [
+				-1439,
+				-1208
+			],
+			"popup": {
+				"title": "Parachute (Rooftop Wall)",
+				"description": "Location: [[Vice City]]<br/>In the crate against the wall, on the roof.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "85",
+			"position": [
+				1931,
+				1775
+			],
+			"popup": {
+				"title": "Parachute (Albany Hotel)",
+				"description": "Location: [[Vice Beach]]<br/>In the crate on the roof, next to the double doors.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "86",
+			"position": [
+				1696,
+				2289
+			],
+			"popup": {
+				"title": "Parachute: Washington Beach #3",
+				"description": "Location: [[Vice Beach]]<br/>In the crate against the wall.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

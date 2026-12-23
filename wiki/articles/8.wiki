@@ -415,6 +415,8 @@
 |x:-3160, y:-1169, title:SCOOP Crate (loading bay), description:Leonida
 |x:569, y:-763, title:2x SCOOP Containers, description:Leonida
 |x:-1664, y:55, title:SCOOP Crate (blue bins), description:Vice City
+|x:-2494, y:-2660, title:SCOOP Crate (By the Lumber Stacks), description:Hamlet
+|x:-2894, y:-1549, title:SCOOP Crate, description:Leonida
 }}
 
 ==Locations==
@@ -2483,5 +2485,15 @@
 |[[Vice City]]
 |Against the white and blue wall, next to the blue bins. A wooden SCOOP crate: break it open, no Cut-Off Tool needed. Random contents.
 |{{LeonidaDayMap|x:-1664, y:55|width=300|height=200|zoom=3}}
+|-
+|SCOOP Crate (By the Lumber Stacks)
+|[[Hamlet]]
+|On the grass, in front of the tall stacks of lumber. A wooden SCOOP crate: break it open, no Cut-Off Tool needed. Random contents.
+|{{LeonidaDayMap|x:-2494, y:-2660|width=300|height=200|zoom=3}}
+|-
+|SCOOP Crate
+|[[State of Leonida|Leonida]]
+|Under the shelter, in the corner.
+|{{LeonidaDayMap|x:-2894, y:-1549|width=300|height=200|zoom=3}}
 |}
 <!-- Locations: end -->

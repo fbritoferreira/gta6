@@ -5242,6 +5242,102 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "327",
+			"position": [
+				-3278,
+				8348
+			],
+			"popup": {
+				"title": "Campfire Boost",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Come here alone and sit in one of the chairs for a while. It boosts all your stats and opens the locked garage up the road.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "328",
+			"position": [
+				-5661,
+				-1612
+			],
+			"popup": {
+				"title": "President Russo's Bunkers: Big Pine Bunker",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Step 4 of the secret questline. The keypad is on the tree next to the hatch. Code: 085355.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "329",
+			"position": [
+				1550,
+				542
+			],
+			"popup": {
+				"title": "\"Content\" Filming Terrace",
+				"description": "Location: [[Vice Beach]]<br/>An adult film set on the terrace. Climb the ladder in the alley to the roof, then drop down.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "330",
+			"position": [
+				-3063,
+				7109
+			],
+			"popup": {
+				"title": "Watch Guard Logbook (Mount Kalaga)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>At the top of the fire tower, on the desk. Part of the fire watchtowers mystery.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "331",
+			"position": [
+				-2555,
+				6289
+			],
+			"popup": {
+				"title": "Watch Guard Logbook (Switchback)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>At the top of the fire tower. Part of the fire watchtowers mystery.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "332",
+			"position": [
+				57,
+				1230
+			],
+			"popup": {
+				"title": "Flamingo Graveyard",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Plastic flamingos gathered around a skeleton in the garden.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

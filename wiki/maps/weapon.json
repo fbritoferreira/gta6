@@ -6074,6 +6074,134 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "379",
+			"position": [
+				-1155,
+				7029
+			],
+			"popup": {
+				"title": "Baseball Bat",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Inside the shipping container next to the scrap cars.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "380",
+			"position": [
+				-4736,
+				4156
+			],
+			"popup": {
+				"title": "Duke Arms 556 Assault Rifle",
+				"description": "Location: [[Ambrosia]]<br/>Inside the container, with body armor and a first aid kit.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "381",
+			"position": [
+				-462,
+				975
+			],
+			"popup": {
+				"title": "Hammer",
+				"description": "Location: [[Vice City]]<br/>On top of the wooden crate.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "382",
+			"position": [
+				-4576,
+				-2948
+			],
+			"popup": {
+				"title": "Sticky Bombs",
+				"description": "Location: [[Watson Bay]]<br/>In the box on the top floor of the house.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "383",
+			"position": [
+				-3024,
+				-4109
+			],
+			"popup": {
+				"title": "Molotov Cocktails",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In the red crate in the room with the kitchen.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "384",
+			"position": [
+				-4705,
+				4141
+			],
+			"popup": {
+				"title": "Duke Arms 556 Assault Rifle",
+				"description": "Location: [[Ambrosia]]<br/>Leaning against the barrels next to the door.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "385",
+			"position": [
+				-2355,
+				-5633
+			],
+			"popup": {
+				"title": "WCR1 Compact Revolver",
+				"description": "Location: [[Key Lento]]<br/>On the couch outside the house.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "386",
+			"position": [
+				-3889,
+				8577
+			],
+			"popup": {
+				"title": "Molotov Cocktails",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In the red crate, in the south corner past the safe.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

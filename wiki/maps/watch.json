@@ -714,6 +714,38 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "44",
+			"position": [
+				428,
+				-2089
+			],
+			"popup": {
+				"title": "Luxury Watch: B&G Ark Royal Ashore Chrono (Platinum & White)",
+				"description": "Location: [[Gloriana Key]]<br/>On the sand at the edge of the bushes, among some trash. A dog on the beach can lead you here.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "45",
+			"position": [
+				-6744,
+				31
+			],
+			"popup": {
+				"title": "Luxury Watch: B&G Ark Royal Quantum (Titanium & Gray)",
+				"description": "Location: [[Capri]]<br/>In the safe in the hallway, but only when the VR gamer is home. Other times you find someone else or nobody. Save before you go in: if he isn't there, reload and try again. Players had more luck during the day and playing as Lucia alone. There is only one of these watches, and it goes in Lucia's wardrobe.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true
