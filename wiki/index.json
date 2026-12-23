@@ -12,11 +12,6 @@
       "markers": 412
     },
     {
-      "title": "Map:GTA VI: WAiNK Scans",
-      "path": "maps/waink.json",
-      "markers": 127
-    },
-    {
       "title": "Map:GTA VI: Magazines, Books and Comics",
       "path": "maps/magazine.json",
       "markers": 160
@@ -35,11 +30,6 @@
       "title": "Map:GTA VI: Basketball Hoops",
       "path": "maps/hoop.json",
       "markers": 100
-    },
-    {
-      "title": "Map:GTA VI: Stunt Jumps",
-      "path": "maps/stunt.json",
-      "markers": 130
     },
     {
       "title": "Map:GTA VI: Races",
@@ -127,11 +117,6 @@
       "markers": 327
     },
     {
-      "title": "Map:GTA VI: Treasures",
-      "path": "maps/treasure.json",
-      "markers": 44
-    },
-    {
       "title": "Map:GTA VI: Messages in a Bottle",
       "path": "maps/bottle.json",
       "markers": 6
@@ -152,16 +137,6 @@
       "markers": 993
     },
     {
-      "title": "Map:GTA VI: Under the Bridge Flights",
-      "path": "maps/bridge.json",
-      "markers": 202
-    },
-    {
-      "title": "Map:GTA VI: Knife Flights",
-      "path": "maps/knife.json",
-      "markers": 40
-    },
-    {
       "title": "Map:GTA VI: BASE Jumps",
       "path": "maps/basejump.json",
       "markers": 77
@@ -175,11 +150,6 @@
       "title": "Map:GTA VI: Hunting Locations",
       "path": "maps/hunting.json",
       "markers": 110
-    },
-    {
-      "title": "Map:GTA VI: Random Events",
-      "path": "maps/event.json",
-      "markers": 1200
     },
     {
       "title": "Map:GTA VI: Safes",
