@@ -113879,5 +113879,95 @@
         "type": "Yellow Loot Box",
         "description": "On the metal platform on the roof, near the folding chair.",
         "screenshot": "screenshots/gta6-yellow-loot-box-1155.webp"
+    },
+    {
+        "id": "scoop-container-426",
+        "kind": "scoop",
+        "x": 483,
+        "y": 482.75,
+        "name": "SCOOP Crate",
+        "type": "Scoop Container",
+        "description": "Inside Unit 8. Climb over the wall of boxes.",
+        "screenshot": "screenshots/gta6-scoop-container-426.webp"
+    },
+    {
+        "id": "scoop-container-423",
+        "kind": "scoop",
+        "x": 468.53125,
+        "y": 291.78125,
+        "name": "SCOOP Container",
+        "type": "Scoop Container",
+        "description": "Next to the other shipping containers, guarded by three people.",
+        "screenshot": "screenshots/gta6-scoop-container-423.webp"
+    },
+    {
+        "id": "scoop-container-424",
+        "kind": "scoop",
+        "x": 461.28125,
+        "y": 485.96875,
+        "name": "SCOOP Crate",
+        "type": "Scoop Container",
+        "description": "Next to the row of dumpsters, against the portable building.",
+        "screenshot": "screenshots/gta6-scoop-container-424.webp"
+    },
+    {
+        "id": "scoop-container-425",
+        "kind": "scoop",
+        "x": 434.53125,
+        "y": 475.40625,
+        "name": "SCOOP Crate",
+        "type": "Scoop Container",
+        "description": "Next to the dumpsters.",
+        "screenshot": "screenshots/gta6-scoop-container-425.webp"
+    },
+    {
+        "id": "clothing-pickups-106",
+        "kind": "clothing",
+        "x": 472.15625,
+        "y": 487.125,
+        "name": "Rico's Tank Tops",
+        "type": "Clothing Pickups",
+        "description": "On sale at Rico's Convenience Store: one tank top for Jason and one for Lucia.",
+        "screenshot": "screenshots/gta6-clothing-pickups-106.webp"
+    },
+    {
+        "id": "hidden-package-533",
+        "kind": "package",
+        "x": 477.53125,
+        "y": 474.40625,
+        "name": "Cash Box (Blessed Food Market)",
+        "type": "Hidden package",
+        "description": "On the desk in the back office.",
+        "screenshot": "screenshots/gta6-hidden-package-533.webp"
+    },
+    {
+        "id": "hidden-package-534",
+        "kind": "package",
+        "x": 473.875,
+        "y": 421.0625,
+        "name": "Cash Box (Brilliant Cuts)",
+        "type": "Hidden package",
+        "description": "In the back office, on top of the filing cabinets.",
+        "screenshot": "screenshots/gta6-hidden-package-534.webp"
+    },
+    {
+        "id": "gym-024",
+        "kind": "leisure",
+        "x": 485.09375,
+        "y": 460.03125,
+        "name": "Weight Bench (La Perle Back Yard)",
+        "type": "Gym",
+        "description": "A weight bench you can use, in the backyard of a house.",
+        "screenshot": "screenshots/gta6-gym-024.webp"
+    },
+    {
+        "id": "hidden-package-535",
+        "kind": "package",
+        "x": 371.90625,
+        "y": 650.53125,
+        "name": "Cocaine (Storage Shed)",
+        "type": "Hidden package",
+        "description": "On the wooden workbench inside the storage shed, next to the digital scale.",
+        "screenshot": "screenshots/gta6-hidden-package-535.webp"
     }
 ]
