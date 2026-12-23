@@ -112769,5 +112769,105 @@
         "type": "Car Dealership",
         "description": "Several Coil Raidens are parked outside.",
         "screenshot": "screenshots/gta6-car-dealership-008.webp"
+    },
+    {
+        "id": "random-event-1206",
+        "kind": "event",
+        "x": 395.15625,
+        "y": 626.125,
+        "name": "Skunk Ape Effigy 13",
+        "type": "Random event",
+        "description": "A wooden figure on a tree, surrounded by flowers.",
+        "screenshot": "screenshots/gta6-random-event-1206.webp"
+    },
+    {
+        "id": "luxury-watch-049",
+        "kind": "watch",
+        "x": 525.375,
+        "y": 577.28125,
+        "name": "Luxury Watch: B&G Ark Royal Ashore Chrono (Platinum & White)",
+        "type": "Luxury Watch",
+        "description": "On the sand at the edge of the bushes, among some trash. A dog on the beach can lead you here.",
+        "screenshot": "screenshots/gta6-luxury-watch-049.webp"
+    },
+    {
+        "id": "easter-egg-324",
+        "kind": "easteregg",
+        "x": 409.5625,
+        "y": 251.125,
+        "name": "Campfire Boost",
+        "type": "Easter Egg",
+        "description": "Come here alone and sit in one of the chairs for a while. It boosts all your stats and opens the locked garage up the road.",
+        "screenshot": "screenshots/gta6-easter-egg-324.webp"
+    },
+    {
+        "id": "random-event-1207",
+        "kind": "event",
+        "x": 477.375,
+        "y": 576.8125,
+        "name": "Sobriety Test",
+        "type": "Random event",
+        "description": "The police give a drunk woman a sobriety test.",
+        "screenshot": "screenshots/gta6-random-event-1207.webp"
+    },
+    {
+        "id": "clothing-pickups-092",
+        "kind": "clothing",
+        "x": 505.71875,
+        "y": 512.625,
+        "name": "Scuba Gear",
+        "type": "Clothing Pickups",
+        "description": "On the left side of the deck of a boat, across from Pollo Diablo.",
+        "screenshot": "screenshots/gta6-clothing-pickups-092.webp"
+    },
+    {
+        "id": "animal-spawn-010",
+        "kind": "other",
+        "x": 282.875,
+        "y": 503.1875,
+        "name": "Indian Peacock",
+        "type": "Animal Spawn",
+        "description": "In the driveway of the mansion.",
+        "screenshot": "screenshots/gta6-animal-spawn-010.webp"
+    },
+    {
+        "id": "random-event-1208",
+        "kind": "event",
+        "x": 474.84375,
+        "y": 549.8125,
+        "name": "Vagrant Asks for $1",
+        "type": "Random event",
+        "description": "He sits outside the shops next to Frank's Waffles and asks you for a dollar. He may think you're an alien.",
+        "screenshot": "screenshots/gta6-random-event-1208.webp"
+    },
+    {
+        "id": "armor-spawn-003",
+        "kind": "other",
+        "x": 424.53125,
+        "y": 555.8125,
+        "name": "Body Armor",
+        "type": "Armor Spawn",
+        "description": "On the roof of the building.",
+        "screenshot": "screenshots/gta6-armor-spawn-003.webp"
+    },
+    {
+        "id": "random-event-1209",
+        "kind": "event",
+        "x": 482.90625,
+        "y": 465.78125,
+        "name": "Naked Man Doing Backflips",
+        "type": "Random event",
+        "description": "A naked man does backflips in an empty lot.",
+        "screenshot": "screenshots/gta6-random-event-1209.webp"
+    },
+    {
+        "id": "easter-egg-325",
+        "kind": "easteregg",
+        "x": 335.09375,
+        "y": 562.375,
+        "name": "President Russo's Bunkers: Big Pine Bunker",
+        "type": "Easter Egg",
+        "description": "Step 4 of the secret questline. The keypad is on the tree next to the hatch. Code: 085355.",
+        "screenshot": "screenshots/gta6-easter-egg-325.webp"
     }
 ]
