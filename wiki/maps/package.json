@@ -6954,6 +6954,134 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "434",
+			"position": [
+				-1103,
+				1203
+			],
+			"popup": {
+				"title": "Cash Box (Blessed Food Market)",
+				"description": "Location: [[Vice City]]<br/>On the desk in the back office.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "435",
+			"position": [
+				-1220,
+				2910
+			],
+			"popup": {
+				"title": "Cash Box (Brilliant Cuts)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In the back office, on top of the filing cabinets.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "436",
+			"position": [
+				-834,
+				1448
+			],
+			"popup": {
+				"title": "Cash Box (Room by the Car Park)",
+				"description": "Location: [[Vice City]]<br/>Through the door in the car park: on the shelf, next to the dead plant.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "437",
+			"position": [
+				-4483,
+				-4433
+			],
+			"popup": {
+				"title": "Cocaine (Storage Shed)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the wooden workbench inside the storage shed, next to the digital scale.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "438",
+			"position": [
+				-4689,
+				8028
+			],
+			"popup": {
+				"title": "Cocaine (Wooden Wreck)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Bricks of cocaine in the wooden wreck, underwater.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "439",
+			"position": [
+				-2640,
+				-3525
+			],
+			"popup": {
+				"title": "Crystal (Police Evidence Room)",
+				"description": "Location: [[Hamlet]]<br/>Three packs of crystal in the evidence room.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "440",
+			"position": [
+				-2640,
+				-3532
+			],
+			"popup": {
+				"title": "Cash Box (Police Evidence Room)",
+				"description": "Location: [[Hamlet]]<br/>On the shelf in the evidence room.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "441",
+			"position": [
+				-3534,
+				-4101
+			],
+			"popup": {
+				"title": "Weed (Red Bucket)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Two packs of weed under the red bucket.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

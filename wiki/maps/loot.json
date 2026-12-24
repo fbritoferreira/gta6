@@ -18442,6 +18442,54 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1152",
+			"position": [
+				1830,
+				122
+			],
+			"popup": {
+				"title": "Yellow Loot Box (Motel Second Floor)",
+				"description": "Location: [[Vice Beach]]<br/>On the second floor, outside next to the door.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1153",
+			"position": [
+				-490,
+				488
+			],
+			"popup": {
+				"title": "Yellow Loot Box (Rooftop Ledge)",
+				"description": "Location: [[Vice City]]<br/>Parachute down from the roof of the building to the south.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "1154",
+			"position": [
+				-8558,
+				2434
+			],
+			"popup": {
+				"title": "Yellow Loot Box (Red Bins)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On top of the red bins, under the large tank.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

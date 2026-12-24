@@ -6650,6 +6650,86 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "415",
+			"position": [
+				-928,
+				936
+			],
+			"popup": {
+				"title": "SCOOP Crate",
+				"description": "Location: [[Vice City]]<br/>Inside Unit 8. Climb over the wall of boxes.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "416",
+			"position": [
+				-1391,
+				7047
+			],
+			"popup": {
+				"title": "SCOOP Container",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Next to the other shipping containers, guarded by three people.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "417",
+			"position": [
+				-1623,
+				833
+			],
+			"popup": {
+				"title": "SCOOP Crate",
+				"description": "Location: [[Vice City]]<br/>Next to the row of dumpsters, against the portable building.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "418",
+			"position": [
+				-2479,
+				1171
+			],
+			"popup": {
+				"title": "SCOOP Crate",
+				"description": "Location: [[Vice City]]<br/>Next to the dumpsters.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "419",
+			"position": [
+				-4011,
+				6854
+			],
+			"popup": {
+				"title": "SCOOP Crate (Outside the Office)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Upstairs, outside the office. Contents are random.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

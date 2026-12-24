@@ -271,6 +271,7 @@
 |x:-4705, y:4141, title:Duke Arms 556 Assault Rifle, description:Ambrosia
 |x:-2355, y:-5633, title:WCR1 Compact Revolver, description:Key Lento
 |x:-3889, y:8577, title:Molotov Cocktails, description:Leonida
+|x:-6517, y:3722, title:Baseball Bat, description:Port Gellhorn
 }}
 
 <!-- Locations: end -->

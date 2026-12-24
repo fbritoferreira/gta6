@@ -5466,6 +5466,22 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "341",
+			"position": [
+				-6430,
+				3053
+			],
+			"popup": {
+				"title": "Safe (Behind the Counter)",
+				"description": "Location: [[Port Gellhorn]]<br/>Behind the counter, between the filing cabinets.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

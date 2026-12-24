@@ -37594,6 +37594,22 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "21",
+			"id": "2339",
+			"position": [
+				-6517,
+				3722
+			],
+			"popup": {
+				"title": "Baseball Bat",
+				"description": "Location: [[Port Gellhorn]]<br/>Leaning against the purple trailer, next to the steps.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

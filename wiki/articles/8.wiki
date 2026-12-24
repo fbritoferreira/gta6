@@ -417,6 +417,11 @@
 |x:-1664, y:55, title:SCOOP Crate (blue bins), description:Vice City
 |x:-2494, y:-2660, title:SCOOP Crate (By the Lumber Stacks), description:Hamlet
 |x:-2894, y:-1549, title:SCOOP Crate, description:Leonida
+|x:-928, y:936, title:SCOOP Crate, description:Vice City
+|x:-1391, y:7047, title:SCOOP Container, description:Leonida
+|x:-1623, y:833, title:SCOOP Crate, description:Vice City
+|x:-2479, y:1171, title:SCOOP Crate, description:Vice City
+|x:-4011, y:6854, title:SCOOP Crate (Outside the Office), description:Leonida
 }}
 
 ==Locations==
@@ -2495,5 +2500,30 @@
 |[[State of Leonida|Leonida]]
 |Under the shelter, in the corner.
 |{{LeonidaDayMap|x:-2894, y:-1549|width=300|height=200|zoom=3}}
+|-
+|SCOOP Crate
+|[[Vice City]]
+|Inside Unit 8. Climb over the wall of boxes.
+|{{LeonidaDayMap|x:-928, y:936|width=300|height=200|zoom=3}}
+|-
+|SCOOP Container
+|[[State of Leonida|Leonida]]
+|Next to the other shipping containers, guarded by three people.
+|{{LeonidaDayMap|x:-1391, y:7047|width=300|height=200|zoom=3}}
+|-
+|SCOOP Crate
+|[[Vice City]]
+|Next to the row of dumpsters, against the portable building.
+|{{LeonidaDayMap|x:-1623, y:833|width=300|height=200|zoom=3}}
+|-
+|SCOOP Crate
+|[[Vice City]]
+|Next to the dumpsters.
+|{{LeonidaDayMap|x:-2479, y:1171|width=300|height=200|zoom=3}}
+|-
+|SCOOP Crate (Outside the Office)
+|[[State of Leonida|Leonida]]
+|Upstairs, outside the office. Contents are random.
+|{{LeonidaDayMap|x:-4011, y:6854|width=300|height=200|zoom=3}}
 |}
 <!-- Locations: end -->

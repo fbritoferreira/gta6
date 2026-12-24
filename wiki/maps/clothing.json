@@ -1962,6 +1962,22 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "122",
+			"position": [
+				-1275,
+				796
+			],
+			"popup": {
+				"title": "Rico's Tank Tops",
+				"description": "Location: [[Vice City]]<br/>On sale at Rico's Convenience Store: one tank top for Jason and one for Lucia.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

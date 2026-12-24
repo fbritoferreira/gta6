@@ -1154,6 +1154,9 @@
 |x:-2270, y:-5347, title:Yellow Loot Box (Next to the Back Steps), description:Key Lento
 |x:-6307, y:3001, title:Yellow Loot Box (Billboard), description:Port Gellhorn
 |x:-1040, y:-796, title:Yellow Loot Box (Rooftop Metal Platform), description:Vice City
+|x:1830, y:122, title:Yellow Loot Box (Motel Second Floor), description:Vice Beach
+|x:-490, y:488, title:Yellow Loot Box (Rooftop Ledge), description:Vice City
+|x:-8558, y:2434, title:Yellow Loot Box (Red Bins), description:Leonida
 }}
 
 <!-- Locations: end -->

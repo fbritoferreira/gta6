@@ -9,7 +9,7 @@
     {
       "title": "Map:GTA VI: SCOOP Containers",
       "path": "maps/scoop.json",
-      "markers": 414
+      "markers": 419
     },
     {
       "title": "Map:GTA VI: Magazines, Books and Comics",
@@ -84,7 +84,7 @@
     {
       "title": "Map:GTA VI: Yellow Loot Boxes",
       "path": "maps/loot.json",
-      "markers": 1151
+      "markers": 1154
     },
     {
       "title": "Map:GTA VI: Doubloons",
@@ -99,7 +99,7 @@
     {
       "title": "Map:GTA VI: Clothing Pickups",
       "path": "maps/clothing.json",
-      "markers": 121
+      "markers": 122
     },
     {
       "title": "Map:GTA VI: Secrets and Easter Eggs",
@@ -109,7 +109,7 @@
     {
       "title": "Map:GTA VI: Hidden Packages",
       "path": "maps/package.json",
-      "markers": 433
+      "markers": 441
     },
     {
       "title": "Map:GTA VI: Meteorites",
@@ -154,7 +154,7 @@
     {
       "title": "Map:GTA VI: Safes",
       "path": "maps/safe.json",
-      "markers": 340
+      "markers": 341
     },
     {
       "title": "Map:GTA VI: Towable ATMs",
@@ -169,12 +169,12 @@
     {
       "title": "Map:GTA VI: Weapon Pickups",
       "path": "maps/weapon.json",
-      "markers": 386
+      "markers": 387
     },
     {
       "title": "Map:GTA VI: 100% Completion",
       "path": "maps/completion.json",
-      "markers": 2338
+      "markers": 2339
     }
   ],
   "articles": [
