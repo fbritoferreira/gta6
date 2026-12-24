@@ -1978,6 +1978,22 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "123",
+			"position": [
+				-622,
+				4839
+			],
+			"popup": {
+				"title": "Pollo Diablo Cap",
+				"description": "Location: [[Waning Sands]]<br/>Knock out the woman asking for cheese at the drive-thru, then go inside: the manager gives you the cap.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true
