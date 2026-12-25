@@ -12,19 +12,9 @@
       "markers": 419
     },
     {
-      "title": "Map:GTA VI: Magazines, Books and Comics",
-      "path": "maps/magazine.json",
-      "markers": 161
-    },
-    {
       "title": "Map:GTA VI: Underwater Discoveries",
       "path": "maps/underwater.json",
       "markers": 33
-    },
-    {
-      "title": "Map:GTA VI: Unique Playlists",
-      "path": "maps/playlist.json",
-      "markers": 7
     },
     {
       "title": "Map:GTA VI: Basketball Hoops",
@@ -112,19 +102,9 @@
       "markers": 441
     },
     {
-      "title": "Map:GTA VI: Meteorites",
-      "path": "maps/meteorite.json",
-      "markers": 327
-    },
-    {
       "title": "Map:GTA VI: Messages in a Bottle",
       "path": "maps/bottle.json",
       "markers": 6
-    },
-    {
-      "title": "Map:GTA VI: Book Swaps",
-      "path": "maps/bookswap.json",
-      "markers": 8
     },
     {
       "title": "Map:GTA VI: 1010 Murals",
@@ -203,100 +183,84 @@
       "path": "articles/6.wiki"
     },
     {
-      "title": "Meditation Spots",
+      "title": "SCOOP Containers",
       "path": "articles/7.wiki"
     },
     {
-      "title": "SCOOP Containers",
+      "title": "Luxury Watches",
       "path": "articles/8.wiki"
     },
     {
-      "title": "Luxury Watches",
+      "title": "1010 Murals",
       "path": "articles/9.wiki"
     },
     {
-      "title": "1010 Murals",
+      "title": "Ahol Street Art",
       "path": "articles/10.wiki"
     },
     {
-      "title": "Ahol Street Art",
+      "title": "Magazine Tattoos",
       "path": "articles/11.wiki"
     },
     {
-      "title": "Jason's Magazine Styles",
+      "title": "Fences",
       "path": "articles/12.wiki"
     },
     {
-      "title": "Lucia's Magazine Styles",
+      "title": "Safehouses in GTA VI",
       "path": "articles/13.wiki"
     },
     {
-      "title": "Magazine Tattoos",
+      "title": "Fishing",
       "path": "articles/14.wiki"
     },
     {
-      "title": "Fences",
+      "title": "Barbers in GTA VI",
       "path": "articles/15.wiki"
     },
     {
-      "title": "Safehouses in GTA VI",
+      "title": "Secrets and Easter Eggs in GTA VI",
       "path": "articles/16.wiki"
     },
     {
-      "title": "Fishing",
+      "title": "Shooting Ranges in GTA VI",
       "path": "articles/17.wiki"
     },
     {
-      "title": "Barbers in GTA VI",
+      "title": "Standard Issue Weapons",
       "path": "articles/18.wiki"
     },
     {
-      "title": "Secrets and Easter Eggs in GTA VI",
+      "title": "Yellow Loot Boxes",
       "path": "articles/19.wiki"
     },
     {
-      "title": "Shooting Ranges in GTA VI",
+      "title": "Safes in GTA VI",
       "path": "articles/20.wiki"
     },
     {
-      "title": "Standard Issue Weapons",
+      "title": "Towable ATMs",
       "path": "articles/21.wiki"
     },
     {
-      "title": "Yellow Loot Boxes",
+      "title": "Doubloons",
       "path": "articles/22.wiki"
     },
     {
-      "title": "Meteorites",
+      "title": "Treasures in GTA VI",
       "path": "articles/23.wiki"
     },
     {
-      "title": "Safes in GTA VI",
+      "title": "Messages in a Bottle",
       "path": "articles/24.wiki"
     },
     {
-      "title": "Towable ATMs",
+      "title": "Take Out Kitty Litter",
       "path": "articles/25.wiki"
     },
     {
-      "title": "Doubloons",
-      "path": "articles/26.wiki"
-    },
-    {
-      "title": "Treasures in GTA VI",
-      "path": "articles/27.wiki"
-    },
-    {
-      "title": "Messages in a Bottle",
-      "path": "articles/28.wiki"
-    },
-    {
-      "title": "Take Out Kitty Litter",
-      "path": "articles/29.wiki"
-    },
-    {
       "title": "Standout Vehicles",
-      "path": "articles/30.wiki"
+      "path": "articles/26.wiki"
     }
   ]
 }

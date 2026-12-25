@@ -3,18 +3,20 @@
 {{LeonidaDayMap
 |width=100%
 |height=600
-|x:-2170, y:-5286, title:Styling Magazine Square Goatee (Jason), description:Key Lento
-|x:-4930, y:-2990, title:Styling Magazine Cowboy Horseshoe Mustache, description:Watson Bay
-|x:-338, y:-2588, title:Styling Magazine Light Blonde Wavy Spikes, description:Leonida
-|x:-245, y:2183, title:Styling Magazine Van Dyke, description:Vice City
-|x:-5150, y:-3127, title:Styling Magazine Mutton Chops, description:Watson Bay
-|x:-2620, y:655, title:Styling Magazine Lumberjack, description:Vice City
-|x:-2647, y:460, title:Styling Magazine Jason Hair Style, description:Vice City
-|x:-289, y:1109, title:Styling Magazine Rainbow Leopard Buzz Cut, description:Vice City
-|x:-6974, y:3743, title:Styling Magazine Platinum Undercut Mullet, description:Port Gellhorn
-|x:-1222, y:-1443, title:Styling Magazine Hipster Mustache, description:Vice City
-|x:-1828, y:-2445, title:Styling Magazine Green & Red Shards Buzz Cut, description:Vice City
-|x:1709, y:1045, title:Styling Magazine Blonde-Brown Side Part Curtains, description:Vice Beach
+|x:-662, y:1171, title:Vice City Pawn, description:Vice City
+|x:-618, y:1654, title:La Perle Pawn Shop, description:Vice City
+|x:-1446, y:-605, title:Salton Pawn Shop, description:Vice City
+|x:-2547, y:-3629, title:Hamlet Pawn, description:Hamlet
+|x:-3251, y:-6554, title:Brian's Lockup, description:Key Lento
+|x:-2682, y:-6054, title:Donnie, description:Key Lento
+|x:-6445, y:3283, title:Moses, description:Port Gellhorn
+|x:-6432, y:3696, title:Dunk's Trailer, description:Port Gellhorn
+|x:-2634, y:854, title:Randy, description:Vice City
+|x:-2790, y:7376, title:Killtelligence Provisions, description:Leonida
+|x:-7194, y:3504, title:Pete, description:Port Gellhorn
+|x:-810, y:1421, title:Tyrone, description:Vice City
+|x:-1210, y:86, title:Yasmani, description:Vice City
+|x:-2000, y:-5712, title:Kenton, description:Key Lento
 }}
 
 ==Locations==
@@ -24,64 +26,74 @@
 ! Details
 ! style="width:300px;" | Location
 |-
-|Styling Magazine: Square Goatee (Jason)
+|Vice City Pawn
+|[[Vice City]]
+|A pawn shop in Crosstown, Vice City.
+|{{LeonidaDayMap|x:-662, y:1171|width=300|height=200|zoom=3}}
+|-
+|La Perle Pawn Shop
+|[[Vice City]]
+|A pawn shop in La Perle, Vice City.
+|{{LeonidaDayMap|x:-618, y:1654|width=300|height=200|zoom=3}}
+|-
+|Salton Pawn Shop
+|[[Vice City]]
+|A pawn shop in Salton, Vice City.
+|{{LeonidaDayMap|x:-1446, y:-605|width=300|height=200|zoom=3}}
+|-
+|Hamlet Pawn
+|[[Hamlet]]
+|A pawn shop in Hamlet.
+|{{LeonidaDayMap|x:-2547, y:-3629|width=300|height=200|zoom=3}}
+|-
+|Brian's Lockup
 |[[Key Lento]]
-|Inside the trailer, on the bed. Scan it to unlock the square goatee for Jason.
-|{{LeonidaDayMap|x:-2170, y:-5286|width=300|height=200|zoom=3}}
+|Brian will pay for any narcotics, jewelry and marked bills dropped off at his lockup.<br/>'''Unlocked:''' Chapter 1<br/>'''Narcotics:''' Very low<br/>'''Jewelry:''' Very low<br/>'''Marked bills:''' Very low
+|{{LeonidaDayMap|x:-3251, y:-6554|width=300|height=200|zoom=3}}
 |-
-|Styling Magazine: Cowboy Horseshoe Mustache
-|[[Watson Bay]]
-|On the chair in the bedroom.
-|{{LeonidaDayMap|x:-4930, y:-2990|width=300|height=200|zoom=3}}
+|Donnie
+|[[Key Lento]]
+|Chapter 1 fence.
+|{{LeonidaDayMap|x:-2682, y:-6054|width=300|height=200|zoom=3}}
 |-
-|Styling Magazine: Light Blonde Wavy Spikes
-|[[State of Leonida|Leonida]]
-|On a bed next to the pool. Jason's magazine.
-|{{LeonidaDayMap|x:-338, y:-2588|width=300|height=200|zoom=3}}
-|-
-|Styling Magazine: Van Dyke
-|[[Vice City]]
-|In the middle of the shopping center, by the big round structure with stairs.
-|{{LeonidaDayMap|x:-245, y:2183|width=300|height=200|zoom=3}}
-|-
-|Styling Magazine: Mutton Chops
-|[[Watson Bay]]
-|At the Plaza Island Motel.
-|{{LeonidaDayMap|x:-5150, y:-3127|width=300|height=200|zoom=3}}
-|-
-|Styling Magazine: Lumberjack
-|[[Vice City]]
-|On the couch in the trailer: scan it to unlock the Lumberjack facial hair style.
-|{{LeonidaDayMap|x:-2620, y:655|width=300|height=200|zoom=3}}
-|-
-|Styling Magazine: Jason Hair Style
-|[[Vice City]]
-|'''On the coffee table:''' scan it.
-|{{LeonidaDayMap|x:-2647, y:460|width=300|height=200|zoom=3}}
-|-
-|Styling Magazine: Rainbow Leopard Buzz Cut
-|[[Vice City]]
-|A hairstyle from a style magazine (Jason), in Bayside.
-|{{LeonidaDayMap|x:-289, y:1109|width=300|height=200|zoom=3}}
-|-
-|Styling Magazine: Platinum Undercut Mullet
+|Moses
 |[[Port Gellhorn]]
-|A style from a style magazine, in Port Gellhorn.
-|{{LeonidaDayMap|x:-6974, y:3743|width=300|height=200|zoom=3}}
+|Moses will buy low-key untracked vehicles at his auto shop, and offers repairs and resprays. He'll also register them as personal vehicles, for a fee.<br/>'''Unlocked:''' Chapter 2
+|{{LeonidaDayMap|x:-6445, y:3283|width=300|height=200|zoom=3}}
 |-
-|Styling Magazine: Hipster Mustache
+|Dunk's Trailer
+|[[Port Gellhorn]]
+|Dunk will pay what little he can for any stolen goods dropped off at his trailer.<br/>'''Unlocked:''' Chapter 2<br/>'''Narcotics:''' Low<br/>'''Jewelry:''' Low<br/>'''Marked bills:''' Very low
+|{{LeonidaDayMap|x:-6432, y:3696|width=300|height=200|zoom=3}}
+|-
+|Randy
 |[[Vice City]]
-|A style from a style magazine, in Tequesta. On the hotel's terrace level, on an elevated wooden platform.
-|{{LeonidaDayMap|x:-1222, y:-1443|width=300|height=200|zoom=3}}
+|Chapter 3 onward.
+|{{LeonidaDayMap|x:-2634, y:854|width=300|height=200|zoom=3}}
 |-
-|Styling Magazine: Green & Red Shards Buzz Cut
+|Killtelligence Provisions
+|[[State of Leonida|Leonida]]
+|After the first hunting mission with Bret, they give you the Killtelligence SM-69 sniper rifle.
+|{{LeonidaDayMap|x:-2790, y:7376|width=300|height=200|zoom=3}}
+|-
+|Pete
+|[[Port Gellhorn]]
+|
+|{{LeonidaDayMap|x:-7194, y:3504|width=300|height=200|zoom=3}}
+|-
+|Tyrone
 |[[Vice City]]
-|A style from a style magazine, in Southside.
-|{{LeonidaDayMap|x:-1828, y:-2445|width=300|height=200|zoom=3}}
+|
+|{{LeonidaDayMap|x:-810, y:1421|width=300|height=200|zoom=3}}
 |-
-|Styling Magazine: Blonde-Brown Side Part Curtains
-|[[Vice Beach]]
-|A style from a style magazine, in Vice Beach. On the roof of the Emerald Hotel by the pool: go in the front entrance and take the elevator to the roof.
-|{{LeonidaDayMap|x:1709, y:1045|width=300|height=200|zoom=3}}
+|Yasmani
+|[[Vice City]]
+|
+|{{LeonidaDayMap|x:-1210, y:86|width=300|height=200|zoom=3}}
+|-
+|Kenton
+|[[Key Lento]]
+|
+|{{LeonidaDayMap|x:-2000, y:-5712|width=300|height=200|zoom=3}}
 |}
 <!-- Locations: end -->

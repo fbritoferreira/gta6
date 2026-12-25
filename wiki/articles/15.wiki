@@ -3,20 +3,24 @@
 {{LeonidaDayMap
 |width=100%
 |height=600
-|x:-662, y:1171, title:Vice City Pawn, description:Vice City
-|x:-618, y:1654, title:La Perle Pawn Shop, description:Vice City
-|x:-1446, y:-605, title:Salton Pawn Shop, description:Vice City
-|x:-2547, y:-3629, title:Hamlet Pawn, description:Hamlet
-|x:-3251, y:-6554, title:Brian's Lockup, description:Key Lento
-|x:-2682, y:-6054, title:Donnie, description:Key Lento
-|x:-6445, y:3283, title:Moses, description:Port Gellhorn
-|x:-6432, y:3696, title:Dunk's Trailer, description:Port Gellhorn
-|x:-2634, y:854, title:Randy, description:Vice City
-|x:-2790, y:7376, title:Killtelligence Provisions, description:Leonida
-|x:-7194, y:3504, title:Pete, description:Port Gellhorn
-|x:-810, y:1421, title:Tyrone, description:Vice City
-|x:-1210, y:86, title:Yasmani, description:Vice City
-|x:-2000, y:-5712, title:Kenton, description:Key Lento
+|x:-2563, y:-3402, title:Sara's Unisex Salon, description:Hamlet
+|x:-2573, y:-3552, title:Kurt's Barber Shop, description:Hamlet
+|x:-3203, y:-6688, title:Barnacle Beauties, description:Key Lento
+|x:-4954, y:-3357, title:Lori Scott Hair & Beauty, description:Watson Bay
+|x:-6938, y:179, title:Hair By Clair, description:Capri
+|x:-1200, y:-1750, title:AU Courant, description:Vice City
+|x:-1053, y:150, title:Salon Pérez, description:Vice City
+|x:-2806, y:755, title:Bellissima Hair Salon, description:Vice City
+|x:-1299, y:816, title:Salon Belle, description:Vice City
+|x:-1206, y:1130, title:Fabiola’s Unisex Salon, description:Vice City
+|x:-624, y:1190, title:Crosstown Cutz, description:Vice City
+|x:-291, y:1808, title:Clip & Fade, description:Vice City
+|x:1910, y:1619, title:Oomph!, description:Vice Beach
+|x:1853, y:598, title:Gabriel Wexler, description:Vice Beach
+|x:-1232, y:2899, title:A Better You, description:Leonida
+|x:-6326, y:3290, title:Pearl House Hair Salon, description:Port Gellhorn
+|x:-2774, y:4339, title:Captain Starlings Barber Shop, description:Ambrosia
+|x:-160, y:2189, title:Onyx Salon, description:Vice City
 }}
 
 ==Locations==
@@ -26,74 +30,94 @@
 ! Details
 ! style="width:300px;" | Location
 |-
-|Vice City Pawn
-|[[Vice City]]
-|A pawn shop in Crosstown, Vice City.
-|{{LeonidaDayMap|x:-662, y:1171|width=300|height=200|zoom=3}}
-|-
-|La Perle Pawn Shop
-|[[Vice City]]
-|A pawn shop in La Perle, Vice City.
-|{{LeonidaDayMap|x:-618, y:1654|width=300|height=200|zoom=3}}
-|-
-|Salton Pawn Shop
-|[[Vice City]]
-|A pawn shop in Salton, Vice City.
-|{{LeonidaDayMap|x:-1446, y:-605|width=300|height=200|zoom=3}}
-|-
-|Hamlet Pawn
+|Sara's Unisex Salon
 |[[Hamlet]]
-|A pawn shop in Hamlet.
-|{{LeonidaDayMap|x:-2547, y:-3629|width=300|height=200|zoom=3}}
+|A salon with signature styles for Jason and Lucia, including facial hair, makeup and nails. Only open with the Ultimate Edition.
+|{{LeonidaDayMap|x:-2563, y:-3402|width=300|height=200|zoom=3}}
 |-
-|Brian's Lockup
+|Kurt's Barber Shop
+|[[Hamlet]]
+|A barber shop in Route 61, Hamlet.
+|{{LeonidaDayMap|x:-2573, y:-3552|width=300|height=200|zoom=3}}
+|-
+|Barnacle Beauties
 |[[Key Lento]]
-|Brian will pay for any narcotics, jewelry and marked bills dropped off at his lockup.<br/>'''Unlocked:''' Chapter 1<br/>'''Narcotics:''' Very low<br/>'''Jewelry:''' Very low<br/>'''Marked bills:''' Very low
-|{{LeonidaDayMap|x:-3251, y:-6554|width=300|height=200|zoom=3}}
+|Laidback salon known for its relaxed beachy vibes.<br/>'''Style:''' Unisex
+|{{LeonidaDayMap|x:-3203, y:-6688|width=300|height=200|zoom=3}}
 |-
-|Donnie
-|[[Key Lento]]
-|Chapter 1 fence.
-|{{LeonidaDayMap|x:-2682, y:-6054|width=300|height=200|zoom=3}}
+|Lori Scott Hair & Beauty
+|[[Watson Bay]]
+|Beauty salon offering simple everyday styles.<br/>'''Style:''' Unisex
+|{{LeonidaDayMap|x:-4954, y:-3357|width=300|height=200|zoom=3}}
 |-
-|Moses
-|[[Port Gellhorn]]
-|Moses will buy low-key untracked vehicles at his auto shop, and offers repairs and resprays. He'll also register them as personal vehicles, for a fee.<br/>'''Unlocked:''' Chapter 2
-|{{LeonidaDayMap|x:-6445, y:3283|width=300|height=200|zoom=3}}
+|Hair By Clair
+|[[Capri]]
+|Luxury beauty salon for timeless cuts and sophisticated styling.<br/>'''Style:''' Beauty Salon
+|{{LeonidaDayMap|x:-6938, y:179|width=300|height=200|zoom=3}}
 |-
-|Dunk's Trailer
-|[[Port Gellhorn]]
-|Dunk will pay what little he can for any stolen goods dropped off at his trailer.<br/>'''Unlocked:''' Chapter 2<br/>'''Narcotics:''' Low<br/>'''Jewelry:''' Low<br/>'''Marked bills:''' Very low
-|{{LeonidaDayMap|x:-6432, y:3696|width=300|height=200|zoom=3}}
-|-
-|Randy
+|AU Courant
 |[[Vice City]]
-|Chapter 3 onward.
-|{{LeonidaDayMap|x:-2634, y:854|width=300|height=200|zoom=3}}
+|Trendy beauty salon featuring the latest styles.<br/>'''Style:''' Unisex
+|{{LeonidaDayMap|x:-1200, y:-1750|width=300|height=200|zoom=3}}
 |-
-|Killtelligence Provisions
+|Salon Pérez
+|[[Vice City]]
+|The local favorite, a relaxed barbershop offering classic styles.<br/>'''Style:''' Barber
+|{{LeonidaDayMap|x:-1053, y:150|width=300|height=200|zoom=3}}
+|-
+|Bellissima Hair Salon
+|[[Vice City]]
+|A small hair salon offering quick trims and basic cuts.<br/>'''Style:''' Unisex
+|{{LeonidaDayMap|x:-2806, y:755|width=300|height=200|zoom=3}}
+|-
+|Salon Belle
+|[[Vice City]]
+|Micro beauty salon specializing in braids and waves.<br/>'''Style:''' Beauty Salon
+|{{LeonidaDayMap|x:-1299, y:816|width=300|height=200|zoom=3}}
+|-
+|Fabiola’s Unisex Salon
+|[[Vice City]]
+|Beauty salon known for its trendy braids and curls.<br/>'''Style:''' Beauty Salon
+|{{LeonidaDayMap|x:-1206, y:1130|width=300|height=200|zoom=3}}
+|-
+|Crosstown Cutz
+|[[Vice City]]
+|Popular barbershop and hangout spot known for its fades and tapers.<br/>'''Style:''' Barber
+|{{LeonidaDayMap|x:-624, y:1190|width=300|height=200|zoom=3}}
+|-
+|Clip & Fade
+|[[Vice City]]
+|Stockyard's take on the beauty salon, with Snapmaticable styles and cocktails.<br/>'''Style:''' Barber
+|{{LeonidaDayMap|x:-291, y:1808|width=300|height=200|zoom=3}}
+|-
+|Oomph!
+|[[Vice Beach]]
+|High-end beauty salon with high-end styles for high-end people.<br/>'''Style:''' Beauty Salon
+|{{LeonidaDayMap|x:1910, y:1619|width=300|height=200|zoom=3}}
+|-
+|Gabriel Wexler
+|[[Vice Beach]]
+|Popular beauty salon offering the best in day-to-night styling.<br/>'''Style:''' Beauty Salon
+|{{LeonidaDayMap|x:1853, y:598|width=300|height=200|zoom=3}}
+|-
+|A Better You
 |[[State of Leonida|Leonida]]
-|After the first hunting mission with Bret, they give you the Killtelligence SM-69 sniper rifle.
-|{{LeonidaDayMap|x:-2790, y:7376|width=300|height=200|zoom=3}}
+|Boutique salon specializing in uniquely conformative styles.<br/>'''Style:''' Beauty Salon
+|{{LeonidaDayMap|x:-1232, y:2899|width=300|height=200|zoom=3}}
 |-
-|Pete
+|Pearl House Hair Salon
 |[[Port Gellhorn]]
-|
-|{{LeonidaDayMap|x:-7194, y:3504|width=300|height=200|zoom=3}}
+|The best Port Gellhorn has to offer, a salon for no-frills choppy cuts.<br/>'''Style:''' Unisex
+|{{LeonidaDayMap|x:-6326, y:3290|width=300|height=200|zoom=3}}
 |-
-|Tyrone
+|Captain Starlings Barber Shop
+|[[Ambrosia]]
+|Classic barbershop favored by bikers and renegades.<br/>'''Style:''' Unisex
+|{{LeonidaDayMap|x:-2774, y:4339|width=300|height=200|zoom=3}}
+|-
+|Onyx Salon
 |[[Vice City]]
 |
-|{{LeonidaDayMap|x:-810, y:1421|width=300|height=200|zoom=3}}
-|-
-|Yasmani
-|[[Vice City]]
-|
-|{{LeonidaDayMap|x:-1210, y:86|width=300|height=200|zoom=3}}
-|-
-|Kenton
-|[[Key Lento]]
-|
-|{{LeonidaDayMap|x:-2000, y:-5712|width=300|height=200|zoom=3}}
+|{{LeonidaDayMap|x:-160, y:2189|width=300|height=200|zoom=3}}
 |}
 <!-- Locations: end -->
