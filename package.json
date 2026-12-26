@@ -31,15 +31,15 @@
     "l10n:check": "node scripts/l10n.ts check"
   },
   "dependencies": {
-    "@solidjs/web": "2.0.5",
+    "@solidjs/web": "2.0.6",
     "maplibre-gl": "6.22.0",
-    "solid-js": "2.0.5"
+    "solid-js": "2.0.6"
   },
   "devDependencies": {
     "@babel/core": "8.1.9",
     "@eslint/js": "10.0.1",
     "@playwright/test": "1.66.0",
-    "@solidjs/babel-plugin": "2.0.4",
+    "@solidjs/babel-plugin": "2.0.5",
     "@solidjs/vite-plugin": "3.0.1",
     "@types/d3-delaunay": "6.0.4",
     "@types/geojson": "7946.0.16",
