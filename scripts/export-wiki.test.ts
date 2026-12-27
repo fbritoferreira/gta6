@@ -60,8 +60,9 @@ describe("buildWikiMaps", () => {
 
   it("has wiki names for every kind outside Places, except the maps editors keep themselves", () => {
     expect(Object.keys(WIKI_NAMES)).toHaveLength(27);
-    for (const k of "card waink treasure stunt bridge knife event magazine playlist bookswap meteorite scoop safe doubloon".split(" "))
-      expect(WIKI_NAMES[k]).toBeUndefined();
+    const handKept =
+      "card waink treasure stunt bridge knife event magazine playlist bookswap meteorite scoop safe doubloon";
+    for (const k of handKept.split(" ")) expect(WIKI_NAMES[k]).toBeUndefined();
   });
 
   it("splits a kind into layers by type, and leaves out types no layer matches", () => {
