@@ -31,6 +31,12 @@ export const slug = (s: string) =>
     .replace(/[^a-z0-9]+/g, "-")
     .replace(/^-|-$/g, "");
 
+/** Real icon files, not a data: URI: Google only shows a favicon it can crawl, in a multiple of 48px. */
+export const iconLinks = (siteUrl: string) =>
+  `<link rel="icon" href="${siteUrl}/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="${siteUrl}/icon-192.png" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="${siteUrl}/apple-touch-icon.png">`;
+
 /** Schema.org breadcrumbs, so results can show "Open GTA 6 Map › Meteorites" instead of a bare URL. */
 export function breadcrumbLd(crumbs: [name: string, url: string][]) {
   const ld = {
@@ -81,7 +87,7 @@ ${alternates(o.siteUrl, o.path)}
 <meta property="og:image" content="${o.siteUrl}/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0F1D30">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='44' fill='%23FF5FA2'/><circle cx='50' cy='50' r='18' fill='%23fff'/></svg>">
+${iconLinks(o.siteUrl)}
 ${breadcrumbLd(o.crumbs)}
 <link rel="stylesheet" href="${up}pages.css">
 <script async src="${up}ga.js"></script>

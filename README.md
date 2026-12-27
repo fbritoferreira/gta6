@@ -355,7 +355,7 @@ Open the built site through `pnpm preview`, not by double-clicking `dist/index.h
 and `fetch` on `file://` pages.
 
 ```
-public/            served as is: data/, tiles/, icons/, screenshots/, sw.js
+public/            served as is: data/, tiles/, icons/, screenshots/, sw.js, favicons
 src/               the map app (Solid 2 + MapLibre GL JS)
   map.ts           the MapLibre map, drawn on the GPU, driven imperatively
   coords.ts        map units and Leaflet zoom to MapLibre coordinates and tile files

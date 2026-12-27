@@ -12,7 +12,7 @@ import sharp from "sharp";
 import { districtAt, realWorldMapUrl, toGame, type Outline } from "../src/geo.ts";
 import { mergePlaces } from "../src/merge.ts";
 import { splitChallenge, splitFacts } from "../src/facts.ts";
-import { breadcrumbLd, buildHubs, slug } from "./export-hubs.ts";
+import { breadcrumbLd, buildHubs, iconLinks, slug } from "./export-hubs.ts";
 import { buildGuideIndex, buildGuidePage } from "./export-guides.ts";
 import type { Guide } from "../src/guide.ts";
 import { SITE_URL } from "./site.ts";
@@ -152,7 +152,7 @@ ${breadcrumbLd([
   [kName, `${siteUrl}/${loc.prefix}c/${slug(kind.name)}/`],
   [name, url],
 ])}
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='44' fill='%23FF5FA2'/><circle cx='50' cy='50' r='18' fill='%23fff'/></svg>">
+${iconLinks(siteUrl)}
 <link rel="stylesheet" href="${up}pages.css">
 <script async src="${up}ga.js"></script>
 </head>

@@ -62,6 +62,7 @@ describe("buildPage", () => {
 
   it("has a canonical URL, title and preview image for search and sharing", () => {
     expect(html).toContain(`<link rel="canonical" href="${site}/l/hidden-package-001/">`);
+    expect(html).toContain(`<link rel="icon" href="${site}/favicon.svg" type="image/svg+xml">`);
     expect(html).toContain("<title>Los Santos Panic card: Marquise Bernard, Key Lento | GTA 6 Map</title>");
     expect(html).toContain(`content="${site}/screenshots/hidden-package-001.webp"`);
   });
