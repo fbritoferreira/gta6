@@ -153,9 +153,7 @@ export function serialize(l10n: L10n): string {
     Object.entries(o)
       .map(([k, v]) => `    ${JSON.stringify(k)}: ${JSON.stringify(v)}`)
       .join(",\n");
-  const parts = Object.entries(l10n).map(
-    ([name, o]) => `  ${JSON.stringify(name)}: {\n${section(o)}\n  }`,
-  );
+  const parts = Object.entries(l10n).map(([name, o]) => `  ${JSON.stringify(name)}: {\n${section(o)}\n  }`);
   return `{\n${parts.join(",\n")}\n}\n`;
 }
 
