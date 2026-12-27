@@ -28,12 +28,11 @@ export const LEONIDA_TILES = {
  * Wiki page names (plural) and marker category names (singular), following the existing maps.
  * Cards have none: editors keep Map:GTA VI: Collectible Cards themselves, checked against Collectible Card Sets/locations.
  * Nor do the maps wiki editors keep by hand, where the sync kept undoing their work: WAiNK Scans, Treasures, Stunt Jumps,
- * Under the Bridge Flights, Knife Flights, Random Events, Magazines, Books and Comics, Unique Playlists, Book Swaps
- * and Meteorites.
+ * Under the Bridge Flights, Knife Flights, Random Events, Magazines, Books and Comics, Unique Playlists, Book Swaps,
+ * Meteorites, SCOOP Containers, Safes and Doubloons.
  */
 export const WIKI_NAMES: Record<string, [plural: string, singular: string]> = {
   flamingo: ["Cocaine Flamingos", "Cocaine Flamingo"],
-  scoop: ["SCOOP Containers", "SCOOP Container"],
   package: ["Hidden Packages", "Hidden Package"],
   bottle: ["Messages in a Bottle", "Message in a Bottle"],
   mural: ["1010 Murals", "1010 Mural"],
@@ -51,13 +50,11 @@ export const WIKI_NAMES: Record<string, [plural: string, singular: string]> = {
   smash: ["Smash 'n' Grabs", "Smash 'n' Grab"],
   store: ["Store Robberies", "Store Robbery"],
   fence: ["Fences and Pay 'n' Spray", "Fence or Pay 'n' Spray"],
-  safe: ["Safes", "Safe"],
   towatm: ["Towable ATMs", "Towable ATM"],
   payday: ["Payday Loans", "Payday Loan"],
   underwater: ["Underwater Discoveries", "Underwater Discovery"],
   weapon: ["Weapon Pickups", "Weapon Pickup"],
   loot: ["Yellow Loot Boxes", "Yellow Loot Box"],
-  doubloon: ["Doubloons", "Doubloon"],
   watch: ["Luxury Watches", "Luxury Watch"],
   clothing: ["Clothing Pickups", "Clothing Pickup"],
   easteregg: ["Secrets and Easter Eggs", "Secret or Easter Egg"],
@@ -216,7 +213,6 @@ export const ARTICLES: { title: string; kind: string; type?: RegExp; description
   { title: "Stick Ups", kind: "store" },
   { title: "Underwater Discoveries", kind: "underwater" },
   { title: "Unique Races", kind: "race" },
-  { title: "SCOOP Containers", kind: "scoop" },
   { title: "Luxury Watches", kind: "watch" },
   { title: "1010 Murals", kind: "mural" },
   { title: "Ahol Street Art", kind: "streetart" },
@@ -229,10 +225,7 @@ export const ARTICLES: { title: string; kind: string; type?: RegExp; description
   { title: "Shooting Ranges in GTA VI", kind: "range" },
   { title: "Standard Issue Weapons", kind: "weapon", type: /^weapon pickup$/i, mapOnly: true },
   { title: "Yellow Loot Boxes", kind: "loot", mapOnly: true },
-  { title: "Safes in GTA VI", kind: "safe", mapOnly: true },
   { title: "Towable ATMs", kind: "towatm", mapOnly: true },
-  { title: "Doubloons", kind: "doubloon" },
-  { title: "Treasures in GTA VI", kind: "treasure" },
   { title: "Messages in a Bottle", kind: "bottle" },
   { title: "Take Out Kitty Litter", kind: "kittylab" },
   // Ordinary spawns share the type; only the catalogued vehicles name their in-game set. Editors keep the tables.
