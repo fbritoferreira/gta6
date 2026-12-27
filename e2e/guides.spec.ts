@@ -155,6 +155,7 @@ test("new guide: click two pins and add a placed note, reorder with the keyboard
   page,
   context,
 }) => {
+  test.slow(); // two map loads and several fly-tos: close to 30s under phone emulation on a CI runner
   await context.grantPermissions(["clipboard-read", "clipboard-write"]);
   const errors = watchErrors(page);
   await page.goto("./");
