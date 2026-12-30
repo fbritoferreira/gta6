@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Page not found | GTA 6 Map</title>
+<style>
+body{margin:0;background:#091321;color:#F5EFE6;font:400 16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:560px;margin:0 auto;padding:64px 18px}h1{font-size:28px;margin:0 0 8px}p{color:#8C9BB5}
+a.cta{display:inline-block;margin-top:12px;padding:12px 20px;border-radius:999px;background:#F5EFE6;color:#0F1D30;font-weight:600;text-decoration:none}
+</style>
+<script>
+const m = location.pathname.match(new RegExp("/(?:([a-z]{2}(?:-[a-z]{2})?)/)?l/([A-Za-z0-9-]+)/?$"));
+const langs = {"ru":"ru","fr":"fr","de":"de","es":"es","pt-pt":"pt","pt-br":"pt-BR","pl":"pl","ar":"ar"};
+if (m) location.replace("https://gta6.fbritoferreira.com/?" + (langs[m[1]] ? "lang=" + langs[m[1]] + "&" : "") + "id=" + m[2]);
+</script>
+<main>
+<h1>That page isn't on the map</h1>
+<p>The link may be mistyped, or the location may have moved. Search the map for it instead.</p>
+<a class="cta" href="https://gta6.fbritoferreira.com/">Open the map</a>
+</main>
