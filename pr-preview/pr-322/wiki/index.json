@@ -4,7 +4,7 @@
     {
       "title": "Map:GTA VI: Cocaine Flamingos",
       "path": "maps/flamingo.json",
-      "markers": 132
+      "markers": 131
     },
     {
       "title": "Map:GTA VI: Underwater Discoveries",
@@ -104,7 +104,7 @@
     {
       "title": "Map:GTA VI: Standout Vehicles",
       "path": "maps/vehicle.json",
-      "markers": 1008
+      "markers": 1006
     },
     {
       "title": "Map:GTA VI: BASE Jumps",
@@ -134,7 +134,7 @@
     {
       "title": "Map:GTA VI: 100% Completion",
       "path": "maps/completion.json",
-      "markers": 2339
+      "markers": 2336
     }
   ],
   "articles": [
