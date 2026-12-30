@@ -131,7 +131,7 @@ test("publishes the asset index and the wiki export", async ({ request }) => {
     maps: unknown[];
     articles: { path: string }[];
   };
-  expect(wiki.maps.length).toBeGreaterThanOrEqual(28);
+  expect(wiki.maps.length).toBeGreaterThanOrEqual(27);
   expect((await request.get(`./wiki/${wiki.articles[0].path}`)).ok()).toBe(true);
 });
 
