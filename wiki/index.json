@@ -4,7 +4,7 @@
     {
       "title": "Map:GTA VI: Cocaine Flamingos",
       "path": "maps/flamingo.json",
-      "markers": 132
+      "markers": 131
     },
     {
       "title": "Map:GTA VI: Underwater Discoveries",
@@ -104,7 +104,7 @@
     {
       "title": "Map:GTA VI: Standout Vehicles",
       "path": "maps/vehicle.json",
-      "markers": 1008
+      "markers": 1006
     },
     {
       "title": "Map:GTA VI: BASE Jumps",
@@ -122,11 +122,6 @@
       "markers": 110
     },
     {
-      "title": "Map:GTA VI: Towable ATMs",
-      "path": "maps/towatm.json",
-      "markers": 121
-    },
-    {
       "title": "Map:GTA VI: Payday Loans",
       "path": "maps/payday.json",
       "markers": 7
@@ -139,7 +134,7 @@
     {
       "title": "Map:GTA VI: 100% Completion",
       "path": "maps/completion.json",
-      "markers": 2339
+      "markers": 2336
     }
   ],
   "articles": [
@@ -216,20 +211,16 @@
       "path": "articles/18.wiki"
     },
     {
-      "title": "Towable ATMs",
+      "title": "Messages in a Bottle",
       "path": "articles/19.wiki"
     },
     {
-      "title": "Messages in a Bottle",
+      "title": "Take Out Kitty Litter",
       "path": "articles/20.wiki"
     },
     {
-      "title": "Take Out Kitty Litter",
-      "path": "articles/21.wiki"
-    },
-    {
       "title": "Standout Vehicles",
-      "path": "articles/22.wiki"
+      "path": "articles/21.wiki"
     }
   ]
 }
