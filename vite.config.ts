@@ -1,9 +1,9 @@
-import { readdirSync, readFileSync } from "node:fs";
+import { createReadStream, existsSync, readdirSync, readFileSync } from "node:fs";
 import type { Plugin } from "vite";
 import { defineConfig } from "vitest/config";
 import solid from "@solidjs/vite-plugin";
 
-import { REPO_URL, SITE_URL } from "./scripts/site.ts";
+import { GAME_TILES_MADE, GAME_TILES_SHARP, GAME_TILES_SOURCE, REPO_URL, SITE_URL } from "./scripts/site.ts";
 
 // Credits link to the repo; link previews need the absolute site address, so index.html gets it as %SITE_URL%.
 
@@ -57,11 +57,37 @@ const assetIndex = (): Plugin => ({
   },
 });
 
+// The Game base map's tiles stay on this computer (scripts/tiles/game.ts), so only the dev server has them, and
+// only there does the app offer the style. Unit tests run without it, so they don't depend on who has the tiles.
+const gameTilesKind = () =>
+  existsSync(`${GAME_TILES_SHARP}/done`) ? "sharp" : existsSync(`${GAME_TILES_MADE}/-1`) ? "plain" : false;
+const gameTiles = (): Plugin => ({
+  name: "game-tiles",
+  config: (_, { command }) => ({
+    define: { __GAME_TILES__: JSON.stringify(command === "serve" && !process.env.VITEST && gameTilesKind()) },
+  }),
+  configureServer(server) {
+    const sharp = gameTilesKind() === "sharp";
+    server.middlewares.use((req, res, next) => {
+      const tile = /^\/tiles-game\/((-?\d+)\/-?\d+,\d+,\d+)$/.exec(req.url ?? "");
+      if (!tile) return next();
+      const file = sharp
+        ? `${GAME_TILES_SHARP}/${tile[1]}.webp`
+        : `${Number(tile[2]) < 0 ? GAME_TILES_MADE : GAME_TILES_SOURCE}/${tile[1]}.jpg`;
+      if (!existsSync(file)) return void res.writeHead(404).end();
+      res.writeHead(200, { "Content-Type": sharp ? "image/webp" : "image/jpeg", "Cache-Control": "no-cache" });
+      createReadStream(file).pipe(res);
+    });
+  },
+});
+
 // base './' keeps every URL relative, so one build works at the Pages root and under pr-preview/pr-<n>/.
 export default defineConfig({
   base: "./",
   define: { __REPO_URL__: JSON.stringify(REPO_URL) },
-  plugins: [solid(), assetIndex(), siteUrl()],
+  plugins: [solid(), assetIndex(), siteUrl(), gameTiles()],
   build: { target: "es2022" },
+  // Map tiles and Python packages by the ten thousand: watching them would stall the dev server.
+  server: { watch: { ignored: ["**/offline/**", "**/scripts/tiles/.venv/**"] } },
   test: { include: ["src/**/*.test.ts", "scripts/**/*.test.ts"] },
 });

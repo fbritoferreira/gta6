@@ -19,6 +19,7 @@ export const ru: Dict = {
   inViewList: "Точки на карте",
   foundSuffix: ", найдено",
   baseMap: "Подложка",
+  game: "Игра",
   night: "Ночь",
   day: "День",
   districtProgress: "найдено {got} из {total}",

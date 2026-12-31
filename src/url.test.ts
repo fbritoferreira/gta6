@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { readUrl, writeUrl } from "./url";
+import { readUrl, writeUrl, type Style } from "./url";
 
 const known = new Set(["card", "bank", "shop"]);
 const defaults = ["card", "bank"];
@@ -53,6 +53,28 @@ describe("writeUrl", () => {
   it("ignores kind order when comparing with the defaults", () => {
     const f = { style: "night" as const, kinds: new Set(["bank", "card"]), labels: true, hideFound: false };
     expect(writeUrl(f, defaults).has("kinds")).toBe(false);
+  });
+});
+
+describe("the Game base map, where its tiles are", () => {
+  const withGame: Style[] = ["game", "night", "day"];
+  const style = (query: string, styles?: Style[]) => readUrl(query, known, defaults, styles).filters.style;
+
+  it("is the default there, and links that name a style keep it", () => {
+    expect(style("", withGame)).toBe("game");
+    expect(style("?style=night", withGame)).toBe("night");
+    expect(style("?style=day", withGame)).toBe("day");
+  });
+
+  it("falls back to night where the tiles aren't", () => {
+    expect(style("?style=game")).toBe("night");
+  });
+
+  it("round-trips every style", () => {
+    for (const s of withGame) {
+      const { filters } = readUrl(`?style=${s}`, known, defaults, withGame);
+      expect(style(`?${writeUrl(filters, defaults, undefined, withGame)}`, withGame)).toBe(s);
+    }
   });
 });
 

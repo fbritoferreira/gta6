@@ -1,5 +1,6 @@
 import { createEffect, createMemo, createSignal, For, Show, type Accessor } from "solid-js";
 import { BASE, useApp } from "../state";
+import { STYLES } from "../url";
 import type { Item } from "../data";
 import { normalize } from "../search";
 import { copy } from "../copy";
@@ -89,10 +90,10 @@ export function Palette(props: {
       id: "base-map",
       glyph: "☾",
       label: t("baseMap"),
-      detail: `${t("night")} / ${t("day")}`,
+      detail: STYLES.map((s) => t(s)).join(" / "),
       state: t(f().style),
       stay: true,
-      run: () => app.setFilters({ style: f().style === "night" ? "day" : "night" }),
+      run: () => app.setFilters({ style: STYLES[(STYLES.indexOf(f().style) + 1) % STYLES.length] }),
     },
     {
       id: "labels",
@@ -241,7 +242,9 @@ export function Palette(props: {
 
   // Keeps the active row in sight as the arrows move it. An effect, because setActive is batched:
   // active() read straight after it is still the old row.
-  createEffect(active, (i) => document.getElementById(rowId(i))?.scrollIntoView({ block: "nearest" }));
+  createEffect(active, (i) => {
+    document.getElementById(rowId(i))?.scrollIntoView({ block: "nearest" }); // not returned: Chrome gives a promise
+  });
 
   return (
     <dialog

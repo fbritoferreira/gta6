@@ -1,7 +1,15 @@
 // The map's state lives in the query string so any view can be shared or embedded.
 // README has the parameter table; keep the two in step.
 
-export type Style = "night" | "day";
+// Which of the Game map's tiles the dev server has (vite.config.ts): false in a build, undefined in the build scripts.
+declare const __GAME_TILES__: "sharp" | "plain" | false | undefined;
+
+export type Style = "game" | "night" | "day";
+/** The base maps on offer, the default first. */
+export const STYLES: readonly Style[] =
+  typeof __GAME_TILES__ !== "undefined" && __GAME_TILES__ ? ["game", "night", "day"] : ["night", "day"];
+/** Whether they are the sharpened tiles (scripts/tiles/game_sharp.py): twice the pixels, and one level more. */
+export const SHARP_GAME_TILES = typeof __GAME_TILES__ !== "undefined" && __GAME_TILES__ === "sharp";
 export type Filters = {
   style: Style;
   kinds: Set<string>;
@@ -13,11 +21,11 @@ export type Filters = {
 };
 export type View = { zoom: number; x: number; y: number };
 
-export function readUrl(search: string, knownKinds: Set<string>, defaultKinds: string[]) {
+export function readUrl(search: string, knownKinds: Set<string>, defaultKinds: string[], styles = STYLES) {
   const p = new URLSearchParams(search);
   const view = p.get("view")?.split("/").map(Number);
   const filters: Filters = {
-    style: p.get("style") === "day" ? "day" : "night",
+    style: styles.find((s) => s === p.get("style")) ?? styles[0],
     kinds: p.has("kinds") ? readKinds(p.get("kinds")!, knownKinds, defaultKinds) : new Set(defaultKinds),
     labels: p.get("labels") !== "0",
     hideFound: p.get("hidefound") === "1",
@@ -65,9 +73,9 @@ function writeKinds(kinds: Set<string>, defaults: string[]) {
 }
 
 /** Only values that differ from the defaults are written, so links stay short. */
-export function writeUrl(f: Filters, defaultKinds: string[], view?: View) {
+export function writeUrl(f: Filters, defaultKinds: string[], view?: View, styles = STYLES) {
   const p = new URLSearchParams();
-  if (f.style !== "night") p.set("style", f.style);
+  if (f.style !== styles[0]) p.set("style", f.style);
   if ([...f.kinds].sort().join(",") !== [...defaultKinds].sort().join(","))
     p.set("kinds", writeKinds(f.kinds, defaultKinds));
   if (!f.labels) p.set("labels", "0");

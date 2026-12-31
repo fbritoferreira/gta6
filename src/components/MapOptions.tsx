@@ -1,14 +1,9 @@
 import { For, Show } from "solid-js";
-import type { Style } from "../url";
+import { STYLES } from "../url";
 import { useApp } from "../state";
 import { copy } from "../copy";
 import { t } from "../i18n";
 import { MoreMenu } from "./PanelFooter";
-
-const STYLES: { value: Style; label: () => string }[] = [
-  { value: "night", label: () => t("night") },
-  { value: "day", label: () => t("day") },
-];
 
 /**
  * One line under the search: the base map switch, the district chip when one is picked, and two menus.
@@ -31,11 +26,11 @@ export function MapOptions() {
               <input
                 type="radio"
                 name="style"
-                value={s.value}
-                checked={app.state.filters.style === s.value}
-                onChange={() => app.setFilters({ style: s.value })}
+                value={s}
+                checked={app.state.filters.style === s}
+                onChange={() => app.setFilters({ style: s })}
               />{" "}
-              {s.label()}
+              {t(s)}
             </label>
           )}
         </For>

@@ -99,7 +99,9 @@ export function Search() {
 
   // Keeps the active row in sight as the arrows move it. An effect, because setActive is batched:
   // active() read straight after it is still the old row.
-  createEffect(active, (i) => document.getElementById(optionId(i))?.scrollIntoView({ block: "nearest" }));
+  createEffect(active, (i) => {
+    document.getElementById(optionId(i))?.scrollIntoView({ block: "nearest" }); // not returned: Chrome gives a promise
+  });
 
   return (
     <>
