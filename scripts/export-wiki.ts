@@ -29,7 +29,7 @@ export const LEONIDA_TILES = {
  * Cards have none: editors keep Map:GTA VI: Collectible Cards themselves, checked against Collectible Card Sets/locations.
  * Nor do the maps wiki editors keep by hand, where the sync kept undoing their work: WAiNK Scans, Treasures, Stunt Jumps,
  * Under the Bridge Flights, Knife Flights, Random Events, Magazines, Books and Comics, Unique Playlists, Book Swaps,
- * Meteorites, SCOOP Containers, Safes and Doubloons.
+ * Meteorites, SCOOP Containers, Safes, Doubloons and Towable ATMs.
  */
 export const WIKI_NAMES: Record<string, [plural: string, singular: string]> = {
   flamingo: ["Cocaine Flamingos", "Cocaine Flamingo"],
@@ -50,7 +50,6 @@ export const WIKI_NAMES: Record<string, [plural: string, singular: string]> = {
   smash: ["Smash 'n' Grabs", "Smash 'n' Grab"],
   store: ["Store Robberies", "Store Robbery"],
   fence: ["Fences and Pay 'n' Spray", "Fence or Pay 'n' Spray"],
-  towatm: ["Towable ATMs", "Towable ATM"],
   payday: ["Payday Loans", "Payday Loan"],
   underwater: ["Underwater Discoveries", "Underwater Discovery"],
   weapon: ["Weapon Pickups", "Weapon Pickup"],
@@ -225,7 +224,6 @@ export const ARTICLES: { title: string; kind: string; type?: RegExp; description
   { title: "Shooting Ranges in GTA VI", kind: "range" },
   { title: "Standard Issue Weapons", kind: "weapon", type: /^weapon pickup$/i, mapOnly: true },
   { title: "Yellow Loot Boxes", kind: "loot", mapOnly: true },
-  { title: "Towable ATMs", kind: "towatm", mapOnly: true },
   { title: "Messages in a Bottle", kind: "bottle" },
   { title: "Take Out Kitty Litter", kind: "kittylab" },
   // Ordinary spawns share the type; only the catalogued vehicles name their in-game set. Editors keep the tables.
