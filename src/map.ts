@@ -22,12 +22,13 @@ import type {
 import type * as GeoJSON from "geojson";
 import workerUrl from "maplibre-gl/dist/maplibre-gl-worker.mjs?url";
 import type { Data, Item } from "./data";
-import type { Filters, View } from "./url";
+import { STYLES, type Filters, type Style, type View } from "./url";
 import { copy } from "./copy";
 import { LICENSE_URL, REPO_URL } from "./repo";
 import { splitChallenge, splitFacts } from "./facts";
 import { dir, t } from "./i18n";
 import { circle } from "./geo";
+import { GAME_LAYERS, gameSources, loadNames, shieldSize, drawShield } from "./gameMap";
 import { createMeasure } from "./measure";
 import { lngLatToUnits, TILES, tilePath, toLeafletZoom, toMapZoom, unitsToLngLat } from "./coords";
 import {
@@ -125,6 +126,8 @@ const boundsOf = (pts: XY[], pad = 0) => {
 export async function createMap(o: MapOptions) {
   const { catBy, items, districts, shownKinds } = o.data;
   let filters = o.filters;
+  const hasGame = STYLES.includes("game");
+  const names = hasGame ? await loadNames(lngLat) : undefined;
   const byId = new Map(items.map((it) => [it.id, it]));
   const at = new Map(items.map((it) => [it.id, lngLat(it.x, it.y)]));
   const kinds = [...new Set(items.map((it) => it.kind))];
@@ -418,24 +421,31 @@ export async function createMap(o: MapOptions) {
 
   const tileUrl = (style: string) => `${new URL("gtatile", BASE).href}/${style}/{z}/{x}/{y}`;
   const attribution = `<a href="${REPO_URL}" target="_blank" rel="noopener">Open GTA 6 Map</a> (<a href="${LICENSE_URL}" target="_blank" rel="noopener">CC BY 4.0</a>)`;
+  // One raster source serves Night and Day; the Game map has its own source and layers, shown instead of it.
+  const shownIf = (on: boolean): "visible" | "none" => (on ? "visible" : "none");
+  const rasterStyle = (s: Style) => (s === "game" ? "night" : s);
   const hovered = (on: number, off: number): ExpressionSpecification => [
     "case",
     ["boolean", ["feature-state", "hover"], false],
     on,
     off,
   ];
+  // The in-game map has no district outlines, so on the Game map they only show under the pointer.
+  const districtFill = (s: Style) => hovered(0.09, s === "game" ? 0 : 0.03);
+  const districtLine = (s: Style) => hovered(0.95, s === "game" ? 0 : 0.5);
   const style: StyleSpecification = {
     version: 8,
     sources: {
       base: {
         type: "raster",
-        tiles: [tileUrl(filters.style)],
+        tiles: [tileUrl(rasterStyle(filters.style))],
         tileSize: 512,
         minzoom: 3, // folder level -2 (coords.ts)
         maxzoom: 10, // folder level 5; MapLibre stretches it past that
         bounds: [...lngLat(TILES.minX, TILES.maxY), ...lngLat(TILES.maxX, TILES.minY)],
         attribution,
       },
+      ...(names && gameSources(tileUrl("game"), attribution, names, lngLat)),
       districts: { type: "geojson", data: districtData, promoteId: "name" },
       areas: { type: "geojson", data: areaData() },
       guide: { type: "geojson", data: { type: "FeatureCollection", features: [] } },
@@ -451,13 +461,17 @@ export async function createMap(o: MapOptions) {
       },
     },
     layers: [
-      { id: "base", type: "raster", source: "base" },
+      { id: "base", type: "raster", source: "base", layout: { visibility: shownIf(filters.style !== "game") } },
+      ...(hasGame ? GAME_LAYERS : []).map((layer) => ({
+        ...layer,
+        layout: { ...layer.layout, visibility: shownIf(filters.style === "game") },
+      })),
       {
         id: "district-fill",
         type: "fill",
         source: "districts",
         maxzoom: toMapZoom(DISTRICT_FILL_UNTIL),
-        paint: { "fill-color": "#F5EFE6", "fill-opacity": hovered(0.09, 0.03) },
+        paint: { "fill-color": "#F5EFE6", "fill-opacity": districtFill(filters.style) },
       },
       {
         id: "district-line",
@@ -467,7 +481,7 @@ export async function createMap(o: MapOptions) {
           "line-color": "#F5EFE6",
           "line-width": 1.5,
           "line-dasharray": [5 / 1.5, 6 / 1.5],
-          "line-opacity": hovered(0.95, 0.5),
+          "line-opacity": districtLine(filters.style),
         },
       },
       {
@@ -592,7 +606,10 @@ export async function createMap(o: MapOptions) {
     } else if (type === "pin") s = pinSprite(a, Number(b), c === "true");
     else if (type === "badge") s = badge(a, Number(b), c === "true");
     else if (type === "step") s = stepSprite(Number(a), b as keyof typeof STEP_FILL);
-    else return;
+    else if (type === "shield") {
+      const { w, h } = shieldSize(a);
+      s = makeSprite(id, w, h, w / 2, h / 2, (x) => drawShield(x, a));
+    } else return;
     map.addImage(id, s.getContext("2d")!.getImageData(0, 0, s.width, s.height), {
       pixelRatio: devicePixelRatio || 1,
     });
@@ -909,6 +926,14 @@ export async function createMap(o: MapOptions) {
     return new Marker({ element: el, anchor: "top-left" }).setLngLat(lngLat(d.x, d.y));
   });
 
+  function showStyle(s: Style) {
+    if (s !== "game") map.getSource<RasterTileSource>("base")!.setTiles([tileUrl(s)]);
+    map.setLayoutProperty("base", "visibility", shownIf(s !== "game"));
+    map.setPaintProperty("district-fill", "fill-opacity", districtFill(s));
+    map.setPaintProperty("district-line", "line-opacity", districtLine(s));
+    for (const { id } of hasGame ? GAME_LAYERS : []) map.setLayoutProperty(id, "visibility", shownIf(s === "game"));
+  }
+
   function render() {
     void map.getSource<GeoJSONSource>("pins")!.setData(pinData());
     void map.getSource<GeoJSONSource>("areas")!.setData(areaData());
@@ -970,7 +995,7 @@ export async function createMap(o: MapOptions) {
     kindIcon,
     itemIcon,
     setFilters(f: Filters) {
-      if (f.style !== filters.style) map.getSource<RasterTileSource>("base")!.setTiles([tileUrl(f.style)]);
+      if (f.style !== filters.style) showStyle(f.style);
       filters = f;
       render();
     },

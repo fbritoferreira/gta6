@@ -18,6 +18,7 @@ export const en = {
   inViewList: "Locations on the map",
   foundSuffix: ", found",
   baseMap: "Base map",
+  game: "Game",
   night: "Night",
   day: "Day",
   districtProgress: "{got} of {total} found",

@@ -17,6 +17,7 @@ export const de: Dict = {
   inViewList: "Orte auf der Karte",
   foundSuffix: ", gefunden",
   baseMap: "Grundkarte",
+  game: "Spiel",
   night: "Nacht",
   day: "Tag",
   districtProgress: "{got} von {total} gefunden",

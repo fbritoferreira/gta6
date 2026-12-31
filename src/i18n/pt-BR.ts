@@ -18,6 +18,7 @@ export const ptBR: Dict = {
   inViewList: "Locais no mapa",
   foundSuffix: ", encontrado",
   baseMap: "Mapa base",
+  game: "Jogo",
   night: "Noite",
   day: "Dia",
   districtProgress: "{got} de {total} encontrados",

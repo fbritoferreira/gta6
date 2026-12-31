@@ -27,7 +27,7 @@ export function lngLatToUnits({ lng, lat }: LngLat): { x: number; y: number } {
 }
 
 /**
- * The file for a MapLibre tile request, with tileSize 512: level t = z covers WORLD in 2^t tiles, which is
+ * The file for a MapLibre tile request: level t = z covers WORLD in 2^t tiles, which is
  * folder level f = t - 5 (256 / 2^f units a tile). Levels below 0 live in tiles-low/ (scripts/build-low-tiles.ts).
  */
 export function tilePath(style: string, z: number, x: number, y: number): string {
@@ -35,5 +35,7 @@ export function tilePath(style: string, z: number, x: number, y: number): string
     shift = (OFFSET / 1024) * 4 * 2 ** f;
   const tx = x - shift,
     ty = y - shift;
+  // The Game tiles (scripts/tiles/game.ts) are on the same grid; the dev server picks the file (vite.config.ts).
+  if (style === "game") return `tiles-game/${f}/${f},${ty},${tx}`;
   return `${f < 0 ? "tiles-low" : "tiles"}/${style}/${f}/${f},${ty},${tx}.webp`;
 }

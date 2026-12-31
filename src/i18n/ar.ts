@@ -20,6 +20,7 @@ export const ar: Dict = {
   inViewList: "المواقع على الخريطة",
   foundSuffix: "، تم العثور عليه",
   baseMap: "الخريطة الأساسية",
+  game: "اللعبة",
   night: "ليل",
   day: "نهار",
   districtProgress: "تم العثور على {got} من {total}",

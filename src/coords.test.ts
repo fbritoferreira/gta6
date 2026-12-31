@@ -34,5 +34,7 @@ describe("coords", () => {
     expect(tilePath("day", 10, 384 + 82, 384 + 70)).toBe("tiles/day/5/5,70,82.webp");
     expect(tilePath("day", 4, 6, 7)).toBe("tiles-low/day/-1/-1,1,0.webp");
     expect(tilePath("day", 3, 3, 3)).toBe("tiles-low/day/-2/-2,0,0.webp");
+    expect(tilePath("game", 11, 768 + 124, 768 + 124)).toBe("tiles-game/6/6,124,124");
+    expect(tilePath("game", 4, 6, 7)).toBe("tiles-game/-1/-1,1,0");
   });
 });

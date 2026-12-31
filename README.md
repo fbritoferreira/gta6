@@ -171,6 +171,8 @@ address plus its path:
 | Roads              | `https://gta6.fbritoferreira.com/data/roads.json`                                       |
 | Railways           | `https://gta6.fbritoferreira.com/data/rails.json`                                       |
 | Route shields      | `https://gta6.fbritoferreira.com/data/routes.json`                                      |
+| Street names       | `https://gta6.fbritoferreira.com/data/streets.json`                                     |
+| Neighbourhoods     | `https://gta6.fbritoferreira.com/data/neighbourhoods.json`                              |
 | Base map tiles     | `https://gta6.fbritoferreira.com/tiles/{night,day}/{z}/{z},{y},{x}.webp`                |
 | Pins               | `https://gta6.fbritoferreira.com/icons/pins/{type}.webp`                                |
 | Screenshots        | `https://gta6.fbritoferreira.com/screenshots/{id}.webp`                                 |
@@ -257,7 +259,7 @@ yourself:
 | Parameter   | Example                 | Effect                                                                                                                                                               |
 | ----------- | ----------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `embed`     | `embed=1`               | Compact mode: filters start closed, with an "Open full map" button                                                                                                   |
-| `style`     | `style=day`             | Base map, `night` (default) or `day`                                                                                                                                 |
+| `style`     | `style=day`             | Base map, `night` (default) or `day`. A dev server with the [Game map](#the-game-map) adds `game`, its default                                                       |
 | `kinds`     | `kinds=card,package`    | Categories to show (keys from `data/categories.json`). Defaults to everything except Places. `default,hotel` adds to the defaults, `default,-card` removes from them |
 | `view`      | `view=3/500/480`        | Zoom, then x and y in map units                                                                                                                                      |
 | `id`        | `id=hidden-package-001` | Open one location and zoom to it                                                                                                                                     |
@@ -316,8 +318,11 @@ Everything here lives in `public/` and is served as is.
   (country roads and tracks). Traced from the in-game map tiles by `scripts/roads/ingame.ts` (see `scripts/roads/README.md`).
 - `data/rails.json`: GeoJSON lines in map units, the railways, traced from Rockstar's printable Leonida map.
 - `data/routes.json`: the highway route shields on Rockstar's printable map: `ref` (`I-97`, `US-35`, `SR-1A`, `CR-62`...),
-  `kind` (`interstate`, `us`, `state`, `toll` or `county`) and `x`/`y` in map units. The map has no street names, so
-  there are none here.
+  `kind` (`interstate`, `us`, `state`, `toll` or `county`) and `x`/`y` in map units.
+- `data/streets.json`: GeoJSON lines in map units, one feature per street (`name`) or numbered route (`route`), for
+  placing names. `data/neighbourhoods.json`: neighbourhoods, towns and islands, with `x`/`y` and `size` (the side of a
+  square as big) in map units. Both are made by `scripts/build-map-names.ts` from
+  [gtageolib](https://github.com/rolux/gtageolib) and adapted; credit "gtadb.org and all contributors", CC BY 4.0.
 - `icons/pins/<type>.webp`: the map pins, one per location type, where the type is the location's `id` without its
   number (`bank-001` uses `bank.webp`). A location filed under another category than its id type usually is (a card numbered `hidden-package-001`) uses its category's pin instead. Pins are 56×64 with the tail tip at the bottom centre. List every pin in
   `icons/pins/index.json`. Most are hand-drawn; the ones listed in `scripts/make-pins.ts` (meteorite, Ahol street art, random event,
@@ -358,6 +363,7 @@ and `fetch` on `file://` pages.
 public/            served as is: data/, tiles/, icons/, screenshots/, sw.js, favicons
 src/               the map app (Solid 2 + MapLibre GL JS)
   map.ts           the MapLibre map, drawn on the GPU, driven imperatively
+  gameMap.ts       the Game base map: its tiles' source, name layers and route signs
   coords.ts        map units and Leaflet zoom to MapLibre coordinates and tile files
   state.ts         shared state: URL-backed filters, found progress, panel
   guide.ts         the guide format: validation, the #guide= link, step status
@@ -367,11 +373,36 @@ src/               the map app (Solid 2 + MapLibre GL JS)
   i18n.ts, i18n/   interface language and its strings, one file per language
   l10n.ts          applying a map data translation (public/data/l10n-<lang>.json)
   components/      the panel UI, one small component per file
-scripts/           build-districts.ts, validate-data.ts, export-mobile.ts (run by pnpm build); build-pmtiles.ts; l10n.ts
+scripts/           build-districts.ts, validate-data.ts, export-mobile.ts (run by pnpm build); build-pmtiles.ts; build-map-names.ts; l10n.ts
 docs/mobile.md     using the map in a mobile app
 docs/i18n.md       languages, right to left, and keeping a translation current
 .github/workflows/ Pages deploy with PR previews, the CLA check, and the PMTiles release (tiles.yml)
 ```
+
+### The Game map
+
+A third base map, Game, shows the in-game map in its own colours, with street, neighbourhood and route names drawn on
+top. Its tiles are not in this repository or on the site; one command downloads them (about 220 MB on disk, into the
+gitignored `offline/`):
+
+```sh
+node scripts/tiles/game.ts
+```
+
+Those tiles are small, compressed JPEGs that stop at zoom 6. With an NVIDIA card (about 6 GB of its memory free), a second,
+optional step redraws them sharper and adds zoom 7, in about 25 minutes. It needs PyTorch, NumPy and Pillow in
+`scripts/tiles/.venv` and downloads the model it uses, [Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN)'s for drawn
+art (BSD-3-Clause):
+
+```sh
+uv venv scripts/tiles/.venv
+uv pip install --python scripts/tiles/.venv torch numpy pillow --index-url https://download.pytorch.org/whl/cu126
+scripts/tiles/.venv/Scripts/python scripts/tiles/game_sharp.py   # bin/python on Linux
+```
+
+Restart `pnpm dev` after either step. The style then appears in the panel and is the default. Without the tiles,
+and in every build, the map offers Night and Day as before. The tiles are from
+[gtadb.org](https://github.com/rolux/gtadb.org) and all contributors (CC BY 4.0); the map art belongs to Rockstar Games.
 
 ## Contribute
 
